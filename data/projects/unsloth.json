@@ -54,15 +54,15 @@
   },
   "evaluation": {
     "quality": {
-      "lastCommitAt": "2026-11-23",
+      "lastCommitAt": "2026-11-30",
       "repoCreatedAt": "2023-11-29",
       "archived": false,
-      "openIssuesCount": 517,
-      "stargazersCount": 80058,
+      "openIssuesCount": 585,
+      "stargazersCount": 80538,
       "productionReadiness": "emerging",
       "governance": "vendor-backed",
-      "evaluatedAt": "2026-09-16",
-      "score": 76
+      "evaluatedAt": "2026-11-30",
+      "score": 79
     },
     "catalogValue": {
       "rating": 3,

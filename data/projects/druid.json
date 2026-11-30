@@ -50,11 +50,11 @@
   },
   "evaluation": {
     "quality": {
-      "lastCommitAt": "2026-11-23",
+      "lastCommitAt": "2026-11-29",
       "repoCreatedAt": "2012-10-23",
       "archived": false,
-      "openIssuesCount": 759,
-      "stargazersCount": 14098,
+      "openIssuesCount": 760,
+      "stargazersCount": 14100,
       "productionReadiness": "mature",
       "governance": "foundation",
       "evaluatedAt": "2026-09-16",
