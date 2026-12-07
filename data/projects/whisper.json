@@ -99,12 +99,12 @@
       "lastCommitAt": "2026-08-31",
       "repoCreatedAt": "2022-09-16",
       "archived": false,
-      "openIssuesCount": 189,
-      "stargazersCount": 113598,
+      "openIssuesCount": 193,
+      "stargazersCount": 114367,
       "productionReadiness": "mature",
       "governance": "vendor-backed",
-      "score": 73,
-      "evaluatedAt": "2026-11-28"
+      "score": 67,
+      "evaluatedAt": "2026-12-07"
     },
     "catalogValue": {
       "rating": 4,
