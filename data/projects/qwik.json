@@ -1,0 +1,117 @@
+{
+  "name": "Qwik",
+  "slug": "qwik",
+  "description": "Web framework built around resumability: pages are rendered on the server and become interactive without hydration, loading only the JavaScript each interaction needs. For teams building content-heavy or performance-critical sites who want fast loading at any app size.",
+  "repository": "https://github.com/QwikDev/qwik",
+  "website": "https://qwik.dev",
+  "documentation": "https://qwik.dev/docs/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "resumability",
+    "ssr",
+    "web framework",
+    "lazy loading",
+    "jsx",
+    "performance"
+  ],
+  "longDescription": "Qwik is a component framework with JSX syntax whose central idea is resumability. Instead of re-executing components in the browser to hydrate a server-rendered page, Qwik serializes application and framework state into the HTML so the client can pick up where the server left off. An optimizer splits event handlers and components into small chunks that are fetched only when a user actually interacts, which keeps the JavaScript needed at startup close to zero no matter how large the application grows.\n\nIts meta-framework adds file-based routing, layouts, data loaders, server actions and deployment adapters for Node.js, Cloudflare, Vercel, Netlify and other platforms. Signals provide fine-grained reactivity, and an integration lets existing React components run as islands. Version 1 is the stable release line, while the main branch carries Qwik v2, which is still in beta. The ecosystem and hiring pool are much smaller than those of React or Vue, and the lazy-loading model requires learning its $ boundary conventions.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@builder.io/qwik",
+      "@qwik.dev/core"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "재개 가능성(resumability)을 중심으로 설계된 웹 프레임워크로, 서버에서 렌더링한 페이지가 하이드레이션 없이 바로 인터랙티브해지고 상호작용마다 필요한 JavaScript만 불러옵니다. 앱 규모와 상관없이 빠른 로딩을 원하는 콘텐츠 중심·성능 중시 사이트 팀을 위한 도구입니다.",
+      "longDescription": "Qwik은 JSX 문법을 쓰는 컴포넌트 프레임워크로, 핵심 개념은 재개 가능성입니다. 서버에서 렌더링한 페이지를 하이드레이션하기 위해 브라우저에서 컴포넌트를 다시 실행하는 대신, 애플리케이션과 프레임워크의 상태를 HTML에 직렬화해 클라이언트가 서버가 멈춘 지점에서 이어서 실행하도록 합니다. 옵티마이저가 이벤트 핸들러와 컴포넌트를 작은 청크로 나누고 사용자가 실제로 상호작용할 때만 가져오므로, 애플리케이션이 아무리 커져도 시작 시점에 필요한 JavaScript는 거의 0에 가깝습니다.\n\n메타 프레임워크는 파일 기반 라우팅, 레이아웃, 데이터 로더, 서버 액션, 그리고 Node.js, Cloudflare, Vercel, Netlify 등을 위한 배포 어댑터를 제공합니다. 시그널로 세밀한 반응성을 구현하며, 기존 React 컴포넌트를 아일랜드로 실행하는 통합 기능도 있습니다. 안정 버전은 v1이고, main 브랜치에는 아직 베타인 Qwik v2가 올라가 있습니다. 생태계와 인력 풀은 React나 Vue보다 훨씬 작고, 지연 로딩 모델을 쓰려면 $ 경계 규칙을 익혀야 합니다.",
+      "keywords": [
+        "재개 가능성",
+        "ssr",
+        "웹 프레임워크",
+        "지연 로딩",
+        "jsx",
+        "성능"
+      ],
+      "rationale": "하이드레이션을 건너뛰는 새로운 재개 가능 아키텍처로 성능 중심 사이트에 좋은 추가 선택지이지만, 카탈로그의 주요 UI 프레임워크들에 비해 생태계는 훨씬 작습니다."
+    },
+    "ja": {
+      "description": "リジューマビリティを中心に設計された Web フレームワークで、サーバーでレンダリングしたページがハイドレーションなしでインタラクティブになり、操作ごとに必要な JavaScript だけを読み込みます。アプリの規模に関係なく高速な読み込みを求めるコンテンツ中心・性能重視のサイト向けです。",
+      "longDescription": "Qwik は JSX 構文を使うコンポーネントフレームワークで、中心となる考え方はリジューマビリティ（再開可能性）です。サーバーでレンダリングしたページをハイドレーションするためにブラウザでコンポーネントを再実行する代わりに、アプリケーションとフレームワークの状態を HTML にシリアライズし、クライアントがサーバーの処理の続きから再開できるようにします。オプティマイザーがイベントハンドラーやコンポーネントを小さなチャンクに分割し、ユーザーが実際に操作したときだけ取得するため、アプリがどれだけ大きくなっても起動時に必要な JavaScript はほぼゼロに抑えられます。\n\nメタフレームワークはファイルベースのルーティング、レイアウト、データローダー、サーバーアクション、そして Node.js、Cloudflare、Vercel、Netlify などへのデプロイアダプターを提供します。シグナルによるきめ細かなリアクティビティを備え、既存の React コンポーネントをアイランドとして動かす統合もあります。安定版は v1 系で、main ブランチではまだベータの Qwik v2 が開発されています。エコシステムや人材の層は React や Vue よりかなり小さく、遅延読み込みのモデルを使うには $ 境界の規約を理解する必要があります。",
+      "keywords": [
+        "リジューマビリティ",
+        "ssr",
+        "Web フレームワーク",
+        "遅延読み込み",
+        "jsx",
+        "パフォーマンス"
+      ],
+      "rationale": "ハイドレーションを省く斬新な再開可能アーキテクチャで、性能重視のサイトには良い追加の選択肢ですが、カタログ内の主要 UI フレームワークに比べるとエコシステムはかなり小さめです。"
+    },
+    "zh-CN": {
+      "description": "一个以“可恢复性”为核心的 Web 框架：服务端渲染的页面无需水合即可交互，每次交互只加载所需的 JavaScript。适合构建内容密集或对性能要求严格的网站、并希望应用无论多大都能快速加载的团队。",
+      "longDescription": "Qwik 是一个使用 JSX 语法的组件框架，核心理念是可恢复性（resumability）。它不会在浏览器中重新执行组件来水合服务端渲染的页面，而是把应用和框架状态序列化进 HTML，让客户端从服务器停下的地方继续运行。优化器会把事件处理函数和组件拆分成小块，只有在用户真正交互时才去加载，因此无论应用规模多大，启动时需要的 JavaScript 都接近于零。\n\n它的元框架提供基于文件的路由、布局、数据加载器、服务端 action，以及面向 Node.js、Cloudflare、Vercel、Netlify 等平台的部署适配器。Signals 提供细粒度响应式，另有集成可以把现有 React 组件作为孤岛运行。稳定版本线是 v1，main 分支上则是仍处于 beta 阶段的 Qwik v2。它的生态和人才储备远小于 React 或 Vue，而且懒加载模型需要掌握 $ 边界的约定。",
+      "keywords": [
+        "可恢复性",
+        "ssr",
+        "Web 框架",
+        "懒加载",
+        "jsx",
+        "性能"
+      ],
+      "rationale": "跳过水合的新颖可恢复架构，是注重性能的网站的不错补充选择，但生态规模远小于目录中的主流 UI 框架。"
+    },
+    "es": {
+      "description": "Framework web basado en la reanudabilidad: las páginas se renderizan en el servidor y son interactivas sin hidratación, cargando solo el JavaScript que pide cada interacción. Para equipos con sitios de mucho contenido o centrados en el rendimiento.",
+      "longDescription": "Qwik es un framework de componentes con sintaxis JSX cuya idea central es la reanudabilidad. En lugar de volver a ejecutar los componentes en el navegador para hidratar una página renderizada en el servidor, Qwik serializa en el HTML el estado de la aplicación y del framework, de modo que el cliente retoma el trabajo donde lo dejó el servidor. Un optimizador divide los manejadores de eventos y los componentes en fragmentos pequeños que solo se descargan cuando el usuario interactúa de verdad, lo que mantiene casi en cero el JavaScript necesario al arrancar, por grande que sea la aplicación.\n\nSu metaframework añade enrutamiento basado en archivos, layouts, cargadores de datos, acciones de servidor y adaptadores de despliegue para Node.js, Cloudflare, Vercel, Netlify y otras plataformas. Las señales aportan reactividad de grano fino, y una integración permite ejecutar componentes de React existentes como islas. La versión 1 es la línea estable, mientras que la rama principal contiene Qwik v2, todavía en beta. Su ecosistema y la oferta de desarrolladores son mucho menores que los de React o Vue, y el modelo de carga diferida obliga a aprender sus convenciones de límites con $.",
+      "keywords": [
+        "reanudabilidad",
+        "ssr",
+        "framework web",
+        "carga diferida",
+        "jsx",
+        "rendimiento"
+      ],
+      "rationale": "Arquitectura reanudable novedosa que evita la hidratación; una buena opción adicional para sitios centrados en el rendimiento, aunque su ecosistema es mucho menor que el de los grandes frameworks de UI del catálogo."
+    },
+    "de": {
+      "description": "Webframework rund um Resumability: Serverseitig gerenderte Seiten werden ohne Hydration interaktiv und laden nur das JavaScript, das eine Interaktion braucht. Für Teams mit inhaltsreichen oder performancekritischen Websites, die bei jeder App-Größe schnell laden sollen.",
+      "longDescription": "Qwik ist ein Komponenten-Framework mit JSX-Syntax, dessen Kernidee Resumability ist. Statt Komponenten im Browser erneut auszuführen, um eine serverseitig gerenderte Seite zu hydrieren, serialisiert Qwik Anwendungs- und Framework-Zustand ins HTML, sodass der Client dort weitermacht, wo der Server aufgehört hat. Ein Optimizer zerlegt Event-Handler und Komponenten in kleine Chunks, die erst geladen werden, wenn tatsächlich interagiert wird. So bleibt das beim Start nötige JavaScript nahezu bei null, egal wie groß die Anwendung wird.\n\nDas zugehörige Meta-Framework ergänzt dateibasiertes Routing, Layouts, Data Loader, Server Actions und Deployment-Adapter für Node.js, Cloudflare, Vercel, Netlify und weitere Plattformen. Signals sorgen für feingranulare Reaktivität, und eine Integration lässt bestehende React-Komponenten als Islands laufen. Version 1 ist die stabile Linie, während der Hauptzweig Qwik v2 enthält, das sich noch in der Beta befindet. Ökosystem und Fachkräfteangebot sind deutlich kleiner als bei React oder Vue, und das Lazy-Loading-Modell erfordert, die Konventionen rund um $-Grenzen zu lernen.",
+      "keywords": [
+        "Resumability",
+        "ssr",
+        "Webframework",
+        "Lazy Loading",
+        "jsx",
+        "Performance"
+      ],
+      "rationale": "Neuartige Resumable-Architektur ohne Hydration; eine gute zusätzliche Option für performanceorientierte Websites, wenn auch mit deutlich kleinerem Ökosystem als die großen UI-Frameworks im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2021-05-19",
+      "archived": false,
+      "openIssuesCount": 178,
+      "stargazersCount": 22079,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Novel resumable architecture that skips hydration; a good additional option for performance-focused sites, though its ecosystem is far smaller than the major UI frameworks in the catalog."
+    },
+    "flag": "ok"
+  }
+}

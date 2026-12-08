@@ -1,0 +1,117 @@
+{
+  "name": "Crawl4AI",
+  "slug": "crawl4ai",
+  "description": "Open source Python crawler and scraper that turns web pages into clean, LLM-ready Markdown and structured JSON using a real browser, with a self-hostable Docker server. For developers feeding web content into RAG, agents and data pipelines.",
+  "repository": "https://github.com/unclecode/crawl4ai",
+  "website": "https://crawl4ai.com",
+  "documentation": "https://docs.crawl4ai.com",
+  "categories": [
+    "ai",
+    "automation"
+  ],
+  "keywords": [
+    "web crawler",
+    "web scraping",
+    "markdown",
+    "llm",
+    "python",
+    "rag"
+  ],
+  "longDescription": "Crawl4AI is an asynchronous Python library that drives headless browsers to load pages, including JavaScript-heavy ones, and returns their content as cleaned Markdown suited to language models. It began as a free alternative to paid web-to-Markdown services and is designed to run inside your own process or as a Docker-based server you host yourself, with no account needed for the open source edition.\n\nBeyond converting single pages it supports batch and deep crawling, extraction of structured JSON through CSS or XPath schemas or with an LLM, content filtering to strip boilerplate, session and proxy configuration, and a command-line interface. Typical uses include building RAG corpora, giving agents web access and collecting data for analysis. The same team runs Crawl4AI Cloud, a paid hosted API that adds web search and managed handling of difficult sites; when self-hosting, dealing with bot protection, proxies and scale is up to you. The project is still pre-1.0.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "crawl4ai"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "실제 브라우저로 웹 페이지를 불러와 LLM에 바로 쓸 수 있는 깔끔한 Markdown과 구조화된 JSON으로 바꿔 주는 오픈소스 Python 크롤러·스크래퍼로, 직접 호스팅할 수 있는 Docker 서버도 제공합니다. 웹 콘텐츠를 RAG, 에이전트, 데이터 파이프라인에 넣는 개발자를 위한 도구입니다.",
+      "longDescription": "Crawl4AI는 헤드리스 브라우저를 구동해 JavaScript가 많은 페이지까지 불러오고, 그 내용을 언어 모델에 맞게 정리된 Markdown으로 돌려주는 비동기 Python 라이브러리입니다. 유료 웹-Markdown 변환 서비스의 무료 대안으로 시작했으며, 내 프로세스 안에서 실행하거나 직접 호스팅하는 Docker 기반 서버로 쓸 수 있도록 설계되었고, 오픈소스 버전은 계정 없이 사용할 수 있습니다.\n\n단일 페이지 변환 외에도 일괄 크롤링과 딥 크롤링, CSS나 XPath 스키마 또는 LLM을 이용한 구조화 JSON 추출, 불필요한 반복 요소를 걸러내는 콘텐츠 필터링, 세션과 프록시 설정, 명령줄 인터페이스를 지원합니다. RAG 말뭉치 구축, 에이전트에 웹 접근 제공, 분석용 데이터 수집에 주로 쓰입니다. 같은 팀이 웹 검색과 까다로운 사이트 처리를 대신해 주는 유료 호스팅 API인 Crawl4AI Cloud를 운영하며, 직접 호스팅할 때는 봇 차단, 프록시, 확장 문제를 스스로 해결해야 합니다. 아직 1.0 이전 단계입니다.",
+      "keywords": [
+        "웹 크롤러",
+        "웹 스크래핑",
+        "markdown",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "LLM 파이프라인용으로 널리 쓰이는 오픈소스 웹-Markdown 크롤러입니다. Firecrawl과 카탈로그의 범용 스크래퍼와 겹치지만, Python 네이티브이면서 허용적 라이선스를 가진 대표적인 선택지입니다."
+    },
+    "ja": {
+      "description": "実際のブラウザで Web ページを読み込み、LLM でそのまま使えるきれいな Markdown や構造化 JSON に変換するオープンソースの Python 製クローラー兼スクレイパーで、セルフホストできる Docker サーバーも備えます。Web コンテンツを RAG、エージェント、データパイプラインに取り込む開発者向けです。",
+      "longDescription": "Crawl4AI は、ヘッドレスブラウザを操作して JavaScript を多用するページも含めて読み込み、その内容を言語モデル向けに整えた Markdown として返す非同期の Python ライブラリです。有料の Web→Markdown 変換サービスの無料代替として生まれ、自分のプロセス内で動かすことも、自前でホストする Docker ベースのサーバーとして使うこともでき、オープンソース版はアカウントなしで利用できます。\n\n単一ページの変換に加えて、バッチクロールやディープクロール、CSS や XPath のスキーマあるいは LLM を使った構造化 JSON の抽出、定型的な要素を取り除くコンテンツフィルタリング、セッションやプロキシの設定、コマンドラインインターフェースに対応しています。RAG 用コーパスの構築、エージェントへの Web アクセスの提供、分析用データの収集が典型的な用途です。同じチームが、Web 検索や扱いにくいサイトへの対応を肩代わりする有料のホスト型 API、Crawl4AI Cloud を運営しています。セルフホストの場合、ボット対策やプロキシ、スケールへの対処は自分で行う必要があります。まだ 1.0 前の段階です。",
+      "keywords": [
+        "Web クローラー",
+        "Web スクレイピング",
+        "markdown",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "LLM パイプライン向けに広く使われているオープンソースの Web→Markdown クローラーです。Firecrawl やカタログ内の汎用スクレイパーと重なりますが、Python ネイティブで寛容なライセンスの代表的な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "开源 Python 爬虫和抓取工具，用真实浏览器把网页转换为干净、可直接给 LLM 使用的 Markdown 和结构化 JSON，并提供可自托管的 Docker 服务器，适合把网页内容接入 RAG、智能体和数据流水线的开发者。",
+      "longDescription": "Crawl4AI 是一个异步 Python 库，它驱动无头浏览器加载页面（包括大量依赖 JavaScript 的页面），并把内容整理成适合语言模型的干净 Markdown 返回。它最初是作为付费网页转 Markdown 服务的免费替代品而诞生的，既可以在你自己的进程中运行，也可以作为自行托管的 Docker 服务器使用，开源版本无需注册账号。\n\n除了转换单个页面，它还支持批量抓取和深度爬取、通过 CSS 或 XPath 模式或借助 LLM 提取结构化 JSON、去除样板内容的内容过滤、会话和代理配置，以及命令行界面。典型用途包括构建 RAG 语料库、让智能体访问网页，以及为分析收集数据。同一团队还运营付费托管 API Crawl4AI Cloud，额外提供网页搜索并代为处理难以抓取的网站；自托管时，反爬防护、代理和扩展问题都需要自己解决。项目目前仍处于 1.0 之前的阶段。",
+      "keywords": [
+        "网络爬虫",
+        "网页抓取",
+        "markdown",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "面向 LLM 流水线、使用广泛的开源网页转 Markdown 爬虫；与 Firecrawl 和目录中的通用爬虫有重叠，但它是领先的 Python 原生、宽松许可选项。"
+    },
+    "es": {
+      "description": "Crawler y scraper de Python de código abierto que convierte páginas web en Markdown limpio y JSON estructurado listos para LLM usando un navegador real, con un servidor Docker autoalojable. Para quienes llevan contenido web a RAG, agentes y pipelines de datos.",
+      "longDescription": "Crawl4AI es una biblioteca asíncrona de Python que maneja navegadores headless para cargar páginas, incluidas las que dependen mucho de JavaScript, y devuelve su contenido como Markdown limpio y adecuado para modelos de lenguaje. Nació como alternativa gratuita a los servicios de pago que convierten webs en Markdown y está pensada para ejecutarse dentro de tu propio proceso o como un servidor basado en Docker que alojas tú mismo, sin necesidad de cuenta en la edición de código abierto.\n\nAdemás de convertir páginas sueltas, admite rastreo por lotes y en profundidad, extracción de JSON estructurado mediante esquemas CSS o XPath o con un LLM, filtrado de contenido para eliminar elementos repetitivos, configuración de sesiones y proxies, y una interfaz de línea de comandos. Se usa para construir corpus de RAG, dar a los agentes acceso a la web y recopilar datos para análisis. El mismo equipo gestiona Crawl4AI Cloud, una API alojada de pago que añade búsqueda web y se ocupa de los sitios difíciles; si lo alojas tú, la protección antibots, los proxies y la escala corren de tu cuenta. El proyecto aún no ha llegado a la 1.0.",
+      "keywords": [
+        "rastreador web",
+        "web scraping",
+        "markdown",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "Crawler de código abierto muy usado para convertir webs en Markdown para pipelines de LLM; se solapa con Firecrawl y los scrapers generales del catálogo, pero es la opción líder nativa de Python y con licencia permisiva."
+    },
+    "de": {
+      "description": "Open-Source-Crawler und -Scraper in Python, der Webseiten mit einem echten Browser in sauberes, LLM-taugliches Markdown und strukturiertes JSON verwandelt, samt selbst hostbarem Docker-Server. Für Entwickler, die Webinhalte in RAG, Agenten und Datenpipelines einspeisen.",
+      "longDescription": "Crawl4AI ist eine asynchrone Python-Bibliothek, die Headless-Browser steuert, um Seiten zu laden, auch solche mit viel JavaScript, und deren Inhalt als bereinigtes, für Sprachmodelle geeignetes Markdown zurückgibt. Es entstand als kostenlose Alternative zu bezahlten Web-zu-Markdown-Diensten und läuft entweder im eigenen Prozess oder als selbst gehosteter Docker-Server; für die Open-Source-Version ist kein Konto nötig.\n\nÜber die Umwandlung einzelner Seiten hinaus unterstützt es Batch- und Deep-Crawling, die Extraktion strukturierten JSONs über CSS- oder XPath-Schemata oder mithilfe eines LLM, Inhaltsfilter gegen Boilerplate, Sitzungs- und Proxy-Konfiguration sowie eine Kommandozeile. Typische Einsätze sind der Aufbau von RAG-Korpora, Webzugriff für Agenten und das Sammeln von Daten für Analysen. Dasselbe Team betreibt Crawl4AI Cloud, eine kostenpflichtige gehostete API, die Websuche ergänzt und schwierige Websites übernimmt; beim Selbsthosten kümmert man sich selbst um Bot-Schutz, Proxys und Skalierung. Das Projekt ist noch vor Version 1.0.",
+      "keywords": [
+        "Webcrawler",
+        "Web-Scraping",
+        "markdown",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "Viel genutzter Open-Source-Crawler, der Webseiten für LLM-Pipelines in Markdown umwandelt; überschneidet sich mit Firecrawl und den allgemeinen Scrapern im Katalog, ist aber die führende Python-native Option mit permissiver Lizenz."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-30",
+      "repoCreatedAt": "2024-05-09",
+      "archived": false,
+      "openIssuesCount": 395,
+      "stargazersCount": 88585,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 79,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Widely used open source web-to-Markdown crawler for LLM pipelines; overlaps with Firecrawl and the general scrapers in the catalog, but is the leading Python-native, permissively licensed option."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Evidence",
+  "slug": "evidence",
+  "description": "Code-based business intelligence framework: write reports in Markdown with embedded SQL and chart components, preview them locally with a CLI, and build a static site you can self-host. For analysts who prefer version-controlled reports over drag-and-drop BI.",
+  "repository": "https://github.com/evidence-dev/evidence",
+  "website": "https://evidence.dev",
+  "documentation": "https://docs.evidence.dev",
+  "categories": [
+    "analytics"
+  ],
+  "keywords": [
+    "business intelligence",
+    "bi as code",
+    "sql",
+    "markdown",
+    "reporting",
+    "data visualization"
+  ],
+  "longDescription": "Evidence is an open-source alternative to drag-and-drop BI tools that treats reports as code. Authors write pages in Markdown, embed SQL queries against their own data sources through direct connectors, and place chart, table and input components that render the query results. Because everything is plain text, reports can be versioned in Git, reviewed in pull requests and drafted with help from coding agents.\n\nThe MIT-licensed Evidence Core includes a CLI for creating, previewing, validating and building projects into a static site that can be deployed to Vercel, Netlify, Docker or any web host, with no account required. The company's hosted Evidence Studio adds a collaborative editor, an AI agent, access rules, scheduled reports and embedding, which are not part of the open-source framework. The current Core replaced the earlier Svelte-based syntax, so older projects and tutorials may need the bundled migration command. Evidence suits analysts comfortable with SQL and is less suited to open-ended self-service exploration by non-technical users.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "코드 기반 비즈니스 인텔리전스 프레임워크로, SQL과 차트 컴포넌트를 넣은 Markdown으로 리포트를 작성하고 CLI로 로컬에서 미리 본 뒤 직접 호스팅할 수 있는 정적 사이트로 빌드합니다. 드래그 앤 드롭 BI보다 버전 관리되는 리포트를 선호하는 분석가에게 적합합니다.",
+      "longDescription": "Evidence는 리포트를 코드로 다루는, 드래그 앤 드롭 BI 도구의 오픈소스 대안입니다. 작성자는 Markdown으로 페이지를 쓰고, 직접 커넥터를 통해 자신의 데이터 소스에 대한 SQL 쿼리를 넣은 뒤, 쿼리 결과를 표시하는 차트, 표, 입력 컴포넌트를 배치합니다. 모든 것이 일반 텍스트이므로 리포트를 Git으로 버전 관리하고, 풀 리퀘스트로 리뷰하고, 코딩 에이전트의 도움을 받아 작성할 수 있습니다.\n\nMIT 라이선스의 Evidence Core에는 프로젝트를 생성, 미리보기, 검증하고 정적 사이트로 빌드하는 CLI가 포함되어 있으며, 결과물은 계정 없이 Vercel, Netlify, Docker 또는 어떤 웹 호스트에도 배포할 수 있습니다. 회사가 운영하는 호스팅형 Evidence Studio는 협업 편집기, AI 에이전트, 접근 규칙, 예약 리포트, 임베딩을 추가로 제공하며, 이는 오픈소스 프레임워크에 포함되지 않습니다. 현재의 Core는 이전의 Svelte 기반 문법을 대체했기 때문에 예전 프로젝트나 튜토리얼은 함께 제공되는 마이그레이션 명령이 필요할 수 있습니다. SQL에 익숙한 분석가에게 잘 맞으며, 비개발자의 자유로운 셀프서비스 탐색에는 덜 적합합니다.",
+      "keywords": [
+        "비즈니스 인텔리전스",
+        "코드형 bi",
+        "sql",
+        "markdown",
+        "리포팅",
+        "데이터 시각화"
+      ],
+      "rationale": "SQL과 Markdown을 기반으로 한 독특한 코드형 BI 방식으로, Superset과 Metabase 같은 GUI 기반 BI 도구를 보완합니다."
+    },
+    "ja": {
+      "description": "コードベースの BI フレームワークで、SQL やチャートコンポーネントを埋め込んだ Markdown でレポートを書き、CLI でローカルにプレビューし、セルフホストできる静的サイトとしてビルドします。ドラッグ＆ドロップの BI よりバージョン管理されたレポートを好むアナリスト向けです。",
+      "longDescription": "Evidence は、レポートをコードとして扱う、ドラッグ＆ドロップ型 BI ツールのオープンソースな代替です。作成者は Markdown でページを書き、ダイレクトコネクタを通じて自分のデータソースへの SQL クエリを埋め込み、クエリ結果を表示するチャート、テーブル、入力コンポーネントを配置します。すべてがプレーンテキストなので、レポートを Git でバージョン管理し、プルリクエストでレビューし、コーディングエージェントの助けを借りて書くこともできます。\n\nMIT ライセンスの Evidence Core には、プロジェクトの作成、プレビュー、検証、静的サイトへのビルドを行う CLI が含まれており、アカウントなしで Vercel、Netlify、Docker や任意の Web ホストにデプロイできます。開発元が提供するホスト型の Evidence Studio は、共同編集エディタ、AI エージェント、アクセスルール、定期レポート、埋め込みを追加しますが、これらはオープンソースのフレームワークには含まれません。現在の Core は以前の Svelte ベースの構文を置き換えたものなので、古いプロジェクトやチュートリアルには同梱の移行コマンドが必要になる場合があります。SQL に慣れたアナリストには向いていますが、非エンジニアによる自由なセルフサービス探索にはあまり向きません。",
+      "keywords": [
+        "ビジネスインテリジェンス",
+        "bi as code",
+        "sql",
+        "markdown",
+        "レポーティング",
+        "データ可視化"
+      ],
+      "rationale": "SQL と Markdown を基盤にした独自の BI as Code のアプローチで、Superset や Metabase のような GUI ベースの BI ツールを補完します。"
+    },
+    "zh-CN": {
+      "description": "基于代码的商业智能框架：用嵌入 SQL 和图表组件的 Markdown 编写报表，通过 CLI 在本地预览，再构建成可自托管的静态站点。适合偏好版本化报表、而非拖拽式 BI 的分析师。",
+      "longDescription": "Evidence 是拖拽式 BI 工具的开源替代品，它把报表当作代码来对待。作者用 Markdown 编写页面，通过直连连接器嵌入针对自有数据源的 SQL 查询，并放置用于呈现查询结果的图表、表格和输入组件。由于一切都是纯文本，报表可以用 Git 做版本管理、在 Pull Request 中评审，也可以借助编码智能体来编写。\n\n采用 MIT 许可的 Evidence Core 提供 CLI，用于创建、预览、验证项目并构建为静态站点，无需注册账号即可部署到 Vercel、Netlify、Docker 或任何 Web 主机。公司提供的托管服务 Evidence Studio 额外提供协作编辑器、AI 智能体、访问规则、定时报表和嵌入功能，这些并不属于开源框架。当前的 Core 取代了早期基于 Svelte 的语法，因此旧项目和教程可能需要使用自带的迁移命令。Evidence 适合熟悉 SQL 的分析师，不太适合非技术用户进行开放式的自助探索。",
+      "keywords": [
+        "商业智能",
+        "bi 即代码",
+        "sql",
+        "markdown",
+        "报表",
+        "数据可视化"
+      ],
+      "rationale": "基于 SQL 和 Markdown 的独特“BI 即代码”方案，与 Superset、Metabase 等图形化 BI 工具形成互补。"
+    },
+    "es": {
+      "description": "Framework de business intelligence basado en código: escribe informes en Markdown con SQL y componentes de gráficos, previsualízalos en local con una CLI y genera un sitio estático autoalojable. Para analistas que prefieren informes versionados al BI de arrastrar y soltar.",
+      "longDescription": "Evidence es una alternativa de código abierto a las herramientas de BI de arrastrar y soltar que trata los informes como código. Los autores escriben páginas en Markdown, incrustan consultas SQL contra sus propias fuentes de datos mediante conectores directos y colocan componentes de gráficos, tablas y entradas que muestran los resultados. Como todo es texto plano, los informes se versionan en Git, se revisan en pull requests y pueden redactarse con ayuda de agentes de programación.\n\nEvidence Core, con licencia MIT, incluye una CLI para crear, previsualizar, validar y compilar proyectos en un sitio estático que se puede desplegar en Vercel, Netlify, Docker o cualquier hosting web sin necesidad de cuenta. El servicio alojado de la empresa, Evidence Studio, añade un editor colaborativo, un agente de IA, reglas de acceso, informes programados y embebido, que no forman parte del framework abierto. El Core actual sustituyó a la sintaxis anterior basada en Svelte, por lo que los proyectos y tutoriales antiguos pueden requerir el comando de migración incluido. Evidence encaja con analistas que dominan SQL y menos con la exploración autoservicio libre por parte de usuarios no técnicos.",
+      "keywords": [
+        "business intelligence",
+        "bi como código",
+        "sql",
+        "markdown",
+        "informes",
+        "visualización de datos"
+      ],
+      "rationale": "Enfoque de BI como código basado en SQL y Markdown que complementa a herramientas de BI gráficas como Superset y Metabase."
+    },
+    "de": {
+      "description": "Codebasiertes Business-Intelligence-Framework: Berichte in Markdown mit eingebettetem SQL und Diagrammkomponenten schreiben, lokal per CLI ansehen und als selbst hostbare statische Website bauen. Für Analysten, die versionierte Berichte statt Drag-and-drop-BI bevorzugen.",
+      "longDescription": "Evidence ist eine Open-Source-Alternative zu Drag-and-drop-BI-Werkzeugen, die Berichte als Code behandelt. Autoren schreiben Seiten in Markdown, betten über direkte Konnektoren SQL-Abfragen gegen ihre eigenen Datenquellen ein und platzieren Diagramm-, Tabellen- und Eingabekomponenten, die die Ergebnisse darstellen. Da alles Klartext ist, lassen sich Berichte in Git versionieren, in Pull Requests reviewen und mit Hilfe von Coding-Agenten entwerfen.\n\nDas MIT-lizenzierte Evidence Core enthält eine CLI zum Anlegen, Vorschauen, Validieren und Bauen von Projekten zu einer statischen Website, die sich ohne Konto auf Vercel, Netlify, Docker oder jedem Webhost bereitstellen lässt. Das gehostete Evidence Studio des Herstellers ergänzt einen kollaborativen Editor, einen KI-Agenten, Zugriffsregeln, geplante Berichte und Embedding; diese Funktionen gehören nicht zum Open-Source-Framework. Das aktuelle Core hat die frühere Svelte-basierte Syntax abgelöst, daher benötigen ältere Projekte und Tutorials eventuell den mitgelieferten Migrationsbefehl. Evidence passt zu Analysten, die SQL beherrschen, und weniger zu freier Self-Service-Exploration durch Nicht-Techniker.",
+      "keywords": [
+        "Business Intelligence",
+        "BI as Code",
+        "sql",
+        "markdown",
+        "Reporting",
+        "Datenvisualisierung"
+      ],
+      "rationale": "Eigenständiger BI-as-Code-Ansatz auf Basis von SQL und Markdown, der GUI-basierte BI-Werkzeuge wie Superset und Metabase ergänzt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2021-05-27",
+      "archived": false,
+      "openIssuesCount": 49,
+      "stargazersCount": 7174,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Distinct BI-as-code approach built on SQL and Markdown, complementing GUI-based BI tools such as Superset and Metabase."
+    },
+    "flag": "ok"
+  }
+}

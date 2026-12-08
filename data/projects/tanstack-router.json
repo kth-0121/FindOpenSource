@@ -1,0 +1,117 @@
+{
+  "name": "TanStack Router",
+  "slug": "tanstack-router",
+  "description": "Fully type-safe router for React and Solid with typed params, schema-validated search params and built-in data loading and caching, plus TanStack Start, a full-stack framework built on it. For TypeScript developers who want routing mistakes caught at compile time.",
+  "repository": "https://github.com/TanStack/router",
+  "website": "https://tanstack.com/router",
+  "documentation": "https://tanstack.com/router/latest/docs/overview",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "router",
+    "typescript",
+    "react",
+    "type safety",
+    "ssr",
+    "search params"
+  ],
+  "longDescription": "TanStack Router is a client-first router designed around end-to-end type safety. Route paths, path params, search params, loader data and links are all inferred, so navigating to a route that does not exist or passing the wrong parameter becomes a TypeScript error. Search params are treated as first-class state validated with schema libraries, and route loaders with built-in caching, prefetching and invalidation fetch data in parallel before a route renders. Routes can be defined in files or in code, with nested layouts, pending and error boundaries, and view transitions.\n\nThe same repository develops TanStack Start, a full-stack framework that adds full-document server rendering, streaming, server functions and deployment to many hosting targets on top of the router. Typical uses are dashboard-style single-page apps with complex URL state and full-stack React apps that prioritise type safety. Solid is supported alongside React, but its ecosystem is younger than those of React Router or Next.js, and file-based routing relies on a code generation step.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@tanstack/react-router",
+      "@tanstack/react-start"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "타입이 지정된 파라미터, 스키마로 검증되는 검색 파라미터, 내장 데이터 로딩과 캐싱을 갖춘 React·Solid용 완전 타입 안전 라우터이며, 이를 기반으로 한 풀스택 프레임워크 TanStack Start도 함께 제공합니다. 라우팅 실수를 컴파일 시점에 잡고 싶은 TypeScript 개발자를 위한 도구입니다.",
+      "longDescription": "TanStack Router는 엔드투엔드 타입 안전성을 중심으로 설계된 클라이언트 우선 라우터입니다. 라우트 경로, 경로 파라미터, 검색 파라미터, 로더 데이터, 링크가 모두 타입으로 추론되므로 존재하지 않는 라우트로 이동하거나 잘못된 파라미터를 넘기면 TypeScript 오류가 됩니다. 검색 파라미터는 스키마 라이브러리로 검증되는 일급 상태로 다뤄지며, 캐싱·프리페치·무효화가 내장된 라우트 로더가 라우트를 렌더링하기 전에 데이터를 병렬로 가져옵니다. 라우트는 파일이나 코드로 정의할 수 있고, 중첩 레이아웃, 대기 및 오류 경계, 뷰 전환을 지원합니다.\n\n같은 저장소에서 개발되는 TanStack Start는 라우터 위에 전체 문서 서버 렌더링, 스트리밍, 서버 함수, 다양한 호스팅 대상으로의 배포를 더한 풀스택 프레임워크입니다. 복잡한 URL 상태를 가진 대시보드형 SPA나 타입 안전성을 중시하는 풀스택 React 앱에 주로 쓰입니다. React와 함께 Solid도 지원하지만, 생태계는 React Router나 Next.js보다 젊고, 파일 기반 라우팅은 코드 생성 단계에 의존합니다.",
+      "keywords": [
+        "라우터",
+        "typescript",
+        "react",
+        "타입 안전성",
+        "ssr",
+        "검색 파라미터"
+      ],
+      "rationale": "타입 안전한 라우터이자 TanStack Start의 기반으로 좋은 추가 선택지입니다. React Router, Next.js와 겹치지만 컴파일 시점의 라우트 안전성으로 차별화됩니다."
+    },
+    "ja": {
+      "description": "型付きのパラメーター、スキーマで検証される検索パラメーター、組み込みのデータ読み込みとキャッシュを備えた React・Solid 向けの完全に型安全なルーターで、これを基盤とするフルスタックフレームワーク TanStack Start も含みます。ルーティングのミスをコンパイル時に検出したい TypeScript 開発者向けです。",
+      "longDescription": "TanStack Router は、エンドツーエンドの型安全性を軸に設計されたクライアントファーストのルーターです。ルートのパス、パスパラメーター、検索パラメーター、ローダーのデータ、リンクがすべて型推論されるため、存在しないルートへの遷移や誤ったパラメーターの受け渡しは TypeScript のエラーになります。検索パラメーターはスキーマライブラリで検証されるファーストクラスの状態として扱われ、キャッシュ、プリフェッチ、無効化を備えたルートローダーがルートの描画前にデータを並列で取得します。ルートはファイルでもコードでも定義でき、ネストしたレイアウト、保留状態やエラーの境界、ビュートランジションに対応しています。\n\n同じリポジトリで開発されている TanStack Start は、ルーターの上にドキュメント全体のサーバーレンダリング、ストリーミング、サーバー関数、多様なホスティング先へのデプロイを加えたフルスタックフレームワークです。複雑な URL 状態を持つダッシュボード型の SPA や、型安全性を重視するフルスタックの React アプリでよく使われます。React に加えて Solid にも対応していますが、エコシステムは React Router や Next.js より若く、ファイルベースのルーティングはコード生成の工程に依存します。",
+      "keywords": [
+        "ルーター",
+        "typescript",
+        "react",
+        "型安全性",
+        "ssr",
+        "検索パラメーター"
+      ],
+      "rationale": "型安全なルーターであり TanStack Start の土台でもある、良い追加の選択肢です。React Router や Next.js と重なりますが、コンパイル時のルート安全性で際立っています。"
+    },
+    "zh-CN": {
+      "description": "面向 React 和 Solid 的完全类型安全路由器，提供带类型的参数、经 schema 校验的查询参数以及内置的数据加载与缓存，同时还包含基于它构建的全栈框架 TanStack Start。适合希望在编译期就发现路由错误的 TypeScript 开发者。",
+      "longDescription": "TanStack Router 是一个以端到端类型安全为核心设计的客户端优先路由器。路由路径、路径参数、查询参数、loader 数据和链接全部可被类型推断，因此跳转到不存在的路由或传错参数都会成为 TypeScript 错误。查询参数被视为一等状态，可用 schema 库进行校验；内置缓存、预取和失效机制的路由 loader 会在路由渲染前并行获取数据。路由既可以通过文件定义，也可以通过代码定义，并支持嵌套布局、等待与错误边界以及视图过渡。\n\n同一仓库还在开发 TanStack Start，这是一个在路由器之上加入整页服务端渲染、流式渲染、服务端函数以及多种托管目标部署能力的全栈框架。典型用途包括 URL 状态复杂的仪表盘类单页应用，以及重视类型安全的全栈 React 应用。除 React 外也支持 Solid，但其生态比 React Router 或 Next.js 年轻，基于文件的路由还依赖代码生成步骤。",
+      "keywords": [
+        "路由器",
+        "typescript",
+        "react",
+        "类型安全",
+        "ssr",
+        "查询参数"
+      ],
+      "rationale": "类型安全的路由器，也是 TanStack Start 的基础；与 React Router 和 Next.js 有重叠，但凭借编译期路由安全脱颖而出，是不错的补充选择。"
+    },
+    "es": {
+      "description": "Router totalmente tipado para React y Solid, con parámetros tipados, search params validados con esquemas y carga de datos con caché integrada, además de TanStack Start, un framework full-stack basado en él. Para devs TypeScript que quieren detectar errores de rutas al compilar.",
+      "longDescription": "TanStack Router es un router centrado en el cliente y diseñado en torno a la seguridad de tipos de extremo a extremo. Las rutas, los parámetros de ruta, los search params, los datos de los loaders y los enlaces se infieren, de modo que navegar a una ruta inexistente o pasar un parámetro incorrecto se convierte en un error de TypeScript. Los search params se tratan como estado de primera clase validado con librerías de esquemas, y los loaders de ruta, con caché, precarga e invalidación integradas, obtienen datos en paralelo antes de renderizar una ruta. Las rutas pueden definirse en archivos o en código, con layouts anidados, límites de carga y de error, y transiciones de vista.\n\nEn el mismo repositorio se desarrolla TanStack Start, un framework full-stack que añade sobre el router renderizado completo en servidor, streaming, funciones de servidor y despliegue en muchos proveedores de hosting. Se usa sobre todo en SPA de tipo panel con estado complejo en la URL y en apps React full-stack que priorizan la seguridad de tipos. Admite Solid además de React, pero su ecosistema es más joven que el de React Router o Next.js, y el enrutamiento basado en archivos depende de un paso de generación de código.",
+      "keywords": [
+        "router",
+        "typescript",
+        "react",
+        "seguridad de tipos",
+        "ssr",
+        "search params"
+      ],
+      "rationale": "Router con seguridad de tipos y base de TanStack Start; una buena opción adicional que se solapa con React Router y Next.js, pero destaca por detectar errores de rutas en tiempo de compilación."
+    },
+    "de": {
+      "description": "Vollständig typsicherer Router für React und Solid mit typisierten Parametern, validierten Search-Params und eingebautem Data Loading samt Caching, dazu das Full-Stack-Framework TanStack Start. Für TypeScript-Entwickler, die Routing-Fehler beim Kompilieren finden wollen.",
+      "longDescription": "TanStack Router ist ein Client-first-Router, der konsequent auf End-to-End-Typsicherheit ausgelegt ist. Routenpfade, Pfadparameter, Search-Params, Loader-Daten und Links werden vollständig inferiert, sodass das Navigieren zu einer nicht existierenden Route oder ein falscher Parameter zum TypeScript-Fehler wird. Search-Params gelten als vollwertiger Zustand, der mit Schema-Bibliotheken validiert wird, und Routen-Loader mit eingebautem Caching, Prefetching und Invalidierung laden Daten parallel, bevor eine Route rendert. Routen lassen sich dateibasiert oder im Code definieren, mit verschachtelten Layouts, Pending- und Error-Boundaries sowie View Transitions.\n\nIm selben Repository entsteht TanStack Start, ein Full-Stack-Framework, das auf dem Router aufbauend serverseitiges Rendering ganzer Dokumente, Streaming, Server-Funktionen und Deployment auf viele Hosting-Ziele ergänzt. Typische Einsätze sind Dashboard-artige Single-Page-Apps mit komplexem URL-Zustand und Full-Stack-React-Apps, bei denen Typsicherheit Vorrang hat. Neben React wird auch Solid unterstützt, das Ökosystem ist aber jünger als das von React Router oder Next.js, und dateibasiertes Routing setzt einen Codegenerierungsschritt voraus.",
+      "keywords": [
+        "Router",
+        "typescript",
+        "react",
+        "Typsicherheit",
+        "ssr",
+        "Search-Params"
+      ],
+      "rationale": "Typsicherer Router und Grundlage von TanStack Start; eine gute zusätzliche Option, die sich mit React Router und Next.js überschneidet, aber durch Routensicherheit zur Compile-Zeit heraussticht."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2019-01-14",
+      "archived": false,
+      "openIssuesCount": 919,
+      "stargazersCount": 15477,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Type-safe router and the foundation of TanStack Start; a good additional option that overlaps with React Router and Next.js but stands out for compile-time route safety."
+    },
+    "flag": "ok"
+  }
+}

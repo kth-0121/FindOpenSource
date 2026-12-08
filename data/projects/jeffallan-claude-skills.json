@@ -1,0 +1,112 @@
+{
+  "name": "Jeffallan Claude Skills",
+  "slug": "jeffallan-claude-skills",
+  "description": "A large community collection of role-based Agent Skills for full-stack work, from framework experts to DevOps, security and testing.",
+  "longDescription": "Jeffallan's Claude Skills is a community pack of 72 role-style skills, each a specialist with reference files the agent loads on demand. Most cover a language or framework: react-expert, nextjs-developer, vue-expert, nestjs-expert, fastapi-expert, django-expert, spring-boot-engineer, rust-engineer, golang-pro and many more. Others cover practices: code-reviewer, security-reviewer, test-master, debugging-wizard, devops-engineer. A few are unusual: spec-miner reverse-engineers specs from legacy code, feature-forge runs a requirements workshop, and the-fool plays devil's advocate against a plan.\n\nIt suits full-stack developers wanting one broad install. The Claude Code plugin also adds 13 workflow commands that take tracker tickets through specs, test-first implementation and review; those need uv and a config file. Most skills are written by one maintainer, not the framework vendors, so target versions can lag, and many overlap with what a capable model already knows.",
+  "repository": "https://github.com/Jeffallan/claude-skills",
+  "website": "https://skills.sh/jeffallan/claude-skills",
+  "documentation": "https://jeffallan.github.io/claude-skills/",
+  "categories": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "keywords": [
+    "agent-skill",
+    "full-stack",
+    "code-review",
+    "claude-code-plugin",
+    "workflow"
+  ],
+  "languages": [
+    "Python"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "프레임워크 전문가부터 DevOps, 보안, 테스트까지 풀스택 작업을 위한 역할 기반 Agent Skills 대형 커뮤니티 모음.",
+      "longDescription": "Jeffallan의 Claude Skills는 역할형 스킬 72개를 담은 커뮤니티 팩으로, 각 스킬은 필요할 때 에이전트가 불러오는 참고 파일을 갖춘 전문가 역할을 합니다. 대부분은 특정 언어나 프레임워크를 다룹니다. react-expert, nextjs-developer, vue-expert, nestjs-expert, fastapi-expert, django-expert, spring-boot-engineer, rust-engineer, golang-pro 등 수십 개가 있습니다. 나머지는 code-reviewer, security-reviewer, test-master, debugging-wizard, devops-engineer, kubernetes-specialist처럼 실무 영역을 다룹니다. 독특한 스킬도 몇 개 있습니다. spec-miner는 레거시 코드에서 명세를 역으로 뽑아내고, feature-forge는 요구사항 워크숍을 진행하며, the-fool은 계획에 대해 악마의 변호인 역할을 합니다.\n\n한 번의 설치로 폭넓게 갖추고 싶은 풀스택 개발자에게 맞습니다. Claude Code 플러그인은 트래커의 티켓을 명세, 테스트 우선 구현, 리뷰까지 이끄는 워크플로 명령 13개도 추가하며, 이 명령들은 uv와 설정 파일이 필요합니다. 스킬 대부분은 프레임워크 제작사가 아닌 한 명의 메인테이너가 작성하므로 대상 버전이 뒤처질 수 있고, 상당수는 유능한 모델이 이미 아는 내용과 겹칩니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "풀스택",
+        "코드 리뷰",
+        "Claude Code 플러그인",
+        "워크플로"
+      ],
+      "rationale": "언어, 프레임워크, 실무 영역을 폭넓게 다루는 인기 커뮤니티 스킬 모음입니다. 대부분 한 명의 메인테이너가 작성하며, 많은 스킬이 모델의 기본 지식과 겹칩니다."
+    },
+    "ja": {
+      "description": "フレームワークの専門家から DevOps、セキュリティ、テストまで、フルスタック開発のためのロール型 Agent Skills を集めた大規模なコミュニティコレクション。",
+      "longDescription": "Jeffallan の Claude Skills は、ロール型のスキル 72 個を収めたコミュニティパックです。各スキルは、エージェントが必要に応じて読み込む参考ファイルを備えた専門家として振る舞います。大半は特定の言語やフレームワーク向けで、react-expert、nextjs-developer、vue-expert、nestjs-expert、fastapi-expert、django-expert、spring-boot-engineer、rust-engineer、golang-pro など多数あります。ほかに code-reviewer、security-reviewer、test-master、debugging-wizard、devops-engineer、kubernetes-specialist のような実務領域のスキルもあります。変わり種もいくつかあり、spec-miner はレガシーコードから仕様を逆算し、feature-forge は要件定義のワークショップを進め、the-fool は計画に対してあえて反論する役を担います。\n\n一度のインストールで幅広く揃えたいフルスタック開発者に向いています。Claude Code プラグインには、トラッカーのチケットを仕様、テストファーストの実装、レビューへと進める 13 のワークフローコマンドも含まれ、これらには uv と設定ファイルが必要です。スキルの大半はフレームワークの開発元ではなく一人のメンテナーが書いているため、対象バージョンが遅れることがあり、多くは高性能なモデルがすでに知っている内容と重なります。",
+      "keywords": [
+        "エージェントスキル",
+        "フルスタック",
+        "コードレビュー",
+        "Claude Code プラグイン",
+        "ワークフロー"
+      ],
+      "rationale": "言語、フレームワーク、実務領域を幅広くカバーする人気のコミュニティスキル集です。大半は一人のメンテナーが書いており、多くのスキルはモデルがもともと持つ知識と重なります。"
+    },
+    "zh-CN": {
+      "description": "面向全栈开发的大型社区技能集，收录按角色划分的 Agent Skills，从框架专家到 DevOps、安全和测试。",
+      "longDescription": "Jeffallan 的 Claude Skills 是一个社区技能包，收录 72 个角色式技能，每个技能都像一位专家，并附有智能体按需加载的参考文件。大多数针对某种语言或框架：react-expert、nextjs-developer、vue-expert、nestjs-expert、fastapi-expert、django-expert、spring-boot-engineer、rust-engineer、golang-pro 等等。另一些面向工程实践，例如 code-reviewer、security-reviewer、test-master、debugging-wizard、devops-engineer 和 kubernetes-specialist。还有几个比较特别：spec-miner 从遗留代码中逆向提取规格说明，feature-forge 主持需求研讨，the-fool 则专门对计划唱反调。\n\n它适合希望一次安装就覆盖面很广的全栈开发者。Claude Code 插件还附带 13 个工作流命令，把跟踪系统里的工单推进到规格说明、测试先行的实现和评审；这些命令需要 uv 和一个配置文件。这些技能大多出自一位维护者之手，而非各框架的官方团队，所以针对的版本可能滞后，而且不少内容与能力较强的模型本身已有的知识重叠。",
+      "keywords": [
+        "智能体技能",
+        "全栈",
+        "代码审查",
+        "Claude Code 插件",
+        "工作流"
+      ],
+      "rationale": "覆盖语言、框架和工程实践的热门社区技能集；大多由一位维护者编写，许多技能与模型已有的知识重叠。"
+    },
+    "es": {
+      "description": "Una gran colección comunitaria de Agent Skills basadas en roles para el trabajo full-stack, desde expertos en frameworks hasta DevOps, seguridad y pruebas.",
+      "longDescription": "Claude Skills de Jeffallan es un paquete comunitario de 72 skills con forma de rol: cada una actúa como especialista y trae archivos de referencia que el agente carga cuando los necesita. La mayoría cubre un lenguaje o framework: react-expert, nextjs-developer, vue-expert, nestjs-expert, fastapi-expert, django-expert, spring-boot-engineer, rust-engineer, golang-pro y muchas más. Otras cubren prácticas, como code-reviewer, security-reviewer, test-master, debugging-wizard, devops-engineer y kubernetes-specialist. Algunas son poco habituales: spec-miner extrae especificaciones de código heredado, feature-forge dirige un taller de requisitos y the-fool hace de abogado del diablo frente a un plan.\n\nEncaja con desarrolladores full-stack que quieren una sola instalación amplia. El plugin de Claude Code añade además 13 comandos de workflow que llevan los tickets del tracker por especificaciones, implementación con pruebas primero y revisión; necesitan uv y un archivo de configuración. La mayoría de las skills las escribe un único mantenedor y no los equipos de cada framework, así que las versiones a las que apuntan pueden quedarse atrás, y muchas se solapan con lo que un buen modelo ya sabe.",
+      "keywords": [
+        "skills de agentes",
+        "full-stack",
+        "revisión de código",
+        "plugin de Claude Code",
+        "flujo de trabajo"
+      ],
+      "rationale": "Una colección comunitaria popular que abarca lenguajes, frameworks y prácticas; la escribe sobre todo una sola persona y muchas skills se solapan con lo que el modelo ya sabe."
+    },
+    "de": {
+      "description": "Eine große Community-Sammlung rollenbasierter Agent Skills für Full-Stack-Arbeit, von Framework-Experten bis zu DevOps, Security und Testing.",
+      "longDescription": "Jeffallans Claude Skills sind ein Community-Paket mit 72 rollenartigen Skills, von denen jeder als Spezialist auftritt und Referenzdateien mitbringt, die der Agent bei Bedarf lädt. Die meisten behandeln eine Sprache oder ein Framework: react-expert, nextjs-developer, vue-expert, nestjs-expert, fastapi-expert, django-expert, spring-boot-engineer, rust-engineer, golang-pro und viele mehr. Andere decken Praktiken ab, etwa code-reviewer, security-reviewer, test-master, debugging-wizard, devops-engineer und kubernetes-specialist. Einige sind ungewöhnlich: spec-miner leitet Spezifikationen aus Legacy-Code ab, feature-forge moderiert einen Anforderungs-Workshop, und the-fool spielt bei einem Plan den Advocatus Diaboli.\n\nDas passt zu Full-Stack-Entwicklern, die eine einzige, breite Installation wollen. Das Claude-Code-Plugin bringt außerdem 13 Workflow-Befehle mit, die Tickets aus dem Tracker über Spezifikationen, testgetriebene Umsetzung und Review führen; dafür braucht es uv und eine Konfigurationsdatei. Die Skills stammen größtenteils von einem einzelnen Maintainer statt von den Framework-Herstellern, die anvisierten Versionen können also hinterherhinken, und vieles überschneidet sich mit dem, was ein gutes Modell ohnehin weiß.",
+      "keywords": [
+        "Agenten-Skills",
+        "Full-Stack",
+        "Code-Review",
+        "Claude-Code-Plugin",
+        "Workflow"
+      ],
+      "rationale": "Eine beliebte Community-Sammlung über Sprachen, Frameworks und Praktiken hinweg; größtenteils von einer Person geschrieben, und viele Skills überschneiden sich mit dem Wissen des Modells."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2025-10-20",
+      "archived": false,
+      "openIssuesCount": 45,
+      "stargazersCount": 12620,
+      "productionReadiness": "emerging",
+      "governance": "community",
+      "score": 75,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A popular community collection spanning languages, frameworks and practices; mostly written by one maintainer, and many skills overlap with what the model already knows."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

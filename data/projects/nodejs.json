@@ -1,0 +1,113 @@
+{
+  "name": "Node.js",
+  "slug": "nodejs",
+  "description": "JavaScript runtime built on Chrome's V8 engine that runs JavaScript outside the browser, with non-blocking I/O, a broad standard library and npm. For developers building servers, command-line tools, build tooling and backend services.",
+  "repository": "https://github.com/nodejs/node",
+  "website": "https://nodejs.org",
+  "documentation": "https://nodejs.org/docs/latest/api/",
+  "categories": [
+    "backend",
+    "developer-tools"
+  ],
+  "keywords": [
+    "javascript runtime",
+    "v8",
+    "server-side javascript",
+    "event loop",
+    "npm",
+    "async io"
+  ],
+  "longDescription": "Node.js is the runtime that brought JavaScript to servers and the command line. It pairs Google's V8 engine with libuv, an event loop and asynchronous I/O layer, so a single process can handle many network connections or file operations concurrently without a thread per request. Since 2009 it has become the foundation for a huge share of web backends, developer tooling and the npm package ecosystem, and it is governed under the OpenJS Foundation with long-term-support release lines.\n\nThe runtime ships modules for HTTP and HTTPS, file systems, streams, child processes, worker threads, cryptography and more, along with web-standard APIs such as fetch and Web Streams. Recent versions add a built-in test runner, a permission model, watch mode and the ability to run TypeScript files by stripping type annotations. It is used for REST and GraphQL APIs, real-time services, build systems, CLIs and desktop apps via Electron. CPU-heavy work blocks the event loop unless it is moved to worker threads or native addons, and the long history means some older APIs and module-system quirks remain.",
+  "languages": [
+    "JavaScript",
+    "C++"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Chrome의 V8 엔진 위에 만들어진 JavaScript 런타임으로, 논블로킹 I/O와 폭넓은 표준 라이브러리, npm을 갖추고 브라우저 밖에서 JavaScript를 실행합니다. 서버, 명령줄 도구, 빌드 도구, 백엔드 서비스를 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "Node.js는 JavaScript를 서버와 명령줄로 가져온 런타임입니다. Google의 V8 엔진과 이벤트 루프 및 비동기 I/O 계층인 libuv를 결합해, 요청마다 스레드를 두지 않고도 하나의 프로세스가 수많은 네트워크 연결이나 파일 작업을 동시에 처리할 수 있습니다. 2009년 이후 웹 백엔드, 개발자 도구, npm 패키지 생태계의 상당 부분을 떠받치는 기반이 되었으며, OpenJS Foundation 아래에서 장기 지원(LTS) 릴리스 라인과 함께 운영됩니다.\n\nHTTP와 HTTPS, 파일 시스템, 스트림, 자식 프로세스, 워커 스레드, 암호화 등을 위한 모듈과 함께 fetch, Web Streams 같은 웹 표준 API를 제공합니다. 최근 버전에는 내장 테스트 러너, 권한 모델, 감시(watch) 모드, 타입 표기를 제거해 TypeScript 파일을 바로 실행하는 기능이 추가되었습니다. REST와 GraphQL API, 실시간 서비스, 빌드 시스템, CLI, Electron 기반 데스크톱 앱 등에 쓰입니다. CPU를 많이 쓰는 작업은 워커 스레드나 네이티브 애드온으로 옮기지 않으면 이벤트 루프를 막으며, 오랜 역사 탓에 일부 오래된 API와 모듈 시스템의 특이점이 남아 있습니다.",
+      "keywords": [
+        "javascript 런타임",
+        "v8",
+        "서버 사이드 javascript",
+        "이벤트 루프",
+        "npm",
+        "비동기 io"
+      ],
+      "rationale": "서버 사이드 JavaScript의 표준 런타임으로 카탈로그의 많은 프로젝트가 이에 의존합니다. Deno와 Bun이 있어도 기준점이 되는 대체 불가능한 항목입니다."
+    },
+    "ja": {
+      "description": "Chrome の V8 エンジン上に構築された JavaScript ランタイムで、ノンブロッキング I/O、充実した標準ライブラリ、npm を備え、ブラウザーの外で JavaScript を動かします。サーバー、CLI ツール、ビルドツール、バックエンドサービスを作る開発者向けです。",
+      "longDescription": "Node.js は、JavaScript をサーバーやコマンドラインの世界に持ち込んだランタイムです。Google の V8 エンジンと、イベントループと非同期 I/O を担う libuv を組み合わせることで、リクエストごとにスレッドを用意しなくても、ひとつのプロセスで多数のネットワーク接続やファイル操作を並行して扱えます。2009 年以来、Web バックエンドや開発者ツール、npm パッケージエコシステムの大部分を支える基盤となっており、OpenJS Foundation のもとで長期サポート（LTS）のリリースラインとともに運営されています。\n\nHTTP/HTTPS、ファイルシステム、ストリーム、子プロセス、ワーカースレッド、暗号化などのモジュールに加え、fetch や Web Streams といった Web 標準 API も提供します。最近のバージョンでは、組み込みのテストランナー、パーミッションモデル、ウォッチモード、型注釈を取り除いて TypeScript ファイルを実行する機能が加わりました。REST や GraphQL の API、リアルタイムサービス、ビルドシステム、CLI、Electron によるデスクトップアプリなどに使われます。CPU 負荷の高い処理はワーカースレッドやネイティブアドオンに移さないとイベントループをブロックしてしまい、長い歴史ゆえに古い API やモジュールシステムの癖も一部残っています。",
+      "keywords": [
+        "javascript ランタイム",
+        "v8",
+        "サーバーサイド javascript",
+        "イベントループ",
+        "npm",
+        "非同期 io"
+      ],
+      "rationale": "サーバーサイド JavaScript の標準ランタイムで、カタログ内の多くのプロジェクトが依存しています。Deno や Bun があっても基準となる、欠かせない項目です。"
+    },
+    "zh-CN": {
+      "description": "基于 Chrome V8 引擎的 JavaScript 运行时，让 JavaScript 在浏览器之外运行，具备非阻塞 I/O、丰富的标准库和 npm。适合构建服务器、命令行工具、构建工具和后端服务的开发者。",
+      "longDescription": "Node.js 是把 JavaScript 带到服务器和命令行的运行时。它将 Google 的 V8 引擎与负责事件循环和异步 I/O 的 libuv 结合起来，单个进程无需为每个请求分配线程，就能并发处理大量网络连接或文件操作。自 2009 年以来，它已成为大量 Web 后端、开发者工具以及 npm 包生态的基础，目前由 OpenJS Foundation 管理，并提供长期支持（LTS）版本线。\n\n运行时自带 HTTP/HTTPS、文件系统、流、子进程、工作线程、加密等模块，还支持 fetch、Web Streams 等 Web 标准 API。较新的版本加入了内置测试运行器、权限模型、监视模式，以及通过剥离类型注解直接运行 TypeScript 文件的能力。它常用于 REST 和 GraphQL API、实时服务、构建系统、命令行工具以及基于 Electron 的桌面应用。CPU 密集型任务如果不放到工作线程或原生插件中，就会阻塞事件循环；由于历史悠久，一些旧 API 和模块系统的怪癖也依然存在。",
+      "keywords": [
+        "javascript 运行时",
+        "v8",
+        "服务端 javascript",
+        "事件循环",
+        "npm",
+        "异步 io"
+      ],
+      "rationale": "服务端 JavaScript 的标准运行时，目录中许多项目都依赖它；即便有 Deno 和 Bun，它仍是不可替代的基准条目。"
+    },
+    "es": {
+      "description": "Entorno de ejecución de JavaScript basado en el motor V8 de Chrome que ejecuta JavaScript fuera del navegador, con E/S no bloqueante, una amplia biblioteca estándar y npm. Para desarrolladores que crean servidores, herramientas de línea de comandos y servicios backend.",
+      "longDescription": "Node.js es el entorno de ejecución que llevó JavaScript a los servidores y a la línea de comandos. Combina el motor V8 de Google con libuv, una capa de bucle de eventos y E/S asíncrona, de modo que un solo proceso puede atender muchas conexiones de red u operaciones de archivo a la vez sin dedicar un hilo a cada petición. Desde 2009 se ha convertido en la base de una gran parte de los backends web, de las herramientas para desarrolladores y del ecosistema de paquetes npm, y se gobierna bajo la OpenJS Foundation con líneas de versiones de soporte a largo plazo.\n\nIncluye módulos para HTTP y HTTPS, sistema de archivos, streams, procesos hijo, worker threads, criptografía y más, además de APIs estándar de la web como fetch y Web Streams. Las versiones recientes añaden un ejecutor de pruebas integrado, un modelo de permisos, modo watch y la posibilidad de ejecutar archivos TypeScript eliminando las anotaciones de tipo. Se usa para APIs REST y GraphQL, servicios en tiempo real, sistemas de compilación, CLIs y aplicaciones de escritorio con Electron. El trabajo intensivo en CPU bloquea el bucle de eventos si no se traslada a worker threads o addons nativos, y su larga historia hace que persistan algunas APIs antiguas y rarezas del sistema de módulos.",
+      "keywords": [
+        "entorno de ejecución javascript",
+        "v8",
+        "javascript en el servidor",
+        "bucle de eventos",
+        "npm",
+        "e/s asíncrona"
+      ],
+      "rationale": "El entorno de ejecución de referencia para JavaScript en el servidor, del que dependen muchos proyectos del catálogo; sigue siendo la base de comparación aunque existan Deno y Bun."
+    },
+    "de": {
+      "description": "JavaScript-Runtime auf Basis der V8-Engine von Chrome, die JavaScript außerhalb des Browsers ausführt, mit nicht blockierender I/O, umfangreicher Standardbibliothek und npm. Für Entwickler von Servern, Kommandozeilen- und Build-Tools sowie Backend-Diensten.",
+      "longDescription": "Node.js ist die Runtime, die JavaScript auf Server und Kommandozeile gebracht hat. Sie kombiniert Googles V8-Engine mit libuv, einer Schicht für Event Loop und asynchrone I/O, sodass ein einzelner Prozess viele Netzwerkverbindungen oder Dateioperationen gleichzeitig bedienen kann, ohne pro Anfrage einen Thread zu benötigen. Seit 2009 ist sie die Grundlage eines großen Teils der Web-Backends, der Entwicklerwerkzeuge und des npm-Paket-Ökosystems und wird unter dem Dach der OpenJS Foundation mit Long-Term-Support-Releaselinien entwickelt.\n\nDie Runtime bringt Module für HTTP und HTTPS, Dateisysteme, Streams, Kindprozesse, Worker Threads, Kryptografie und mehr mit, dazu Web-Standard-APIs wie fetch und Web Streams. Neuere Versionen ergänzen einen eingebauten Test-Runner, ein Berechtigungsmodell, einen Watch-Modus und die Möglichkeit, TypeScript-Dateien durch Entfernen der Typannotationen direkt auszuführen. Eingesetzt wird sie für REST- und GraphQL-APIs, Echtzeitdienste, Build-Systeme, CLIs und Desktop-Apps mit Electron. CPU-lastige Arbeit blockiert die Event Loop, wenn sie nicht in Worker Threads oder native Add-ons ausgelagert wird, und aus der langen Geschichte stammen noch einige ältere APIs und Eigenheiten des Modulsystems.",
+      "keywords": [
+        "JavaScript-Runtime",
+        "v8",
+        "serverseitiges javascript",
+        "Event Loop",
+        "npm",
+        "asynchrone io"
+      ],
+      "rationale": "Die Standard-Runtime für serverseitiges JavaScript, von der viele Projekte im Katalog abhängen; trotz Deno und Bun der unverzichtbare Bezugspunkt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2014-11-26",
+      "archived": false,
+      "openIssuesCount": 1297,
+      "stargazersCount": 123646,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The standard server-side JavaScript runtime that many projects in this catalog depend on; remains the reference point even alongside Deno and Bun."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": "kind",
+  "slug": "kind",
+  "description": "Tool for running local Kubernetes clusters that use Docker or Podman containers as nodes, originally built to test Kubernetes itself. For developers and CI pipelines that need fast, disposable multi-node clusters for testing.",
+  "repository": "https://github.com/kubernetes-sigs/kind",
+  "website": "https://kind.sigs.k8s.io/",
+  "documentation": "https://kind.sigs.k8s.io/docs/user/quick-start/",
+  "categories": [
+    "devops",
+    "testing"
+  ],
+  "keywords": [
+    "kubernetes",
+    "docker",
+    "local cluster",
+    "ci testing",
+    "kubeadm",
+    "integration testing"
+  ],
+  "longDescription": "kind, short for Kubernetes IN Docker, creates Kubernetes clusters whose nodes are containers rather than virtual machines. Each node image bundles systemd, containerd and the kubelet, and the cluster is bootstrapped with kubeadm, so a full control plane and workers come up quickly on a laptop or a CI runner. It was created to run Kubernetes' own conformance and end-to-end tests and is maintained under the kubernetes-sigs organization.\n\nA YAML config file describes multi-node and multi-control-plane topologies, port mappings, feature gates and node images for specific Kubernetes versions, and locally built images can be loaded into the cluster without a registry. Typical uses are integration tests for operators, controllers and Helm charts in CI, and local development of Kubernetes-native software. Because nodes share the host kernel and container networking, kind is not intended for production workloads, and exposing services or using LoadBalancer types takes extra setup compared with a cloud cluster.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "sigs.k8s.io/kind"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Docker나 Podman 컨테이너를 노드로 사용해 로컬 Kubernetes 클러스터를 실행하는 도구로, 원래 Kubernetes 자체를 테스트하기 위해 만들어졌습니다. 테스트용으로 빠르게 만들고 버릴 수 있는 멀티 노드 클러스터가 필요한 개발자와 CI 파이프라인을 위한 도구입니다.",
+      "longDescription": "Kubernetes IN Docker의 줄임말인 kind는 가상 머신이 아니라 컨테이너를 노드로 쓰는 Kubernetes 클러스터를 만듭니다. 각 노드 이미지에는 systemd, containerd, kubelet이 들어 있고 클러스터는 kubeadm으로 부트스트랩되므로, 노트북이나 CI 러너에서도 완전한 컨트롤 플레인과 워커가 빠르게 올라옵니다. Kubernetes 자체의 적합성 테스트와 엔드투엔드 테스트를 돌리기 위해 만들어졌으며 kubernetes-sigs 조직에서 관리됩니다.\n\nYAML 설정 파일로 멀티 노드와 멀티 컨트롤 플레인 구성, 포트 매핑, 기능 게이트, 특정 Kubernetes 버전용 노드 이미지를 지정할 수 있고, 로컬에서 빌드한 이미지를 레지스트리 없이 클러스터에 불러올 수 있습니다. CI에서 오퍼레이터, 컨트롤러, Helm 차트를 통합 테스트하거나 Kubernetes 네이티브 소프트웨어를 로컬에서 개발할 때 주로 쓰입니다. 노드가 호스트 커널과 컨테이너 네트워크를 공유하므로 운영 워크로드용은 아니며, 서비스를 외부에 노출하거나 LoadBalancer 타입을 쓰려면 클라우드 클러스터보다 추가 설정이 필요합니다.",
+      "keywords": [
+        "kubernetes",
+        "docker",
+        "로컬 클러스터",
+        "ci 테스트",
+        "kubeadm",
+        "통합 테스트"
+      ],
+      "rationale": "컨테이너 기반 로컬 클러스터를 위한 Kubernetes SIG 도구로, CI에서 오퍼레이터와 차트를 테스트할 때 흔히 쓰입니다. minikube와 겹치지만 테스트 분야에서 뚜렷한 역할을 합니다."
+    },
+    "ja": {
+      "description": "Docker や Podman のコンテナをノードとして使い、ローカルに Kubernetes クラスターを動かすツールで、もともとは Kubernetes 自体をテストするために作られました。テスト用に素早く作って捨てられるマルチノードクラスターが必要な開発者や CI パイプライン向けです。",
+      "longDescription": "kind は Kubernetes IN Docker の略で、仮想マシンではなくコンテナをノードとする Kubernetes クラスターを作成します。各ノードのイメージには systemd、containerd、kubelet が含まれ、クラスターは kubeadm でブートストラップされるため、ノート PC や CI ランナー上でも完全なコントロールプレーンとワーカーを素早く立ち上げられます。Kubernetes 自身の適合性テストや E2E テストを実行するために生まれ、kubernetes-sigs の組織でメンテナンスされています。\n\nYAML の設定ファイルで、マルチノードやマルチコントロールプレーンの構成、ポートマッピング、フィーチャーゲート、特定の Kubernetes バージョン向けのノードイメージを指定でき、ローカルでビルドしたイメージをレジストリなしでクラスターに読み込めます。CI でのオペレーター、コントローラー、Helm チャートの結合テストや、Kubernetes ネイティブなソフトウェアのローカル開発でよく使われます。ノードはホストのカーネルとコンテナネットワークを共有するため本番ワークロード向けではなく、サービスの公開や LoadBalancer タイプの利用にはクラウドのクラスターより追加の設定が必要です。",
+      "keywords": [
+        "kubernetes",
+        "docker",
+        "ローカルクラスター",
+        "ci テスト",
+        "kubeadm",
+        "結合テスト"
+      ],
+      "rationale": "コンテナベースのローカルクラスターを作る Kubernetes SIG のツールで、CI でオペレーターやチャートをテストする際の定番です。minikube と重なりますが、テスト分野で独自の役割を持ちます。"
+    },
+    "zh-CN": {
+      "description": "以 Docker 或 Podman 容器作为节点来运行本地 Kubernetes 集群的工具，最初是为测试 Kubernetes 本身而开发的。适合需要快速创建、用完即弃的多节点测试集群的开发者和 CI 流水线。",
+      "longDescription": "kind 是 Kubernetes IN Docker 的缩写，它创建的 Kubernetes 集群以容器而非虚拟机作为节点。每个节点镜像都包含 systemd、containerd 和 kubelet，集群通过 kubeadm 引导，因此在笔记本或 CI 运行器上也能快速启动完整的控制平面和工作节点。它最初是为运行 Kubernetes 自身的一致性测试和端到端测试而创建的，由 kubernetes-sigs 组织维护。\n\n通过 YAML 配置文件可以描述多节点和多控制平面拓扑、端口映射、特性门控以及特定 Kubernetes 版本的节点镜像，本地构建的镜像也无需镜像仓库即可直接加载进集群。典型用途包括在 CI 中对 Operator、控制器和 Helm Chart 做集成测试，以及在本地开发 Kubernetes 原生软件。由于节点共享宿主机内核和容器网络，kind 并不适合生产负载；与云上集群相比，对外暴露服务或使用 LoadBalancer 类型也需要额外配置。",
+      "keywords": [
+        "kubernetes",
+        "docker",
+        "本地集群",
+        "ci 测试",
+        "kubeadm",
+        "集成测试"
+      ],
+      "rationale": "Kubernetes SIG 推出的基于容器的本地集群工具，是在 CI 中测试 Operator 和 Chart 的常用选择；与 minikube 有重叠，但在测试类别中定位清晰。"
+    },
+    "es": {
+      "description": "Herramienta para ejecutar clústeres locales de Kubernetes que usan contenedores de Docker o Podman como nodos, creada en origen para probar el propio Kubernetes. Para desarrolladores y pipelines de CI que necesitan clústeres multinodo rápidos y desechables para pruebas.",
+      "longDescription": "kind, abreviatura de Kubernetes IN Docker, crea clústeres de Kubernetes cuyos nodos son contenedores en lugar de máquinas virtuales. Cada imagen de nodo incluye systemd, containerd y el kubelet, y el clúster se inicializa con kubeadm, así que un plano de control completo y sus workers arrancan rápido en un portátil o en un runner de CI. Se creó para ejecutar las pruebas de conformidad y end-to-end del propio Kubernetes y se mantiene en la organización kubernetes-sigs.\n\nUn archivo de configuración YAML describe topologías con varios nodos y varios planos de control, mapeos de puertos, feature gates e imágenes de nodo para versiones concretas de Kubernetes, y las imágenes construidas en local pueden cargarse en el clúster sin registro. Se usa sobre todo para pruebas de integración de operadores, controladores y charts de Helm en CI, y para el desarrollo local de software nativo de Kubernetes. Como los nodos comparten el kernel del host y la red de contenedores, kind no está pensado para cargas de producción, y exponer servicios o usar tipos LoadBalancer requiere más configuración que en un clúster en la nube.",
+      "keywords": [
+        "kubernetes",
+        "docker",
+        "clúster local",
+        "pruebas en ci",
+        "kubeadm",
+        "pruebas de integración"
+      ],
+      "rationale": "Herramienta de un SIG de Kubernetes para clústeres locales basados en contenedores, la opción habitual para probar operadores y charts en CI; se solapa con minikube, pero tiene un papel propio en testing."
+    },
+    "de": {
+      "description": "Werkzeug für lokale Kubernetes-Cluster, deren Knoten Docker- oder Podman-Container sind, ursprünglich entwickelt, um Kubernetes selbst zu testen. Für Entwickler und CI-Pipelines, die schnelle, wegwerfbare Multi-Node-Cluster zum Testen brauchen.",
+      "longDescription": "kind steht für Kubernetes IN Docker und erzeugt Kubernetes-Cluster, deren Knoten Container statt virtueller Maschinen sind. Jedes Knoten-Image enthält systemd, containerd und das Kubelet, und der Cluster wird mit kubeadm aufgesetzt, sodass eine vollständige Control Plane samt Workern auf einem Laptop oder CI-Runner schnell bereitsteht. Es wurde geschaffen, um die Konformitäts- und End-to-End-Tests von Kubernetes selbst auszuführen, und wird in der Organisation kubernetes-sigs gepflegt.\n\nEine YAML-Konfigurationsdatei beschreibt Topologien mit mehreren Knoten und mehreren Control Planes, Port-Mappings, Feature Gates und Knoten-Images für bestimmte Kubernetes-Versionen, und lokal gebaute Images lassen sich ohne Registry in den Cluster laden. Typische Einsätze sind Integrationstests für Operatoren, Controller und Helm-Charts in CI sowie die lokale Entwicklung Kubernetes-nativer Software. Da sich die Knoten Host-Kernel und Container-Netzwerk teilen, ist kind nicht für Produktiv-Workloads gedacht, und das Freigeben von Services oder LoadBalancer-Typen erfordert mehr Einrichtung als in einem Cloud-Cluster.",
+      "keywords": [
+        "kubernetes",
+        "docker",
+        "lokaler Cluster",
+        "CI-Tests",
+        "kubeadm",
+        "Integrationstests"
+      ],
+      "rationale": "Werkzeug einer Kubernetes-SIG für containerbasierte lokale Cluster und die übliche Wahl zum Testen von Operatoren und Charts in CI; überschneidet sich mit minikube, hat im Testing aber eine eigene Rolle."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2018-09-12",
+      "archived": false,
+      "openIssuesCount": 232,
+      "stargazersCount": 15671,
+      "productionReadiness": "mature",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Kubernetes SIG tool for container-based local clusters and the usual choice for testing operators and charts in CI; overlaps minikube but has a distinct role in testing."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Prettier",
+  "slug": "prettier",
+  "description": "Opinionated code formatter for JavaScript, TypeScript, CSS, HTML, JSON, Markdown, YAML, GraphQL and more that reprints code in one consistent style. For teams that want to stop debating formatting and keep diffs focused on real changes.",
+  "repository": "https://github.com/prettier/prettier",
+  "website": "https://prettier.io",
+  "documentation": "https://prettier.io/docs/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "code formatter",
+    "javascript",
+    "typescript",
+    "css",
+    "markdown",
+    "code style"
+  ],
+  "longDescription": "Prettier takes the formatting question out of code review. Instead of checking code against style rules, it parses the source and prints it again from scratch according to its own layout algorithm, respecting a maximum line length. The output is therefore the same no matter how the original was written, which ends arguments about spacing, quotes, wrapping and indentation and keeps diffs limited to meaningful changes.\n\nIt formats JavaScript, TypeScript, JSX, Flow, CSS, Less, SCSS, HTML, Vue and Angular templates, JSON, GraphQL, Markdown and YAML out of the box, and plugins add other languages. It is usually run on save in the editor, in a pre-commit hook and as a check in CI, and is commonly paired with ESLint, which handles code-quality rules while Prettier owns layout. The project deliberately offers only a small set of options, so teams that want fine-grained control over style will find it restrictive, and on very large repositories it is slower than newer Rust-based formatters.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "prettier"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "JavaScript, TypeScript, CSS, HTML, JSON, Markdown, YAML, GraphQL 등을 하나의 일관된 스타일로 다시 출력하는 독자적 규칙의 코드 포매터입니다. 포매팅 논쟁을 끝내고 diff를 실제 변경에 집중시키고 싶은 팀을 위한 도구입니다.",
+      "longDescription": "Prettier는 코드 리뷰에서 포매팅 문제를 없애 줍니다. 스타일 규칙에 맞는지 검사하는 대신, 소스를 파싱한 뒤 최대 줄 길이를 지키면서 자체 레이아웃 알고리즘에 따라 처음부터 다시 출력합니다. 그래서 원래 코드를 어떻게 썼든 결과가 같고, 띄어쓰기, 따옴표, 줄바꿈, 들여쓰기를 둘러싼 논쟁이 사라지며 diff에는 의미 있는 변경만 남습니다.\n\nJavaScript, TypeScript, JSX, Flow, CSS, Less, SCSS, HTML, Vue와 Angular 템플릿, JSON, GraphQL, Markdown, YAML을 기본으로 지원하고, 플러그인으로 다른 언어를 추가할 수 있습니다. 보통 에디터에서 저장할 때, pre-commit 훅에서, CI 검사로 실행하며, 코드 품질 규칙은 ESLint가 맡고 레이아웃은 Prettier가 맡는 식으로 함께 쓰는 경우가 많습니다. 일부러 옵션을 적게 제공하므로 스타일을 세밀하게 제어하고 싶은 팀에게는 제약이 크게 느껴질 수 있고, 아주 큰 저장소에서는 최신 Rust 기반 포매터보다 느립니다.",
+      "keywords": [
+        "코드 포매터",
+        "javascript",
+        "typescript",
+        "css",
+        "markdown",
+        "코드 스타일"
+      ],
+      "rationale": "웹 개발의 사실상 표준 코드 포매터로 매우 유용하지만, Prettier와 호환되는 포매터를 내장한 Biome가 이미 카탈로그에 있어 일부 겹칩니다."
+    },
+    "ja": {
+      "description": "JavaScript、TypeScript、CSS、HTML、JSON、Markdown、YAML、GraphQL などのコードを一貫したスタイルで出力し直す、こだわりの強いコードフォーマッターです。整形をめぐる議論をやめ、差分を本質的な変更に絞りたいチーム向けです。",
+      "longDescription": "Prettier はコードレビューから整形の問題を取り除きます。スタイルルールに照らしてコードを検査するのではなく、ソースを解析し、最大行長を守りながら独自のレイアウトアルゴリズムで一から出力し直します。そのため元のコードの書き方に関係なく結果は同じになり、スペース、引用符、折り返し、インデントをめぐる議論がなくなって、差分は意味のある変更だけになります。\n\nJavaScript、TypeScript、JSX、Flow、CSS、Less、SCSS、HTML、Vue や Angular のテンプレート、JSON、GraphQL、Markdown、YAML に標準で対応し、プラグインで他の言語も追加できます。エディタでの保存時、pre-commit フック、CI のチェックとして実行するのが一般的で、コード品質のルールは ESLint、レイアウトは Prettier と役割を分けて併用されることがよくあります。意図的にオプションを絞っているため、スタイルを細かく制御したいチームには窮屈に感じられることがあり、非常に大きなリポジトリでは新しい Rust 製フォーマッターより遅くなります。",
+      "keywords": [
+        "コードフォーマッター",
+        "javascript",
+        "typescript",
+        "css",
+        "markdown",
+        "コードスタイル"
+      ],
+      "rationale": "Web 開発における事実上の標準コードフォーマッターで非常に有用ですが、Prettier 互換のフォーマッターを持つ Biome が既にカタログにあり、一部重なります。"
+    },
+    "zh-CN": {
+      "description": "一款有明确主张的代码格式化工具，可将 JavaScript、TypeScript、CSS、HTML、JSON、Markdown、YAML、GraphQL 等代码统一重新输出为一致的风格。适合想结束格式之争、让 diff 只体现真实改动的团队。",
+      "longDescription": "Prettier 让代码评审不再纠结格式问题。它不是按风格规则去检查代码，而是先解析源代码，再按照自己的排版算法在遵守最大行宽的前提下从头重新输出。因此无论原始代码怎么写，结果都一样，关于空格、引号、换行和缩进的争论随之消失，diff 中只保留有意义的改动。\n\n它原生支持 JavaScript、TypeScript、JSX、Flow、CSS、Less、SCSS、HTML、Vue 和 Angular 模板、JSON、GraphQL、Markdown 以及 YAML，并可通过插件支持更多语言。通常在编辑器保存时、pre-commit 钩子中以及 CI 检查里运行，并且常与 ESLint 搭配使用：代码质量规则交给 ESLint，排版交给 Prettier。项目有意只提供很少的选项，想要细粒度控制风格的团队可能会觉得受限；在超大型仓库中，它也比新一代基于 Rust 的格式化工具慢。",
+      "keywords": [
+        "代码格式化",
+        "javascript",
+        "typescript",
+        "css",
+        "markdown",
+        "代码风格"
+      ],
+      "rationale": "Web 开发事实上的标准代码格式化工具，非常实用；不过目录中已有内置 Prettier 兼容格式化器的 Biome，两者存在部分重叠。"
+    },
+    "es": {
+      "description": "Formateador de código con criterio propio para JavaScript, TypeScript, CSS, HTML, JSON, Markdown, YAML, GraphQL y más, que vuelve a imprimir el código con un estilo uniforme. Para equipos que quieren dejar de discutir sobre formato y centrar los diffs en cambios reales.",
+      "longDescription": "Prettier saca el formato de la revisión de código. En lugar de comprobar el código contra reglas de estilo, analiza el fuente y lo vuelve a imprimir desde cero con su propio algoritmo de maquetación, respetando una longitud máxima de línea. El resultado es el mismo sin importar cómo estuviera escrito el original, lo que acaba con las discusiones sobre espacios, comillas, saltos de línea y sangrado y deja los diffs limitados a cambios con sentido.\n\nFormatea de serie JavaScript, TypeScript, JSX, Flow, CSS, Less, SCSS, HTML, plantillas de Vue y Angular, JSON, GraphQL, Markdown y YAML, y los plugins añaden otros lenguajes. Lo habitual es ejecutarlo al guardar en el editor, en un hook de pre-commit y como comprobación en CI, a menudo junto a ESLint, que se ocupa de las reglas de calidad mientras Prettier se encarga de la maquetación. El proyecto ofrece a propósito muy pocas opciones, así que a los equipos que quieren un control fino del estilo les resultará restrictivo, y en repositorios muy grandes es más lento que los formateadores modernos escritos en Rust.",
+      "keywords": [
+        "formateador de código",
+        "javascript",
+        "typescript",
+        "css",
+        "markdown",
+        "estilo de código"
+      ],
+      "rationale": "El formateador de código estándar de facto en desarrollo web y muy útil, aunque se solapa en parte con Biome, ya presente en el catálogo con un formateador compatible con Prettier."
+    },
+    "de": {
+      "description": "Meinungsstarker Code-Formatter für JavaScript, TypeScript, CSS, HTML, JSON, Markdown, YAML, GraphQL und mehr, der Code in einem einheitlichen Stil neu ausgibt. Für Teams, die Formatierungsdebatten beenden und Diffs auf echte Änderungen beschränken wollen.",
+      "longDescription": "Prettier nimmt die Formatierungsfrage aus dem Code-Review. Statt Code gegen Stilregeln zu prüfen, parst es den Quelltext und gibt ihn nach seinem eigenen Layout-Algorithmus unter Einhaltung einer maximalen Zeilenlänge komplett neu aus. Das Ergebnis ist daher gleich, egal wie das Original geschrieben war. Das beendet Diskussionen über Leerzeichen, Anführungszeichen, Umbrüche und Einrückung und beschränkt Diffs auf inhaltliche Änderungen.\n\nVon Haus aus formatiert es JavaScript, TypeScript, JSX, Flow, CSS, Less, SCSS, HTML, Vue- und Angular-Templates, JSON, GraphQL, Markdown und YAML; Plugins ergänzen weitere Sprachen. Üblicherweise läuft es beim Speichern im Editor, in einem Pre-Commit-Hook und als Prüfung in CI und wird oft mit ESLint kombiniert, das die Qualitätsregeln übernimmt, während Prettier für das Layout zuständig ist. Das Projekt bietet bewusst nur wenige Optionen, was Teams mit Wunsch nach feiner Stilkontrolle einschränkt, und auf sehr großen Repositories ist es langsamer als neuere Rust-basierte Formatter.",
+      "keywords": [
+        "Code-Formatter",
+        "javascript",
+        "typescript",
+        "css",
+        "markdown",
+        "Codestil"
+      ],
+      "rationale": "Der De-facto-Standard-Formatter der Webentwicklung und sehr nützlich, überschneidet sich aber teilweise mit Biome, das bereits im Katalog ist und einen Prettier-kompatiblen Formatter mitbringt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2016-11-29",
+      "archived": false,
+      "openIssuesCount": 1516,
+      "stargazersCount": 52506,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto standard code formatter in web development and highly useful, though it partly overlaps with Biome, already in the catalog with a Prettier-compatible formatter."
+    },
+    "flag": "ok"
+  }
+}

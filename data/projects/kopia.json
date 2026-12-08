@@ -1,0 +1,116 @@
+{
+  "name": "Kopia",
+  "slug": "kopia",
+  "description": "Cross-platform backup tool for Windows, macOS and Linux with fast incremental snapshots, client-side end-to-end encryption, compression and deduplication, plus both a CLI and a desktop GUI. For people and teams who want encrypted backups to the cloud storage of their choice.",
+  "repository": "https://github.com/kopia/kopia",
+  "website": "https://kopia.io",
+  "documentation": "https://kopia.io/docs/",
+  "categories": [
+    "storage"
+  ],
+  "keywords": [
+    "backup",
+    "snapshots",
+    "encryption",
+    "deduplication",
+    "cloud storage",
+    "backup gui"
+  ],
+  "longDescription": "Kopia is an open source backup and restore tool that saves snapshots of directories to storage you choose and pay for yourself. Supported targets include Amazon S3 and S3-compatible services, Azure Blob Storage, Backblaze B2, Google Cloud Storage, WebDAV and SFTP servers, local disks and network shares, plus an experimental Rclone bridge for services such as Google Drive, OneDrive and Dropbox. Data is deduplicated across snapshots, compressed and encrypted on the client before upload, so the storage provider never sees file contents.\n\nIt comes as a single Go command-line binary and as KopiaUI, a desktop app that makes scheduled backups approachable for non-technical users. Policies control retention, scheduling, compression and which files to skip, snapshots can be browsed or mounted for restores, and a Kopia Repository Server lets many machines back up to a shared repository with per-user access. Its Go libraries are also embedded in other projects, such as Velero's file-system backups. Kopia's version numbers are still below 1.0 and Rclone-backed storage is explicitly experimental, so it is worth testing restores before relying on a new setup.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/kopia/kopia"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "빠른 증분 스냅샷, 클라이언트 측 종단 간 암호화, 압축, 중복 제거를 지원하고 CLI와 데스크톱 GUI를 모두 제공하는 Windows, macOS, Linux용 크로스 플랫폼 백업 도구입니다. 원하는 클라우드 스토리지로 암호화된 백업을 하고 싶은 개인과 팀에게 적합합니다.",
+      "longDescription": "Kopia는 디렉터리의 스냅샷을 사용자가 직접 고르고 비용을 내는 스토리지에 저장하는 오픈소스 백업·복원 도구입니다. Amazon S3와 S3 호환 서비스, Azure Blob Storage, Backblaze B2, Google Cloud Storage, WebDAV와 SFTP 서버, 로컬 디스크와 네트워크 공유를 지원하며, Google Drive, OneDrive, Dropbox 같은 서비스를 위한 실험적인 Rclone 연동도 있습니다. 데이터는 스냅샷 간에 중복 제거되고, 업로드 전에 클라이언트에서 압축·암호화되므로 스토리지 제공자는 파일 내용을 볼 수 없습니다.\n\nGo로 만든 단일 명령줄 바이너리와, 기술에 익숙하지 않은 사용자도 예약 백업을 쉽게 쓸 수 있게 해 주는 데스크톱 앱 KopiaUI로 제공됩니다. 정책으로 보존 기간, 예약, 압축, 제외할 파일을 관리하고, 스냅샷은 탐색하거나 마운트해서 복원할 수 있으며, Kopia Repository Server를 쓰면 여러 기기가 사용자별 접근 권한을 두고 하나의 공유 저장소에 백업할 수 있습니다. Go 라이브러리는 Velero의 파일 시스템 백업처럼 다른 프로젝트에도 내장되어 쓰입니다. 버전 번호가 아직 1.0 미만이고 Rclone 기반 스토리지는 명시적으로 실험 기능이므로, 새 구성에 의존하기 전에 복원을 시험해 보는 것이 좋습니다.",
+      "keywords": [
+        "백업",
+        "스냅샷",
+        "암호화",
+        "중복 제거",
+        "클라우드 스토리지",
+        "백업 gui"
+      ],
+      "rationale": "데스크톱 GUI와 Repository Server를 갖춘 현대적인 암호화 백업 도구입니다. 카탈로그에서 restic, Borg와 겹치지만, 명령줄보다 앱을 선호하는 Windows·macOS 사용자에게 특히 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "高速な増分スナップショット、クライアント側のエンドツーエンド暗号化、圧縮、重複排除に対応し、CLI とデスクトップ GUI の両方を備えた Windows・macOS・Linux 向けのクロスプラットフォームなバックアップツールです。好きなクラウドストレージに暗号化バックアップを取りたい個人やチーム向けです。",
+      "longDescription": "Kopia は、ディレクトリーのスナップショットを、利用者自身が選んで費用を払うストレージに保存するオープンソースのバックアップ・リストアツールです。Amazon S3 と S3 互換サービス、Azure Blob Storage、Backblaze B2、Google Cloud Storage、WebDAV や SFTP のサーバー、ローカルディスクやネットワーク共有に対応し、Google Drive、OneDrive、Dropbox などのサービス向けに実験的な Rclone 連携もあります。データはスナップショット間で重複排除され、アップロード前にクライアント側で圧縮・暗号化されるため、ストレージ事業者がファイルの中身を見ることはありません。\n\nGo 製の単一のコマンドラインバイナリと、技術に詳しくない人でもスケジュールバックアップを扱いやすくするデスクトップアプリ KopiaUI が提供されています。ポリシーで保持期間、スケジュール、圧縮、除外するファイルを管理でき、スナップショットは閲覧やマウントによって復元できます。Kopia Repository Server を使えば、複数のマシンがユーザーごとのアクセス権を持って共有リポジトリーにバックアップできます。Go のライブラリーは Velero のファイルシステムバックアップのように他のプロジェクトにも組み込まれています。バージョン番号はまだ 1.0 未満で、Rclone 経由のストレージは明示的に実験的機能とされているため、新しい構成に頼る前に復元を試しておくのがおすすめです。",
+      "keywords": [
+        "バックアップ",
+        "スナップショット",
+        "暗号化",
+        "重複排除",
+        "クラウドストレージ",
+        "バックアップ gui"
+      ],
+      "rationale": "デスクトップ GUI と Repository Server を備えた現代的な暗号化バックアップツールです。カタログでは restic や Borg と重なりますが、コマンドラインよりアプリを好む Windows・macOS ユーザーにとって特に良い追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款适用于 Windows、macOS 和 Linux 的跨平台备份工具，支持快速增量快照、客户端端到端加密、压缩和去重，同时提供命令行和桌面图形界面。适合希望把加密备份存到自选云存储的个人和团队。",
+      "longDescription": "Kopia 是一款开源备份与恢复工具，会把目录快照保存到你自己选择并付费的存储中。支持的目标包括 Amazon S3 及 S3 兼容服务、Azure Blob Storage、Backblaze B2、Google Cloud Storage、WebDAV 和 SFTP 服务器、本地磁盘和网络共享，另外还提供实验性的 Rclone 桥接，用于 Google Drive、OneDrive、Dropbox 等服务。数据会在快照之间去重，并在上传前于客户端完成压缩和加密，存储服务商无法看到文件内容。\n\n它既有用 Go 编写的单个命令行程序，也有桌面应用 KopiaUI，让不熟悉技术的用户也能轻松使用定时备份。通过策略可以控制保留期限、计划、压缩方式以及需要跳过的文件；快照可以浏览或挂载以进行恢复；借助 Kopia Repository Server，多台机器可以按用户权限备份到同一个共享仓库。它的 Go 库也被嵌入到其他项目中，例如 Velero 的文件系统备份。Kopia 的版本号仍低于 1.0，基于 Rclone 的存储也被明确标为实验性功能，因此在依赖新配置之前最好先测试恢复。",
+      "keywords": [
+        "备份",
+        "快照",
+        "加密",
+        "去重",
+        "云存储",
+        "备份 gui"
+      ],
+      "rationale": "带有桌面图形界面和 Repository Server 的现代加密备份工具。在目录中与 restic、Borg 有重叠，但对偏好应用而非命令行的 Windows 和 macOS 用户来说，是很好的补充选择。"
+    },
+    "es": {
+      "description": "Herramienta de copias de seguridad multiplataforma para Windows, macOS y Linux con instantáneas incrementales rápidas, cifrado de extremo a extremo en el cliente, compresión y deduplicación, además de CLI y app de escritorio. Para copias cifradas en la nube que elijas.",
+      "longDescription": "Kopia es una herramienta de código abierto de copia y restauración que guarda instantáneas de directorios en el almacenamiento que tú eliges y pagas. Admite Amazon S3 y servicios compatibles, Azure Blob Storage, Backblaze B2, Google Cloud Storage, servidores WebDAV y SFTP, discos locales y recursos de red, además de un puente experimental con Rclone para servicios como Google Drive, OneDrive o Dropbox. Los datos se deduplican entre instantáneas y se comprimen y cifran en el cliente antes de subirse, de modo que el proveedor de almacenamiento nunca ve el contenido de los archivos.\n\nSe distribuye como un único binario de línea de comandos en Go y como KopiaUI, una app de escritorio que acerca las copias programadas a usuarios sin perfil técnico. Las políticas controlan la retención, la programación, la compresión y los archivos que se omiten; las instantáneas pueden explorarse o montarse para restaurar, y un Kopia Repository Server permite que muchas máquinas hagan copia en un repositorio compartido con acceso por usuario. Sus bibliotecas de Go también se integran en otros proyectos, como las copias de sistemas de archivos de Velero. Las versiones de Kopia siguen por debajo de 1.0 y el almacenamiento mediante Rclone es explícitamente experimental, así que conviene probar restauraciones antes de confiar en una configuración nueva.",
+      "keywords": [
+        "copias de seguridad",
+        "instantáneas",
+        "cifrado",
+        "deduplicación",
+        "almacenamiento en la nube",
+        "interfaz gráfica de copias"
+      ],
+      "rationale": "Herramienta moderna de copias cifradas con interfaz de escritorio y Repository Server; se solapa con restic y Borg en el catálogo, pero es una buena opción adicional, sobre todo para usuarios de Windows y macOS que prefieren una app a la línea de comandos."
+    },
+    "de": {
+      "description": "Plattformübergreifendes Backup-Werkzeug für Windows, macOS und Linux mit schnellen inkrementellen Snapshots, clientseitiger Ende-zu-Ende-Verschlüsselung, Kompression und Deduplizierung sowie CLI und Desktop-GUI. Für verschlüsselte Backups in einen Cloud-Speicher nach Wahl.",
+      "longDescription": "Kopia ist ein quelloffenes Werkzeug für Backup und Wiederherstellung, das Snapshots von Verzeichnissen in einem selbst gewählten und bezahlten Speicher ablegt. Unterstützt werden Amazon S3 und S3-kompatible Dienste, Azure Blob Storage, Backblaze B2, Google Cloud Storage, WebDAV- und SFTP-Server, lokale Platten und Netzwerkfreigaben sowie eine experimentelle Rclone-Anbindung für Dienste wie Google Drive, OneDrive und Dropbox. Die Daten werden über Snapshots hinweg dedupliziert und vor dem Hochladen auf dem Client komprimiert und verschlüsselt, sodass der Speicheranbieter die Dateiinhalte nie zu sehen bekommt.\n\nEs gibt ein einzelnes Kommandozeilen-Binary in Go und KopiaUI, eine Desktop-App, die geplante Backups auch für technisch weniger versierte Nutzer zugänglich macht. Richtlinien steuern Aufbewahrung, Zeitplan, Kompression und auszulassende Dateien; Snapshots lassen sich zum Wiederherstellen durchsuchen oder einhängen, und ein Kopia Repository Server erlaubt vielen Rechnern, mit Zugriffsrechten pro Nutzer in ein gemeinsames Repository zu sichern. Die Go-Bibliotheken stecken auch in anderen Projekten, etwa in den Dateisystem-Backups von Velero. Die Versionsnummern von Kopia liegen noch unter 1.0, und Rclone-basierter Speicher ist ausdrücklich experimentell; Wiederherstellungen sollte man daher testen, bevor man sich auf ein neues Setup verlässt.",
+      "keywords": [
+        "Backup",
+        "Snapshots",
+        "Verschlüsselung",
+        "Deduplizierung",
+        "Cloud-Speicher",
+        "Backup-GUI"
+      ],
+      "rationale": "Modernes verschlüsseltes Backup-Werkzeug mit Desktop-GUI und Repository Server; überschneidet sich im Katalog mit restic und Borg, ist aber eine gute zusätzliche Option, besonders für Windows- und macOS-Nutzer, die eine App der Kommandozeile vorziehen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2015-12-19",
+      "archived": false,
+      "openIssuesCount": 962,
+      "stargazersCount": 15063,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Modern encrypted backup tool with a desktop GUI and repository server; it overlaps with restic and Borg in the catalog, but is a good additional option, especially for Windows and macOS users who prefer an app to the command line."
+    },
+    "flag": "ok"
+  }
+}

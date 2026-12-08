@@ -1,0 +1,112 @@
+{
+  "name": "minikube",
+  "slug": "minikube",
+  "description": "Tool that runs a local Kubernetes cluster on macOS, Linux or Windows using a virtual machine, container or bare-metal driver, with addons for common components. For developers learning Kubernetes or testing applications before deploying to a real cluster.",
+  "repository": "https://github.com/kubernetes/minikube",
+  "website": "https://minikube.sigs.k8s.io/",
+  "documentation": "https://minikube.sigs.k8s.io/docs/",
+  "categories": [
+    "devops",
+    "developer-tools"
+  ],
+  "keywords": [
+    "kubernetes",
+    "local cluster",
+    "local development",
+    "kubectl",
+    "virtual machine",
+    "learning kubernetes"
+  ],
+  "longDescription": "minikube is an official Kubernetes project that creates a single-node or small multi-node Kubernetes cluster on a personal machine. A single minikube start command picks a driver, such as Docker, Podman, KVM, QEMU, Hyper-V or VirtualBox, provisions the node and configures kubectl to talk to it, so beginners and application developers can work against real Kubernetes APIs without a cloud account or shared cluster.\n\nIt lets you choose the Kubernetes version and container runtime, exposes LoadBalancer services through minikube tunnel, supports persistent volumes and includes a web dashboard plus a catalog of addons such as ingress, metrics-server and a local registry. Images can be built directly inside the cluster or loaded from the host to shorten the inner development loop. It is aimed at local development, teaching and testing rather than production, and when it runs on a virtual machine driver it uses more memory and starts more slowly than container-based alternatives such as kind.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "가상 머신, 컨테이너, 베어메탈 드라이버를 이용해 macOS, Linux, Windows에서 로컬 Kubernetes 클러스터를 실행하고 자주 쓰는 구성 요소를 애드온으로 제공하는 도구입니다. Kubernetes를 배우거나 실제 클러스터에 배포하기 전에 애플리케이션을 테스트하려는 개발자를 위한 도구입니다.",
+      "longDescription": "minikube는 개인 컴퓨터에 단일 노드 또는 소규모 멀티 노드 Kubernetes 클러스터를 만들어 주는 공식 Kubernetes 프로젝트입니다. minikube start 명령 하나로 Docker, Podman, KVM, QEMU, Hyper-V, VirtualBox 같은 드라이버를 골라 노드를 준비하고 kubectl이 그 노드에 연결되도록 설정하므로, 입문자와 애플리케이션 개발자가 클라우드 계정이나 공유 클러스터 없이 실제 Kubernetes API를 다룰 수 있습니다.\n\nKubernetes 버전과 컨테이너 런타임을 고를 수 있고, minikube tunnel로 LoadBalancer 서비스를 노출하며, 영구 볼륨을 지원하고, 웹 대시보드와 함께 인그레스, metrics-server, 로컬 레지스트리 같은 애드온 카탈로그를 제공합니다. 이미지를 클러스터 안에서 바로 빌드하거나 호스트에서 불러올 수 있어 개발 반복 주기를 줄여 줍니다. 운영 환경이 아니라 로컬 개발, 교육, 테스트를 위한 도구이며, 가상 머신 드라이버로 실행하면 kind 같은 컨테이너 기반 대안보다 메모리를 더 쓰고 시작도 느립니다.",
+      "keywords": [
+        "kubernetes",
+        "로컬 클러스터",
+        "로컬 개발",
+        "kubectl",
+        "가상 머신",
+        "kubernetes 학습"
+      ],
+      "rationale": "로컬 클러스터를 위한 공식 Kubernetes SIG 도구로, Kubernetes를 배울 때 흔히 거치는 출발점입니다. 로컬 개발 용도에서는 kind와 겹칩니다."
+    },
+    "ja": {
+      "description": "仮想マシン、コンテナ、ベアメタルのドライバーを使って macOS、Linux、Windows 上にローカルの Kubernetes クラスターを立ち上げ、よく使うコンポーネントをアドオンで提供するツールです。Kubernetes を学ぶ開発者や、本番クラスターへのデプロイ前にアプリを試したい開発者向けです。",
+      "longDescription": "minikube は、手元のマシンにシングルノードまたは小規模なマルチノードの Kubernetes クラスターを作成する公式の Kubernetes プロジェクトです。minikube start コマンドひとつで Docker、Podman、KVM、QEMU、Hyper-V、VirtualBox などのドライバーを選んでノードを用意し、kubectl の接続設定まで行うため、初心者やアプリケーション開発者はクラウドのアカウントや共有クラスターがなくても本物の Kubernetes API を扱えます。\n\nKubernetes のバージョンやコンテナランタイムを選択でき、minikube tunnel で LoadBalancer サービスを公開し、永続ボリュームにも対応しています。Web ダッシュボードに加え、イングレス、metrics-server、ローカルレジストリなどのアドオンも揃っています。イメージをクラスター内で直接ビルドしたりホストから読み込んだりして、開発のループを短くできます。本番向けではなくローカル開発、教育、テスト向けのツールで、仮想マシンのドライバーで動かす場合は kind のようなコンテナベースの代替よりメモリを多く使い、起動にも時間がかかります。",
+      "keywords": [
+        "kubernetes",
+        "ローカルクラスター",
+        "ローカル開発",
+        "kubectl",
+        "仮想マシン",
+        "kubernetes 学習"
+      ],
+      "rationale": "ローカルクラスター向けの公式 Kubernetes SIG ツールで、Kubernetes を学ぶ際の定番の入り口です。ローカル開発の用途では kind と重なります。"
+    },
+    "zh-CN": {
+      "description": "借助虚拟机、容器或裸机驱动，在 macOS、Linux 或 Windows 上运行本地 Kubernetes 集群的工具，并以插件形式提供常用组件。适合学习 Kubernetes，或在部署到真实集群前测试应用的开发者。",
+      "longDescription": "minikube 是 Kubernetes 官方项目，用于在个人电脑上创建单节点或小型多节点 Kubernetes 集群。只需一条 minikube start 命令，它就会选择 Docker、Podman、KVM、QEMU、Hyper-V 或 VirtualBox 等驱动来准备节点，并配置好 kubectl 的连接，让初学者和应用开发者无需云账号或共享集群就能使用真实的 Kubernetes API。\n\n它支持选择 Kubernetes 版本和容器运行时，可通过 minikube tunnel 暴露 LoadBalancer 服务，支持持久卷，并提供 Web 仪表盘以及 Ingress、metrics-server、本地镜像仓库等插件。镜像可以直接在集群内构建，或从宿主机加载，从而缩短开发迭代周期。它面向本地开发、教学和测试，而非生产环境；使用虚拟机驱动时，内存占用和启动时间都高于 kind 这类基于容器的方案。",
+      "keywords": [
+        "kubernetes",
+        "本地集群",
+        "本地开发",
+        "kubectl",
+        "虚拟机",
+        "学习 kubernetes"
+      ],
+      "rationale": "Kubernetes SIG 官方的本地集群工具，是学习 Kubernetes 的常见起点；在本地开发场景上与 kind 有重叠。"
+    },
+    "es": {
+      "description": "Herramienta que ejecuta un clúster local de Kubernetes en macOS, Linux o Windows con un driver de máquina virtual, contenedor o bare metal, e incluye complementos para componentes habituales. Para quienes aprenden Kubernetes o prueban aplicaciones antes de desplegarlas.",
+      "longDescription": "minikube es un proyecto oficial de Kubernetes que crea un clúster de un solo nodo o de pocos nodos en un ordenador personal. Un único comando minikube start elige un driver, como Docker, Podman, KVM, QEMU, Hyper-V o VirtualBox, prepara el nodo y configura kubectl para conectarse a él, de modo que principiantes y desarrolladores de aplicaciones pueden trabajar con las APIs reales de Kubernetes sin cuenta en la nube ni clúster compartido.\n\nPermite elegir la versión de Kubernetes y el runtime de contenedores, expone servicios LoadBalancer mediante minikube tunnel, admite volúmenes persistentes e incluye un panel web y un catálogo de complementos como ingress, metrics-server y un registro local. Las imágenes pueden construirse dentro del clúster o cargarse desde el host para acortar el ciclo de desarrollo. Está pensado para desarrollo local, formación y pruebas, no para producción, y con un driver de máquina virtual consume más memoria y arranca más despacio que alternativas basadas en contenedores como kind.",
+      "keywords": [
+        "kubernetes",
+        "clúster local",
+        "desarrollo local",
+        "kubectl",
+        "máquina virtual",
+        "aprender kubernetes"
+      ],
+      "rationale": "Herramienta oficial de un SIG de Kubernetes para clústeres locales y punto de partida habitual para aprender Kubernetes; se solapa con kind en desarrollo local."
+    },
+    "de": {
+      "description": "Werkzeug, das mit einem VM-, Container- oder Bare-Metal-Treiber einen lokalen Kubernetes-Cluster unter macOS, Linux oder Windows startet und gängige Komponenten als Addons mitbringt. Für Entwickler, die Kubernetes lernen oder Anwendungen vor dem echten Deployment testen.",
+      "longDescription": "minikube ist ein offizielles Kubernetes-Projekt, das auf dem eigenen Rechner einen Kubernetes-Cluster mit einem oder wenigen Knoten erzeugt. Ein einziger Befehl minikube start wählt einen Treiber wie Docker, Podman, KVM, QEMU, Hyper-V oder VirtualBox, richtet den Knoten ein und konfiguriert kubectl für den Zugriff. So können Einsteiger und Anwendungsentwickler mit echten Kubernetes-APIs arbeiten, ohne Cloud-Konto oder gemeinsam genutzten Cluster.\n\nKubernetes-Version und Container-Runtime sind wählbar, LoadBalancer-Services werden über minikube tunnel erreichbar, persistente Volumes werden unterstützt, und neben einem Web-Dashboard gibt es einen Katalog von Addons wie Ingress, metrics-server und eine lokale Registry. Images lassen sich direkt im Cluster bauen oder vom Host laden, was den Entwicklungszyklus verkürzt. Das Werkzeug ist für lokale Entwicklung, Schulung und Tests gedacht, nicht für den Produktivbetrieb, und mit einem VM-Treiber braucht es mehr Speicher und startet langsamer als containerbasierte Alternativen wie kind.",
+      "keywords": [
+        "kubernetes",
+        "lokaler Cluster",
+        "lokale Entwicklung",
+        "kubectl",
+        "virtuelle Maschine",
+        "Kubernetes lernen"
+      ],
+      "rationale": "Offizielles Werkzeug einer Kubernetes-SIG für lokale Cluster und ein üblicher Einstieg ins Lernen von Kubernetes; überschneidet sich bei der lokalen Entwicklung mit kind."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2016-04-15",
+      "archived": false,
+      "openIssuesCount": 689,
+      "stargazersCount": 32289,
+      "productionReadiness": "mature",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official Kubernetes SIG tool for local clusters and a common starting point for learning Kubernetes; overlaps with kind for local development."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "listmonk",
+  "slug": "listmonk",
+  "description": "Self-hosted newsletter and mailing list manager shipped as a single binary with a PostgreSQL backend and a web dashboard. For teams and individuals who want to send campaigns and transactional mail to large lists without paying per subscriber.",
+  "repository": "https://github.com/knadh/listmonk",
+  "website": "https://listmonk.app",
+  "documentation": "https://listmonk.app/docs/",
+  "categories": [
+    "automation",
+    "chat"
+  ],
+  "keywords": [
+    "newsletter",
+    "mailing list",
+    "email marketing",
+    "email campaigns",
+    "self-hosted",
+    "go"
+  ],
+  "longDescription": "listmonk is a newsletter and mailing list manager that replaces hosted email marketing services with a single Go binary and a PostgreSQL database. It manages subscribers and lists, imports large subscriber sets, handles double opt-in and unsubscribes, and sends campaigns through any number of SMTP servers or messaging backends with configurable concurrency and rate limits, which lets it push millions of messages on modest hardware.\n\nCampaigns are written in a visual drag-and-drop builder or a rich text, Markdown or HTML editor with Go templating for personalization, and subscriber segments can be queried with SQL expressions. A REST API, transactional mail endpoint, bounce processing, analytics on opens and clicks, and a media library cover most day-to-day needs. It is deliberately focused: it does not provide multi-step marketing automation journeys or a CRM, and deliverability still depends on the SMTP provider or mail server you connect it to. It is maintained mainly by its original author with community contributions.",
+  "languages": [
+    "Go"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "PostgreSQL 백엔드와 웹 대시보드를 갖춘 단일 바이너리 형태의 셀프 호스팅 뉴스레터·메일링 리스트 관리자입니다. 구독자 수에 따라 비용을 내지 않고 대규모 리스트에 캠페인과 트랜잭션 메일을 보내려는 팀과 개인을 위한 도구입니다.",
+      "longDescription": "listmonk는 호스팅형 이메일 마케팅 서비스를 Go 단일 바이너리와 PostgreSQL 데이터베이스로 대체하는 뉴스레터·메일링 리스트 관리자입니다. 구독자와 리스트를 관리하고, 대량의 구독자를 가져오며, 더블 옵트인과 구독 해지를 처리합니다. 캠페인은 여러 SMTP 서버나 메시징 백엔드를 통해 발송하며 동시성과 전송 속도 제한을 설정할 수 있어, 평범한 하드웨어에서도 수백만 건의 메시지를 보낼 수 있습니다.\n\n캠페인은 드래그 앤 드롭 비주얼 빌더나 리치 텍스트, Markdown, HTML 편집기로 작성하고 Go 템플릿으로 개인화하며, 구독자 세그먼트는 SQL 표현식으로 조회할 수 있습니다. REST API, 트랜잭션 메일 엔드포인트, 반송 처리, 열람·클릭 통계, 미디어 라이브러리 등 일상적으로 필요한 기능 대부분을 갖추고 있습니다. 의도적으로 범위를 좁힌 도구라 여러 단계로 이어지는 마케팅 자동화 여정이나 CRM 기능은 제공하지 않으며, 도달률은 여전히 연결한 SMTP 제공자나 메일 서버에 달려 있습니다. 주로 원작자가 유지보수하고 커뮤니티가 기여하는 프로젝트입니다.",
+      "keywords": [
+        "뉴스레터",
+        "메일링 리스트",
+        "이메일 마케팅",
+        "이메일 캠페인",
+        "셀프 호스팅",
+        "go"
+      ],
+      "rationale": "카탈로그에 하나뿐인 뉴스레터·메일링 리스트 도구로, 가볍고 셀프 호스팅이 쉬우며 오래 운영된 호스팅형 이메일 마케팅의 대안입니다."
+    },
+    "ja": {
+      "description": "PostgreSQL をバックエンドに、Web ダッシュボードを備えた単一バイナリのセルフホスト型ニュースレター・メーリングリスト管理ツールです。購読者数に応じた料金を払わずに大規模リストへキャンペーンやトランザクションメールを送りたいチームや個人向けです。",
+      "longDescription": "listmonk は、ホスト型のメールマーケティングサービスを Go の単一バイナリと PostgreSQL データベースで置き換えるニュースレター・メーリングリスト管理ツールです。購読者とリストを管理し、大量の購読者をインポートし、ダブルオプトインや配信停止を処理します。キャンペーンは複数の SMTP サーバーやメッセージングバックエンド経由で送信でき、並列数や送信レートを調整できるため、控えめなハードウェアでも数百万通を配信できます。\n\nキャンペーンはドラッグ&ドロップのビジュアルビルダーか、リッチテキスト、Markdown、HTML のエディターで作成し、Go テンプレートで差し込みを行います。購読者のセグメントは SQL 式で抽出できます。REST API、トランザクションメール用エンドポイント、バウンス処理、開封・クリックの分析、メディアライブラリなど、日常的に必要な機能はほぼ揃っています。あえて機能を絞っており、多段階のマーケティングオートメーションや CRM 機能は提供しません。到達率は接続する SMTP プロバイダーやメールサーバー次第です。主に原作者がメンテナンスし、コミュニティが貢献しています。",
+      "keywords": [
+        "ニュースレター",
+        "メーリングリスト",
+        "メールマーケティング",
+        "メールキャンペーン",
+        "セルフホスト",
+        "go"
+      ],
+      "rationale": "カタログ唯一のニュースレター・メーリングリストツールで、軽量でセルフホストしやすく、実績のあるホスト型メールマーケティングの代替です。"
+    },
+    "zh-CN": {
+      "description": "以单个二进制文件交付的自托管新闻通讯和邮件列表管理器，使用 PostgreSQL 作为后端并提供 Web 管理面板。适合希望向大规模列表发送营销邮件和事务邮件、又不想按订阅人数付费的团队和个人。",
+      "longDescription": "listmonk 是一个新闻通讯和邮件列表管理器，用一个 Go 二进制文件加一个 PostgreSQL 数据库取代托管式的邮件营销服务。它可以管理订阅者和列表、导入大批订阅者、处理双重确认订阅和退订，并通过任意数量的 SMTP 服务器或消息后端发送营销活动，并发数和发送速率均可配置，因此在普通硬件上也能发送数百万封邮件。\n\n营销邮件可以用拖放式可视化编辑器，或富文本、Markdown、HTML 编辑器撰写，并通过 Go 模板实现个性化；订阅者分群可以用 SQL 表达式查询。REST API、事务邮件接口、退信处理、打开与点击统计以及媒体库覆盖了大部分日常需求。它刻意保持专注：不支持多步骤的营销自动化旅程，也不提供 CRM 功能，邮件送达率仍取决于所连接的 SMTP 服务商或邮件服务器。项目主要由原作者维护，并接受社区贡献。",
+      "keywords": [
+        "新闻通讯",
+        "邮件列表",
+        "邮件营销",
+        "营销邮件",
+        "自托管",
+        "go"
+      ],
+      "rationale": "目录中唯一的新闻通讯和邮件列表工具，轻量、易于自托管，是托管式邮件营销服务久经考验的替代方案。"
+    },
+    "es": {
+      "description": "Gestor autoalojado de boletines y listas de correo que se distribuye como un único binario con PostgreSQL como backend y un panel web. Para equipos y particulares que quieren enviar campañas y correos transaccionales a listas grandes sin pagar por suscriptor.",
+      "longDescription": "listmonk es un gestor de boletines y listas de correo que sustituye a los servicios de email marketing alojados por un único binario en Go y una base de datos PostgreSQL. Gestiona suscriptores y listas, importa grandes volúmenes de contactos, maneja el doble opt-in y las bajas, y envía campañas a través de cualquier número de servidores SMTP o backends de mensajería con concurrencia y límites de envío configurables, lo que le permite mandar millones de mensajes con un hardware modesto.\n\nLas campañas se redactan en un editor visual de arrastrar y soltar o en uno de texto enriquecido, Markdown o HTML con plantillas de Go para personalizarlas, y los segmentos de suscriptores pueden consultarse con expresiones SQL. Una API REST, un endpoint para correo transaccional, el procesamiento de rebotes, estadísticas de aperturas y clics y una biblioteca multimedia cubren casi todo lo cotidiano. Está deliberadamente acotado: no ofrece recorridos de automatización de marketing en varios pasos ni funciones de CRM, y la entregabilidad sigue dependiendo del proveedor SMTP o del servidor de correo al que se conecte. Lo mantiene principalmente su autor original, con contribuciones de la comunidad.",
+      "keywords": [
+        "boletines",
+        "listas de correo",
+        "email marketing",
+        "campañas de correo",
+        "autoalojado",
+        "go"
+      ],
+      "rationale": "La única herramienta de boletines y listas de correo del catálogo: ligera, fácil de autoalojar y una alternativa probada al email marketing alojado."
+    },
+    "de": {
+      "description": "Selbst gehosteter Newsletter- und Mailinglisten-Manager als einzelnes Binary mit PostgreSQL-Backend und Web-Dashboard. Für Teams und Einzelpersonen, die Kampagnen und Transaktionsmails an große Verteiler senden wollen, ohne pro Abonnent zu zahlen.",
+      "longDescription": "listmonk ist ein Newsletter- und Mailinglisten-Manager, der gehostete E-Mail-Marketing-Dienste durch ein einzelnes Go-Binary und eine PostgreSQL-Datenbank ersetzt. Er verwaltet Abonnenten und Listen, importiert große Kontaktbestände, kümmert sich um Double-Opt-in und Abmeldungen und verschickt Kampagnen über beliebig viele SMTP-Server oder Messaging-Backends mit einstellbarer Parallelität und Ratenbegrenzung. So lassen sich Millionen von Nachrichten auf bescheidener Hardware versenden.\n\nKampagnen entstehen in einem visuellen Drag-and-drop-Editor oder einem Rich-Text-, Markdown- bzw. HTML-Editor mit Go-Templates zur Personalisierung, und Abonnentensegmente lassen sich mit SQL-Ausdrücken abfragen. Eine REST-API, ein Endpunkt für Transaktionsmails, Bounce-Verarbeitung, Öffnungs- und Klickstatistiken sowie eine Medienbibliothek decken den Großteil des Alltags ab. Der Funktionsumfang ist bewusst schlank: Es gibt keine mehrstufigen Marketing-Automation-Strecken und keine CRM-Funktionen, und die Zustellbarkeit hängt weiterhin vom angebundenen SMTP-Anbieter oder Mailserver ab. Gepflegt wird das Projekt vor allem vom ursprünglichen Autor, ergänzt durch Beiträge aus der Community.",
+      "keywords": [
+        "Newsletter",
+        "Mailingliste",
+        "E-Mail-Marketing",
+        "E-Mail-Kampagnen",
+        "Self-Hosting",
+        "go"
+      ],
+      "rationale": "Das einzige Newsletter- und Mailinglisten-Werkzeug im Katalog: schlank, leicht selbst zu hosten und eine bewährte Alternative zu gehostetem E-Mail-Marketing."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2019-06-26",
+      "archived": false,
+      "openIssuesCount": 63,
+      "stargazersCount": 24599,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The only newsletter and mailing-list tool in the catalog; lightweight, easy to self-host and a proven alternative to hosted email marketing services."
+    },
+    "flag": "ok"
+  }
+}

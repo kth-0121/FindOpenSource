@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "Skill Builder", body: "Skills mit einem Prompt installieren" },
         search: { title: "Suche", body: "Open Source nach Funktion finden" },
-        categories: { title: "Kategorien", body: "21 Kategorien durchstöbern" },
+        categories: { title: "Kategorien", body: "22 Kategorien durchstöbern" },
         analyze: { title: "Repo analysieren", body: "Sehen, was dein Repo nutzt" },
         compare: { title: "Vergleichen", body: "Zwei Projekte nebeneinander" },
         contribute: { title: "Mitmachen", body: "Ein Projekt vorschlagen" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "Mobile",
       description: "Frameworks zum Erstellen plattformübergreifender mobiler Apps.",
     },
+    productivity: {
+      name: "Produktivität & Zusammenarbeit",
+      description: "Selbst hostbare Apps für Notizen, Dokumente, Projektmanagement, CRM, Finanzen und andere Alltagsaufgaben im Team.",
+    },
     "ai-agents": {
       name: "KI-Agenten & Agenten-Tools",
       description:
@@ -253,11 +257,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "ML mit Hugging Face",
-        description: "Hub-Operationen, Datensätze, Modelltraining und Modellauswahl.",
+        description: "Hub-Operationen, Datensätze, Modelltraining und GPU-Speicherabschätzung.",
         benefits: [
           "Modelle, Datasets und Spaces im Hub mit der hf-CLI verwalten",
           "Datasets über die Dataset Viewer API erkunden, durchsuchen und filtern",
-          "Mit TRL nachtrainieren (SFT, DPO, GRPO) und per Benchmark-Werten das beste Modell für eine Aufgabe finden",
+          "Mit TRL nachtrainieren (SFT, DPO, GRPO) und den GPU-Speicherbedarf eines Modells schätzen",
         ],
       },
       shortform: {

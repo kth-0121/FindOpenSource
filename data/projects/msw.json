@@ -1,0 +1,117 @@
+{
+  "name": "Mock Service Worker",
+  "slug": "msw",
+  "description": "API mocking library for JavaScript that intercepts real network requests in the browser and Node.js and answers them from request handlers you define. For front-end and full-stack developers who want the same mocks in tests, local development and demos.",
+  "repository": "https://github.com/mswjs/msw",
+  "website": "https://mswjs.io",
+  "documentation": "https://mswjs.io/docs/",
+  "categories": [
+    "testing",
+    "api"
+  ],
+  "keywords": [
+    "api mocking",
+    "javascript",
+    "service worker",
+    "testing",
+    "graphql",
+    "rest"
+  ],
+  "longDescription": "Mock Service Worker (MSW) is a JavaScript library for mocking APIs at the network level rather than by stubbing fetch, axios or a data-fetching library. In the browser it registers a Service Worker that intercepts outgoing requests and responds with mock data, so requests still appear in DevTools and the application code runs unchanged; in Node.js it hooks into the native request modules to do the same for tests and server-side code.\n\nMocks are written as request handlers with an Express-like routing syntax for REST, plus dedicated APIs for GraphQL operations and WebSocket connections. Handlers can return any status, headers, cookies, delays or computed responses, and one set of handlers can be reused across unit, integration and end-to-end tests, Storybook stories and local development before a backend exists. It works with any test runner, including Jest, Vitest and Playwright. MSW only covers JavaScript environments, and in the browser it needs its worker script served from the app's public directory.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "msw"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "브라우저와 Node.js에서 실제 네트워크 요청을 가로채 사용자가 정의한 요청 핸들러로 응답하는 JavaScript API 모킹 라이브러리입니다. 테스트, 로컬 개발, 데모에서 같은 모의 응답을 쓰고 싶은 프런트엔드·풀스택 개발자를 위한 도구입니다.",
+      "longDescription": "Mock Service Worker(MSW)는 fetch, axios, 데이터 페칭 라이브러리를 스텁으로 바꾸는 대신 네트워크 수준에서 API를 모킹하는 JavaScript 라이브러리입니다. 브라우저에서는 Service Worker를 등록해 나가는 요청을 가로채고 모의 데이터로 응답하므로, 요청은 여전히 DevTools에 표시되고 애플리케이션 코드는 그대로 실행됩니다. Node.js에서는 기본 요청 모듈에 연결해 테스트와 서버 측 코드에서도 같은 일을 합니다.\n\n모의 응답은 Express와 비슷한 라우팅 문법의 REST용 요청 핸들러로 작성하며, GraphQL 작업과 WebSocket 연결을 위한 전용 API도 있습니다. 핸들러는 어떤 상태 코드, 헤더, 쿠키, 지연, 계산된 응답이든 반환할 수 있고, 하나의 핸들러 세트를 단위·통합·E2E 테스트, Storybook 스토리, 백엔드가 준비되기 전의 로컬 개발에서 재사용할 수 있습니다. Jest, Vitest, Playwright를 포함한 어떤 테스트 러너와도 함께 쓸 수 있습니다. MSW는 JavaScript 환경만 다루며, 브라우저에서는 워커 스크립트를 앱의 public 디렉터리에서 제공해야 합니다.",
+      "keywords": [
+        "api 모킹",
+        "javascript",
+        "service worker",
+        "테스트",
+        "graphql",
+        "rest"
+      ],
+      "rationale": "JavaScript에서 네트워크 수준 API 모킹의 표준으로 자리 잡은 도구로, 카탈로그의 자바 중심 모의 서버와는 다른 방식을 제공해 테스트와 API 카테고리를 함께 보강합니다."
+    },
+    "ja": {
+      "description": "ブラウザーと Node.js で実際のネットワークリクエストを横取りし、定義したリクエストハンドラーで応答する JavaScript の API モックライブラリです。テスト、ローカル開発、デモで同じモックを使いたいフロントエンドやフルスタックの開発者向けです。",
+      "longDescription": "Mock Service Worker（MSW）は、fetch や axios、データ取得ライブラリをスタブに置き換えるのではなく、ネットワークのレベルで API をモックする JavaScript ライブラリです。ブラウザーでは Service Worker を登録して送信されるリクエストを横取りし、モックデータで応答するため、リクエストは DevTools にもそのまま表示され、アプリケーションのコードは変更なしで動きます。Node.js では標準のリクエストモジュールにフックして、テストやサーバー側のコードでも同じことを行います。\n\nモックは Express に似たルーティング構文で書く REST 用のリクエストハンドラーとして定義し、GraphQL の操作や WebSocket 接続のための専用 API もあります。ハンドラーは任意のステータス、ヘッダー、Cookie、遅延、計算したレスポンスを返せ、同じハンドラー群をユニット・統合・E2E テスト、Storybook のストーリー、バックエンドが用意される前のローカル開発で使い回せます。Jest、Vitest、Playwright など、どのテストランナーとも組み合わせられます。MSW が対象とするのは JavaScript の環境だけで、ブラウザーではワーカースクリプトをアプリの public ディレクトリから配信する必要があります。",
+      "keywords": [
+        "API モック",
+        "javascript",
+        "service worker",
+        "テスト",
+        "graphql",
+        "rest"
+      ],
+      "rationale": "JavaScript におけるネットワークレベルの API モックの定番で、カタログにある Java 中心のモックサーバーとは異なるアプローチにより、テストと API の両カテゴリーを補強します。"
+    },
+    "zh-CN": {
+      "description": "一个 JavaScript API mock 库，可在浏览器和 Node.js 中拦截真实的网络请求，并用你定义的请求处理器返回响应。适合希望在测试、本地开发和演示中复用同一套 mock 的前端和全栈开发者。",
+      "longDescription": "Mock Service Worker（MSW）是一个在网络层 mock API 的 JavaScript 库，而不是去替换 fetch、axios 或数据请求库。在浏览器中，它注册一个 Service Worker 来拦截发出的请求并返回 mock 数据，因此请求依然会出现在 DevTools 中，应用代码也无需任何改动；在 Node.js 中，它挂接原生的请求模块，为测试和服务端代码提供同样的能力。\n\nmock 以请求处理器的形式编写，REST 使用类似 Express 的路由语法，GraphQL 操作和 WebSocket 连接也有专门的 API。处理器可以返回任意状态码、响应头、Cookie、延迟或动态计算的响应，同一套处理器可以在单元测试、集成测试、端到端测试、Storybook 故事以及后端尚未就绪时的本地开发中复用。它可以与 Jest、Vitest、Playwright 等任何测试运行器配合使用。MSW 只适用于 JavaScript 环境，在浏览器中还需要从应用的 public 目录提供其 worker 脚本。",
+      "keywords": [
+        "api mock",
+        "javascript",
+        "service worker",
+        "测试",
+        "graphql",
+        "rest"
+      ],
+      "rationale": "JavaScript 网络层 API mock 的主流方案，与目录中以 Java 为主的 mock 服务器思路不同，同时补强了测试和 API 两个分类。"
+    },
+    "es": {
+      "description": "Librería de mocking de APIs para JavaScript que intercepta peticiones de red reales en el navegador y en Node.js y las responde con los handlers que definas. Para desarrolladores front-end y full-stack que quieren los mismos mocks en tests, desarrollo local y demos.",
+      "longDescription": "Mock Service Worker (MSW) es una librería de JavaScript para simular APIs a nivel de red, en lugar de sustituir fetch, axios o la librería de obtención de datos. En el navegador registra un Service Worker que intercepta las peticiones salientes y responde con datos simulados, de modo que las peticiones siguen apareciendo en DevTools y el código de la aplicación no cambia; en Node.js se engancha a los módulos nativos de peticiones para hacer lo mismo en tests y código del servidor.\n\nLos mocks se escriben como handlers de peticiones con una sintaxis de rutas parecida a la de Express para REST, además de APIs específicas para operaciones GraphQL y conexiones WebSocket. Los handlers pueden devolver cualquier estado, cabeceras, cookies, retrasos o respuestas calculadas, y un mismo conjunto puede reutilizarse en tests unitarios, de integración y end-to-end, en historias de Storybook y en el desarrollo local antes de que exista el backend. Funciona con cualquier ejecutor de tests, incluidos Jest, Vitest y Playwright. MSW solo cubre entornos JavaScript y, en el navegador, necesita servir su script de worker desde el directorio público de la aplicación.",
+      "keywords": [
+        "mocking de APIs",
+        "javascript",
+        "service worker",
+        "testing",
+        "graphql",
+        "rest"
+      ],
+      "rationale": "La opción de referencia para simular APIs a nivel de red en JavaScript; aporta un enfoque distinto al del servidor de mocks centrado en Java del catálogo y refuerza tanto testing como API."
+    },
+    "de": {
+      "description": "API-Mocking-Bibliothek für JavaScript, die echte Netzwerk-Requests im Browser und in Node.js abfängt und mit selbst definierten Request-Handlern beantwortet. Für Frontend- und Full-Stack-Entwickler, die dieselben Mocks in Tests, lokaler Entwicklung und Demos nutzen wollen.",
+      "longDescription": "Mock Service Worker (MSW) ist eine JavaScript-Bibliothek, die APIs auf Netzwerkebene mockt, statt fetch, axios oder eine Data-Fetching-Bibliothek durch Stubs zu ersetzen. Im Browser registriert sie einen Service Worker, der ausgehende Requests abfängt und mit Mock-Daten beantwortet; die Requests erscheinen weiterhin in den DevTools, und der Anwendungscode läuft unverändert. In Node.js klinkt sie sich in die nativen Request-Module ein und leistet dasselbe für Tests und serverseitigen Code.\n\nMocks werden als Request-Handler mit einer an Express angelehnten Routing-Syntax für REST geschrieben, dazu gibt es eigene APIs für GraphQL-Operationen und WebSocket-Verbindungen. Handler können beliebige Statuscodes, Header, Cookies, Verzögerungen oder berechnete Antworten liefern, und ein Satz Handler lässt sich in Unit-, Integrations- und End-to-End-Tests, Storybook-Stories und in der lokalen Entwicklung wiederverwenden, bevor ein Backend existiert. MSW funktioniert mit jedem Test-Runner, darunter Jest, Vitest und Playwright. Es deckt nur JavaScript-Umgebungen ab und benötigt im Browser ein Worker-Skript, das aus dem öffentlichen Verzeichnis der App ausgeliefert wird.",
+      "keywords": [
+        "API-Mocking",
+        "javascript",
+        "service worker",
+        "Testen",
+        "graphql",
+        "rest"
+      ],
+      "rationale": "Die Standardlösung für API-Mocking auf Netzwerkebene in JavaScript; verfolgt einen anderen Ansatz als der Java-zentrierte Mock-Server im Katalog und stärkt sowohl Testing als auch API."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2018-11-13",
+      "archived": false,
+      "openIssuesCount": 16,
+      "stargazersCount": 18379,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The go-to network-level API mocking tool for JavaScript; takes a different approach from the catalog's Java-centric mock server and strengthens both the testing and API categories."
+    },
+    "flag": "ok"
+  }
+}

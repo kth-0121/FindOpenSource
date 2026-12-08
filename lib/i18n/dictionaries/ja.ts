@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "スキルビルダー", body: "プロンプト1つでスキルを導入" },
         search: { title: "オープンソース検索", body: "機能からオープンソースを探す" },
-        categories: { title: "カテゴリ", body: "21の分野を見る" },
+        categories: { title: "カテゴリ", body: "22の分野を見る" },
         analyze: { title: "リポジトリ分析", body: "リポジトリが使うOSSを確認" },
         compare: { title: "プロジェクト比較", body: "2つを並べて比較" },
         contribute: { title: "貢献する", body: "プロジェクトを提案" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "モバイル",
       description: "クロスプラットフォームなモバイルアプリを構築するためのフレームワークです。",
     },
+    productivity: {
+      name: "生産性・コラボレーション",
+      description: "セルフホストできるノート、ドキュメント、プロジェクト管理、CRM、家計管理など日々の仕事に使うアプリ。",
+    },
     "ai-agents": {
       name: "AIエージェント & エージェントツール",
       description: "AIエージェントを構築し、ツールを使わせ、実際の作業をこなせるようにするフレームワークとインフラです。",
@@ -252,11 +256,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "Hugging Faceで機械学習",
-        description: "Hubの操作、データセット、モデルの学習と選定。",
+        description: "Hubの操作、データセット、モデルの学習とGPUメモリの見積もり。",
         benefits: [
           "hf CLI で Hub のモデル・データセット・Space を管理",
           "Dataset Viewer API でデータセットを探索・検索・フィルタ",
-          "TRL でポストトレーニング（SFT・DPO・GRPO）し、ベンチマークスコアでタスクに最適なモデルを探す",
+          "TRL でポストトレーニング（SFT・DPO・GRPO）し、モデルに必要な GPU メモリを見積もる",
         ],
       },
       shortform: {

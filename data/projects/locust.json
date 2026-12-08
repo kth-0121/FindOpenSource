@@ -1,0 +1,116 @@
+{
+  "name": "Locust",
+  "slug": "locust",
+  "description": "Load testing tool in which user behavior is written as plain Python code, able to simulate very large numbers of concurrent users across distributed workers. For developers and performance engineers testing web services, APIs and other systems.",
+  "repository": "https://github.com/locustio/locust",
+  "website": "https://locust.io",
+  "documentation": "https://docs.locust.io/en/stable/",
+  "categories": [
+    "testing"
+  ],
+  "keywords": [
+    "load testing",
+    "performance testing",
+    "python",
+    "stress testing",
+    "distributed testing",
+    "http"
+  ],
+  "longDescription": "Locust lets you define load tests as ordinary Python classes: each simulated user runs tasks, such as HTTP requests, with wait times in between, so complex flows, branching logic and test data handling are plain code rather than a GUI or XML configuration. It is event-based on top of gevent, which lets a single process simulate many concurrent users, and a test can be spread over many machines in a master and worker setup.\n\nA built-in web UI shows request rates, response times and failures in real time and lets you change the user count during a run, while headless mode runs tests in CI with CSV and HTML reports. HTTP is the default, but custom clients make it possible to load test other protocols. Python's runtime makes each simulated user more expensive than in tools written in Go or C, and the maintainers also offer a separate commercial hosted service, Locust Cloud.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "locust"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "사용자 행동을 평범한 Python 코드로 작성하는 부하 테스트 도구로, 분산 워커를 이용해 매우 많은 동시 사용자를 시뮬레이션할 수 있습니다. 웹 서비스, API 등 다양한 시스템을 테스트하는 개발자와 성능 엔지니어를 위한 도구입니다.",
+      "longDescription": "Locust는 부하 테스트를 일반 Python 클래스로 정의하게 해 줍니다. 각 가상 사용자는 HTTP 요청 같은 작업을 대기 시간을 두며 실행하므로, 복잡한 흐름과 분기 로직, 테스트 데이터 처리를 GUI나 XML 설정이 아닌 코드로 표현할 수 있습니다. gevent 기반의 이벤트 방식이라 하나의 프로세스로도 많은 동시 사용자를 시뮬레이션할 수 있고, 마스터·워커 구성으로 여러 머신에 테스트를 분산할 수 있습니다.\n\n내장 웹 UI는 요청 처리량, 응답 시간, 실패를 실시간으로 보여 주고 실행 중에 사용자 수를 바꿀 수 있게 해 주며, 헤드리스 모드로 CI에서 실행해 CSV와 HTML 보고서를 받을 수도 있습니다. 기본은 HTTP이지만 사용자 정의 클라이언트로 다른 프로토콜도 부하 테스트할 수 있습니다. Python 런타임 특성상 가상 사용자 하나당 비용이 Go나 C로 작성된 도구보다 크며, 메인테이너들은 별도의 상용 호스팅 서비스인 Locust Cloud도 제공합니다.",
+      "keywords": [
+        "부하 테스트",
+        "성능 테스트",
+        "python",
+        "스트레스 테스트",
+        "분산 테스트",
+        "http"
+      ],
+      "rationale": "인기 있는 Python 기반 부하 테스트 도구입니다. 카탈로그의 k6와 겹치지만 테스트 시나리오를 Python으로 작성하고 싶은 팀에 잘 맞습니다."
+    },
+    "ja": {
+      "description": "ユーザーの振る舞いを普通の Python コードで記述する負荷テストツールで、分散ワーカーを使って非常に多くの同時ユーザーをシミュレートできます。Web サービスや API などのシステムをテストする開発者やパフォーマンスエンジニア向けです。",
+      "longDescription": "Locust では負荷テストを普通の Python クラスとして定義します。仮想ユーザーはそれぞれ HTTP リクエストなどのタスクを待ち時間を挟みながら実行するため、複雑なフローや分岐ロジック、テストデータの扱いを GUI や XML 設定ではなくコードで表現できます。gevent を使ったイベント駆動型なので 1 つのプロセスで多数の同時ユーザーをシミュレートでき、マスターとワーカーの構成で複数のマシンにテストを分散させることもできます。\n\n組み込みの Web UI ではリクエスト数、レスポンスタイム、エラーをリアルタイムで確認でき、実行中にユーザー数を変更できます。ヘッドレスモードなら CI で実行して CSV や HTML のレポートを出力できます。標準は HTTP ですが、カスタムクライアントを使えば他のプロトコルの負荷テストも可能です。Python のランタイムの性質上、仮想ユーザー 1 人あたりのコストは Go や C で書かれたツールより高く、メンテナーは別途、商用のホスティングサービス Locust Cloud も提供しています。",
+      "keywords": [
+        "負荷テスト",
+        "パフォーマンステスト",
+        "python",
+        "ストレステスト",
+        "分散テスト",
+        "http"
+      ],
+      "rationale": "人気のある Python ネイティブの負荷テストツールです。カタログ内の k6 と重なりますが、テストシナリオを Python で書きたいチームに適しています。"
+    },
+    "zh-CN": {
+      "description": "一款用普通 Python 代码描述用户行为的负载测试工具，可借助分布式工作节点模拟极大量的并发用户。适合测试 Web 服务、API 及其他系统的开发者和性能工程师。",
+      "longDescription": "Locust 让你用普通的 Python 类来定义负载测试：每个模拟用户执行 HTTP 请求等任务，并在任务之间等待，因此复杂流程、分支逻辑和测试数据处理都可以直接写成代码，而不必依赖图形界面或 XML 配置。它基于 gevent 采用事件驱动模型，单个进程就能模拟大量并发用户，还可以通过主节点加工作节点的方式把测试分布到多台机器上。\n\n内置的 Web 界面实时显示请求速率、响应时间和失败情况，并允许在运行过程中调整用户数；无界面模式则可在 CI 中运行，并生成 CSV 和 HTML 报告。默认支持 HTTP，但借助自定义客户端也可以对其他协议进行压测。受 Python 运行时所限，每个模拟用户的开销比 Go 或 C 编写的工具更高；维护者另外还提供商业托管服务 Locust Cloud。",
+      "keywords": [
+        "负载测试",
+        "性能测试",
+        "python",
+        "压力测试",
+        "分布式测试",
+        "http"
+      ],
+      "rationale": "流行的 Python 原生负载测试工具；与目录中的 k6 有重叠，但适合希望用 Python 编写测试场景的团队。"
+    },
+    "es": {
+      "description": "Herramienta de pruebas de carga en la que el comportamiento de los usuarios se escribe en Python normal, capaz de simular cantidades muy grandes de usuarios concurrentes con workers distribuidos. Para desarrolladores e ingenieros de rendimiento que prueban servicios web y APIs.",
+      "longDescription": "Locust permite definir pruebas de carga como clases de Python corrientes: cada usuario simulado ejecuta tareas, como peticiones HTTP, con tiempos de espera entre ellas, de modo que los flujos complejos, la lógica condicional y el manejo de datos de prueba son simple código en lugar de una GUI o una configuración XML. Está basado en eventos sobre gevent, lo que permite que un solo proceso simule muchos usuarios concurrentes, y una prueba puede repartirse entre muchas máquinas con una configuración de maestro y workers.\n\nSu interfaz web integrada muestra en tiempo real la tasa de peticiones, los tiempos de respuesta y los fallos, y permite cambiar el número de usuarios durante la ejecución; el modo headless ejecuta las pruebas en CI con informes CSV y HTML. HTTP es lo predeterminado, pero con clientes personalizados se pueden probar otros protocolos. El runtime de Python hace que cada usuario simulado cueste más que en herramientas escritas en Go o C, y sus mantenedores ofrecen además un servicio comercial alojado aparte, Locust Cloud.",
+      "keywords": [
+        "pruebas de carga",
+        "pruebas de rendimiento",
+        "python",
+        "pruebas de estrés",
+        "pruebas distribuidas",
+        "http"
+      ],
+      "rationale": "Una popular herramienta de pruebas de carga nativa de Python; se solapa con k6 en el catálogo, pero encaja con equipos que quieren escribir sus escenarios en Python."
+    },
+    "de": {
+      "description": "Lasttest-Werkzeug, bei dem das Nutzerverhalten als gewöhnlicher Python-Code geschrieben wird und sehr viele gleichzeitige Nutzer über verteilte Worker simuliert werden können. Für Entwickler und Performance-Ingenieure, die Webdienste, APIs und andere Systeme testen.",
+      "longDescription": "Mit Locust definiert man Lasttests als gewöhnliche Python-Klassen: Jeder simulierte Nutzer führt Aufgaben wie HTTP-Anfragen mit Wartezeiten dazwischen aus, sodass komplexe Abläufe, Verzweigungen und Testdaten einfach Code sind statt einer GUI oder XML-Konfiguration. Es arbeitet ereignisbasiert auf gevent, wodurch ein einzelner Prozess viele gleichzeitige Nutzer simulieren kann, und ein Test lässt sich in einem Master-Worker-Aufbau auf viele Maschinen verteilen.\n\nEine eingebaute Weboberfläche zeigt Anfrageraten, Antwortzeiten und Fehler in Echtzeit und erlaubt es, die Nutzerzahl während eines Laufs zu ändern; im Headless-Modus laufen Tests in der CI mit CSV- und HTML-Berichten. Standard ist HTTP, über eigene Clients lassen sich aber auch andere Protokolle testen. Durch die Python-Laufzeit ist jeder simulierte Nutzer teurer als bei Werkzeugen in Go oder C, und die Maintainer bieten zusätzlich einen separaten kommerziellen Hosting-Dienst an, Locust Cloud.",
+      "keywords": [
+        "Lasttests",
+        "Performance-Tests",
+        "Python",
+        "Stresstests",
+        "verteilte Tests",
+        "HTTP"
+      ],
+      "rationale": "Beliebtes Python-natives Lasttest-Werkzeug; überschneidet sich im Katalog mit k6, passt aber zu Teams, die ihre Testszenarien in Python schreiben wollen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2011-02-17",
+      "archived": false,
+      "openIssuesCount": 23,
+      "stargazersCount": 28326,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A popular Python-native load testing tool; it overlaps with k6 in the catalog but suits teams that want their test scenarios written in Python."
+    },
+    "flag": "ok"
+  }
+}

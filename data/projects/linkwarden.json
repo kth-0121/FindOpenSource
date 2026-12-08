@@ -1,0 +1,112 @@
+{
+  "name": "Linkwarden",
+  "slug": "linkwarden",
+  "description": "Self-hosted collaborative bookmark manager that saves a screenshot, PDF and full HTML copy of every page so links survive link rot. Adds a reader view with highlights, collections and full-text search, for people and teams who want a read-later tool that doubles as an archive.",
+  "repository": "https://github.com/linkwarden/linkwarden",
+  "website": "https://linkwarden.app",
+  "documentation": "https://docs.linkwarden.app/",
+  "categories": [
+    "productivity",
+    "storage"
+  ],
+  "keywords": [
+    "bookmark manager",
+    "web archiving",
+    "read later",
+    "self-hosted",
+    "link rot",
+    "annotations"
+  ],
+  "longDescription": "Linkwarden is a bookmark manager designed around the fact that web pages disappear or change. Whenever a link is saved, it uses a headless browser to capture a screenshot, a PDF and a single-file HTML copy of the page, and it can optionally submit the URL to the Internet Archive's Wayback Machine. The result is a personal or shared library that keeps working even after the original site is gone, combined with a reader view where articles can be highlighted and annotated like in a read-later app.\n\nLinks are organized into collections, sub-collections and tags, with full-text search, filters, bulk actions and optional AI tagging through a local model. Collections can be shared publicly or with other users under per-member permissions, and there are browser extensions, native iOS and Android apps, an API, RSS feed import and bookmark sync through Floccus. It is a Next.js and PostgreSQL application whose archiving worker runs Chromium, so it needs more server resources than a plain bookmark list. A paid hosted version exists, but the self-hosted edition is the same AGPL-licensed code.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "저장한 모든 페이지의 스크린샷, PDF, 전체 HTML 사본을 보관해 링크가 사라져도 내용을 지켜 주는 셀프 호스팅 협업 북마크 관리자입니다. 하이라이트가 가능한 리더 뷰, 컬렉션, 전문 검색을 갖춰, 아카이브 역할까지 하는 나중에 읽기 도구를 원하는 개인과 팀에게 적합합니다.",
+      "longDescription": "Linkwarden은 웹 페이지가 사라지거나 바뀐다는 사실을 전제로 설계된 북마크 관리자입니다. 링크를 저장할 때마다 헤드리스 브라우저로 페이지의 스크린샷, PDF, 단일 파일 HTML 사본을 만들고, 원하면 해당 URL을 Internet Archive의 Wayback Machine에도 제출합니다. 덕분에 원래 사이트가 사라진 뒤에도 쓸 수 있는 개인 또는 공유 라이브러리가 만들어지고, 나중에 읽기 앱처럼 글에 하이라이트와 주석을 달 수 있는 리더 뷰도 함께 제공됩니다.\n\n링크는 컬렉션, 하위 컬렉션, 태그로 정리하며, 전문 검색, 필터, 일괄 작업, 로컬 모델을 이용한 선택적 AI 태깅을 지원합니다. 컬렉션은 공개하거나 구성원별 권한을 두고 다른 사용자와 공유할 수 있고, 브라우저 확장, iOS·Android 네이티브 앱, API, RSS 피드 구독, Floccus를 통한 북마크 동기화도 있습니다. Next.js와 PostgreSQL 기반 애플리케이션이며 아카이빙 워커가 Chromium을 실행하므로 단순한 북마크 목록보다 서버 자원이 더 필요합니다. 유료 호스팅 버전도 있지만 셀프 호스팅 버전은 같은 AGPL 코드입니다.",
+      "keywords": [
+        "북마크 관리자",
+        "웹 아카이빙",
+        "나중에 읽기",
+        "셀프 호스팅",
+        "링크 소실",
+        "주석"
+      ],
+      "rationale": "북마크와 웹 아카이빙을 결합한 인기 있는 셀프 호스팅 도구로, 카탈로그에 비슷한 프로젝트가 없고 새로 생긴 생산성 카테고리를 보강합니다."
+    },
+    "ja": {
+      "description": "保存したすべてのページのスクリーンショット、PDF、完全な HTML コピーを残し、リンク切れから内容を守るセルフホスト型の共同ブックマーク管理ツールです。ハイライト可能なリーダービュー、コレクション、全文検索を備え、アーカイブを兼ねた「あとで読む」ツールを求める個人やチーム向けです。",
+      "longDescription": "Linkwarden は、Web ページは消えたり変わったりするという前提で設計されたブックマーク管理ツールです。リンクを保存するたびにヘッドレスブラウザーでページのスクリーンショット、PDF、単一ファイルの HTML コピーを取得し、必要に応じて URL を Internet Archive の Wayback Machine にも送信します。元のサイトがなくなっても使い続けられる個人用または共有のライブラリができあがり、「あとで読む」アプリのように記事にハイライトや注釈を付けられるリーダービューも備えています。\n\nリンクはコレクション、サブコレクション、タグで整理でき、全文検索、フィルター、一括操作、ローカルモデルによる任意の AI タグ付けに対応しています。コレクションは一般公開したり、メンバーごとの権限を設定して他のユーザーと共有したりでき、ブラウザー拡張、iOS・Android のネイティブアプリ、API、RSS フィードの購読、Floccus によるブックマーク同期も利用できます。Next.js と PostgreSQL で作られたアプリケーションで、アーカイブ用のワーカーが Chromium を動かすため、単純なブックマーク一覧よりサーバーリソースを多く必要とします。有料のホスティング版もありますが、セルフホスト版は同じ AGPL のコードです。",
+      "keywords": [
+        "ブックマーク管理",
+        "Web アーカイブ",
+        "あとで読む",
+        "セルフホスト",
+        "リンク切れ",
+        "注釈"
+      ],
+      "rationale": "ブックマークと Web アーカイブを組み合わせた人気のセルフホストツールで、カタログに類似のものはなく、新設の生産性カテゴリーを補強します。"
+    },
+    "zh-CN": {
+      "description": "一款自托管的协作书签管理器，会为每个保存的页面留存截图、PDF 和完整的 HTML 副本，让链接失效后内容依然可用。提供可高亮的阅读视图、收藏集和全文搜索，适合想要一个兼具存档功能的稍后阅读工具的个人和团队。",
+      "longDescription": "Linkwarden 是一款以“网页会消失或改变”为前提设计的书签管理器。每保存一个链接，它都会用无头浏览器为页面截图、生成 PDF 和单文件 HTML 副本，还可以选择把该 URL 提交到互联网档案馆的 Wayback Machine。这样得到的个人或共享资料库，即使原网站已经不在也依然可用；同时它还提供类似稍后阅读应用的阅读视图，可以对文章进行高亮和批注。\n\n链接可以按收藏集、子收藏集和标签整理，支持全文搜索、筛选、批量操作，以及借助本地模型的可选 AI 自动打标签。收藏集可以公开分享，也可以按成员权限与其他用户共享；此外还有浏览器扩展、原生 iOS 和 Android 应用、API、RSS 订阅以及通过 Floccus 进行的书签同步。它是基于 Next.js 和 PostgreSQL 的应用，存档任务需要运行 Chromium，因此比普通书签列表更占服务器资源。官方也提供付费托管版本，但自托管版本使用的是同一套 AGPL 代码。",
+      "keywords": [
+        "书签管理",
+        "网页存档",
+        "稍后阅读",
+        "自托管",
+        "链接失效",
+        "批注"
+      ],
+      "rationale": "结合书签管理与网页存档的热门自托管工具，目录中没有同类项目，也充实了新设立的效率与协作分类。"
+    },
+    "es": {
+      "description": "Gestor de marcadores colaborativo y autoalojado que guarda una captura, un PDF y una copia HTML completa de cada página para que los enlaces sobrevivan a su desaparición. Con vista de lectura con subrayados, colecciones y búsqueda de texto completo, para personas y equipos.",
+      "longDescription": "Linkwarden es un gestor de marcadores diseñado a partir de un hecho: las páginas web desaparecen o cambian. Cada vez que se guarda un enlace, usa un navegador sin interfaz para capturar una imagen, un PDF y una copia HTML en un solo archivo de la página, y opcionalmente envía la URL a la Wayback Machine de Internet Archive. El resultado es una biblioteca personal o compartida que sigue funcionando aunque el sitio original ya no exista, junto con una vista de lectura donde los artículos se pueden subrayar y anotar como en una app de lectura diferida.\n\nLos enlaces se organizan en colecciones, subcolecciones y etiquetas, con búsqueda de texto completo, filtros, acciones masivas y etiquetado opcional con IA mediante un modelo local. Las colecciones pueden compartirse públicamente o con otros usuarios con permisos por miembro, y hay extensiones de navegador, apps nativas para iOS y Android, una API, suscripción a feeds RSS y sincronización de marcadores mediante Floccus. Es una aplicación Next.js con PostgreSQL cuyo proceso de archivado ejecuta Chromium, así que necesita más recursos que una simple lista de marcadores. Existe una versión alojada de pago, pero la edición autoalojada es el mismo código bajo AGPL.",
+      "keywords": [
+        "gestor de marcadores",
+        "archivado web",
+        "leer más tarde",
+        "autoalojado",
+        "enlaces rotos",
+        "anotaciones"
+      ],
+      "rationale": "Herramienta autoalojada popular que combina marcadores y archivado web; no tiene equivalente en el catálogo y refuerza la nueva categoría de productividad."
+    },
+    "de": {
+      "description": "Selbst gehosteter, kollaborativer Lesezeichen-Manager, der von jeder Seite einen Screenshot, ein PDF und eine vollständige HTML-Kopie sichert, damit Links Linkrot überdauern. Mit Leseansicht samt Markierungen, Sammlungen und Volltextsuche – für Einzelne und Teams.",
+      "longDescription": "Linkwarden ist ein Lesezeichen-Manager, der von der Tatsache ausgeht, dass Webseiten verschwinden oder sich ändern. Bei jedem gespeicherten Link erstellt er mit einem Headless-Browser einen Screenshot, ein PDF und eine HTML-Kopie der Seite in einer einzigen Datei und kann die URL optional an die Wayback Machine des Internet Archive übermitteln. So entsteht eine persönliche oder gemeinsame Bibliothek, die auch dann noch funktioniert, wenn die Originalseite weg ist, ergänzt um eine Leseansicht, in der man Artikel wie in einer Später-lesen-App markieren und kommentieren kann.\n\nLinks werden in Sammlungen, Untersammlungen und Tags organisiert, mit Volltextsuche, Filtern, Massenaktionen und optionalem KI-Tagging über ein lokales Modell. Sammlungen lassen sich öffentlich oder mit anderen Nutzern samt Berechtigungen pro Mitglied teilen; dazu kommen Browser-Erweiterungen, native Apps für iOS und Android, eine API, RSS-Feed-Abos und Lesezeichen-Synchronisierung über Floccus. Es handelt sich um eine Next.js-Anwendung mit PostgreSQL, deren Archivierungs-Worker Chromium ausführt; sie braucht daher mehr Serverressourcen als eine einfache Lesezeichenliste. Es gibt eine kostenpflichtige gehostete Version, die selbst gehostete Ausgabe ist aber derselbe AGPL-Code.",
+      "keywords": [
+        "Lesezeichen-Manager",
+        "Web-Archivierung",
+        "Später lesen",
+        "Self-Hosting",
+        "Linkrot",
+        "Anmerkungen"
+      ],
+      "rationale": "Beliebtes selbst gehostetes Werkzeug, das Lesezeichen und Web-Archivierung verbindet; im Katalog ohne Entsprechung und eine Verstärkung der neuen Produktivitätskategorie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2022-04-09",
+      "archived": false,
+      "openIssuesCount": 344,
+      "stargazersCount": 20632,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Popular self-hosted tool that combines bookmarking with web archiving; nothing similar is in the catalog, and it strengthens the new productivity category."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": "ESLint",
+  "slug": "eslint",
+  "description": "Pluggable static analysis tool that finds and fixes problems in JavaScript and TypeScript code, with configurable rules, automatic fixes and a vast plugin ecosystem. For web and Node.js teams that want to enforce code quality and conventions.",
+  "repository": "https://github.com/eslint/eslint",
+  "website": "https://eslint.org",
+  "documentation": "https://eslint.org/docs/latest/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "linter",
+    "javascript",
+    "typescript",
+    "static analysis",
+    "code quality",
+    "nodejs"
+  ],
+  "longDescription": "ESLint is the standard linter of the JavaScript ecosystem. It parses source code into a syntax tree and runs rules over it to catch likely bugs, such as unused variables, unreachable code or misuse of promises, and to enforce a team's conventions. Every rule can be switched on or off and tuned, many problems can be fixed automatically, and the whole system is built to be extended, which is why frameworks and libraries routinely ship their own ESLint plugins and shared configurations.\n\nProjects configure it in an eslint.config.js file using the flat config format, combining built-in recommended rules with plugins such as typescript-eslint for TypeScript, React and accessibility rules, or official language plugins for JSON, Markdown and CSS. It runs from the command line, in editors through integrations that show problems as you type, and in CI. ESLint is governed through the OpenJS Foundation. Because it is written in JavaScript and highly extensible, it is slower than newer Rust-based linters on very large codebases, especially when type-aware TypeScript rules are enabled.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "eslint"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "JavaScript와 TypeScript 코드의 문제를 찾아 고쳐 주는 플러그인 방식의 정적 분석 도구로, 설정 가능한 규칙, 자동 수정, 방대한 플러그인 생태계를 갖췄습니다. 코드 품질과 규칙을 강제하고 싶은 웹·Node.js 팀을 위한 도구입니다.",
+      "longDescription": "ESLint는 JavaScript 생태계의 표준 린터입니다. 소스 코드를 구문 트리로 파싱한 뒤 규칙을 적용해 사용하지 않는 변수, 도달할 수 없는 코드, Promise 오용 같은 버그 가능성을 잡아내고 팀의 코딩 규칙을 강제합니다. 모든 규칙은 켜고 끄거나 세부 조정할 수 있고, 많은 문제를 자동으로 고칠 수 있으며, 전체 구조가 확장을 염두에 두고 설계되어 있어 프레임워크와 라이브러리가 자체 ESLint 플러그인과 공유 설정을 함께 내놓는 일이 흔합니다.\n\n프로젝트는 flat config 형식의 eslint.config.js 파일로 설정하며, 내장 권장 규칙에 TypeScript용 typescript-eslint, React와 접근성 규칙, JSON, Markdown, CSS용 공식 언어 플러그인 등을 조합합니다. 명령줄, 입력하는 동안 문제를 보여 주는 에디터 통합, CI에서 모두 실행할 수 있습니다. ESLint는 OpenJS Foundation 산하에서 운영됩니다. JavaScript로 작성되고 확장성이 높은 만큼, 아주 큰 코드베이스에서는 특히 타입 정보를 쓰는 TypeScript 규칙을 켰을 때 최신 Rust 기반 린터보다 느립니다.",
+      "keywords": [
+        "린터",
+        "javascript",
+        "typescript",
+        "정적 분석",
+        "코드 품질",
+        "nodejs"
+      ],
+      "rationale": "JavaScript와 TypeScript의 표준 린터로 생태계 전반에서 쓰이며, 웹 개발 도구 분야를 대표하는 프로젝트입니다. Biome와 일부 겹치지만 플러그인 생태계는 대체할 수 없습니다."
+    },
+    "ja": {
+      "description": "JavaScript と TypeScript のコードの問題を見つけて修正する、プラグイン方式の静的解析ツールで、設定可能なルール、自動修正、巨大なプラグインエコシステムを備えます。コード品質や規約を徹底したい Web・Node.js チーム向けです。",
+      "longDescription": "ESLint は JavaScript エコシステムにおける標準のリンターです。ソースコードを構文木に解析してルールを適用し、未使用の変数、到達不能なコード、Promise の誤用といったバグの兆候を見つけるとともに、チームの規約を徹底させます。どのルールも有効・無効の切り替えや細かな調整ができ、多くの問題は自動修正でき、仕組み全体が拡張を前提に作られているため、フレームワークやライブラリが独自の ESLint プラグインや共有設定を提供するのが一般的です。\n\nプロジェクトは flat config 形式の eslint.config.js で設定し、組み込みの推奨ルールに、TypeScript 向けの typescript-eslint、React やアクセシビリティのルール、JSON・Markdown・CSS 向けの公式言語プラグインなどを組み合わせます。コマンドライン、入力中に問題を表示するエディタ連携、CI のいずれでも動かせます。ESLint は OpenJS Foundation のもとで運営されています。JavaScript で書かれ拡張性が高い分、非常に大きなコードベースでは、特に型情報を使う TypeScript ルールを有効にした場合、新しい Rust 製リンターより遅くなります。",
+      "keywords": [
+        "リンター",
+        "javascript",
+        "typescript",
+        "静的解析",
+        "コード品質",
+        "nodejs"
+      ],
+      "rationale": "JavaScript と TypeScript の標準リンターとしてエコシステム全体で使われ、Web 開発ツール分野を代表するプロジェクトです。Biome と一部重なりますが、プラグインエコシステムは代えがききません。"
+    },
+    "zh-CN": {
+      "description": "可插拔的静态分析工具，用于发现并修复 JavaScript 和 TypeScript 代码中的问题，具备可配置规则、自动修复和庞大的插件生态。适合希望强制执行代码质量和规范的 Web 与 Node.js 团队。",
+      "longDescription": "ESLint 是 JavaScript 生态中的标准代码检查工具。它把源代码解析成语法树，再对其运行规则，以发现未使用的变量、不可达代码、Promise 误用等潜在缺陷，并强制执行团队的编码规范。每条规则都可以开启、关闭或细调，许多问题可以自动修复，整个系统也是为扩展而设计的，因此框架和库通常都会附带自己的 ESLint 插件和共享配置。\n\n项目使用 flat config 格式的 eslint.config.js 文件进行配置，把内置的推荐规则与各种插件组合起来，例如用于 TypeScript 的 typescript-eslint、React 和无障碍规则，以及面向 JSON、Markdown 和 CSS 的官方语言插件。它可以在命令行中运行，也可以通过编辑器集成在输入时实时提示问题，还能在 CI 中运行。ESLint 由 OpenJS Foundation 托管治理。由于它用 JavaScript 编写且高度可扩展，在超大型代码库上，尤其是启用依赖类型信息的 TypeScript 规则时，会比新一代基于 Rust 的检查工具慢。",
+      "keywords": [
+        "代码检查",
+        "javascript",
+        "typescript",
+        "静态分析",
+        "代码质量",
+        "nodejs"
+      ],
+      "rationale": "JavaScript 和 TypeScript 的标准代码检查工具，遍及整个生态，是 Web 开发工具领域的代表性项目；虽与 Biome 部分重叠，但其插件生态无可替代。"
+    },
+    "es": {
+      "description": "Herramienta de análisis estático extensible que detecta y corrige problemas en código JavaScript y TypeScript, con reglas configurables, correcciones automáticas y un enorme ecosistema de plugins. Para equipos web y Node.js que quieren imponer calidad y convenciones.",
+      "longDescription": "ESLint es el linter estándar del ecosistema JavaScript. Analiza el código fuente para construir un árbol sintáctico y aplica reglas sobre él para detectar posibles errores, como variables sin usar, código inalcanzable o uso incorrecto de promesas, y para imponer las convenciones del equipo. Cada regla se puede activar, desactivar y ajustar, muchos problemas se corrigen automáticamente y todo el sistema está pensado para ampliarse, por lo que frameworks y bibliotecas suelen publicar sus propios plugins y configuraciones compartidas de ESLint.\n\nLos proyectos lo configuran en un archivo eslint.config.js con el formato flat config, combinando las reglas recomendadas integradas con plugins como typescript-eslint para TypeScript, reglas de React y accesibilidad o los plugins oficiales de lenguaje para JSON, Markdown y CSS. Funciona desde la línea de comandos, en editores mediante integraciones que muestran los problemas mientras escribes y en CI. ESLint se gobierna a través de la OpenJS Foundation. Al estar escrito en JavaScript y ser muy extensible, es más lento que los linters modernos escritos en Rust en bases de código muy grandes, sobre todo con reglas de TypeScript que usan información de tipos.",
+      "keywords": [
+        "linter",
+        "javascript",
+        "typescript",
+        "análisis estático",
+        "calidad de código",
+        "nodejs"
+      ],
+      "rationale": "El linter estándar de JavaScript y TypeScript, presente en todo el ecosistema y representativo de las herramientas de desarrollo web; se solapa en parte con Biome, pero su ecosistema de plugins es insustituible."
+    },
+    "de": {
+      "description": "Erweiterbares Werkzeug zur statischen Analyse, das Probleme in JavaScript- und TypeScript-Code findet und behebt, mit konfigurierbaren Regeln, automatischen Korrekturen und riesigem Plugin-Ökosystem. Für Web- und Node.js-Teams, die Codequalität durchsetzen wollen.",
+      "longDescription": "ESLint ist der Standard-Linter des JavaScript-Ökosystems. Es parst Quellcode in einen Syntaxbaum und wendet Regeln darauf an, um wahrscheinliche Fehler wie ungenutzte Variablen, unerreichbaren Code oder falsch verwendete Promises zu finden und die Konventionen eines Teams durchzusetzen. Jede Regel lässt sich ein- und ausschalten und feinjustieren, viele Probleme werden automatisch behoben, und das ganze System ist auf Erweiterung ausgelegt, weshalb Frameworks und Bibliotheken regelmäßig eigene ESLint-Plugins und geteilte Konfigurationen mitliefern.\n\nProjekte konfigurieren es in einer eslint.config.js im Flat-Config-Format und kombinieren die eingebauten empfohlenen Regeln mit Plugins wie typescript-eslint für TypeScript, Regeln für React und Barrierefreiheit oder offiziellen Sprach-Plugins für JSON, Markdown und CSS. Es läuft auf der Kommandozeile, im Editor über Integrationen, die Probleme beim Tippen anzeigen, und in CI. ESLint wird über die OpenJS Foundation verwaltet. Da es in JavaScript geschrieben und stark erweiterbar ist, ist es auf sehr großen Codebasen langsamer als neuere Rust-basierte Linter, besonders mit typbewussten TypeScript-Regeln.",
+      "keywords": [
+        "Linter",
+        "javascript",
+        "typescript",
+        "statische Analyse",
+        "Codequalität",
+        "nodejs"
+      ],
+      "rationale": "Der Standard-Linter für JavaScript und TypeScript, im ganzen Ökosystem verbreitet und repräsentativ für Webentwicklungswerkzeuge; überschneidet sich teils mit Biome, doch sein Plugin-Ökosystem ist unersetzlich."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2013-06-29",
+      "archived": false,
+      "openIssuesCount": 156,
+      "stargazersCount": 27701,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The standard JavaScript and TypeScript linter, used across the ecosystem and representative of web developer tooling; it overlaps partly with Biome, but its plugin ecosystem has no substitute."
+    },
+    "flag": "ok"
+  }
+}

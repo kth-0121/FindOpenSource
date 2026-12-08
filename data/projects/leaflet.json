@@ -1,0 +1,116 @@
+{
+  "name": "Leaflet",
+  "slug": "leaflet",
+  "description": "Lightweight JavaScript library for mobile-friendly interactive maps, with tile layers, markers, popups, vector shapes and GeoJSON in a small footprint. For web developers adding maps to sites and apps without a heavy GIS stack.",
+  "repository": "https://github.com/Leaflet/Leaflet",
+  "website": "https://leafletjs.com",
+  "documentation": "https://leafletjs.com/reference.html",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "maps",
+    "interactive maps",
+    "javascript",
+    "gis",
+    "geojson",
+    "tile layers"
+  ],
+  "longDescription": "Leaflet is a JavaScript library for putting interactive maps on web pages. It deliberately keeps a small core focused on what most maps need, such as panning and zooming with mouse or touch, displaying tile layers from OpenStreetMap or any other tile server, and placing markers and popups, so it loads quickly and works well on phones as well as desktops.\n\nIt can draw polylines, polygons, circles and rectangles, load GeoJSON, handle map events and switch between layers with built-in controls. A very large ecosystem of community plugins adds features like marker clustering, heatmaps, drawing tools, routing and alternative projections, and it is wrapped by libraries for React, Vue and other frameworks. Leaflet works mainly with pre-rendered raster tiles and DOM, SVG or canvas overlays, so smooth rendering of vector tiles, map rotation and 3D terrain require plugins or a WebGL-based library such as MapLibre GL JS instead.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "leaflet"
+    ]
+  },
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "작은 용량으로 타일 레이어, 마커, 팝업, 벡터 도형, GeoJSON을 지원하는 모바일 친화적인 인터랙티브 지도용 경량 JavaScript 라이브러리입니다. 무거운 GIS 스택 없이 웹사이트와 앱에 지도를 넣으려는 웹 개발자를 위한 도구입니다.",
+      "longDescription": "Leaflet은 웹 페이지에 인터랙티브 지도를 넣기 위한 JavaScript 라이브러리입니다. 마우스나 터치로 이동·확대하기, OpenStreetMap이나 다른 타일 서버의 타일 레이어 표시, 마커와 팝업 배치처럼 대부분의 지도에 필요한 기능에 집중한 작은 코어를 의도적으로 유지합니다. 그래서 빠르게 로드되고 데스크톱뿐 아니라 휴대폰에서도 잘 작동합니다.\n\n폴리라인, 폴리곤, 원, 사각형을 그릴 수 있고, GeoJSON을 불러오며, 지도 이벤트를 처리하고, 내장 컨트롤로 레이어를 전환할 수 있습니다. 마커 클러스터링, 히트맵, 그리기 도구, 경로 탐색, 다른 투영법 같은 기능은 방대한 커뮤니티 플러그인 생태계가 더해 주며, React, Vue 등 여러 프레임워크용 래퍼도 있습니다. Leaflet은 주로 미리 렌더링된 래스터 타일과 DOM, SVG, canvas 오버레이를 다루므로, 벡터 타일의 부드러운 렌더링, 지도 회전, 3D 지형이 필요하다면 플러그인이나 MapLibre GL JS 같은 WebGL 기반 라이브러리가 필요합니다.",
+      "keywords": [
+        "지도",
+        "인터랙티브 지도",
+        "javascript",
+        "gis",
+        "geojson",
+        "타일 레이어"
+      ],
+      "rationale": "웹 지도를 위한 대표적인 라이브러리로, 카탈로그에 지도 도구가 전혀 없던 공백을 채워 주는 핵심적인 선택지입니다."
+    },
+    "ja": {
+      "description": "タイルレイヤー、マーカー、ポップアップ、ベクター図形、GeoJSON を小さなサイズで扱える、モバイル対応のインタラクティブ地図向け軽量 JavaScript ライブラリです。重い GIS スタックなしでサイトやアプリに地図を組み込みたい Web 開発者向けです。",
+      "longDescription": "Leaflet は、Web ページにインタラクティブな地図を載せるための JavaScript ライブラリです。マウスやタッチでのパンとズーム、OpenStreetMap などのタイルサーバーからのタイルレイヤー表示、マーカーやポップアップの配置といった、ほとんどの地図に必要な機能に絞った小さなコアをあえて保っています。そのため読み込みが速く、デスクトップだけでなくスマートフォンでも快適に動作します。\n\nポリライン、ポリゴン、円、矩形の描画、GeoJSON の読み込み、地図イベントの処理、組み込みコントロールによるレイヤー切り替えが可能です。マーカーのクラスタリング、ヒートマップ、描画ツール、ルート検索、別の投影法などは非常に大きなコミュニティプラグインのエコシステムが補い、React や Vue などのフレームワーク向けラッパーもあります。Leaflet は主に事前レンダリングされたラスタータイルと DOM・SVG・canvas のオーバーレイを扱うため、ベクタータイルの滑らかな描画、地図の回転、3D 地形が必要ならプラグインか MapLibre GL JS のような WebGL ベースのライブラリが必要です。",
+      "keywords": [
+        "地図",
+        "インタラクティブマップ",
+        "javascript",
+        "gis",
+        "geojson",
+        "タイルレイヤー"
+      ],
+      "rationale": "Web 地図の定番ライブラリで、地図ツールがまったくなかったカタログの空白を埋める重要な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个轻量级 JavaScript 库，用于创建适配移动端的交互式地图，以很小的体积支持瓦片图层、标记、弹窗、矢量图形和 GeoJSON。适合希望在网站和应用中加入地图、又不想引入笨重 GIS 技术栈的 Web 开发者。",
+      "longDescription": "Leaflet 是一个用于在网页中嵌入交互式地图的 JavaScript 库。它有意保持一个小巧的核心，专注于大多数地图都需要的功能，例如用鼠标或触摸平移和缩放、显示来自 OpenStreetMap 或其他瓦片服务器的瓦片图层、放置标记和弹窗，因此加载迅速，在手机和桌面上都能流畅运行。\n\n它可以绘制折线、多边形、圆和矩形，加载 GeoJSON，处理地图事件，并通过内置控件切换图层。标记聚合、热力图、绘图工具、路径规划和其他投影方式等功能由庞大的社区插件生态提供，React、Vue 等框架也都有对应封装。Leaflet 主要基于预渲染的栅格瓦片以及 DOM、SVG 或 canvas 叠加层，如果需要流畅渲染矢量瓦片、旋转地图或 3D 地形，就要借助插件或改用 MapLibre GL JS 这类基于 WebGL 的库。",
+      "keywords": [
+        "地图",
+        "交互式地图",
+        "javascript",
+        "gis",
+        "geojson",
+        "瓦片图层"
+      ],
+      "rationale": "Web 地图领域的代表性库，填补了目录中完全没有地图工具的空白，是关键选择。"
+    },
+    "es": {
+      "description": "Biblioteca ligera de JavaScript para mapas interactivos adaptados a móviles, con capas de teselas, marcadores, ventanas emergentes, formas vectoriales y GeoJSON en muy poco espacio. Para desarrolladores web que quieren añadir mapas a sitios y apps sin una pesada pila GIS.",
+      "longDescription": "Leaflet es una biblioteca de JavaScript para incluir mapas interactivos en páginas web. Mantiene a propósito un núcleo pequeño centrado en lo que necesita la mayoría de los mapas, como desplazarse y hacer zoom con ratón o pantalla táctil, mostrar capas de teselas de OpenStreetMap o de cualquier otro servidor, y colocar marcadores y ventanas emergentes, por lo que carga rápido y funciona bien tanto en móviles como en escritorio.\n\nPuede dibujar polilíneas, polígonos, círculos y rectángulos, cargar GeoJSON, gestionar eventos del mapa y alternar capas con controles integrados. Un ecosistema enorme de plugins de la comunidad añade agrupación de marcadores, mapas de calor, herramientas de dibujo, cálculo de rutas y proyecciones alternativas, y existen envoltorios para React, Vue y otros frameworks. Leaflet trabaja sobre todo con teselas ráster prerenderizadas y capas DOM, SVG o canvas, así que el renderizado fluido de teselas vectoriales, la rotación del mapa o el terreno 3D requieren plugins o una biblioteca basada en WebGL como MapLibre GL JS.",
+      "keywords": [
+        "mapas",
+        "mapas interactivos",
+        "javascript",
+        "sig",
+        "geojson",
+        "capas de teselas"
+      ],
+      "rationale": "La biblioteca de referencia para mapas web; cubre un hueco total, ya que el catálogo no tenía ninguna herramienta de mapas, y es una elección clave."
+    },
+    "de": {
+      "description": "Schlanke JavaScript-Bibliothek für mobilfreundliche interaktive Karten mit Kachel-Layern, Markern, Popups, Vektorformen und GeoJSON bei sehr kleinem Umfang. Für Webentwickler, die Karten in Websites und Apps einbauen wollen, ohne einen schweren GIS-Stack.",
+      "longDescription": "Leaflet ist eine JavaScript-Bibliothek, mit der sich interaktive Karten in Webseiten einbinden lassen. Sie hält bewusst einen kleinen Kern, der sich auf das konzentriert, was die meisten Karten brauchen: Verschieben und Zoomen per Maus oder Touch, Kachel-Layer von OpenStreetMap oder einem anderen Tile-Server sowie Marker und Popups. Dadurch lädt sie schnell und läuft auf Smartphones ebenso gut wie auf dem Desktop.\n\nSie zeichnet Polylinien, Polygone, Kreise und Rechtecke, lädt GeoJSON, verarbeitet Karten-Events und wechselt Layer über eingebaute Steuerelemente. Ein sehr großes Ökosystem an Community-Plugins ergänzt etwa Marker-Clustering, Heatmaps, Zeichenwerkzeuge, Routing und weitere Projektionen, und für React, Vue und andere Frameworks gibt es Wrapper. Leaflet arbeitet vor allem mit vorgerenderten Rasterkacheln und DOM-, SVG- oder Canvas-Overlays; flüssig gerenderte Vektorkacheln, Kartenrotation oder 3D-Gelände erfordern Plugins oder eine WebGL-basierte Bibliothek wie MapLibre GL JS.",
+      "keywords": [
+        "Karten",
+        "interaktive Karten",
+        "javascript",
+        "GIS",
+        "geojson",
+        "Kachel-Layer"
+      ],
+      "rationale": "Die Standardbibliothek für Webkarten; sie schließt eine echte Lücke, da der Katalog bisher kein Kartenwerkzeug enthielt, und ist eine zentrale Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2010-09-22",
+      "archived": false,
+      "openIssuesCount": 207,
+      "stargazersCount": 46044,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The standard library for web maps; fills a real gap, since the catalog had no mapping tool at all, and is a key representative pick."
+    },
+    "flag": "ok"
+  }
+}

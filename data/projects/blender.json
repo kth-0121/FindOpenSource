@@ -1,0 +1,112 @@
+{
+  "name": "Blender",
+  "slug": "blender",
+  "description": "Free and open source 3D creation suite covering modeling, sculpting, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. Used by hobbyists, students, game developers and animation and visual effects studios.",
+  "repository": "https://github.com/blender/blender",
+  "website": "https://www.blender.org",
+  "documentation": "https://docs.blender.org/manual/en/latest/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "3d modeling",
+    "animation",
+    "rendering",
+    "visual effects",
+    "game assets",
+    "3d graphics"
+  ],
+  "longDescription": "Blender is a complete 3D content creation application stewarded by the Blender Foundation, with core developers funded largely through its Development Fund of individual and corporate members. It covers the whole 3D pipeline in one program, so artists can model, texture, rig, animate, simulate and render a scene without moving between separate commercial packages. It is used in independent film, game asset creation, product visualization, education and, increasingly, professional studio pipelines.\n\nIt ships the path-traced Cycles renderer and the real-time EEVEE engine, Geometry Nodes for procedural modeling, Grease Pencil for 2D animation in 3D space, physics and fluid simulation, a node-based compositor and a built-in video sequence editor, and a Python API exposes nearly everything to add-ons and pipeline scripts. This GitHub repository is a read-only mirror: development, code review and bug reports happen on projects.blender.org, so issue and pull request numbers here say little about the project's activity.",
+  "languages": [
+    "C++",
+    "Python"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "모델링, 스컬프팅, 리깅, 애니메이션, 시뮬레이션, 렌더링, 합성, 모션 트래킹, 동영상 편집까지 아우르는 무료 오픈소스 3D 제작 도구입니다. 취미 사용자와 학생부터 게임 개발자, 애니메이션·시각효과 스튜디오까지 폭넓게 사용합니다.",
+      "longDescription": "Blender는 Blender Foundation이 관리하는 종합 3D 콘텐츠 제작 애플리케이션으로, 핵심 개발자들은 주로 개인과 기업 후원자로 이루어진 Development Fund의 지원을 받습니다. 하나의 프로그램 안에서 3D 파이프라인 전체를 다루기 때문에, 아티스트는 여러 상용 패키지를 오가지 않고도 장면을 모델링하고 텍스처를 입히고 리깅·애니메이션·시뮬레이션·렌더링까지 할 수 있습니다. 독립 영화, 게임 에셋 제작, 제품 시각화, 교육은 물론 전문 스튜디오 파이프라인에서도 점점 더 많이 쓰이고 있습니다.\n\n패스 트레이싱 렌더러 Cycles와 실시간 엔진 EEVEE, 절차적 모델링을 위한 Geometry Nodes, 3D 공간에서 2D 애니메이션을 그리는 Grease Pencil, 물리·유체 시뮬레이션, 노드 기반 컴포지터, 내장 동영상 시퀀스 편집기를 제공하며, Python API로 거의 모든 기능을 애드온과 파이프라인 스크립트에서 다룰 수 있습니다. 이 GitHub 저장소는 읽기 전용 미러입니다. 개발, 코드 리뷰, 버그 신고는 projects.blender.org에서 이루어지므로 여기의 이슈와 풀 리퀘스트 수는 실제 활동을 거의 반영하지 않습니다.",
+      "keywords": [
+        "3d 모델링",
+        "애니메이션",
+        "렌더링",
+        "시각효과",
+        "게임 에셋",
+        "3d 그래픽"
+      ],
+      "rationale": "카탈로그에 비교할 만한 것이 없는 대표적인 오픈소스 3D 제작 도구로, 미디어 카테고리에 꼭 필요한 프로젝트입니다."
+    },
+    "ja": {
+      "description": "モデリング、スカルプト、リギング、アニメーション、シミュレーション、レンダリング、コンポジット、モーショントラッキング、動画編集までをカバーする無料のオープンソース 3D 制作スイートです。趣味のユーザーや学生からゲーム開発者、アニメーション・VFX スタジオまで幅広く使われています。",
+      "longDescription": "Blender は Blender Foundation が運営する総合的な 3D コンテンツ制作アプリケーションで、中心的な開発者の多くは個人と企業の会員による Development Fund によって支えられています。3D パイプライン全体を 1 つのプログラムで扱えるため、アーティストは複数の商用ソフトを行き来せずに、モデリング、テクスチャ、リギング、アニメーション、シミュレーション、レンダリングまでを行えます。インディー映画、ゲームアセット制作、製品ビジュアライゼーション、教育、そしてプロのスタジオのパイプラインでも利用が広がっています。\n\nパストレーシングレンダラーの Cycles とリアルタイムエンジンの EEVEE、プロシージャルモデリングのための Geometry Nodes、3D 空間で 2D アニメーションを描く Grease Pencil、物理・流体シミュレーション、ノードベースのコンポジター、内蔵のビデオシーケンスエディターを備え、Python API を通じてほぼすべての機能をアドオンやパイプラインのスクリプトから操作できます。なお、この GitHub リポジトリは読み取り専用のミラーです。開発、コードレビュー、バグ報告は projects.blender.org で行われているため、ここでの Issue やプルリクエストの数は実際の活動をほとんど表していません。",
+      "keywords": [
+        "3d モデリング",
+        "アニメーション",
+        "レンダリング",
+        "VFX",
+        "ゲームアセット",
+        "3d グラフィックス"
+      ],
+      "rationale": "カタログに比較対象のない、オープンソース 3D 制作スイートの決定版です。メディアカテゴリーに欠かせない代表的なプロジェクトです。"
+    },
+    "zh-CN": {
+      "description": "一款免费开源的 3D 创作套件，涵盖建模、雕刻、绑定、动画、模拟、渲染、合成、运动追踪和视频剪辑。从爱好者、学生到游戏开发者以及动画和视觉特效工作室都在使用。",
+      "longDescription": "Blender 是由 Blender Foundation 管理的完整 3D 内容创作软件，其核心开发者主要由个人和企业会员组成的 Development Fund 资助。它在一个程序里覆盖整个 3D 流程，艺术家无需在多个商业软件之间切换，就能完成场景的建模、贴图、绑定、动画、模拟和渲染。它广泛用于独立电影、游戏素材制作、产品可视化和教育，也越来越多地进入专业工作室的制作流程。\n\n它内置路径追踪渲染器 Cycles 和实时引擎 EEVEE、用于程序化建模的 Geometry Nodes、在 3D 空间中绘制 2D 动画的 Grease Pencil、物理与流体模拟、基于节点的合成器以及视频序列编辑器，并通过 Python API 将几乎所有功能开放给插件和流程脚本。需要注意的是，这个 GitHub 仓库是只读镜像：开发、代码审查和问题报告都在 projects.blender.org 上进行，因此这里的 issue 和 PR 数量几乎不能反映项目的真实活跃度。",
+      "keywords": [
+        "3d 建模",
+        "动画",
+        "渲染",
+        "视觉特效",
+        "游戏素材",
+        "3d 图形"
+      ],
+      "rationale": "最具代表性的开源 3D 创作套件，目录中没有可与之相比的项目；是媒体类别不可或缺的代表项目。"
+    },
+    "es": {
+      "description": "Suite de creación 3D libre y de código abierto: modelado, escultura, rigging, animación, simulación, renderizado, composición, seguimiento de movimiento y edición de vídeo. La usan aficionados, estudiantes, desarrolladores de videojuegos y estudios de animación y VFX.",
+      "longDescription": "Blender es una aplicación completa de creación de contenido 3D a cargo de la Blender Foundation, cuyos desarrolladores principales se financian sobre todo con el Development Fund, formado por miembros individuales y empresas. Cubre todo el flujo de trabajo 3D en un solo programa, así que los artistas pueden modelar, texturizar, riggear, animar, simular y renderizar una escena sin saltar entre paquetes comerciales distintos. Se usa en cine independiente, creación de recursos para videojuegos, visualización de productos, educación y, cada vez más, en estudios profesionales.\n\nIncluye el renderizador por trazado de rutas Cycles y el motor en tiempo real EEVEE, Geometry Nodes para modelado procedimental, Grease Pencil para animación 2D en un espacio 3D, simulación física y de fluidos, un compositor basado en nodos y un editor de secuencias de vídeo integrado, y su API de Python expone casi todo a complementos y scripts de producción. Este repositorio de GitHub es un espejo de solo lectura: el desarrollo, la revisión de código y los informes de errores ocurren en projects.blender.org, por lo que las cifras de issues y pull requests aquí dicen poco sobre la actividad real del proyecto.",
+      "keywords": [
+        "modelado 3d",
+        "animación",
+        "renderizado",
+        "efectos visuales",
+        "recursos para videojuegos",
+        "gráficos 3d"
+      ],
+      "rationale": "La suite de creación 3D de código abierto por excelencia, sin nada comparable en el catálogo; un proyecto representativo imprescindible para la categoría de multimedia."
+    },
+    "de": {
+      "description": "Freie Open-Source-Suite für 3D-Erstellung mit Modellierung, Sculpting, Rigging, Animation, Simulation, Rendering, Compositing, Motion Tracking und Videoschnitt. Genutzt von Hobbyisten, Studierenden, Spieleentwicklern sowie Animations- und VFX-Studios.",
+      "longDescription": "Blender ist eine vollständige Anwendung für 3D-Inhalte, die von der Blender Foundation betreut wird; die Kernentwickler werden überwiegend über den Development Fund aus Einzel- und Firmenmitgliedern finanziert. Die gesamte 3D-Pipeline steckt in einem Programm, sodass Künstler eine Szene modellieren, texturieren, riggen, animieren, simulieren und rendern können, ohne zwischen kommerziellen Paketen zu wechseln. Eingesetzt wird es im Independent-Film, bei der Erstellung von Spiel-Assets, in der Produktvisualisierung, in der Lehre und zunehmend auch in professionellen Studio-Pipelines.\n\nEs bringt den Pathtracing-Renderer Cycles und die Echtzeit-Engine EEVEE mit, Geometry Nodes für prozedurales Modellieren, Grease Pencil für 2D-Animation im 3D-Raum, Physik- und Fluidsimulation, einen knotenbasierten Compositor und einen eingebauten Videosequenz-Editor; über die Python-API ist nahezu alles für Add-ons und Pipeline-Skripte zugänglich. Dieses GitHub-Repository ist ein schreibgeschützter Spiegel: Entwicklung, Code-Review und Fehlerberichte finden auf projects.blender.org statt, daher sagen die Issue- und Pull-Request-Zahlen hier wenig über die tatsächliche Aktivität aus.",
+      "keywords": [
+        "3D-Modellierung",
+        "Animation",
+        "Rendering",
+        "Visuelle Effekte",
+        "Spiel-Assets",
+        "3D-Grafik"
+      ],
+      "rationale": "Die maßgebliche Open-Source-Suite für 3D-Erstellung, ohne Vergleichbares im Katalog; ein unverzichtbares Aushängeschild der Medienkategorie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2019-10-09",
+      "archived": false,
+      "openIssuesCount": 0,
+      "stargazersCount": 23176,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The defining open source 3D creation suite with nothing comparable in the catalog; an essential representative project for the media category."
+    },
+    "flag": "ok"
+  }
+}

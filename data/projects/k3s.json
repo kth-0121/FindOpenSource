@@ -1,0 +1,111 @@
+{
+  "name": "K3s",
+  "slug": "k3s",
+  "description": "Lightweight, fully conformant Kubernetes distribution packaged as a single binary under 100 MB, with SQLite as the default datastore. For running Kubernetes on edge devices, IoT hardware, ARM boards, CI pipelines and small servers.",
+  "repository": "https://github.com/k3s-io/k3s",
+  "website": "https://k3s.io",
+  "documentation": "https://docs.k3s.io/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "kubernetes",
+    "lightweight kubernetes",
+    "edge computing",
+    "iot",
+    "single binary",
+    "homelab"
+  ],
+  "longDescription": "K3s is a certified Kubernetes distribution that removes much of the operational weight of a standard cluster. The control plane, kubelet and supporting components are combined into one binary with a simple launcher, and SQLite is the default datastore through the Kine shim, with etcd, MySQL, MariaDB and PostgreSQL available for highly available setups. Installation is a single script, it has minimal operating system dependencies, and a node can run on modest hardware such as a Raspberry Pi.\n\nIt ships with containerd, Flannel networking, CoreDNS, Traefik ingress, an embedded service load balancer, network policy support, a metrics server and a Helm controller, so a fresh cluster is usable immediately, though bundled components can be disabled or replaced. Common uses are edge and IoT fleets, development and CI clusters, homelabs and embedding Kubernetes in appliances. K3s is a CNCF sandbox project originally created at Rancher Labs and tracks upstream Kubernetes closely, so it lightens installation and resource use but not the Kubernetes learning curve itself.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "100MB 미만의 단일 바이너리로 패키징되고 기본 데이터 저장소로 SQLite를 쓰는, 가볍지만 완전한 적합성을 갖춘 Kubernetes 배포판입니다. 엣지 장비, IoT 하드웨어, ARM 보드, CI 파이프라인, 소형 서버에서 Kubernetes를 운영할 때 적합합니다.",
+      "longDescription": "K3s는 표준 클러스터의 운영 부담을 크게 덜어 낸 인증 Kubernetes 배포판입니다. 컨트롤 플레인, kubelet, 부속 구성 요소를 간단한 런처와 함께 하나의 바이너리로 묶었고, Kine 심을 통해 SQLite를 기본 데이터 저장소로 사용하며, 고가용성 구성에는 etcd, MySQL, MariaDB, PostgreSQL도 쓸 수 있습니다. 설치는 스크립트 하나로 끝나고 운영체제 의존성이 거의 없으며, Raspberry Pi 같은 소박한 하드웨어에서도 노드를 돌릴 수 있습니다.\n\ncontainerd, Flannel 네트워킹, CoreDNS, Traefik 인그레스, 내장 서비스 로드밸런서, 네트워크 정책 지원, metrics server, Helm 컨트롤러가 함께 제공되어 새 클러스터를 바로 쓸 수 있으며, 번들된 구성 요소는 끄거나 다른 것으로 바꿀 수 있습니다. 엣지와 IoT 장비 군, 개발 및 CI 클러스터, 홈랩, 장비에 Kubernetes를 내장하는 용도로 많이 쓰입니다. K3s는 Rancher Labs에서 시작된 CNCF 샌드박스 프로젝트로 업스트림 Kubernetes를 충실히 따르기 때문에, 설치와 자원 사용은 가벼워져도 Kubernetes 자체의 학습 곡선은 그대로입니다.",
+      "keywords": [
+        "kubernetes",
+        "경량 kubernetes",
+        "엣지 컴퓨팅",
+        "iot",
+        "단일 바이너리",
+        "홈랩"
+      ],
+      "rationale": "가장 인기 있는 경량 Kubernetes 배포판으로, 업스트림 Kubernetes와 함께 엣지, IoT, 소규모 클러스터라는 뚜렷한 영역을 카탈로그에 더합니다."
+    },
+    "ja": {
+      "description": "100 MB 未満の単一バイナリにまとめられ、デフォルトのデータストアに SQLite を使う、軽量かつ完全準拠の Kubernetes ディストリビューションです。エッジ機器、IoT ハードウェア、ARM ボード、CI パイプライン、小規模サーバーで Kubernetes を動かす用途に向いています。",
+      "longDescription": "K3s は、標準的なクラスターの運用負担を大きく減らした認定 Kubernetes ディストリビューションです。コントロールプレーン、kubelet、関連コンポーネントをシンプルなランチャーとともにひとつのバイナリにまとめ、Kine というシムを介して SQLite をデフォルトのデータストアとして使います。高可用構成では etcd、MySQL、MariaDB、PostgreSQL も選べます。インストールはスクリプトひとつで済み、OS への依存も最小限で、Raspberry Pi のような控えめなハードウェアでもノードを動かせます。\n\ncontainerd、Flannel によるネットワーク、CoreDNS、Traefik のイングレス、組み込みのサービスロードバランサー、ネットワークポリシー対応、metrics server、Helm コントローラーが同梱されているため、新しいクラスターをすぐに使い始められます。同梱コンポーネントは無効化したり置き換えたりできます。エッジや IoT の機器群、開発や CI 用のクラスター、ホームラボ、アプライアンスへの Kubernetes 組み込みなどでよく使われます。K3s は Rancher Labs で生まれた CNCF サンドボックスプロジェクトで、アップストリームの Kubernetes に忠実に追随しているため、導入やリソース消費は軽くなっても Kubernetes そのものの学習コストは変わりません。",
+      "keywords": [
+        "kubernetes",
+        "軽量 kubernetes",
+        "エッジコンピューティング",
+        "iot",
+        "単一バイナリ",
+        "ホームラボ"
+      ],
+      "rationale": "最も人気のある軽量 Kubernetes ディストリビューションで、アップストリームの Kubernetes と並び、エッジ、IoT、小規模クラスターという明確な領域をカタログに加えます。"
+    },
+    "zh-CN": {
+      "description": "轻量且完全符合规范的 Kubernetes 发行版，打包为一个小于 100 MB 的单一二进制文件，默认使用 SQLite 作为数据存储。适合在边缘设备、IoT 硬件、ARM 开发板、CI 流水线和小型服务器上运行 Kubernetes。",
+      "longDescription": "K3s 是一个经过认证的 Kubernetes 发行版，去掉了标准集群中大量的运维负担。它把控制平面、kubelet 及配套组件连同一个简单的启动器合并为一个二进制文件，并通过 Kine 适配层默认使用 SQLite 作为数据存储，高可用部署则可选用 etcd、MySQL、MariaDB 或 PostgreSQL。安装只需运行一个脚本，对操作系统的依赖极少，在树莓派这样配置不高的硬件上也能运行节点。\n\n它自带 containerd、Flannel 网络、CoreDNS、Traefik Ingress、内置的服务负载均衡器、网络策略支持、metrics server 和 Helm 控制器，新集群开箱即用，而这些内置组件也都可以禁用或替换。常见用途包括边缘和 IoT 设备集群、开发与 CI 集群、家庭实验室，以及把 Kubernetes 嵌入到设备中。K3s 是最初由 Rancher Labs 创建的 CNCF 沙箱项目，紧跟上游 Kubernetes，因此它减轻的是安装和资源开销，而不是 Kubernetes 本身的学习曲线。",
+      "keywords": [
+        "kubernetes",
+        "轻量级 kubernetes",
+        "边缘计算",
+        "iot",
+        "单一二进制",
+        "家庭实验室"
+      ],
+      "rationale": "最受欢迎的轻量级 Kubernetes 发行版，在上游 Kubernetes 之外，为目录补充了边缘、IoT 和小规模集群这一独特场景。"
+    },
+    "es": {
+      "description": "Distribución de Kubernetes ligera y totalmente conforme, empaquetada en un único binario de menos de 100 MB y con SQLite como almacén de datos por defecto. Para ejecutar Kubernetes en dispositivos edge, hardware IoT, placas ARM, pipelines de CI y servidores pequeños.",
+      "longDescription": "K3s es una distribución certificada de Kubernetes que elimina buena parte del peso operativo de un clúster estándar. El plano de control, el kubelet y los componentes de apoyo se combinan en un solo binario con un lanzador sencillo, y SQLite es el almacén de datos por defecto gracias a la capa Kine, con etcd, MySQL, MariaDB y PostgreSQL disponibles para configuraciones de alta disponibilidad. Se instala con un único script, apenas tiene dependencias del sistema operativo y un nodo puede funcionar en hardware modesto como una Raspberry Pi.\n\nIncluye containerd, red Flannel, CoreDNS, ingress con Traefik, un balanceador de carga de servicios integrado, soporte de políticas de red, metrics server y un controlador de Helm, así que un clúster nuevo es utilizable de inmediato, aunque los componentes incluidos se pueden desactivar o sustituir. Se usa sobre todo en flotas edge e IoT, clústeres de desarrollo y CI, homelabs y para integrar Kubernetes en appliances. K3s es un proyecto sandbox de la CNCF creado originalmente en Rancher Labs y sigue de cerca a Kubernetes upstream, de modo que aligera la instalación y el consumo de recursos, pero no la curva de aprendizaje del propio Kubernetes.",
+      "keywords": [
+        "kubernetes",
+        "kubernetes ligero",
+        "edge computing",
+        "iot",
+        "binario único",
+        "homelab"
+      ],
+      "rationale": "La distribución ligera de Kubernetes más popular; junto a Kubernetes upstream, aporta al catálogo un caso de uso claro para edge, IoT y clústeres de bajo consumo."
+    },
+    "de": {
+      "description": "Schlanke, voll konforme Kubernetes-Distribution als einzelnes Binary unter 100 MB, mit SQLite als Standard-Datenspeicher. Für den Betrieb von Kubernetes auf Edge-Geräten, IoT-Hardware, ARM-Boards, in CI-Pipelines und auf kleinen Servern.",
+      "longDescription": "K3s ist eine zertifizierte Kubernetes-Distribution, die einem Standardcluster viel von seinem Betriebsaufwand nimmt. Control Plane, Kubelet und Hilfskomponenten sind zusammen mit einem einfachen Launcher in einem Binary gebündelt, und SQLite dient über den Kine-Adapter als Standard-Datenspeicher; für Hochverfügbarkeit stehen etcd, MySQL, MariaDB und PostgreSQL bereit. Die Installation erfolgt mit einem einzigen Skript, die Abhängigkeiten vom Betriebssystem sind minimal, und ein Knoten läuft auch auf bescheidener Hardware wie einem Raspberry Pi.\n\nMitgeliefert werden containerd, Flannel-Netzwerk, CoreDNS, Traefik als Ingress, ein eingebauter Service-Load-Balancer, Unterstützung für Network Policies, ein Metrics Server und ein Helm-Controller, sodass ein neuer Cluster sofort nutzbar ist; gebündelte Komponenten lassen sich aber abschalten oder ersetzen. Typische Einsätze sind Edge- und IoT-Flotten, Entwicklungs- und CI-Cluster, Homelabs und in Geräte eingebettetes Kubernetes. K3s ist ein CNCF-Sandbox-Projekt, das ursprünglich bei Rancher Labs entstand, und folgt Upstream-Kubernetes eng. Es erleichtert also Installation und Ressourcenbedarf, nicht aber die Lernkurve von Kubernetes selbst.",
+      "keywords": [
+        "kubernetes",
+        "leichtgewichtiges Kubernetes",
+        "Edge Computing",
+        "iot",
+        "Single Binary",
+        "Homelab"
+      ],
+      "rationale": "Die beliebteste schlanke Kubernetes-Distribution; ergänzt Upstream-Kubernetes im Katalog um einen klaren Einsatzbereich für Edge, IoT und Cluster mit kleinem Ressourcenbedarf."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2018-05-31",
+      "archived": false,
+      "openIssuesCount": 120,
+      "stargazersCount": 34684,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular lightweight Kubernetes distribution; alongside upstream Kubernetes it gives the catalog a distinct pick for edge, IoT and small-footprint clusters."
+    },
+    "flag": "ok"
+  }
+}

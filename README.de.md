@@ -18,8 +18,8 @@ Suche nach "Authentifizierung", "Chat", "CMS", "Vektordatenbank" oder "Web Scrap
 erhalte eine kuratierte Liste von Open-Source-Projekten, die genau dieses Problem lösen — mit
 genug Informationen (Lizenz, Sprache, Links), um sie schnell einschätzen zu können.
 
-Der Katalog umfasst **340+ kuratierte Projekte** in 21 Kategorien sowie **450+ Agent-Skills**
-aus 18 Skill-Packs, die du in einem einzigen Installationsbefehl kombinieren kannst.
+Der Katalog umfasst **500+ kuratierte Projekte** in 22 Kategorien sowie **600+ Agent-Skills**
+aus 25 Skill-Packs, die du in einem einzigen Installationsbefehl kombinieren kannst.
 
 FindOpenSource ist ein vollständig statisches, von der Community gepflegtes Verzeichnis. Es
 gibt kein Login, keine Datenbank und keinen Backend-Dienst. Jedes Projekt ist eine einfache
@@ -50,7 +50,7 @@ JSON-Datei, die über GitHub Pull Requests geprüft und gemerged wird.
 - **Catalog-Value-Bewertungen** — jedes Projekt trägt eine Bewertung von 0–5 mit einer
   schriftlichen Begründung, warum es aufgenommen wurde, sowie Reife-/Governance-Tags. Siehe
   [`docs/project-evaluation.md`](docs/project-evaluation.md).
-- **Agent-Skill-Builder** — wähle Skills aus 18 Packs (Anthropic, Vercel, Superpowers, ...),
+- **Agent-Skill-Builder** — wähle Skills aus 25 Packs (Anthropic, Vercel, Superpowers, ...),
   wähle deinen Agenten (Claude Code, Codex, Cursor, ...) und kopiere einen einzigen
   Installationsbefehl oder einen Prompt. Auswahlen sind teilbare Links
   (`/de/skills?skills=superpowers/brainstorming`).
@@ -59,7 +59,7 @@ JSON-Datei, die über GitHub Pull Requests geprüft und gemerged wird.
   (`/de/skills/superpowers`).
 - **Entwickler-Setups** — komplette Claude-Code-Setups, die bekannte Entwickler als Open Source
   veröffentlicht haben, jeweils mit eigenem offiziellem Installer (`/de/setups`).
-- **Kategorie-Browsing** — 21 kuratierte Kategorien von KI und KI-Agenten bis DevOps.
+- **Kategorie-Browsing** — 22 kuratierte Kategorien von KI und KI-Agenten bis DevOps.
 - **Statisch und schnell** — gebaut mit dem Next.js App Router; jede lokalisierte Projekt-,
   Kategorie- und Vergleichsseite wird zur Build-Zeit statisch generiert.
 - **SEO-freundlich** — locale-bezogene Metadaten, OpenGraph, hreflang-Alternativen, JSON-LD,
@@ -166,7 +166,7 @@ selbst muss nichts geändert werden.
 2. Füge eine neue Dictionary-Datei in `lib/i18n/dictionaries/` hinzu, die die
    `Dictionary`-Schnittstelle implementiert (TypeScript zeigt fehlende Keys an), und
    registriere sie in `get-dictionary.ts`.
-3. Füge im Feld `categories` des neuen Dictionaries Kategorieübersetzungen für alle 21 Slugs
+3. Füge im Feld `categories` des neuen Dictionaries Kategorieübersetzungen für alle 22 Slugs
    hinzu.
 4. Optional: Füge in `keyword-taxonomy.ts` Synonyme für das neue Locale hinzu.
 5. Führe `npm run build` aus — die statischen Routen des neuen Locales werden automatisch aus

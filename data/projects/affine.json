@@ -1,0 +1,112 @@
+{
+  "name": "AFFiNE",
+  "slug": "affine",
+  "description": "Local-first knowledge base that merges documents, an infinite whiteboard and database views in one workspace, with real-time collaboration and an AI assistant. For people and teams looking for an open source alternative to Notion and Miro they can self-host.",
+  "repository": "https://github.com/toeverything/AFFiNE",
+  "website": "https://affine.pro",
+  "documentation": "https://docs.affine.pro/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "knowledge base",
+    "whiteboard",
+    "notion alternative",
+    "local-first",
+    "collaboration",
+    "note-taking"
+  ],
+  "longDescription": "AFFiNE is a workspace for writing, planning and visual thinking that treats documents and whiteboards as two modes of the same content. A page can be edited as a structured document or switched to an edgeless canvas where text blocks, sticky notes, shapes, drawings, embeds and databases sit side by side, which suits brainstorming, mind maps and lightweight presentations as much as wikis and meeting notes. It is local-first: data lives on the device and syncs through CRDTs, so it works offline and supports real-time collaboration when connected.\n\nIt is built on the team's BlockSuite editor framework and ships as a web app, desktop apps and mobile apps, with an AI assistant for drafting, summarising and turning outlines into mind maps or slides. Workspaces can stay purely local, use AFFiNE Cloud, or connect to a self-hosted server deployed with Docker. Licensing is split: the client apps and editor are MIT-licensed, while the server and native modules use a separate AFFiNE license under which Community Edition code is MPL-2.0 and Enterprise Edition features require a paid subscription.",
+  "languages": [
+    "TypeScript",
+    "Rust"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "문서, 무한 화이트보드, 데이터베이스 보기를 하나의 워크스페이스에 합치고 실시간 협업과 AI 도우미를 제공하는 로컬 우선 지식 베이스입니다. 직접 호스팅할 수 있는 Notion과 Miro의 오픈소스 대안을 찾는 개인과 팀을 위한 도구입니다.",
+      "longDescription": "AFFiNE는 글쓰기, 계획, 시각적 사고를 위한 워크스페이스로, 문서와 화이트보드를 같은 콘텐츠의 두 가지 모드로 다룹니다. 한 페이지를 구조화된 문서로 편집하다가 경계 없는 캔버스로 전환하면 텍스트 블록, 스티키 노트, 도형, 그림, 임베드, 데이터베이스를 나란히 놓을 수 있어 위키나 회의록은 물론 브레인스토밍, 마인드맵, 가벼운 발표 자료에도 잘 맞습니다. 로컬 우선 방식이라 데이터가 기기에 저장되고 CRDT로 동기화되므로 오프라인에서도 작동하고, 연결되면 실시간 협업을 지원합니다.\n\n개발팀이 만든 BlockSuite 에디터 프레임워크를 기반으로 하며 웹 앱, 데스크톱 앱, 모바일 앱으로 제공됩니다. 초안 작성, 요약, 개요를 마인드맵이나 슬라이드로 바꾸는 AI 도우미도 포함되어 있습니다. 워크스페이스는 완전히 로컬로 두거나 AFFiNE Cloud를 쓰거나 Docker로 배포한 셀프 호스팅 서버에 연결할 수 있습니다. 라이선스는 나뉘어 있어서 클라이언트 앱과 에디터는 MIT이고, 서버와 네이티브 모듈은 별도의 AFFiNE 라이선스를 따릅니다. 이 라이선스에서 커뮤니티 에디션 코드는 MPL-2.0이며, 엔터프라이즈 에디션 기능은 유료 구독이 필요합니다.",
+      "keywords": [
+        "지식 베이스",
+        "화이트보드",
+        "notion 대안",
+        "로컬 우선",
+        "협업",
+        "노트 앱"
+      ],
+      "rationale": "인기 있는 오픈소스 Notion 대안으로, 문서와 화이트보드를 하나로 합친 점이 AppFlowy와 구별됩니다. 서버 쪽 라이선스가 나뉘어 있어 셀프 호스팅 시 조건을 확인해야 합니다."
+    },
+    "ja": {
+      "description": "ドキュメント、無限のホワイトボード、データベースビューをひとつのワークスペースにまとめ、リアルタイム共同編集と AI アシスタントを備えたローカルファーストのナレッジベースです。セルフホストできる Notion や Miro のオープンソース代替を探す個人やチーム向けです。",
+      "longDescription": "AFFiNE は、執筆、計画、ビジュアルな思考のためのワークスペースで、ドキュメントとホワイトボードを同じコンテンツの 2 つのモードとして扱います。ページを構造化されたドキュメントとして編集しながら、境界のないキャンバスに切り替えるとテキストブロック、付箋、図形、手書き、埋め込み、データベースを並べて配置できるため、Wiki や議事録だけでなくブレインストーミング、マインドマップ、簡単なプレゼンテーションにも向いています。ローカルファーストの設計で、データは端末上に保存され CRDT で同期されるため、オフラインでも動作し、接続時にはリアルタイムの共同編集が可能です。\n\n開発チーム自身の BlockSuite エディターフレームワークの上に作られており、Web アプリ、デスクトップアプリ、モバイルアプリとして提供されます。下書き作成や要約、アウトラインからマインドマップやスライドへの変換を手伝う AI アシスタントも備えています。ワークスペースは完全にローカルで使うことも、AFFiNE Cloud を使うことも、Docker でデプロイしたセルフホストのサーバーに接続することもできます。ライセンスは分かれており、クライアントアプリとエディターは MIT ですが、サーバーとネイティブモジュールは別の AFFiNE ライセンスに従います。このライセンスではコミュニティ版のコードは MPL-2.0 で、エンタープライズ版の機能には有料サブスクリプションが必要です。",
+      "keywords": [
+        "ナレッジベース",
+        "ホワイトボード",
+        "notion 代替",
+        "ローカルファースト",
+        "共同編集",
+        "ノートアプリ"
+      ],
+      "rationale": "人気のオープンソース Notion 代替で、ドキュメントとホワイトボードを統合している点が AppFlowy との違いです。サーバー側のライセンスが分かれているため、セルフホストの際は条件の確認が必要です。"
+    },
+    "zh-CN": {
+      "description": "一款本地优先的知识库，把文档、无限白板和数据库视图融合在同一个工作区中，并提供实时协作和 AI 助手。适合寻找可自托管的 Notion 与 Miro 开源替代品的个人和团队。",
+      "longDescription": "AFFiNE 是一个用于写作、规划和可视化思考的工作区，它把文档和白板视为同一内容的两种模式。一个页面既可以作为结构化文档编辑，也可以切换到无边界画布，将文本块、便签、形状、手绘、嵌入内容和数据库并排摆放，因此既适合 Wiki 和会议记录，也适合头脑风暴、思维导图和轻量演示。它采用本地优先设计，数据保存在设备上并通过 CRDT 同步，因此可以离线使用，联网时支持实时协作。\n\n它构建在团队自研的 BlockSuite 编辑器框架之上，提供 Web 应用、桌面应用和移动应用，并内置 AI 助手，可用于起草、总结以及把大纲转成思维导图或幻灯片。工作区可以完全保存在本地、使用 AFFiNE Cloud，或连接到通过 Docker 部署的自托管服务器。它的许可是分开的：客户端应用和编辑器采用 MIT 许可，而服务器和原生模块使用单独的 AFFiNE 许可，其中社区版代码为 MPL-2.0，企业版功能则需要付费订阅。",
+      "keywords": [
+        "知识库",
+        "白板",
+        "notion 替代",
+        "本地优先",
+        "协作",
+        "笔记应用"
+      ],
+      "rationale": "热门的开源 Notion 替代品，文档与白板合一的设计使其区别于 AppFlowy；服务器部分的许可是分开的，自托管时需要留意相关条款。"
+    },
+    "es": {
+      "description": "Base de conocimiento local-first que reúne documentos, una pizarra infinita y vistas de base de datos en un mismo espacio, con colaboración en tiempo real y asistente de IA. Para personas y equipos que buscan una alternativa abierta a Notion y Miro que puedan autoalojar.",
+      "longDescription": "AFFiNE es un espacio de trabajo para escribir, planificar y pensar de forma visual que trata los documentos y las pizarras como dos modos del mismo contenido. Una página se puede editar como documento estructurado o pasar a un lienzo sin bordes donde conviven bloques de texto, notas adhesivas, formas, dibujos, contenido incrustado y bases de datos, lo que sirve tanto para lluvias de ideas, mapas mentales y presentaciones ligeras como para wikis y actas de reuniones. Es local-first: los datos viven en el dispositivo y se sincronizan mediante CRDT, así que funciona sin conexión y permite colaborar en tiempo real cuando hay red.\n\nEstá construido sobre BlockSuite, el framework de edición del propio equipo, y se ofrece como app web, apps de escritorio y apps móviles, con un asistente de IA para redactar, resumir y convertir esquemas en mapas mentales o diapositivas. Los espacios pueden quedarse solo en local, usar AFFiNE Cloud o conectarse a un servidor autoalojado desplegado con Docker. La licencia está dividida: las apps cliente y el editor son MIT, mientras que el servidor y los módulos nativos usan una licencia propia de AFFiNE según la cual el código de la Community Edition es MPL-2.0 y las funciones de la Enterprise Edition requieren una suscripción de pago.",
+      "keywords": [
+        "base de conocimiento",
+        "pizarra",
+        "alternativa a notion",
+        "local-first",
+        "colaboración",
+        "toma de notas"
+      ],
+      "rationale": "Popular alternativa abierta a Notion cuya fusión de documentos y pizarra la distingue de AppFlowy; la parte del servidor tiene una licencia dividida que conviene revisar antes de autoalojarla."
+    },
+    "de": {
+      "description": "Local-first-Wissensdatenbank, die Dokumente, ein unendliches Whiteboard und Datenbankansichten in einem Arbeitsbereich vereint, mit Echtzeit-Zusammenarbeit und KI-Assistent. Für alle, die eine selbst hostbare Open-Source-Alternative zu Notion und Miro suchen.",
+      "longDescription": "AFFiNE ist ein Arbeitsbereich zum Schreiben, Planen und visuellen Denken, der Dokumente und Whiteboards als zwei Modi desselben Inhalts behandelt. Eine Seite lässt sich als strukturiertes Dokument bearbeiten oder auf eine randlose Leinwand umschalten, auf der Textblöcke, Haftnotizen, Formen, Zeichnungen, Einbettungen und Datenbanken nebeneinanderstehen. Das passt zu Brainstorming, Mindmaps und einfachen Präsentationen ebenso wie zu Wikis und Besprechungsnotizen. AFFiNE arbeitet local-first: Die Daten liegen auf dem Gerät und werden per CRDT synchronisiert, sodass es offline funktioniert und bei bestehender Verbindung Echtzeit-Zusammenarbeit erlaubt.\n\nGrundlage ist das hauseigene Editor-Framework BlockSuite; angeboten werden eine Web-App, Desktop-Apps und Mobil-Apps sowie ein KI-Assistent zum Entwerfen, Zusammenfassen und Umwandeln von Gliederungen in Mindmaps oder Folien. Arbeitsbereiche können rein lokal bleiben, AFFiNE Cloud nutzen oder sich mit einem per Docker selbst gehosteten Server verbinden. Die Lizenzierung ist geteilt: Client-Apps und Editor stehen unter MIT, Server und native Module unter einer eigenen AFFiNE-Lizenz, nach der Code der Community Edition unter MPL-2.0 steht und Funktionen der Enterprise Edition ein kostenpflichtiges Abonnement erfordern.",
+      "keywords": [
+        "Wissensdatenbank",
+        "Whiteboard",
+        "notion-alternative",
+        "local-first",
+        "Zusammenarbeit",
+        "Notizen"
+      ],
+      "rationale": "Beliebte Open-Source-Alternative zu Notion, die sich durch die Verschmelzung von Dokument und Whiteboard von AppFlowy abhebt; die serverseitige Lizenz ist geteilt und sollte vor dem Selbst-Hosting geprüft werden."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-07-31",
+      "archived": false,
+      "openIssuesCount": 668,
+      "stargazersCount": 82529,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Popular open source Notion alternative whose merged document-and-whiteboard model sets it apart from AppFlowy; the server side carries a split license worth checking before self-hosting."
+    },
+    "flag": "ok"
+  }
+}

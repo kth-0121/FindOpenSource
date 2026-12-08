@@ -15,7 +15,7 @@
 搜索"身份验证"、"聊天"、"CMS"、"向量数据库"或"网页抓取"，就能得到一份经过筛选的开源项目列表 —
 并附带许可证、开发语言、链接等信息，方便你快速评估。
 
-目录共收录 21 个分类下的 **340+ 个精选项目**，另有来自 18 个技能包的 **450+ 个智能体技能**，
+目录共收录 22 个分类下的 **500+ 个精选项目**，另有来自 25 个技能包的 **600+ 个智能体技能**，
 可以自由组合成一条安装命令。
 
 FindOpenSource 是一个完全静态、由社区共同维护的目录。没有登录、没有数据库、也没有后端服务。
@@ -38,14 +38,14 @@ FindOpenSource 是一个完全静态、由社区共同维护的目录。没有�
   （`/zh-CN/analyze?repo=vercel/next.js`）。
 - **目录评级** — 每个项目都有 0～5 分的评级，附带说明为何收录该项目的理由，以及成熟度/治理
   标签。详见 [`docs/project-evaluation.md`](docs/project-evaluation.md)。
-- **智能体技能构建器** — 从 18 个技能包（Anthropic、Vercel、Superpowers 等）中挑选技能，选择你的
+- **智能体技能构建器** — 从 25 个技能包（Anthropic、Vercel、Superpowers 等）中挑选技能，选择你的
   智能体（Claude Code、Codex、Cursor 等），然后复制一条安装命令或一段提示词。所选内容可以通过链接
   分享（`/zh-CN/skills?skills=superpowers/brainstorming`）。
 - **技能包指南** — 每个技能包一个页面：适合谁、从哪些技能入手、安装前需要确认什么，以及它包含的
   全部技能（`/zh-CN/skills/superpowers`）。
 - **开发者配置** — 知名开发者开源的完整 Claude Code 配置，每套都附带其官方安装程序
   （`/zh-CN/setups`）。
-- **分类浏览** — 从 AI、AI 智能体到 DevOps，共 21 个精心整理的分类。
+- **分类浏览** — 从 AI、AI 智能体到 DevOps，共 22 个精心整理的分类。
 - **静态且快速** — 基于 Next.js App Router 构建；每个本地化的项目、分类和对比页面都在构建时
   静态生成。
 - **对 SEO 友好** — 每个页面都具备本地化元数据、OpenGraph、hreflang 备用链接、JSON-LD、站点地图
@@ -135,7 +135,7 @@ AI 与机器学习 · AI 智能体与智能体工具 · 身份验证与安全 ·
    名称、BCP 47 标签、OpenGraph locale）。
 2. 在 `lib/i18n/dictionaries/` 下添加一个实现 `Dictionary` 接口的新字典文件（TypeScript 会
    标出任何缺失的 key），并在 `get-dictionary.ts` 中注册它。
-3. 在新字典的 `categories` 字段中，为全部 21 个 slug 添加分类翻译。
+3. 在新字典的 `categories` 字段中，为全部 22 个 slug 添加分类翻译。
 4. 可选：在 `keyword-taxonomy.ts` 中为新语言添加同义词。
 5. 运行 `npm run build` —— 新语言的静态路由会根据 `locales`、`data/projects/` 和
    `data/categories.json` 自动生成，无需修改其他任何内容。

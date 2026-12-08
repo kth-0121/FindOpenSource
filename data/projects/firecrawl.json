@@ -1,0 +1,121 @@
+{
+  "name": "Firecrawl",
+  "slug": "firecrawl",
+  "description": "Web data platform for AI agents that scrapes, crawls and maps sites into clean Markdown or structured data, with SDKs, a CLI, a local single-binary mode with an MCP server and a self-hostable API server. For developers connecting LLM apps to the web.",
+  "repository": "https://github.com/firecrawl/firecrawl",
+  "website": "https://www.firecrawl.dev",
+  "documentation": "https://docs.firecrawl.dev",
+  "categories": [
+    "ai",
+    "api"
+  ],
+  "keywords": [
+    "web scraping",
+    "web crawler",
+    "markdown",
+    "llm",
+    "api",
+    "ai agents"
+  ],
+  "longDescription": "Firecrawl turns websites into data that language models can use. Given a URL, it renders the page, copes with JavaScript-heavy content and returns clean Markdown, structured JSON, screenshots or links; it can also crawl an entire site or map its URLs. The repository contains the full API server with its workers and queues, Firecrawl Local, a single Rust binary that scrapes, crawls and maps from your own machine without a database or containers and exposes an MCP server, and the official SDKs, including Python and Node.js.\n\nThe project is built around a commercial hosted service: Firecrawl Cloud adds web search, the Alexandria library of data providers, page interaction and agent features that are not part of the self-hosted stack. Self-hosting the full server means running it with Docker Compose alongside Redis, PostgreSQL and a browser service, or starting from the provided Kubernetes manifests and Helm chart. The server is AGPL-3.0, while the SDKs and some UI components are MIT-licensed. Common uses include RAG ingestion, research agents and giving assistants live web access.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "firecrawl",
+      "@mendable/firecrawl-js"
+    ],
+    "pypi": [
+      "firecrawl-py"
+    ]
+  },
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "웹사이트를 스크래핑·크롤링·매핑해 깔끔한 Markdown이나 구조화 데이터로 바꿔 주는 AI 에이전트용 웹 데이터 플랫폼으로, SDK, CLI, MCP 서버를 갖춘 로컬 단일 바이너리 모드, 셀프 호스팅 가능한 API 서버를 제공합니다. LLM 앱을 웹에 연결하는 개발자를 위한 도구입니다.",
+      "longDescription": "Firecrawl은 웹사이트를 언어 모델이 쓸 수 있는 데이터로 바꿔 줍니다. URL을 주면 페이지를 렌더링하고 JavaScript가 많은 콘텐츠도 처리한 뒤 깔끔한 Markdown, 구조화된 JSON, 스크린샷, 링크를 돌려주며, 사이트 전체를 크롤링하거나 URL 지도를 만들 수도 있습니다. 저장소에는 워커와 큐를 포함한 전체 API 서버, 데이터베이스나 컨테이너 없이 내 머신에서 스크래핑·크롤링·매핑을 하고 MCP 서버도 제공하는 단일 Rust 바이너리인 Firecrawl Local, Python과 Node.js를 비롯한 공식 SDK가 들어 있습니다.\n\n이 프로젝트는 상용 호스팅 서비스를 중심으로 만들어졌습니다. Firecrawl Cloud는 웹 검색, 데이터 제공자 라이브러리인 Alexandria, 페이지 상호작용, 에이전트 기능을 더하며, 이는 셀프 호스팅 구성에는 포함되지 않습니다. 전체 서버를 직접 호스팅하려면 Redis, PostgreSQL, 브라우저 서비스와 함께 Docker Compose로 실행하거나, 제공되는 Kubernetes 매니페스트와 Helm 차트에서 시작하면 됩니다. 서버는 AGPL-3.0이고, SDK와 일부 UI 구성 요소는 MIT 라이선스입니다. RAG 데이터 수집, 리서치 에이전트, 어시스턴트에 실시간 웹 접근을 제공하는 용도로 주로 쓰입니다.",
+      "keywords": [
+        "웹 스크래핑",
+        "웹 크롤러",
+        "markdown",
+        "llm",
+        "api",
+        "ai 에이전트"
+      ],
+      "rationale": "셀프 호스팅 가능한 오픈 코어를 갖춘 인기 웹-LLM 데이터 플랫폼입니다. Crawl4AI와 카탈로그의 스크래퍼와 겹치며, AGPL 라이선스와 클라우드 전용 기능 때문에 적합한 상황이 다소 좁아집니다."
+    },
+    "ja": {
+      "description": "Web サイトをスクレイピング・クロール・マッピングして、きれいな Markdown や構造化データに変換する AI エージェント向けの Web データ基盤です。SDK、CLI、MCP サーバー付きのローカル単一バイナリモード、セルフホスト可能な API サーバーを備え、LLM アプリを Web につなぐ開発者向けです。",
+      "longDescription": "Firecrawl は、Web サイトを言語モデルが使えるデータに変えます。URL を渡すとページをレンダリングし、JavaScript を多用するコンテンツにも対応したうえで、きれいな Markdown、構造化 JSON、スクリーンショット、リンクを返します。サイト全体をクロールしたり、URL の一覧を作ったりもできます。リポジトリには、ワーカーとキューを含む API サーバー一式、データベースやコンテナなしで手元のマシンからスクレイピング・クロール・マッピングを行い MCP サーバーも提供する単一の Rust バイナリ Firecrawl Local、そして Python や Node.js をはじめとする公式 SDK が含まれています。\n\nこのプロジェクトは商用のホスト型サービスを中心に構成されています。Firecrawl Cloud は Web 検索、データプロバイダーのライブラリ Alexandria、ページ操作、エージェント機能を追加しますが、これらはセルフホスト版には含まれません。サーバー一式をセルフホストするには、Redis、PostgreSQL、ブラウザサービスと一緒に Docker Compose で動かすか、用意された Kubernetes マニフェストや Helm チャートから始めます。サーバーは AGPL-3.0 で、SDK と一部の UI コンポーネントは MIT ライセンスです。RAG 向けのデータ取り込み、リサーチエージェント、アシスタントへのリアルタイムな Web アクセスの提供によく使われます。",
+      "keywords": [
+        "Web スクレイピング",
+        "Web クローラー",
+        "markdown",
+        "llm",
+        "api",
+        "ai エージェント"
+      ],
+      "rationale": "セルフホスト可能なオープンなコアを持つ人気の Web→LLM データ基盤です。Crawl4AI やカタログ内のスクレイパーと重なり、AGPL ライセンスとクラウド限定機能のため適する場面はやや限られます。"
+    },
+    "zh-CN": {
+      "description": "面向 AI 智能体的网页数据平台，可抓取、爬取和映射网站并转换为干净的 Markdown 或结构化数据，提供 SDK、命令行工具、带 MCP 服务器的本地单文件模式以及可自托管的 API 服务器，适合把 LLM 应用连接到网络的开发者。",
+      "longDescription": "Firecrawl 把网站变成语言模型可以使用的数据。给它一个 URL，它会渲染页面、处理大量依赖 JavaScript 的内容，并返回干净的 Markdown、结构化 JSON、截图或链接；它还能爬取整个网站或生成网站的 URL 映射。仓库中包含完整的 API 服务器及其工作进程和队列；Firecrawl Local，一个无需数据库或容器即可在本机抓取、爬取和映射并提供 MCP 服务器的单一 Rust 二进制程序；以及包括 Python 和 Node.js 在内的官方 SDK。\n\n该项目围绕商业托管服务构建：Firecrawl Cloud 额外提供网页搜索、数据提供商库 Alexandria、页面交互和智能体功能，这些都不在自托管方案之内。自托管完整服务器需要用 Docker Compose 将其与 Redis、PostgreSQL 和浏览器服务一起运行，或者从项目提供的 Kubernetes 清单和 Helm Chart 起步。服务器采用 AGPL-3.0 许可，SDK 和部分 UI 组件采用 MIT 许可。常见用途包括 RAG 数据接入、研究型智能体，以及让助手实时访问网络。",
+      "keywords": [
+        "网页抓取",
+        "网络爬虫",
+        "markdown",
+        "llm",
+        "api",
+        "ai 智能体"
+      ],
+      "rationale": "热门的网页转 LLM 数据平台，核心开源且可自托管；与 Crawl4AI 和目录中的爬虫工具有重叠，AGPL 许可和仅限云端的功能也让它的适用范围略窄。"
+    },
+    "es": {
+      "description": "Plataforma de datos web para agentes de IA que extrae, rastrea y mapea sitios en Markdown limpio o datos estructurados, con SDKs, una CLI, un modo local de un solo binario con servidor MCP y un servidor de API autoalojable. Para quienes conectan apps de LLM a la web.",
+      "longDescription": "Firecrawl convierte sitios web en datos que los modelos de lenguaje pueden usar. A partir de una URL, renderiza la página, maneja contenido con mucho JavaScript y devuelve Markdown limpio, JSON estructurado, capturas de pantalla o enlaces; también puede rastrear un sitio completo o mapear sus URLs. El repositorio contiene el servidor de API completo con sus workers y colas, Firecrawl Local, un único binario de Rust que extrae, rastrea y mapea desde tu propia máquina sin base de datos ni contenedores y expone un servidor MCP, y los SDKs oficiales, entre ellos los de Python y Node.js.\n\nEl proyecto gira en torno a un servicio alojado comercial: Firecrawl Cloud añade búsqueda web, la biblioteca de proveedores de datos Alexandria, interacción con páginas y funciones de agente que no forman parte de la versión autoalojada. Alojar el servidor completo implica ejecutarlo con Docker Compose junto a Redis, PostgreSQL y un servicio de navegador, o partir de los manifiestos de Kubernetes y el chart de Helm incluidos. El servidor es AGPL-3.0, mientras que los SDKs y algunos componentes de interfaz tienen licencia MIT. Se usa sobre todo para ingesta de RAG, agentes de investigación y para dar a los asistentes acceso a la web en tiempo real.",
+      "keywords": [
+        "web scraping",
+        "rastreador web",
+        "markdown",
+        "llm",
+        "api",
+        "agentes de ia"
+      ],
+      "rationale": "Plataforma popular de datos web para LLM con un núcleo abierto y autoalojable; se solapa con Crawl4AI y los scrapers del catálogo, y su licencia AGPL y sus funciones exclusivas de la nube acotan su encaje."
+    },
+    "de": {
+      "description": "Webdaten-Plattform für KI-Agenten, die Websites scrapt, crawlt und kartiert und in sauberes Markdown oder strukturierte Daten verwandelt, mit SDKs, CLI, lokalem Single-Binary-Modus samt MCP-Server und selbst hostbarem API-Server. Für Entwickler, die LLM-Apps ans Web anbinden.",
+      "longDescription": "Firecrawl macht Websites zu Daten, die Sprachmodelle nutzen können. Aus einer URL rendert es die Seite, kommt mit JavaScript-lastigen Inhalten zurecht und liefert sauberes Markdown, strukturiertes JSON, Screenshots oder Links; es kann auch eine ganze Website crawlen oder ihre URLs kartieren. Das Repository enthält den vollständigen API-Server mit Workern und Queues, Firecrawl Local, ein einzelnes Rust-Binary, das ohne Datenbank oder Container vom eigenen Rechner aus scrapt, crawlt und kartiert und einen MCP-Server bereitstellt, sowie die offiziellen SDKs, darunter für Python und Node.js.\n\nDas Projekt ist um einen kommerziellen gehosteten Dienst herum gebaut: Firecrawl Cloud ergänzt Websuche, die Datenanbieter-Bibliothek Alexandria, Seiteninteraktion und Agentenfunktionen, die nicht Teil des selbst gehosteten Stacks sind. Wer den vollständigen Server selbst betreibt, startet ihn per Docker Compose zusammen mit Redis, PostgreSQL und einem Browser-Dienst oder nutzt die mitgelieferten Kubernetes-Manifeste und das Helm-Chart. Der Server steht unter AGPL-3.0, die SDKs und einige UI-Komponenten unter MIT. Typische Einsätze sind RAG-Ingestion, Recherche-Agenten und Live-Webzugriff für Assistenten.",
+      "keywords": [
+        "Web-Scraping",
+        "Webcrawler",
+        "markdown",
+        "llm",
+        "api",
+        "KI-Agenten"
+      ],
+      "rationale": "Beliebte Plattform für Webdaten für LLMs mit offenem, selbst hostbarem Kern; überschneidet sich mit Crawl4AI und den Scrapern im Katalog, und AGPL-Lizenz sowie Cloud-exklusive Funktionen engen den Einsatzbereich ein."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2024-04-15",
+      "archived": false,
+      "openIssuesCount": 904,
+      "stargazersCount": 217646,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 79,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular web-to-LLM data platform with an open, self-hostable core; overlaps with Crawl4AI and the scrapers already listed, and its AGPL license and cloud-only features narrow its fit."
+    },
+    "flag": "ok"
+  }
+}

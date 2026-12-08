@@ -1,0 +1,116 @@
+{
+  "name": "htmx",
+  "slug": "htmx",
+  "description": "Small, dependency-free JavaScript library that lets any HTML element send AJAX requests and swap in server-rendered fragments through attributes. For developers who want interactive pages from a server-side app without building a single-page frontend.",
+  "repository": "https://github.com/bigskysoftware/htmx",
+  "website": "https://htmx.org",
+  "documentation": "https://htmx.org/docs/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "hypermedia",
+    "ajax",
+    "html",
+    "server-side rendering",
+    "progressive enhancement",
+    "javascript library"
+  ],
+  "longDescription": "htmx extends HTML so that any element, not just links and forms, can send HTTP requests with any method on any event and replace a chosen part of the page with the HTML the server returns. It revives the hypermedia approach to web applications: the server keeps rendering HTML in whatever language or framework it already uses, and the browser gains dynamic behaviour without a JSON API or a client-side framework. The library is roughly 14 KB minified and gzipped and has no dependencies.\n\nBehaviour is declared with attributes such as hx-get, hx-post, hx-trigger, hx-target and hx-swap, and extensions add WebSockets, Server-Sent Events and more. Typical uses are adding search-as-you-type, infinite scroll, inline editing or partial form updates to Django, Rails, Laravel, Go or Spring applications. It suits server-centric apps well, but heavily stateful client experiences such as offline editors or complex drag-and-drop interfaces are usually easier to build with a JavaScript framework.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "htmx.org"
+    ]
+  },
+  "license": "0BSD",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "HTML 속성만으로 어떤 요소든 AJAX 요청을 보내고 서버가 렌더링한 HTML 조각으로 화면 일부를 교체할 수 있게 해 주는 작고 의존성 없는 JavaScript 라이브러리입니다. 싱글 페이지 프런트엔드를 따로 만들지 않고 서버 앱에서 인터랙티브한 페이지를 만들고 싶은 개발자를 위한 도구입니다.",
+      "longDescription": "htmx는 링크와 폼뿐 아니라 어떤 요소든 원하는 이벤트에서 원하는 HTTP 메서드로 요청을 보내고, 서버가 돌려준 HTML로 페이지의 지정한 부분을 교체할 수 있도록 HTML을 확장합니다. 웹 애플리케이션의 하이퍼미디어 방식을 되살린 도구로, 서버는 지금 쓰는 언어와 프레임워크로 계속 HTML을 렌더링하고 브라우저는 JSON API나 클라이언트 프레임워크 없이도 동적인 동작을 얻습니다. 라이브러리 크기는 압축 후 약 14KB이며 의존성이 없습니다.\n\n동작은 hx-get, hx-post, hx-trigger, hx-target, hx-swap 같은 속성으로 선언하며, 확장을 통해 WebSocket, Server-Sent Events 등을 추가할 수 있습니다. Django, Rails, Laravel, Go, Spring 애플리케이션에 입력 즉시 검색, 무한 스크롤, 인라인 편집, 부분 폼 갱신을 붙이는 데 흔히 쓰입니다. 서버 중심 앱에는 잘 맞지만, 오프라인 편집기나 복잡한 드래그 앤 드롭 UI처럼 클라이언트 상태가 많은 경험은 JavaScript 프레임워크로 만드는 편이 대체로 더 쉽습니다.",
+      "keywords": [
+        "하이퍼미디어",
+        "ajax",
+        "html",
+        "서버 사이드 렌더링",
+        "점진적 향상",
+        "javascript 라이브러리"
+      ],
+      "rationale": "서버 렌더링 앱이 SPA 프레임워크 없이 인터랙티브해질 수 있게 하는 독특한 하이퍼미디어 중심 접근법으로, 카탈로그에서 이 방식을 택한 프로젝트는 이것뿐입니다."
+    },
+    "ja": {
+      "description": "HTML 属性だけで任意の要素から AJAX リクエストを送り、サーバーがレンダリングした HTML 断片でページの一部を差し替えられる、小さく依存関係のない JavaScript ライブラリです。SPA を別に作らずサーバー側アプリでインタラクティブなページを作りたい開発者向けです。",
+      "longDescription": "htmx は HTML を拡張し、リンクやフォームに限らずあらゆる要素が任意のイベントで任意の HTTP メソッドのリクエストを送り、サーバーが返した HTML でページの指定部分を置き換えられるようにします。Web アプリケーションにおけるハイパーメディアのアプローチを復活させるもので、サーバーは既存の言語やフレームワークで HTML をレンダリングし続け、ブラウザは JSON API やクライアント側フレームワークなしで動的な振る舞いを得られます。ライブラリは圧縮後約 14KB で、依存関係はありません。\n\n振る舞いは hx-get、hx-post、hx-trigger、hx-target、hx-swap などの属性で宣言し、拡張機能で WebSocket や Server-Sent Events なども扱えます。Django、Rails、Laravel、Go、Spring のアプリにインクリメンタル検索、無限スクロール、インライン編集、フォームの部分更新を加える用途が典型的です。サーバー中心のアプリには非常に向いていますが、オフラインエディタや複雑なドラッグ＆ドロップ UI のようにクライアント側の状態が多い体験は、JavaScript フレームワークで作るほうが一般的に楽です。",
+      "keywords": [
+        "ハイパーメディア",
+        "ajax",
+        "html",
+        "サーバーサイドレンダリング",
+        "プログレッシブエンハンスメント",
+        "javascript ライブラリ"
+      ],
+      "rationale": "サーバーレンダリングのアプリに SPA フレームワークなしでインタラクティブ性を加えられる独自のハイパーメディア志向のアプローチで、カタログ内に同じ路線のプロジェクトはありません。"
+    },
+    "zh-CN": {
+      "description": "一个小巧、无依赖的 JavaScript 库，只需 HTML 属性就能让任意元素发送 AJAX 请求，并用服务器渲染的 HTML 片段替换页面局部。适合希望在服务端应用中实现交互页面、又不想另建单页前端的开发者。",
+      "longDescription": "htmx 对 HTML 进行了扩展：不只是链接和表单，任何元素都可以在任意事件上以任意 HTTP 方法发起请求，并用服务器返回的 HTML 替换页面中指定的部分。它让 Web 应用回归超媒体的思路：服务器继续用现有的语言和框架渲染 HTML，浏览器则无需 JSON API 或客户端框架就能获得动态行为。整个库压缩后约 14KB，且没有任何依赖。\n\n行为通过 hx-get、hx-post、hx-trigger、hx-target、hx-swap 等属性声明，扩展还可以加入 WebSocket、Server-Sent Events 等能力。典型用法是为 Django、Rails、Laravel、Go 或 Spring 应用添加即时搜索、无限滚动、行内编辑或表单局部刷新。它非常适合以服务器为中心的应用，但离线编辑器、复杂拖放界面这类客户端状态繁重的体验，通常用 JavaScript 框架来实现会更轻松。",
+      "keywords": [
+        "超媒体",
+        "ajax",
+        "html",
+        "服务端渲染",
+        "渐进增强",
+        "javascript 库"
+      ],
+      "rationale": "独特的超媒体驱动方案，让服务端渲染应用无需 SPA 框架即可实现交互；目录中没有其他项目走这条路线。"
+    },
+    "es": {
+      "description": "Librería JavaScript pequeña y sin dependencias que permite a cualquier elemento HTML lanzar peticiones AJAX e insertar fragmentos renderizados en el servidor mediante atributos. Para quienes quieren páginas interactivas desde una app de servidor sin crear un frontend SPA.",
+      "longDescription": "htmx amplía HTML para que cualquier elemento, no solo enlaces y formularios, pueda enviar peticiones HTTP con cualquier método ante cualquier evento y sustituir una parte concreta de la página por el HTML que devuelve el servidor. Recupera el enfoque hipermedia de las aplicaciones web: el servidor sigue renderizando HTML con el lenguaje o framework que ya usa, y el navegador obtiene comportamiento dinámico sin una API JSON ni un framework de cliente. La librería ocupa unos 14 KB comprimida y no tiene dependencias.\n\nEl comportamiento se declara con atributos como hx-get, hx-post, hx-trigger, hx-target y hx-swap, y las extensiones añaden WebSockets, Server-Sent Events y más. Se usa a menudo para añadir búsqueda mientras se escribe, scroll infinito, edición en línea o actualizaciones parciales de formularios a aplicaciones Django, Rails, Laravel, Go o Spring. Encaja muy bien en apps centradas en el servidor, pero las experiencias con mucho estado en el cliente, como editores offline o interfaces complejas de arrastrar y soltar, suelen ser más fáciles con un framework de JavaScript.",
+      "keywords": [
+        "hipermedia",
+        "ajax",
+        "html",
+        "renderizado en servidor",
+        "mejora progresiva",
+        "librería javascript"
+      ],
+      "rationale": "Enfoque hipermedia singular que permite añadir interactividad a apps renderizadas en servidor sin un framework SPA; ningún otro proyecto del catálogo sigue este camino."
+    },
+    "de": {
+      "description": "Kleine JavaScript-Bibliothek ohne Abhängigkeiten, mit der jedes HTML-Element per Attribut AJAX-Requests senden und serverseitig gerenderte Fragmente einsetzen kann. Für Entwickler, die interaktive Seiten aus einer Server-App wollen, ohne ein SPA-Frontend zu bauen.",
+      "longDescription": "htmx erweitert HTML so, dass nicht nur Links und Formulare, sondern jedes Element bei jedem Event HTTP-Requests mit beliebiger Methode senden und einen gewählten Teil der Seite durch das vom Server gelieferte HTML ersetzen kann. Damit belebt es den Hypermedia-Ansatz für Webanwendungen neu: Der Server rendert weiterhin HTML in der Sprache oder dem Framework, das er ohnehin nutzt, und der Browser erhält dynamisches Verhalten ohne JSON-API oder Client-Framework. Die Bibliothek ist komprimiert etwa 14 KB groß und hat keine Abhängigkeiten.\n\nDas Verhalten wird über Attribute wie hx-get, hx-post, hx-trigger, hx-target und hx-swap deklariert; Erweiterungen bringen WebSockets, Server-Sent Events und mehr. Typische Einsätze sind Suche während der Eingabe, Infinite Scrolling, Inline-Bearbeitung oder partielle Formular-Updates in Django-, Rails-, Laravel-, Go- oder Spring-Anwendungen. Für serverzentrierte Apps passt es hervorragend, stark zustandsbehaftete Client-Erlebnisse wie Offline-Editoren oder komplexe Drag-and-Drop-Oberflächen lassen sich mit einem JavaScript-Framework aber meist leichter umsetzen.",
+      "keywords": [
+        "Hypermedia",
+        "ajax",
+        "html",
+        "serverseitiges Rendering",
+        "Progressive Enhancement",
+        "JavaScript-Bibliothek"
+      ],
+      "rationale": "Eigenständiger Hypermedia-Ansatz, mit dem serverseitig gerenderte Apps ohne SPA-Framework interaktiv werden; kein anderes Projekt im Katalog geht diesen Weg."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2020-04-13",
+      "archived": false,
+      "openIssuesCount": 339,
+      "stargazersCount": 49676,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Distinctive hypermedia-driven approach that lets server-rendered apps add interactivity without a SPA framework; nothing else in the catalog takes this route."
+    },
+    "flag": "ok"
+  }
+}

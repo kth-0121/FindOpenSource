@@ -1,0 +1,113 @@
+{
+  "name": "ntfy",
+  "slug": "ntfy",
+  "description": "Simple HTTP-based publish/subscribe notification service that sends push notifications to phones and desktops from any script with a single PUT or POST request. Use the free public server or self-host it, for developers and homelab admins who want alerts without vendor lock-in.",
+  "repository": "https://github.com/binwiederhier/ntfy",
+  "website": "https://ntfy.sh",
+  "documentation": "https://docs.ntfy.sh/",
+  "categories": [
+    "monitoring",
+    "chat"
+  ],
+  "keywords": [
+    "push notifications",
+    "pub-sub",
+    "self-hosted",
+    "alerts",
+    "http api",
+    "webhooks"
+  ],
+  "longDescription": "ntfy (pronounced \"notify\") is a notification server built around topics: anything that can make an HTTP request, from a shell one-liner with curl to a CI pipeline or a home automation rule, can publish a message to a topic, and every phone, browser or desktop subscribed to that topic receives it as a push notification. There is no account required on the public ntfy.sh instance, and the same single Go binary can be run on your own server when you want the messages to stay private.\n\nMessages can carry titles, priorities, tags, click actions, file attachments and scheduled delivery, and subscribers can use the open source Android and iOS apps, the web app, or plain HTTP streaming, WebSocket and JSON APIs. Self-hosted instances add user accounts, access control on topics, rate limits and the option to forward to email or phone calls. It is commonly used for backup and cron job alerts, server monitoring, and home automation. ntfy is a notification pipe rather than a chat system or a full alerting platform, so deduplication, escalation and on-call schedules belong to the tools that send to it. The code is dual-licensed under Apache 2.0 and GPLv2.",
+  "languages": [
+    "Go",
+    "JavaScript"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "PUT이나 POST 요청 한 번으로 어떤 스크립트에서든 휴대폰과 데스크톱에 푸시 알림을 보내는 간단한 HTTP 기반 발행/구독 알림 서비스입니다. 무료 공개 서버를 쓰거나 직접 호스팅할 수 있어, 특정 업체에 묶이지 않고 알림을 받고 싶은 개발자와 홈랩 운영자에게 적합합니다.",
+      "longDescription": "ntfy(\"notify\"로 발음)는 토픽을 중심으로 동작하는 알림 서버입니다. curl 한 줄짜리 셸 명령부터 CI 파이프라인, 홈 오토메이션 규칙까지 HTTP 요청을 보낼 수 있는 것이라면 무엇이든 토픽에 메시지를 발행할 수 있고, 그 토픽을 구독한 휴대폰, 브라우저, 데스크톱은 이를 푸시 알림으로 받습니다. 공개 인스턴스인 ntfy.sh는 계정 없이 쓸 수 있으며, 메시지를 외부에 두고 싶지 않다면 같은 Go 단일 바이너리를 자신의 서버에서 실행하면 됩니다.\n\n메시지에는 제목, 우선순위, 태그, 클릭 동작, 첨부 파일, 예약 전송을 넣을 수 있고, 구독 측은 오픈소스 Android·iOS 앱, 웹 앱, 또는 HTTP 스트리밍·WebSocket·JSON API를 그대로 사용할 수 있습니다. 직접 호스팅하면 사용자 계정, 토픽별 접근 제어, 속도 제한, 이메일이나 전화로의 전달 기능도 쓸 수 있습니다. 백업과 cron 작업 알림, 서버 모니터링, 홈 오토메이션에 흔히 쓰입니다. ntfy는 채팅 시스템이나 완전한 경보 플랫폼이 아니라 알림을 전달하는 통로이므로, 중복 제거, 에스컬레이션, 온콜 일정 관리는 알림을 보내는 쪽 도구가 맡아야 합니다. 코드는 Apache 2.0과 GPLv2의 이중 라이선스로 제공됩니다.",
+      "keywords": [
+        "푸시 알림",
+        "발행/구독",
+        "셀프 호스팅",
+        "경보",
+        "http api",
+        "웹훅"
+      ],
+      "rationale": "스크립트와 서버에서 휴대폰으로 알림을 보내는 데 가장 널리 쓰이는 셀프 호스팅 푸시 알림 서비스로, 카탈로그의 모니터링 도구들과 자연스럽게 짝을 이루며 직접적인 대안은 더 단순한 Gotify 정도입니다."
+    },
+    "ja": {
+      "description": "PUT や POST のリクエスト1回で、どんなスクリプトからでもスマートフォンやデスクトップにプッシュ通知を送れる、シンプルな HTTP ベースの Pub/Sub 通知サービスです。無料の公開サーバーもセルフホストも選べ、ベンダーに縛られずに通知を受けたい開発者やホームラボ管理者に向いています。",
+      "longDescription": "ntfy（「notify」と発音）は、トピックを中心に動く通知サーバーです。curl を使ったシェルのワンライナーから CI パイプライン、ホームオートメーションのルールまで、HTTP リクエストを送れるものなら何でもトピックにメッセージを発行でき、そのトピックを購読しているスマートフォン、ブラウザー、デスクトップがプッシュ通知として受け取ります。公開インスタンスの ntfy.sh はアカウント不要で使え、メッセージを外部に置きたくない場合は同じ Go のシングルバイナリを自分のサーバーで動かせます。\n\nメッセージにはタイトル、優先度、タグ、クリック時のアクション、添付ファイル、配信予約を付けられ、購読側はオープンソースの Android・iOS アプリ、Web アプリ、あるいは HTTP ストリーミング・WebSocket・JSON の API をそのまま使えます。セルフホストではユーザーアカウント、トピック単位のアクセス制御、レート制限、メールや電話への転送も利用できます。バックアップや cron ジョブの通知、サーバー監視、ホームオートメーションでよく使われています。ntfy はチャットシステムでも本格的なアラート基盤でもなく通知の通り道なので、重複排除、エスカレーション、オンコール管理は送信側のツールに任せることになります。コードは Apache 2.0 と GPLv2 のデュアルライセンスです。",
+      "keywords": [
+        "プッシュ通知",
+        "Pub/Sub",
+        "セルフホスト",
+        "アラート",
+        "http api",
+        "Webhook"
+      ],
+      "rationale": "スクリプトやサーバーからスマートフォンへ通知を送る用途で最も広く使われているセルフホスト型プッシュ通知サービスです。カタログの監視ツールと自然に組み合わさり、直接の代替はよりシンプルな Gotify くらいです。"
+    },
+    "zh-CN": {
+      "description": "一个基于 HTTP 的简单发布/订阅通知服务，只需一次 PUT 或 POST 请求，就能从任意脚本向手机和桌面发送推送通知。可以使用免费的公共服务器，也可以自行托管，适合希望接收提醒又不想被厂商锁定的开发者和家庭实验室管理员。",
+      "longDescription": "ntfy（读作“notify”）是一个围绕“主题”运作的通知服务器：任何能发出 HTTP 请求的东西，从一行 curl 命令、CI 流水线到家庭自动化规则，都可以向某个主题发布消息，订阅了该主题的手机、浏览器或桌面就会以推送通知的形式收到。公共实例 ntfy.sh 无需注册账号即可使用；如果希望消息保持私密，可以在自己的服务器上运行同一个 Go 单文件程序。\n\n消息可以带有标题、优先级、标签、点击动作、文件附件和定时发送，订阅端可以使用开源的 Android 和 iOS 应用、Web 应用，或直接使用 HTTP 流、WebSocket 和 JSON API。自托管实例还支持用户账号、按主题的访问控制、速率限制，以及转发到邮件或电话。它常用于备份和 cron 任务提醒、服务器监控以及家庭自动化。ntfy 只是通知通道，而不是聊天系统或完整的告警平台，因此去重、升级和值班排班需要由发送通知的工具来负责。代码采用 Apache 2.0 与 GPLv2 双重许可。",
+      "keywords": [
+        "推送通知",
+        "发布订阅",
+        "自托管",
+        "告警",
+        "http api",
+        "webhook"
+      ],
+      "rationale": "从脚本和服务器向手机发送通知时最常用的自托管推送服务，与目录中的监控工具天然互补；直接的替代品只有更简单的 Gotify。"
+    },
+    "es": {
+      "description": "Servicio de notificaciones publicación/suscripción basado en HTTP que envía avisos push a móviles y escritorios desde cualquier script con una sola petición PUT o POST. Usa el servidor público gratuito o alójalo tú mismo; ideal para desarrolladores y administradores de homelab.",
+      "longDescription": "ntfy (se pronuncia \"notify\") es un servidor de notificaciones organizado en temas: cualquier cosa capaz de hacer una petición HTTP, desde una línea de shell con curl hasta un pipeline de CI o una regla de domótica, puede publicar un mensaje en un tema, y cada móvil, navegador o escritorio suscrito a ese tema lo recibe como notificación push. La instancia pública ntfy.sh no exige cuenta, y el mismo binario de Go puede ejecutarse en tu propio servidor cuando quieres que los mensajes sean privados.\n\nLos mensajes admiten título, prioridad, etiquetas, acciones al pulsar, adjuntos y entrega programada, y los suscriptores pueden usar las apps de código abierto para Android e iOS, la app web o directamente las APIs de streaming HTTP, WebSocket y JSON. Las instancias propias añaden cuentas de usuario, control de acceso por tema, límites de uso y reenvío a correo o llamadas telefónicas. Se usa a menudo para avisos de copias de seguridad y tareas cron, monitorización de servidores y domótica. ntfy es un canal de notificaciones, no un sistema de chat ni una plataforma completa de alertas, así que la deduplicación, la escalada y las guardias corresponden a las herramientas que le envían mensajes. El código tiene doble licencia, Apache 2.0 y GPLv2.",
+      "keywords": [
+        "notificaciones push",
+        "publicación/suscripción",
+        "autoalojado",
+        "alertas",
+        "api http",
+        "webhooks"
+      ],
+      "rationale": "El servicio de notificaciones push autoalojado más usado para enviar avisos desde scripts y servidores al móvil; encaja con las herramientas de monitorización del catálogo y su única alternativa directa es el más sencillo Gotify."
+    },
+    "de": {
+      "description": "Einfacher HTTP-basierter Publish/Subscribe-Benachrichtigungsdienst, der mit einem einzigen PUT- oder POST-Request aus jedem Skript Push-Nachrichten an Smartphone und Desktop schickt. Öffentlicher Gratisserver oder Self-Hosting – für Entwickler und Homelab-Admins.",
+      "longDescription": "ntfy (gesprochen „notify“) ist ein Benachrichtigungsserver, der um Topics herum aufgebaut ist: Alles, was einen HTTP-Request absetzen kann, vom curl-Einzeiler in der Shell über eine CI-Pipeline bis zur Hausautomations-Regel, kann eine Nachricht in ein Topic veröffentlichen, und jedes Smartphone, jeder Browser und jeder Desktop, der dieses Topic abonniert hat, erhält sie als Push-Benachrichtigung. Die öffentliche Instanz ntfy.sh funktioniert ohne Konto, und dasselbe einzelne Go-Binary lässt sich auf dem eigenen Server betreiben, wenn die Nachrichten privat bleiben sollen.\n\nNachrichten können Titel, Priorität, Tags, Klick-Aktionen, Dateianhänge und zeitversetzte Zustellung enthalten; Abonnenten nutzen die quelloffenen Apps für Android und iOS, die Web-App oder direkt die HTTP-Streaming-, WebSocket- und JSON-APIs. Selbst betriebene Instanzen bieten zusätzlich Benutzerkonten, Zugriffskontrolle pro Topic, Rate-Limits und die Weiterleitung per E-Mail oder Telefonanruf. Typische Einsätze sind Meldungen von Backups und Cronjobs, Servermonitoring und Hausautomation. ntfy ist ein Benachrichtigungskanal, kein Chatsystem und keine vollständige Alerting-Plattform; Deduplizierung, Eskalation und Bereitschaftspläne übernehmen die Werkzeuge, die an ntfy senden. Der Code steht unter einer Doppellizenz aus Apache 2.0 und GPLv2.",
+      "keywords": [
+        "Push-Benachrichtigungen",
+        "Publish/Subscribe",
+        "Self-Hosting",
+        "Alarme",
+        "http api",
+        "Webhooks"
+      ],
+      "rationale": "Der meistgenutzte selbst hostbare Push-Dienst, um Meldungen aus Skripten und von Servern aufs Smartphone zu schicken; ergänzt die Monitoring-Tools im Katalog, direkte Alternative ist nur das schlichtere Gotify."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2021-10-23",
+      "archived": false,
+      "openIssuesCount": 405,
+      "stargazersCount": 35944,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used self-hosted push notification service for sending alerts from scripts and servers to phones; it pairs naturally with the catalog's monitoring tools, and its only direct alternative is the simpler Gotify."
+    },
+    "flag": "ok"
+  }
+}

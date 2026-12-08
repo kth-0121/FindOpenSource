@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "스킬 빌더", body: "프롬프트 하나로 스킬 설치" },
         search: { title: "오픈소스 검색", body: "기능으로 오픈소스 찾기" },
-        categories: { title: "카테고리", body: "21개 분야 둘러보기" },
+        categories: { title: "카테고리", body: "22개 분야 둘러보기" },
         analyze: { title: "저장소 분석", body: "내 저장소가 쓰는 오픈소스" },
         compare: { title: "프로젝트 비교", body: "두 프로젝트 나란히 보기" },
         contribute: { title: "기여하기", body: "프로젝트 추천하기" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "모바일",
       description: "크로스플랫폼 모바일 앱을 만들기 위한 프레임워크입니다.",
     },
+    productivity: {
+      name: "생산성 & 협업",
+      description: "직접 호스팅할 수 있는 노트, 문서, 프로젝트 관리, CRM, 가계부 등 일상 업무용 앱입니다.",
+    },
     "ai-agents": {
       name: "AI 에이전트 및 에이전트 도구",
       description: "AI 에이전트를 만들고, 도구를 사용하게 하고, 실제 작업을 수행하도록 돕는 프레임워크와 인프라입니다.",
@@ -252,11 +256,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "Hugging Face 머신러닝",
-        description: "Hub 작업, 데이터셋, 모델 학습과 선택.",
+        description: "Hub 작업, 데이터셋, 모델 학습과 GPU 메모리 추정.",
         benefits: [
           "hf CLI로 Hub의 모델·데이터셋·Space를 관리",
           "Dataset Viewer API로 데이터셋을 탐색·검색·필터링",
-          "TRL로 후속 학습(SFT, DPO, GRPO)하고 벤치마크 점수로 작업에 맞는 모델 찾기",
+          "TRL로 후속 학습(SFT, DPO, GRPO)하고 모델에 필요한 GPU 메모리 추정하기",
         ],
       },
       shortform: {

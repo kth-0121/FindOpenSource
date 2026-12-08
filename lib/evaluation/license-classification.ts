@@ -22,6 +22,7 @@ const LICENSE_CLASS: Record<string, LicenseClass> = {
   "Unlicense": "permissive",
   "Zlib": "permissive",
   "PostgreSQL License": "permissive",
+  "PSF-2.0": "permissive",
   "MPL-2.0": "weak-copyleft",
   "LGPL-2.1": "weak-copyleft",
   "LGPL-3.0": "weak-copyleft",

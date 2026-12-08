@@ -1,0 +1,112 @@
+{
+  "name": "WordPress",
+  "slug": "wordpress",
+  "description": "The most widely used open source content management system, written in PHP and powering blogs, business sites, online stores and membership sites. Suited to site owners, agencies and developers who want a huge ecosystem of themes and plugins.",
+  "repository": "https://github.com/WordPress/WordPress",
+  "website": "https://wordpress.org",
+  "documentation": "https://developer.wordpress.org/",
+  "categories": [
+    "cms"
+  ],
+  "keywords": [
+    "cms",
+    "blogging",
+    "website builder",
+    "php",
+    "plugins",
+    "block editor"
+  ],
+  "longDescription": "WordPress started in 2003 as a blogging tool and has grown into a general-purpose CMS that runs a large share of all websites. Its core provides posts and pages, custom content types, a media library, user roles, comments, menus and a REST API, and the block editor lets people compose pages and, with block themes, entire site layouts visually. It runs on PHP with MySQL or MariaDB and is offered as a one-click install by most hosting providers.\n\nIts main strength is the ecosystem: tens of thousands of free plugins and themes add e-commerce through WooCommerce, SEO, forms, memberships, multilingual content and much more, and it can also act as a headless backend through the REST API. Plugin quality varies widely, so updates and security hygiene matter. This GitHub repository is a read-only mirror of the core build; development happens in the wordpress-develop repository and on Trac, with block editor work in the Gutenberg repository.",
+  "languages": [
+    "PHP",
+    "JavaScript"
+  ],
+  "license": "GPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "가장 널리 쓰이는 오픈소스 콘텐츠 관리 시스템으로, PHP로 작성되어 블로그, 회사 사이트, 온라인 상점, 회원제 사이트를 구동합니다. 방대한 테마와 플러그인 생태계를 원하는 사이트 운영자, 에이전시, 개발자에게 적합합니다.",
+      "longDescription": "WordPress는 2003년 블로그 도구로 시작해 전체 웹사이트의 상당 부분을 구동하는 범용 CMS로 성장했습니다. 코어에는 글과 페이지, 사용자 정의 콘텐츠 유형, 미디어 라이브러리, 사용자 역할, 댓글, 메뉴, REST API가 포함되어 있으며, 블록 에디터로 페이지를, 블록 테마를 쓰면 사이트 전체 레이아웃까지 시각적으로 구성할 수 있습니다. MySQL 또는 MariaDB와 함께 PHP에서 실행되며, 대부분의 호스팅 업체가 원클릭 설치를 제공합니다.\n\n가장 큰 강점은 생태계입니다. 수만 개의 무료 플러그인과 테마로 WooCommerce를 통한 전자상거래, SEO, 폼, 회원 관리, 다국어 콘텐츠 등을 더할 수 있고, REST API를 통해 헤드리스 백엔드로도 쓸 수 있습니다. 플러그인 품질은 천차만별이므로 업데이트와 보안 관리가 중요합니다. 이 GitHub 저장소는 코어 빌드의 읽기 전용 미러이며, 실제 개발은 wordpress-develop 저장소와 Trac에서, 블록 에디터 작업은 Gutenberg 저장소에서 이루어집니다.",
+      "keywords": [
+        "cms",
+        "블로그",
+        "웹사이트 빌더",
+        "php",
+        "플러그인",
+        "블록 에디터"
+      ],
+      "rationale": "웹에서 가장 널리 배포된 CMS로, 헤드리스와 정적 사이트 도구 위주인 cms 카테고리에 꼭 필요한 대표 프로젝트입니다."
+    },
+    "ja": {
+      "description": "最も広く使われているオープンソースのコンテンツ管理システムで、PHP で書かれ、ブログ、企業サイト、オンラインストア、会員制サイトを支えています。豊富なテーマとプラグインのエコシステムを求めるサイト運営者、制作会社、開発者に向いています。",
+      "longDescription": "WordPress は 2003 年にブログツールとして始まり、Web サイト全体の大きな割合を動かす汎用 CMS へと成長しました。コアには投稿と固定ページ、カスタムコンテンツタイプ、メディアライブラリ、ユーザー権限、コメント、メニュー、REST API が含まれ、ブロックエディターを使えばページを、ブロックテーマを使えばサイト全体のレイアウトまでを視覚的に組み立てられます。PHP と MySQL または MariaDB で動作し、ほとんどのホスティング事業者がワンクリックインストールを提供しています。\n\n最大の強みはエコシステムです。数万もの無料プラグインとテーマによって、WooCommerce による EC、SEO、フォーム、会員機能、多言語コンテンツなどを追加でき、REST API を通じてヘッドレスなバックエンドとしても使えます。プラグインの品質にはばらつきがあるため、アップデートとセキュリティ対策が重要です。この GitHub リポジトリはコアのビルドの読み取り専用ミラーで、開発は wordpress-develop リポジトリと Trac で、ブロックエディターの開発は Gutenberg リポジトリで行われています。",
+      "keywords": [
+        "cms",
+        "ブログ",
+        "サイトビルダー",
+        "php",
+        "プラグイン",
+        "ブロックエディター"
+      ],
+      "rationale": "Web で最も広く導入されている CMS であり、ヘッドレスや静的サイト向けツールが中心の cms カテゴリーに欠かせない代表的プロジェクトです。"
+    },
+    "zh-CN": {
+      "description": "使用最广泛的开源内容管理系统，基于 PHP 编写，支撑着博客、企业网站、网店和会员网站。适合希望利用庞大主题和插件生态的站长、建站公司和开发者。",
+      "longDescription": "WordPress 于 2003 年作为博客工具起步，如今已成长为驱动大量网站的通用 CMS。其核心提供文章和页面、自定义内容类型、媒体库、用户角色、评论、菜单和 REST API；借助区块编辑器可以可视化地编排页面，配合区块主题甚至可以编排整个网站布局。它运行在 PHP 和 MySQL 或 MariaDB 之上，大多数主机服务商都提供一键安装。\n\n它最大的优势在于生态：数以万计的免费插件和主题可以添加基于 WooCommerce 的电商、SEO、表单、会员、多语言内容等功能，也可以通过 REST API 作为无头后端使用。插件质量参差不齐，因此及时更新和安全维护很重要。这个 GitHub 仓库是核心构建的只读镜像；实际开发在 wordpress-develop 仓库和 Trac 上进行，区块编辑器则在 Gutenberg 仓库中开发。",
+      "keywords": [
+        "cms",
+        "博客",
+        "建站工具",
+        "php",
+        "插件",
+        "区块编辑器"
+      ],
+      "rationale": "网络上部署最广泛的 CMS，在以无头和静态站点工具为主的 cms 类别中是不可或缺的代表项目。"
+    },
+    "es": {
+      "description": "El sistema de gestión de contenidos de código abierto más usado, escrito en PHP, que impulsa blogs, webs corporativas, tiendas online y sitios de membresía. Para propietarios de sitios, agencias y desarrolladores que buscan un enorme ecosistema de temas y plugins.",
+      "longDescription": "WordPress nació en 2003 como herramienta para blogs y se ha convertido en un CMS de uso general que mueve una gran parte de todos los sitios web. Su núcleo ofrece entradas y páginas, tipos de contenido personalizados, biblioteca de medios, roles de usuario, comentarios, menús y una API REST, y el editor de bloques permite componer páginas de forma visual y, con temas de bloques, el diseño completo del sitio. Funciona con PHP y MySQL o MariaDB, y la mayoría de los proveedores de hosting lo instalan con un clic.\n\nSu gran baza es el ecosistema: decenas de miles de plugins y temas gratuitos añaden comercio electrónico con WooCommerce, SEO, formularios, membresías, contenido multilingüe y mucho más, y también puede funcionar como backend headless mediante la API REST. La calidad de los plugins varía mucho, así que las actualizaciones y la higiene de seguridad importan. Este repositorio de GitHub es un espejo de solo lectura del código compilado del núcleo; el desarrollo ocurre en el repositorio wordpress-develop y en Trac, y el del editor de bloques en el repositorio de Gutenberg.",
+      "keywords": [
+        "cms",
+        "blogs",
+        "creador de sitios web",
+        "php",
+        "plugins",
+        "editor de bloques"
+      ],
+      "rationale": "El CMS más desplegado de la web y un proyecto representativo imprescindible para la categoría cms, que por lo demás se inclina hacia herramientas headless y de sitios estáticos."
+    },
+    "de": {
+      "description": "Das meistgenutzte Open-Source-Content-Management-System, geschrieben in PHP, für Blogs, Firmenwebsites, Onlineshops und Mitgliederseiten. Für Websitebetreiber, Agenturen und Entwickler, die ein riesiges Ökosystem aus Themes und Plugins nutzen wollen.",
+      "longDescription": "WordPress begann 2003 als Blogging-Werkzeug und ist zu einem universellen CMS gewachsen, das einen großen Teil aller Websites betreibt. Der Kern bietet Beiträge und Seiten, eigene Inhaltstypen, eine Mediathek, Benutzerrollen, Kommentare, Menüs und eine REST-API; mit dem Block-Editor lassen sich Seiten und, mit Block-Themes, ganze Website-Layouts visuell gestalten. Es läuft mit PHP und MySQL oder MariaDB und wird von den meisten Hostern als Ein-Klick-Installation angeboten.\n\nDie größte Stärke ist das Ökosystem: Zehntausende kostenlose Plugins und Themes ergänzen E-Commerce über WooCommerce, SEO, Formulare, Mitgliederbereiche, mehrsprachige Inhalte und vieles mehr, und über die REST-API kann es auch als Headless-Backend dienen. Die Qualität der Plugins schwankt stark, daher sind Updates und Sicherheitspflege wichtig. Dieses GitHub-Repository ist ein schreibgeschützter Spiegel des Core-Builds; entwickelt wird im Repository wordpress-develop und auf Trac, der Block-Editor im Gutenberg-Repository.",
+      "keywords": [
+        "CMS",
+        "Blogging",
+        "Website-Baukasten",
+        "PHP",
+        "Plugins",
+        "Block-Editor"
+      ],
+      "rationale": "Das am weitesten verbreitete CMS im Web und ein unverzichtbares Aushängeschild der CMS-Kategorie, die sonst eher auf Headless- und Static-Site-Werkzeuge setzt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2011-12-01",
+      "archived": false,
+      "openIssuesCount": 3,
+      "stargazersCount": 21576,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The most widely deployed CMS on the web and an essential representative project for the cms category, which otherwise leans toward headless and static-site tools."
+    },
+    "flag": "ok"
+  }
+}

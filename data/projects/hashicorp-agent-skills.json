@@ -1,0 +1,111 @@
+{
+  "name": "HashiCorp Agent Skills",
+  "slug": "hashicorp-agent-skills",
+  "description": "Official HashiCorp Agent Skills for Terraform and Packer: writing and testing configurations, building providers and baking machine images.",
+  "longDescription": "HashiCorp's official pack groups 20 skills into two product bundles. The Terraform bundle has 16: terraform-style-guide, terraform-test and refactor-module for writing, testing and organizing configuration, terraform-stacks, terraform-policy and terraform-search-import for newer features such as Stacks, HCL policies and bulk import, and a large provider-development set built on the Plugin Framework, from new-terraform-provider and provider-resources to provider-test-patterns, run-acceptance-tests and provider-framework-migration for moving off SDKv2. The Packer bundle covers aws-ami-builder, azure-image-builder, windows-builder and push-to-registry for HCP Packer.\n\nIt is most useful to provider authors and teams that maintain Terraform modules; if you only write small configurations, the style guide and test skills are the main draw. Contributions are limited to HashiCorp staff for now, and some skills, such as terraform-stacks and push-to-registry, assume HCP products.",
+  "repository": "https://github.com/hashicorp/agent-skills",
+  "website": "https://skills.sh/hashicorp/agent-skills",
+  "categories": [
+    "devops",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "terraform",
+    "packer",
+    "infrastructure-as-code",
+    "terraform-provider"
+  ],
+  "languages": [
+    "HCL"
+  ],
+  "license": "MPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Terraform과 Packer를 위한 HashiCorp 공식 Agent Skills: 구성 작성과 테스트, 프로바이더 개발, 머신 이미지 빌드.",
+      "longDescription": "HashiCorp의 공식 팩은 20개 스킬을 두 개의 제품 번들로 나눕니다. Terraform 번들에는 16개가 있습니다. terraform-style-guide, terraform-test, refactor-module은 구성을 작성하고 테스트하고 정리하는 일을, terraform-stacks, terraform-policy, terraform-search-import는 Stacks, HCL 정책, 대량 가져오기 같은 새 기능을 다룹니다. 여기에 Plugin Framework 기반의 프로바이더 개발 스킬이 대거 포함되어 있어, new-terraform-provider와 provider-resources부터 provider-test-patterns, run-acceptance-tests, 그리고 SDKv2에서 벗어나기 위한 provider-framework-migration까지 있습니다. Packer 번들은 aws-ami-builder, azure-image-builder, windows-builder, HCP Packer용 push-to-registry로 구성됩니다.\n\n프로바이더 개발자와 Terraform 모듈을 관리하는 팀에 가장 유용합니다. 작은 구성만 작성한다면 스타일 가이드와 테스트 스킬이 주된 이유가 될 것입니다. 현재는 HashiCorp 내부 인원만 기여할 수 있고, terraform-stacks와 push-to-registry처럼 HCP 제품을 전제로 하는 스킬도 있습니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "Terraform",
+        "Packer",
+        "코드형 인프라",
+        "Terraform 프로바이더"
+      ],
+      "rationale": "Terraform과 Packer에 대한 공식 스킬로, 특히 Plugin Framework 기반 프로바이더 개발 범위가 넓습니다. 일반 Terraform 사용자에게는 일부 스킬만 필요합니다."
+    },
+    "ja": {
+      "description": "Terraform と Packer 向けの HashiCorp 公式 Agent Skills。設定の記述とテスト、プロバイダー開発、マシンイメージのビルド。",
+      "longDescription": "HashiCorp の公式パックは、20 のスキルを二つの製品バンドルにまとめています。Terraform バンドルは 16 個で、terraform-style-guide、terraform-test、refactor-module が設定の記述・テスト・整理を、terraform-stacks、terraform-policy、terraform-search-import が Stacks、HCL ポリシー、一括インポートといった新しい機能を扱います。さらに Plugin Framework ベースのプロバイダー開発スキルが充実しており、new-terraform-provider や provider-resources から provider-test-patterns、run-acceptance-tests、SDKv2 からの移行を助ける provider-framework-migration まで揃っています。Packer バンドルは aws-ami-builder、azure-image-builder、windows-builder と、HCP Packer 向けの push-to-registry です。\n\n最も役立つのはプロバイダーの開発者と Terraform モジュールを保守するチームです。小さな設定を書くだけなら、主な価値はスタイルガイドとテストのスキルでしょう。現時点でコントリビュートできるのは HashiCorp 社内の人だけで、terraform-stacks や push-to-registry のように HCP 製品を前提とするスキルもあります。",
+      "keywords": [
+        "エージェントスキル",
+        "Terraform",
+        "Packer",
+        "Infrastructure as Code",
+        "Terraform プロバイダー"
+      ],
+      "rationale": "Terraform と Packer の公式スキルで、特に Plugin Framework によるプロバイダー開発を幅広くカバーします。一般的な Terraform ユーザーに必要なのは一部のスキルだけです。"
+    },
+    "zh-CN": {
+      "description": "面向 Terraform 和 Packer 的 HashiCorp 官方 Agent Skills：编写和测试配置、开发 provider、构建机器镜像。",
+      "longDescription": "HashiCorp 的官方技能包把 20 个技能分成两个产品套件。Terraform 套件有 16 个：terraform-style-guide、terraform-test 和 refactor-module 负责编写、测试和整理配置，terraform-stacks、terraform-policy 和 terraform-search-import 面向 Stacks、HCL 策略和批量导入等较新的功能，另外还有一大组基于 Plugin Framework 的 provider 开发技能，从 new-terraform-provider、provider-resources 到 provider-test-patterns、run-acceptance-tests，以及帮助摆脱 SDKv2 的 provider-framework-migration。Packer 套件包括 aws-ami-builder、azure-image-builder、windows-builder，以及面向 HCP Packer 的 push-to-registry。\n\n它对 provider 作者和维护 Terraform 模块的团队最有用；如果你只写小型配置，主要价值在风格指南和测试技能上。目前只有 HashiCorp 内部人员可以贡献代码，terraform-stacks 和 push-to-registry 等技能默认你在使用 HCP 产品。",
+      "keywords": [
+        "智能体技能",
+        "Terraform",
+        "Packer",
+        "基础设施即代码",
+        "Terraform Provider"
+      ],
+      "rationale": "Terraform 和 Packer 的官方技能，在基于 Plugin Framework 的 provider 开发上覆盖尤其全面；普通 Terraform 用户只会用到其中一部分。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de HashiCorp para Terraform y Packer: escribir y probar configuraciones, crear providers y generar imágenes de máquina.",
+      "longDescription": "El paquete oficial de HashiCorp agrupa 20 skills en dos bundles de producto. El de Terraform tiene 16: terraform-style-guide, terraform-test y refactor-module para escribir, probar y organizar la configuración; terraform-stacks, terraform-policy y terraform-search-import para funciones más nuevas como Stacks, políticas en HCL e importación masiva; y un amplio bloque de desarrollo de providers con el Plugin Framework, desde new-terraform-provider y provider-resources hasta provider-test-patterns, run-acceptance-tests y provider-framework-migration para dejar atrás SDKv2. El bundle de Packer incluye aws-ami-builder, azure-image-builder, windows-builder y push-to-registry para HCP Packer.\n\nResulta más útil para quienes desarrollan providers y para equipos que mantienen módulos de Terraform; si solo escribes configuraciones pequeñas, lo principal son la guía de estilo y las skills de pruebas. Por ahora solo el personal de HashiCorp puede contribuir, y algunas skills, como terraform-stacks y push-to-registry, dan por hecho productos HCP.",
+      "keywords": [
+        "skills de agentes",
+        "Terraform",
+        "Packer",
+        "infraestructura como código",
+        "providers de Terraform"
+      ],
+      "rationale": "Skills oficiales para Terraform y Packer, especialmente completas en el desarrollo de providers con el Plugin Framework; a un usuario normal de Terraform solo le sirve una parte."
+    },
+    "de": {
+      "description": "Offizielle HashiCorp Agent Skills für Terraform und Packer: Konfigurationen schreiben und testen, Provider entwickeln und Maschinen-Images bauen.",
+      "longDescription": "HashiCorps offizielles Paket teilt 20 Skills auf zwei Produkt-Bundles auf. Das Terraform-Bundle umfasst 16: terraform-style-guide, terraform-test und refactor-module zum Schreiben, Testen und Strukturieren von Konfigurationen, terraform-stacks, terraform-policy und terraform-search-import für neuere Funktionen wie Stacks, HCL-Policies und Massenimport, dazu ein großer Block zur Provider-Entwicklung mit dem Plugin Framework, von new-terraform-provider und provider-resources bis zu provider-test-patterns, run-acceptance-tests und provider-framework-migration für den Abschied von SDKv2. Das Packer-Bundle bietet aws-ami-builder, azure-image-builder, windows-builder und push-to-registry für HCP Packer.\n\nAm meisten bringt es Provider-Entwicklern und Teams, die Terraform-Module pflegen; wer nur kleine Konfigurationen schreibt, profitiert vor allem vom Styleguide und den Test-Skills. Beiträge sind vorerst HashiCorp-Mitarbeitenden vorbehalten, und einige Skills wie terraform-stacks und push-to-registry setzen HCP-Produkte voraus.",
+      "keywords": [
+        "Agenten-Skills",
+        "Terraform",
+        "Packer",
+        "Infrastructure as Code",
+        "Terraform-Provider"
+      ],
+      "rationale": "Offizielle Skills für Terraform und Packer, besonders umfassend bei der Provider-Entwicklung mit dem Plugin Framework; normale Terraform-Nutzer brauchen nur einen Teil davon."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-04",
+      "repoCreatedAt": "2025-11-08",
+      "archived": false,
+      "openIssuesCount": 13,
+      "stargazersCount": 950,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 64,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official Terraform and Packer skills, unusually thorough on provider development with the Plugin Framework; everyday Terraform users will need only a few of them."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

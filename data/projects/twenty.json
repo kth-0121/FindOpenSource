@@ -1,0 +1,116 @@
+{
+  "name": "Twenty",
+  "slug": "twenty",
+  "description": "Open source CRM built as a modern, customizable alternative to Salesforce, with a data model you can extend through the UI or as code. For teams that want to self-host their customer data and shape the CRM around their own sales process.",
+  "repository": "https://github.com/twentyhq/twenty",
+  "website": "https://twenty.com",
+  "documentation": "https://docs.twenty.com",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "crm",
+    "salesforce alternative",
+    "sales pipeline",
+    "customer data",
+    "self-hosted",
+    "typescript"
+  ],
+  "longDescription": "Twenty is a customer relationship management platform written in TypeScript that aims to give companies the flexibility of a large commercial CRM without locking their customer data into a proprietary service. It tracks companies, people, opportunities, notes and tasks in a spreadsheet-like interface, and it can be used on the hosted cloud service or self-hosted with Docker on top of PostgreSQL.\n\nIts distinguishing idea is a fully customizable data model: teams can add their own objects, fields and views, and developers can define those objects as code with the Twenty CLI and SDK, then version and ship them like the rest of their stack. Workflows, email and calendar sync, and generated REST and GraphQL APIs cover automation and integration. Most of the code is under AGPL-3.0, while certain files marked as Enterprise are under a separate commercial license and the developer SDK packages are MIT; the ecosystem of third-party integrations is still smaller than that of long-established CRMs.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "twenty-sdk"
+    ]
+  },
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Salesforce를 대체할 현대적이고 유연한 오픈소스 CRM으로, 데이터 모델을 UI나 코드로 자유롭게 확장할 수 있습니다. 고객 데이터를 직접 호스팅하고 자신들의 영업 프로세스에 맞춰 CRM을 구성하려는 팀을 위한 도구입니다.",
+      "longDescription": "Twenty는 TypeScript로 작성된 고객 관계 관리(CRM) 플랫폼으로, 대형 상용 CRM 수준의 유연성을 제공하면서도 고객 데이터를 독점 서비스에 묶어 두지 않는 것을 목표로 합니다. 회사, 사람, 영업 기회, 메모, 할 일을 스프레드시트처럼 다룰 수 있는 화면에서 관리하며, 호스팅 클라우드 서비스로 쓰거나 PostgreSQL 기반으로 Docker를 이용해 직접 호스팅할 수 있습니다.\n\n가장 큰 특징은 완전히 커스터마이즈할 수 있는 데이터 모델입니다. 팀은 자체 객체, 필드, 뷰를 추가할 수 있고, 개발자는 Twenty CLI와 SDK로 이런 객체를 코드로 정의한 뒤 다른 코드처럼 버전 관리하고 배포할 수 있습니다. 워크플로, 이메일·캘린더 동기화, 자동 생성되는 REST 및 GraphQL API가 자동화와 연동을 담당합니다. 코드 대부분은 AGPL-3.0이지만 Enterprise로 표시된 일부 파일은 별도의 상용 라이선스를, 개발자용 SDK 패키지는 MIT 라이선스를 따릅니다. 서드파티 연동 생태계는 오래된 CRM에 비해 아직 작은 편입니다.",
+      "keywords": [
+        "crm",
+        "salesforce 대안",
+        "영업 파이프라인",
+        "고객 데이터",
+        "셀프 호스팅",
+        "typescript"
+      ],
+      "rationale": "가장 인기 있는 오픈소스 CRM 중 하나로, 새로 만든 생산성 카테고리에서 CRM 영역을 대표하며 카탈로그에 비슷한 프로젝트가 없습니다."
+    },
+    "ja": {
+      "description": "Salesforce の代わりとなるモダンでカスタマイズ性の高いオープンソース CRM で、データモデルを UI からもコードからも拡張できます。顧客データを自社でホストし、自分たちの営業プロセスに合わせて CRM を形作りたいチーム向けです。",
+      "longDescription": "Twenty は TypeScript で書かれた顧客関係管理(CRM)プラットフォームで、大規模な商用 CRM並みの柔軟性を提供しつつ、顧客データを独自サービスに閉じ込めないことを目指しています。企業、人物、商談、メモ、タスクをスプレッドシートのような画面で管理でき、ホスト型のクラウドサービスとして使うことも、PostgreSQL を基盤に Docker でセルフホストすることもできます。\n\n最大の特徴は自由にカスタマイズできるデータモデルです。チームは独自のオブジェクト、フィールド、ビューを追加でき、開発者は Twenty CLI と SDK を使ってそれらをコードとして定義し、他のコードと同じようにバージョン管理してデプロイできます。ワークフロー、メールやカレンダーの同期、自動生成される REST / GraphQL API が自動化と連携を支えます。コードの大部分は AGPL-3.0 ですが、Enterprise と明記された一部のファイルは別の商用ライセンス、開発者向け SDK パッケージは MIT です。サードパーティ連携のエコシステムは、歴史の長い CRM と比べるとまだ小さめです。",
+      "keywords": [
+        "crm",
+        "salesforce 代替",
+        "営業パイプライン",
+        "顧客データ",
+        "セルフホスト",
+        "typescript"
+      ],
+      "rationale": "最も人気のあるオープンソース CRM のひとつで、新設の生産性カテゴリで CRM 分野を担う存在です。カタログに類似プロジェクトはありません。"
+    },
+    "zh-CN": {
+      "description": "一款现代、可高度定制的开源 CRM，定位为 Salesforce 的替代品，数据模型既可以在界面中扩展，也可以用代码定义。适合希望自托管客户数据、并按自身销售流程打造 CRM 的团队。",
+      "longDescription": "Twenty 是一个用 TypeScript 编写的客户关系管理平台，目标是在提供大型商业 CRM 那样的灵活性的同时，不把客户数据锁在专有服务里。它以类似电子表格的界面管理公司、联系人、商机、笔记和任务，既可以使用官方托管的云服务，也可以基于 PostgreSQL 用 Docker 自行部署。\n\n它最大的特点是完全可定制的数据模型：团队可以添加自己的对象、字段和视图，开发者还能通过 Twenty CLI 和 SDK 以代码形式定义这些对象，并像其他代码一样进行版本管理和发布。工作流、邮件与日历同步，以及自动生成的 REST 和 GraphQL API 负责自动化与集成。大部分代码采用 AGPL-3.0，但标注为 Enterprise 的部分文件适用单独的商业许可，开发者 SDK 包则采用 MIT 许可；与老牌 CRM 相比，其第三方集成生态仍然较小。",
+      "keywords": [
+        "crm",
+        "salesforce 替代",
+        "销售管道",
+        "客户数据",
+        "自托管",
+        "typescript"
+      ],
+      "rationale": "最受欢迎的开源 CRM 之一，在新设立的生产力类别中代表 CRM 方向，目录中没有类似项目。"
+    },
+    "es": {
+      "description": "CRM de código abierto concebido como alternativa moderna y personalizable a Salesforce, con un modelo de datos ampliable desde la interfaz o como código. Para equipos que quieren alojar sus datos de clientes y adaptar el CRM a su propio proceso de ventas.",
+      "longDescription": "Twenty es una plataforma de gestión de relaciones con clientes escrita en TypeScript que busca ofrecer la flexibilidad de un gran CRM comercial sin encerrar los datos de clientes en un servicio propietario. Gestiona empresas, personas, oportunidades, notas y tareas en una interfaz similar a una hoja de cálculo, y puede usarse como servicio en la nube o autoalojarse con Docker sobre PostgreSQL.\n\nSu rasgo distintivo es un modelo de datos totalmente personalizable: los equipos pueden añadir sus propios objetos, campos y vistas, y los desarrolladores pueden definirlos como código con la CLI y el SDK de Twenty para versionarlos y desplegarlos como el resto de su stack. Los flujos de trabajo, la sincronización de correo y calendario y las API REST y GraphQL generadas automáticamente cubren la automatización y la integración. La mayor parte del código está bajo AGPL-3.0, aunque ciertos archivos marcados como Enterprise tienen una licencia comercial aparte y los paquetes del SDK para desarrolladores son MIT; el ecosistema de integraciones de terceros todavía es menor que el de los CRM consolidados.",
+      "keywords": [
+        "crm",
+        "alternativa a salesforce",
+        "embudo de ventas",
+        "datos de clientes",
+        "autoalojado",
+        "typescript"
+      ],
+      "rationale": "Uno de los CRM de código abierto más populares; representa el ámbito CRM en la nueva categoría de productividad y no tiene equivalente en el catálogo."
+    },
+    "de": {
+      "description": "Open-Source-CRM als moderne, anpassbare Alternative zu Salesforce, dessen Datenmodell sich über die Oberfläche oder als Code erweitern lässt. Für Teams, die ihre Kundendaten selbst hosten und das CRM an den eigenen Vertriebsprozess anpassen wollen.",
+      "longDescription": "Twenty ist eine in TypeScript geschriebene Plattform für Kundenbeziehungsmanagement, die die Flexibilität eines großen kommerziellen CRM bieten will, ohne Kundendaten in einem proprietären Dienst einzuschließen. Unternehmen, Personen, Verkaufschancen, Notizen und Aufgaben werden in einer tabellenähnlichen Oberfläche verwaltet; genutzt wird Twenty entweder als gehosteter Cloud-Dienst oder selbst gehostet mit Docker auf Basis von PostgreSQL.\n\nKennzeichnend ist das vollständig anpassbare Datenmodell: Teams können eigene Objekte, Felder und Ansichten anlegen, und Entwickler definieren diese Objekte mit der Twenty-CLI und dem SDK als Code, den sie wie den Rest ihres Stacks versionieren und ausrollen. Workflows, E-Mail- und Kalendersynchronisation sowie automatisch erzeugte REST- und GraphQL-APIs decken Automatisierung und Integration ab. Der Großteil des Codes steht unter AGPL-3.0, bestimmte als Enterprise markierte Dateien unterliegen jedoch einer separaten kommerziellen Lizenz, und die SDK-Pakete für Entwickler sind MIT-lizenziert. Das Ökosystem an Drittanbieter-Integrationen ist noch kleiner als bei etablierten CRMs.",
+      "keywords": [
+        "crm",
+        "Salesforce-Alternative",
+        "Vertriebspipeline",
+        "Kundendaten",
+        "Self-Hosting",
+        "typescript"
+      ],
+      "rationale": "Eines der beliebtesten Open-Source-CRMs; vertritt den CRM-Bereich in der neuen Produktivitätskategorie und hat kein Gegenstück im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-12-01",
+      "archived": false,
+      "openIssuesCount": 163,
+      "stargazersCount": 61953,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most popular open source CRMs; anchors the CRM side of the new productivity category with no comparable project in the catalog."
+    },
+    "flag": "ok"
+  }
+}

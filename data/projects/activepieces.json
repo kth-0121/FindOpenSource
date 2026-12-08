@@ -1,0 +1,111 @@
+{
+  "name": "Activepieces",
+  "slug": "activepieces",
+  "description": "Open source, self-hostable workflow automation platform and Zapier alternative with a no-code flow builder, hundreds of integrations and AI agent steps. Integrations are TypeScript packages that also work as MCP servers. For teams automating business processes.",
+  "repository": "https://github.com/activepieces/activepieces",
+  "website": "https://www.activepieces.com",
+  "documentation": "https://www.activepieces.com/docs",
+  "categories": [
+    "automation"
+  ],
+  "keywords": [
+    "workflow automation",
+    "zapier alternative",
+    "no-code",
+    "integrations",
+    "ai agents",
+    "mcp"
+  ],
+  "longDescription": "Activepieces is a workflow automation tool in the spirit of Zapier and Make: users connect apps through triggers and actions in a visual builder, adding branches, loops, code steps, human approval steps and AI agents, and run the flows on the hosted cloud or on their own servers with Docker. It aims to be approachable for non-technical teams while remaining extensible for developers.\n\nIntegrations, called pieces, are written as type-safe TypeScript packages, published to npm and contributed largely by the community, so hundreds of services are covered and new ones can be built and versioned like ordinary code. The same pieces are exposed as MCP servers, letting AI assistants and agents call those integrations as tools. The core is MIT-licensed, which is unusually permissive for this category; code under the ee directories, used for enterprise features such as advanced user management and embedding, is under a separate commercial license. As with other automation platforms, very high-volume or complex data pipelines are usually better served by dedicated orchestration tools.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "노코드 플로 빌더, 수백 가지 연동, AI 에이전트 단계를 갖춘 셀프 호스팅 가능한 오픈소스 워크플로 자동화 플랫폼이자 Zapier 대안입니다. 연동은 MCP 서버로도 쓸 수 있는 TypeScript 패키지로 제공됩니다. 업무 프로세스를 자동화하려는 팀을 위한 도구입니다.",
+      "longDescription": "Activepieces는 Zapier나 Make와 같은 계열의 워크플로 자동화 도구입니다. 사용자는 비주얼 빌더에서 트리거와 액션으로 앱을 연결하고 분기, 반복, 코드 단계, 사람의 승인 단계, AI 에이전트를 추가할 수 있으며, 이렇게 만든 플로를 호스팅 클라우드나 Docker로 구축한 자체 서버에서 실행합니다. 비개발 팀도 쉽게 쓸 수 있으면서 개발자에게는 확장성을 제공하는 것을 목표로 합니다.\n\n피스(piece)라고 부르는 연동은 타입 안전한 TypeScript 패키지로 작성되어 npm에 배포되며 상당수가 커뮤니티 기여로 만들어집니다. 덕분에 수백 개의 서비스를 지원하고, 새 연동도 일반 코드처럼 만들고 버전 관리할 수 있습니다. 같은 피스가 MCP 서버로도 노출되므로 AI 어시스턴트와 에이전트가 이 연동을 도구로 호출할 수 있습니다. 코어는 MIT 라이선스로 이 분야에서는 드물게 관대한 편이며, 고급 사용자 관리나 임베딩 같은 엔터프라이즈 기능에 쓰이는 ee 디렉터리의 코드는 별도의 상용 라이선스를 따릅니다. 다른 자동화 플랫폼과 마찬가지로, 매우 대용량이거나 복잡한 데이터 파이프라인에는 전용 오케스트레이션 도구가 더 적합한 경우가 많습니다.",
+      "keywords": [
+        "워크플로 자동화",
+        "zapier 대안",
+        "노코드",
+        "연동",
+        "ai 에이전트",
+        "mcp"
+      ],
+      "rationale": "n8n과 상당 부분 겹치지만 MIT 라이선스 코어와 TypeScript 패키지 기반 연동 방식으로 차별화되어, 카탈로그 자동화 도구 중 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "ノーコードのフロービルダー、数百の連携、AI エージェントのステップを備えた、セルフホスト可能なオープンソースのワークフロー自動化プラットフォームで、Zapier の代替です。連携は MCP サーバーとしても使える TypeScript パッケージです。業務プロセスを自動化したいチーム向けです。",
+      "longDescription": "Activepieces は Zapier や Make と同系統のワークフロー自動化ツールです。ビジュアルビルダー上でトリガーとアクションによってアプリを結び、分岐、ループ、コードステップ、人による承認ステップ、AI エージェントを加えられ、作ったフローはホスト型クラウドか、Docker で構築した自前のサーバーで実行します。非エンジニアのチームにも扱いやすく、開発者にとっては拡張しやすいことを目指しています。\n\nピース(piece)と呼ばれる連携は型安全な TypeScript パッケージとして書かれ、npm に公開されており、その多くはコミュニティからの貢献です。そのため数百のサービスに対応し、新しい連携も通常のコードと同じように作成・バージョン管理できます。同じピースは MCP サーバーとしても公開されるため、AI アシスタントやエージェントがそれらの連携をツールとして呼び出せます。コアは MIT ライセンスで、この分野としては珍しく寛容です。一方、高度なユーザー管理や埋め込みといったエンタープライズ機能に使われる ee ディレクトリのコードは別の商用ライセンスです。他の自動化プラットフォームと同様、非常に大量または複雑なデータパイプラインには専用のオーケストレーションツールのほうが向いていることが多いでしょう。",
+      "keywords": [
+        "ワークフロー自動化",
+        "zapier 代替",
+        "ノーコード",
+        "連携",
+        "ai エージェント",
+        "mcp"
+      ],
+      "rationale": "n8n とかなり重なりますが、MIT ライセンスのコアと TypeScript パッケージによる連携で差別化されており、カタログの自動化ツールの中で良い追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "开源、可自托管的工作流自动化平台和 Zapier 替代品，提供无代码流程构建器、数百种集成和 AI 智能体步骤。集成以 TypeScript 包的形式提供，同时可作为 MCP 服务器使用。适合需要自动化业务流程的团队。",
+      "longDescription": "Activepieces 是一款与 Zapier、Make 同类的工作流自动化工具：用户在可视化构建器中通过触发器和动作连接各种应用，并可加入分支、循环、代码步骤、人工审批步骤和 AI 智能体，然后在官方云服务或用 Docker 自建的服务器上运行这些流程。它力求让非技术团队也能轻松上手，同时为开发者保留扩展能力。\n\n被称为 piece 的集成以类型安全的 TypeScript 包编写并发布到 npm，其中很大一部分由社区贡献，因此覆盖了数百种服务，新的集成也能像普通代码一样开发和进行版本管理。这些 piece 同时以 MCP 服务器的形式提供，AI 助手和智能体可以把这些集成当作工具调用。核心代码采用 MIT 许可，这在同类产品中相当宽松；而用于高级用户管理、嵌入等企业功能的 ee 目录代码则适用单独的商业许可。与其他自动化平台一样，超大数据量或复杂的数据管道通常更适合交给专门的编排工具。",
+      "keywords": [
+        "工作流自动化",
+        "zapier 替代",
+        "无代码",
+        "集成",
+        "ai 智能体",
+        "mcp"
+      ],
+      "rationale": "与 n8n 有较多重叠，但凭借 MIT 许可的核心和基于 TypeScript 包的集成方式形成差异，是目录中自动化工具的一个不错补充。"
+    },
+    "es": {
+      "description": "Plataforma de automatización de flujos de trabajo de código abierto y autoalojable, alternativa a Zapier, con editor de flujos sin código, cientos de integraciones y pasos con agentes de IA. Las integraciones son paquetes TypeScript que también sirven como servidores MCP.",
+      "longDescription": "Activepieces es una herramienta de automatización de flujos de trabajo en la línea de Zapier y Make: los usuarios conectan aplicaciones mediante disparadores y acciones en un editor visual, añaden ramas, bucles, pasos de código, aprobaciones humanas y agentes de IA, y ejecutan los flujos en la nube alojada o en sus propios servidores con Docker. Busca ser accesible para equipos no técnicos sin dejar de ser ampliable para desarrolladores.\n\nLas integraciones, llamadas pieces, se escriben como paquetes TypeScript con tipado seguro, se publican en npm y en gran parte las aporta la comunidad, de modo que cubren cientos de servicios y las nuevas pueden crearse y versionarse como código normal. Esas mismas pieces se exponen como servidores MCP, lo que permite a asistentes y agentes de IA usarlas como herramientas. El núcleo tiene licencia MIT, algo poco habitual por lo permisivo en esta categoría; el código de los directorios ee, usado para funciones empresariales como la gestión avanzada de usuarios o la incrustación, tiene una licencia comercial aparte. Como en otras plataformas de automatización, los pipelines de datos de gran volumen o muy complejos suelen encajar mejor en herramientas de orquestación específicas.",
+      "keywords": [
+        "automatización de flujos",
+        "alternativa a zapier",
+        "sin código",
+        "integraciones",
+        "agentes de ia",
+        "mcp"
+      ],
+      "rationale": "Se solapa bastante con n8n, pero se diferencia por su núcleo con licencia MIT y sus integraciones como paquetes TypeScript; una buena opción adicional entre las herramientas de automatización."
+    },
+    "de": {
+      "description": "Selbst hostbare Open-Source-Plattform für Workflow-Automatisierung und Zapier-Alternative mit No-Code-Editor, Hunderten Integrationen und KI-Agenten-Schritten. Integrationen sind TypeScript-Pakete, die auch als MCP-Server dienen. Für Teams, die Geschäftsprozesse automatisieren.",
+      "longDescription": "Activepieces ist ein Werkzeug zur Workflow-Automatisierung im Stil von Zapier und Make: Nutzer verbinden Anwendungen in einem visuellen Editor über Trigger und Aktionen, ergänzen Verzweigungen, Schleifen, Code-Schritte, menschliche Freigaben und KI-Agenten und führen die Flows in der gehosteten Cloud oder mit Docker auf eigenen Servern aus. Ziel ist, für nicht-technische Teams zugänglich und für Entwickler dennoch erweiterbar zu sein.\n\nIntegrationen, sogenannte Pieces, werden als typsichere TypeScript-Pakete geschrieben, auf npm veröffentlicht und größtenteils von der Community beigesteuert. So sind Hunderte Dienste abgedeckt, und neue Integrationen lassen sich wie normaler Code entwickeln und versionieren. Dieselben Pieces stehen auch als MCP-Server bereit, sodass KI-Assistenten und Agenten sie als Werkzeuge aufrufen können. Der Kern ist MIT-lizenziert, was in dieser Kategorie ungewöhnlich freizügig ist; Code in den ee-Verzeichnissen für Enterprise-Funktionen wie erweiterte Benutzerverwaltung und Einbettung unterliegt einer separaten kommerziellen Lizenz. Wie bei anderen Automatisierungsplattformen sind sehr volumenstarke oder komplexe Datenpipelines meist besser bei spezialisierten Orchestrierungswerkzeugen aufgehoben.",
+      "keywords": [
+        "Workflow-Automatisierung",
+        "Zapier-Alternative",
+        "No-Code",
+        "Integrationen",
+        "KI-Agenten",
+        "mcp"
+      ],
+      "rationale": "Überschneidet sich stark mit n8n, hebt sich aber durch den MIT-lizenzierten Kern und Integrationen als TypeScript-Pakete ab; eine gute zusätzliche Option unter den Automatisierungswerkzeugen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2022-12-03",
+      "archived": false,
+      "openIssuesCount": 898,
+      "stargazersCount": 25926,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Overlaps heavily with n8n, but its MIT-licensed core and integrations built as TypeScript packages set it apart; a good additional option among the catalog's automation tools."
+    },
+    "flag": "ok"
+  }
+}

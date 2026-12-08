@@ -1,0 +1,111 @@
+{
+  "name": "LocalAI",
+  "slug": "localai",
+  "description": "Self-hosted AI server that runs open models for text, vision, speech, images, video and embeddings on your own hardware behind OpenAI- and Anthropic-compatible APIs, with a web UI and agents. For privacy-minded teams and homelab users.",
+  "repository": "https://github.com/mudler/LocalAI",
+  "website": "https://localai.io",
+  "documentation": "https://localai.io/docs/",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "local llm",
+    "self-hosted",
+    "openai compatible",
+    "inference server",
+    "text to speech",
+    "privacy"
+  ],
+  "longDescription": "LocalAI is a single server that puts many kinds of open models behind the API formats applications already speak, mainly OpenAI's and Anthropic's. Instead of wiring together separate tools for chat, transcription, speech synthesis and image generation, you install LocalAI on a laptop, workstation or server, pull models from its gallery, Hugging Face or OCI registries, and point existing clients at it. It runs on CPU only as well as on NVIDIA, AMD, Intel, Apple Silicon and Vulkan GPUs, and models and data stay on your own machines.\n\nRequests are dispatched to more than 80 pluggable backends, including llama.cpp, vLLM and whisper.cpp plus native C++ engines the project maintains itself, and a backend gallery installs them on demand. On top of the API it ships a web interface with chats, saved agents that use MCP tools and files, knowledge collections, users with quotas and roles, installable add-ons, and distributed and peer-to-peer modes. Breadth is both its strength and its cost: there are many moving parts to configure, and performance for a given model depends on the backend chosen.",
+  "languages": [
+    "Go"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "텍스트, 비전, 음성, 이미지, 영상, 임베딩용 오픈 모델을 내 하드웨어에서 실행하고 OpenAI·Anthropic 호환 API로 제공하는 셀프 호스팅 AI 서버로, 웹 UI와 에이전트를 갖추고 있습니다. 개인정보를 중시하는 팀과 홈랩 사용자를 위한 도구입니다.",
+      "longDescription": "LocalAI는 다양한 종류의 오픈 모델을 애플리케이션이 이미 사용하는 API 형식, 주로 OpenAI와 Anthropic 형식 뒤에 두는 단일 서버입니다. 채팅, 음성 인식, 음성 합성, 이미지 생성마다 별도의 도구를 엮는 대신, 노트북이나 워크스테이션, 서버에 LocalAI를 설치하고 자체 갤러리나 Hugging Face, OCI 레지스트리에서 모델을 받아 기존 클라이언트가 이 서버를 바라보게 하면 됩니다. CPU만으로도 동작하고 NVIDIA, AMD, Intel, Apple Silicon, Vulkan GPU도 지원하며, 모델과 데이터는 내 머신에 그대로 남습니다.\n\n요청은 llama.cpp, vLLM, whisper.cpp와 프로젝트가 직접 관리하는 네이티브 C++ 엔진을 포함한 80개가 넘는 플러그인 백엔드로 전달되며, 백엔드 갤러리를 통해 필요할 때 설치됩니다. API 위에는 채팅, MCP 도구와 파일을 쓰는 저장형 에이전트, 지식 컬렉션, 할당량과 역할이 있는 사용자 관리, 설치형 애드온, 분산 및 P2P 모드를 갖춘 웹 인터페이스가 있습니다. 폭넓은 기능은 장점이자 비용이기도 해서 설정할 요소가 많고, 모델별 성능은 선택한 백엔드에 따라 달라집니다.",
+      "keywords": [
+        "로컬 llm",
+        "셀프 호스팅",
+        "openai 호환",
+        "추론 서버",
+        "음성 합성",
+        "개인정보 보호"
+      ],
+      "rationale": "OpenAI 호환 API를 갖춘 폭넓은 셀프 호스팅 멀티모달 Ollama 대안입니다. 이미 있는 Ollama, llama.cpp와 겹치지만 이들이 다루지 않는 음성, 이미지, 팀 기능을 제공합니다."
+    },
+    "ja": {
+      "description": "テキスト、画像認識、音声、画像生成、動画、埋め込み向けのオープンモデルを自前のハードウェアで動かし、OpenAI・Anthropic 互換 API で提供するセルフホスト型 AI サーバーです。Web UI とエージェントも備え、プライバシー重視のチームやホームラボ利用者に向いています。",
+      "longDescription": "LocalAI は、さまざまな種類のオープンモデルを、アプリケーションがすでに使っている API 形式、主に OpenAI と Anthropic の形式の裏側に置く単一のサーバーです。チャット、文字起こし、音声合成、画像生成ごとに別々のツールをつなぎ合わせる代わりに、ノート PC やワークステーション、サーバーに LocalAI を入れ、独自のギャラリーや Hugging Face、OCI レジストリからモデルを取得し、既存のクライアントの接続先を向けるだけで使えます。CPU だけでも動作し、NVIDIA、AMD、Intel、Apple Silicon、Vulkan の GPU にも対応しており、モデルとデータは自分のマシンにとどまります。\n\nリクエストは llama.cpp、vLLM、whisper.cpp や、プロジェクト自身が保守するネイティブ C++ エンジンを含む 80 以上のプラグイン型バックエンドに振り分けられ、バックエンドギャラリーから必要に応じてインストールされます。API の上には、チャット、MCP ツールやファイルを使う保存済みエージェント、ナレッジコレクション、クォータとロールを持つユーザー管理、追加インストールできるアドオン、分散モードと P2P モードを備えた Web インターフェースがあります。機能の幅広さは強みであると同時にコストでもあり、設定すべき要素が多く、モデルごとの性能は選んだバックエンドに左右されます。",
+      "keywords": [
+        "ローカル llm",
+        "セルフホスト",
+        "openai 互換",
+        "推論サーバー",
+        "音声合成",
+        "プライバシー"
+      ],
+      "rationale": "OpenAI 互換 API を備えた、幅広いセルフホスト型マルチモーダルの Ollama 代替です。既存の Ollama や llama.cpp と重なりますが、それらにない音声・画像・チーム機能を提供します。"
+    },
+    "zh-CN": {
+      "description": "可自托管的 AI 服务器，在你自己的硬件上运行文本、视觉、语音、图像、视频和嵌入等开源模型，并通过兼容 OpenAI 和 Anthropic 的 API 提供服务，自带 Web 界面和智能体，适合重视隐私的团队和家庭实验室用户。",
+      "longDescription": "LocalAI 是一个单一服务器，把多种开源模型放在应用已经在使用的 API 格式之后，主要是 OpenAI 和 Anthropic 的格式。你不必为聊天、语音转写、语音合成和图像生成分别拼接不同的工具，只需在笔记本、工作站或服务器上安装 LocalAI，从它的模型库、Hugging Face 或 OCI 镜像仓库拉取模型，再把现有客户端指向它即可。它既能只用 CPU 运行，也支持 NVIDIA、AMD、Intel、Apple Silicon 和 Vulkan GPU，模型和数据都留在你自己的机器上。\n\n请求会被分发到 80 多个可插拔后端，包括 llama.cpp、vLLM、whisper.cpp 以及项目自己维护的原生 C++ 引擎，后端库可按需安装这些后端。在 API 之上，它还提供 Web 界面，包含聊天、可使用 MCP 工具和文件的已保存智能体、知识集合、带配额和角色的用户管理、可安装的插件，以及分布式和点对点模式。功能广泛既是优势也是代价：需要配置的环节很多，具体模型的性能也取决于所选后端。",
+      "keywords": [
+        "本地 llm",
+        "自托管",
+        "openai 兼容",
+        "推理服务器",
+        "语音合成",
+        "隐私"
+      ],
+      "rationale": "功能广泛、提供 OpenAI 兼容 API 的自托管多模态 Ollama 替代品；与目录中已有的 Ollama 和 llama.cpp 有重叠，但覆盖了它们没有的语音、图像和团队功能。"
+    },
+    "es": {
+      "description": "Servidor de IA autoalojado que ejecuta modelos abiertos de texto, visión, voz, imagen, vídeo y embeddings en tu propio hardware tras APIs compatibles con OpenAI y Anthropic, con interfaz web y agentes. Para equipos que priorizan la privacidad y usuarios de homelab.",
+      "longDescription": "LocalAI es un único servidor que coloca muchos tipos de modelos abiertos detrás de los formatos de API que las aplicaciones ya usan, principalmente los de OpenAI y Anthropic. En lugar de combinar herramientas distintas para chat, transcripción, síntesis de voz y generación de imágenes, instalas LocalAI en un portátil, una estación de trabajo o un servidor, descargas modelos de su galería, de Hugging Face o de registros OCI y apuntas tus clientes existentes hacia él. Funciona solo con CPU y también con GPU de NVIDIA, AMD, Intel, Apple Silicon y Vulkan, y los modelos y los datos se quedan en tus propias máquinas.\n\nLas peticiones se reparten entre más de 80 backends enchufables, como llama.cpp, vLLM y whisper.cpp, además de motores nativos en C++ que mantiene el propio proyecto, y una galería de backends los instala bajo demanda. Sobre la API incluye una interfaz web con chats, agentes guardados que usan herramientas MCP y archivos, colecciones de conocimiento, usuarios con cuotas y roles, complementos instalables y modos distribuido y peer-to-peer. Su amplitud es a la vez su fuerza y su coste: hay muchas piezas que configurar y el rendimiento de cada modelo depende del backend elegido.",
+      "keywords": [
+        "llm local",
+        "autoalojado",
+        "compatible con openai",
+        "servidor de inferencia",
+        "texto a voz",
+        "privacidad"
+      ],
+      "rationale": "Alternativa amplia, autoalojada y multimodal a Ollama con APIs compatibles con OpenAI; se solapa con Ollama y llama.cpp, ya incluidos, pero cubre voz, imagen y funciones de equipo que ellos no ofrecen."
+    },
+    "de": {
+      "description": "Selbst gehosteter KI-Server, der offene Modelle für Text, Vision, Sprache, Bilder, Video und Embeddings auf eigener Hardware hinter OpenAI- und Anthropic-kompatiblen APIs betreibt, mit Web-UI und Agenten. Für datenschutzbewusste Teams und Homelab-Nutzer.",
+      "longDescription": "LocalAI ist ein einzelner Server, der viele Arten offener Modelle hinter die API-Formate stellt, die Anwendungen bereits sprechen, vor allem die von OpenAI und Anthropic. Statt separate Werkzeuge für Chat, Transkription, Sprachsynthese und Bildgenerierung zu verdrahten, installiert man LocalAI auf einem Laptop, einer Workstation oder einem Server, lädt Modelle aus der eigenen Galerie, von Hugging Face oder aus OCI-Registries und richtet bestehende Clients darauf aus. Es läuft rein auf der CPU ebenso wie auf GPUs von NVIDIA, AMD, Intel, Apple Silicon und über Vulkan, und Modelle wie Daten bleiben auf den eigenen Rechnern.\n\nAnfragen werden an mehr als 80 austauschbare Backends verteilt, darunter llama.cpp, vLLM und whisper.cpp sowie native C++-Engines, die das Projekt selbst pflegt; eine Backend-Galerie installiert sie bei Bedarf. Über der API gibt es eine Weboberfläche mit Chats, gespeicherten Agenten, die MCP-Werkzeuge und Dateien nutzen, Wissenssammlungen, Benutzern mit Kontingenten und Rollen, installierbaren Add-ons sowie verteiltem und Peer-to-Peer-Betrieb. Die Breite ist Stärke und Preis zugleich: Es gibt viele Stellschrauben, und die Leistung eines Modells hängt vom gewählten Backend ab.",
+      "keywords": [
+        "lokale llm",
+        "selbst gehostet",
+        "openai-kompatibel",
+        "Inferenzserver",
+        "Sprachsynthese",
+        "Datenschutz"
+      ],
+      "rationale": "Breite, selbst gehostete, multimodale Ollama-Alternative mit OpenAI-kompatiblen APIs; überschneidet sich mit den bereits gelisteten Ollama und llama.cpp, deckt aber Sprache, Bilder und Teamfunktionen ab, die diese nicht bieten."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-03-18",
+      "archived": false,
+      "openIssuesCount": 139,
+      "stargazersCount": 50731,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Broad self-hosted, multimodal alternative to Ollama with OpenAI-compatible APIs; overlaps with Ollama and llama.cpp already listed, but covers speech, images and team features they do not."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": "pytest",
+  "slug": "pytest",
+  "description": "Python testing framework that lets you write tests as plain functions with ordinary assert statements, backed by fixtures, parametrization and a large plugin ecosystem. For Python developers testing anything from small scripts to large applications.",
+  "repository": "https://github.com/pytest-dev/pytest",
+  "website": "https://pytest.org",
+  "documentation": "https://docs.pytest.org/en/stable/",
+  "categories": [
+    "testing"
+  ],
+  "keywords": [
+    "python",
+    "testing",
+    "unit testing",
+    "test framework",
+    "fixtures",
+    "plugins"
+  ],
+  "longDescription": "pytest is the most widely used testing framework for Python. Tests are plain functions whose names start with test_, and checks are written with Python's built-in assert statement; when an assertion fails, pytest rewrites it to show the intermediate values involved, so there is no need for a family of assertEqual-style methods. It discovers tests automatically, gives detailed failure reports, and can also run existing unittest-based suites, which makes adopting it in an older codebase straightforward.\n\nFixtures provide setup and teardown through dependency injection, scoped per test, module or session, and parametrization runs one test against many inputs. Markers let you tag, skip or select tests, and a hook-based plugin system supports a large ecosystem of community plugins for coverage, parallel execution, async code, Django and more. Some common needs, such as running tests across multiple CPUs, rely on those plugins rather than the core, and heavy use of fixtures can make it less obvious where test state comes from.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "pytest"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "테스트를 일반 함수와 평범한 assert 문으로 작성할 수 있게 해 주는 Python 테스트 프레임워크로, 픽스처, 매개변수화, 방대한 플러그인 생태계를 갖추고 있습니다. 작은 스크립트부터 대규모 애플리케이션까지 테스트하는 Python 개발자를 위한 도구입니다.",
+      "longDescription": "pytest는 Python에서 가장 널리 쓰이는 테스트 프레임워크입니다. 테스트는 이름이 test_로 시작하는 평범한 함수이고, 검증은 Python의 기본 assert 문으로 작성합니다. 단언이 실패하면 pytest가 이를 재작성해 관련된 중간 값을 보여 주므로 assertEqual 같은 메서드 계열이 필요 없습니다. 테스트를 자동으로 찾아 실행하고 상세한 실패 보고서를 제공하며, 기존 unittest 기반 테스트도 그대로 실행할 수 있어 오래된 코드베이스에도 쉽게 도입할 수 있습니다.\n\n픽스처는 테스트, 모듈, 세션 단위의 범위를 가진 의존성 주입 방식으로 준비와 정리 작업을 제공하고, 매개변수화를 이용하면 하나의 테스트를 여러 입력으로 실행할 수 있습니다. 마커로 테스트에 태그를 달거나 건너뛰거나 선택할 수 있으며, 훅 기반 플러그인 시스템 위에 커버리지, 병렬 실행, 비동기 코드, Django 등을 위한 커뮤니티 플러그인 생태계가 크게 형성되어 있습니다. 여러 CPU에 걸친 테스트 실행 같은 흔한 요구 사항은 코어가 아닌 플러그인에 의존하며, 픽스처를 많이 쓰면 테스트 상태가 어디서 오는지 파악하기 어려워질 수 있습니다.",
+      "keywords": [
+        "python",
+        "테스트",
+        "단위 테스트",
+        "테스트 프레임워크",
+        "픽스처",
+        "플러그인"
+      ],
+      "rationale": "Python 테스트의 사실상 표준으로, 카탈로그 최초의 범용 Python 테스트 프레임워크입니다. JavaScript와 브라우저 중심인 테스트 카테고리를 보완합니다."
+    },
+    "ja": {
+      "description": "テストを普通の関数と素の assert 文で書ける Python のテストフレームワークで、フィクスチャ、パラメータ化、大規模なプラグインエコシステムを備えています。小さなスクリプトから大規模アプリケーションまでテストする Python 開発者向けです。",
+      "longDescription": "pytest は Python で最も広く使われているテストフレームワークです。テストは名前が test_ で始まる普通の関数で、検証には Python 組み込みの assert 文を使います。アサーションが失敗すると pytest がそれを書き換えて途中の値を表示するので、assertEqual のようなメソッド群は必要ありません。テストを自動で検出して詳しい失敗レポートを出すほか、既存の unittest ベースのテストもそのまま実行できるため、古いコードベースにも導入しやすくなっています。\n\nフィクスチャは、テスト単位、モジュール単位、セッション単位のスコープを持つ依存性注入によって前処理と後処理を提供し、パラメータ化を使えばひとつのテストを多数の入力で実行できます。マーカーでテストにタグを付けたり、スキップや選択をしたりでき、フックベースのプラグイン機構の上にカバレッジ、並列実行、非同期コード、Django などに対応するコミュニティプラグインの大きなエコシステムがあります。複数の CPU でテストを走らせるといったよくある要望はコアではなくプラグインに頼ることになり、フィクスチャを多用するとテストの状態がどこから来ているのか分かりにくくなることもあります。",
+      "keywords": [
+        "python",
+        "テスト",
+        "ユニットテスト",
+        "テストフレームワーク",
+        "フィクスチャ",
+        "プラグイン"
+      ],
+      "rationale": "Python のテストにおける事実上の標準で、カタログ初の汎用 Python テストフレームワークです。JavaScript やブラウザー中心のテストカテゴリーを補完します。"
+    },
+    "zh-CN": {
+      "description": "一个 Python 测试框架，可以用普通函数和原生 assert 语句编写测试，并提供 fixture、参数化和庞大的插件生态。适合测试从小脚本到大型应用各类代码的 Python 开发者。",
+      "longDescription": "pytest 是 Python 中使用最广泛的测试框架。测试就是名称以 test_ 开头的普通函数，断言直接使用 Python 内置的 assert 语句；断言失败时，pytest 会重写断言并展示其中涉及的中间值，因此无需一整套 assertEqual 之类的方法。它能自动发现测试、给出详细的失败报告，还可以直接运行已有的基于 unittest 的测试，在老代码库中引入也很方便。\n\nfixture 通过依赖注入提供准备和清理逻辑，可按测试、模块或会话划分作用域；参数化则能让同一个测试针对多组输入运行。借助 marker 可以给测试打标签、跳过或筛选测试；基于钩子的插件系统之上形成了庞大的社区插件生态，涵盖覆盖率、并行执行、异步代码、Django 等场景。一些常见需求（例如多 CPU 并行运行测试）依赖插件而非核心功能实现，而大量使用 fixture 也可能让测试状态的来源变得不那么直观。",
+      "keywords": [
+        "python",
+        "测试",
+        "单元测试",
+        "测试框架",
+        "fixture",
+        "插件"
+      ],
+      "rationale": "Python 测试的事实标准，也是目录中第一个通用 Python 测试框架，补足了以 JavaScript 和浏览器为主的测试分类。"
+    },
+    "es": {
+      "description": "Framework de testing para Python que permite escribir tests como funciones normales con sentencias assert corrientes, con fixtures, parametrización y un gran ecosistema de plugins. Para desarrolladores Python que prueban desde scripts pequeños hasta aplicaciones grandes.",
+      "longDescription": "pytest es el framework de testing más utilizado en Python. Los tests son funciones normales cuyo nombre empieza por test_, y las comprobaciones se escriben con la sentencia assert del propio lenguaje; cuando una aserción falla, pytest la reescribe para mostrar los valores intermedios implicados, así que no hace falta una familia de métodos al estilo assertEqual. Descubre los tests automáticamente, ofrece informes de fallo detallados y también puede ejecutar suites existentes basadas en unittest, lo que facilita adoptarlo en código antiguo.\n\nLas fixtures proporcionan preparación y limpieza mediante inyección de dependencias, con ámbito por test, módulo o sesión, y la parametrización ejecuta un mismo test con muchas entradas. Los markers permiten etiquetar, omitir o seleccionar tests, y un sistema de plugins basado en hooks sostiene un amplio ecosistema comunitario para cobertura, ejecución en paralelo, código asíncrono, Django y más. Algunas necesidades habituales, como repartir los tests entre varias CPU, dependen de esos plugins y no del núcleo, y un uso intensivo de fixtures puede hacer menos evidente de dónde sale el estado de un test.",
+      "keywords": [
+        "python",
+        "testing",
+        "tests unitarios",
+        "framework de testing",
+        "fixtures",
+        "plugins"
+      ],
+      "rationale": "El estándar de facto para tests en Python y el primer framework de testing de propósito general para Python en el catálogo; complementa una categoría de testing centrada en JavaScript y el navegador."
+    },
+    "de": {
+      "description": "Python-Testframework, mit dem sich Tests als einfache Funktionen mit normalen assert-Anweisungen schreiben lassen, unterstützt von Fixtures, Parametrisierung und einem großen Plugin-Ökosystem. Für Python-Entwickler, die von kleinen Skripten bis zu großen Anwendungen alles testen.",
+      "longDescription": "pytest ist das meistgenutzte Testframework für Python. Tests sind einfache Funktionen, deren Name mit test_ beginnt, und Prüfungen werden mit der eingebauten assert-Anweisung geschrieben; schlägt eine Assertion fehl, schreibt pytest sie so um, dass die beteiligten Zwischenwerte angezeigt werden, sodass keine Familie von assertEqual-Methoden nötig ist. Tests werden automatisch gefunden, Fehlschläge ausführlich berichtet, und bestehende unittest-Suiten laufen ebenfalls, was die Einführung in ältere Codebasen einfach macht.\n\nFixtures liefern Setup und Teardown per Dependency Injection, mit Gültigkeit pro Test, Modul oder Session, und Parametrisierung führt einen Test mit vielen Eingaben aus. Mit Markern lassen sich Tests kennzeichnen, überspringen oder auswählen, und ein hook-basiertes Plugin-System trägt ein großes Ökosystem von Community-Plugins für Coverage, parallele Ausführung, asynchronen Code, Django und mehr. Manche verbreiteten Anforderungen, etwa das Verteilen von Tests auf mehrere CPUs, hängen von diesen Plugins statt vom Kern ab, und intensiver Einsatz von Fixtures kann verschleiern, woher der Zustand eines Tests stammt.",
+      "keywords": [
+        "python",
+        "Testen",
+        "Unit-Tests",
+        "Testframework",
+        "Fixtures",
+        "Plugins"
+      ],
+      "rationale": "Der De-facto-Standard für Tests in Python und das erste allgemeine Python-Testframework im Katalog; ergänzt eine Testing-Kategorie, die bisher auf JavaScript und den Browser ausgerichtet ist."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-06-15",
+      "archived": false,
+      "openIssuesCount": 957,
+      "stargazersCount": 14921,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The de facto standard for testing in Python and the catalog's first general-purpose Python test framework; complements a testing category that is otherwise focused on JavaScript and the browser."
+    },
+    "flag": "ok"
+  }
+}

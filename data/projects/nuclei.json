@@ -1,0 +1,117 @@
+{
+  "name": "Nuclei",
+  "slug": "nuclei",
+  "description": "Fast, template-driven vulnerability scanner that checks applications, APIs, networks, DNS and cloud configurations using simple YAML templates maintained by a large security community. For security engineers, bug bounty hunters and teams automating checks in CI.",
+  "repository": "https://github.com/projectdiscovery/nuclei",
+  "website": "https://projectdiscovery.io/nuclei",
+  "documentation": "https://docs.projectdiscovery.io/opensource/nuclei/overview",
+  "categories": [
+    "authentication",
+    "testing"
+  ],
+  "keywords": [
+    "vulnerability scanner",
+    "security templates",
+    "yaml",
+    "cve detection",
+    "bug bounty",
+    "penetration testing"
+  ],
+  "longDescription": "Nuclei turns vulnerability checks into data. Each check is a YAML template that describes the requests to send and the matchers that decide whether a response indicates a problem, so detecting a newly published CVE or misconfiguration often means writing or downloading a short file rather than new scanner code. A separate community repository holds thousands of ready-made templates covering CVEs, exposed panels, default credentials, misconfigurations and technology fingerprints, and it is updated quickly when new vulnerabilities trend.\n\nTemplates can speak HTTP, DNS, TCP, SSL, WHOIS and WebSocket, inspect local files, drive a headless browser, or run JavaScript and code-based checks, with workflows to chain them. The Go binary scans large target lists concurrently with rate limiting, outputs JSON or Markdown, and can be embedded as a Go library or run in CI. It is aimed at known, pattern-detectable issues; it does not replace manual testing or a crawling DAST tool, and running intrusive templates against systems you do not own requires permission. ProjectDiscovery, the company behind it, also sells a hosted platform.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/projectdiscovery/nuclei/v3"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "대규모 보안 커뮤니티가 관리하는 간단한 YAML 템플릿으로 애플리케이션, API, 네트워크, DNS, 클라우드 설정을 점검하는 빠른 템플릿 기반 취약점 스캐너입니다. 보안 엔지니어, 버그 바운티 헌터, CI에서 점검을 자동화하는 팀을 위한 도구입니다.",
+      "longDescription": "Nuclei는 취약점 점검을 데이터로 바꿉니다. 각 점검은 보낼 요청과 응답이 문제를 나타내는지 판단하는 매처를 기술한 YAML 템플릿이므로, 새로 공개된 CVE나 잘못된 설정을 탐지하려면 스캐너 코드를 새로 짜는 대신 짧은 파일 하나를 작성하거나 내려받으면 되는 경우가 많습니다. 별도의 커뮤니티 저장소에는 CVE, 노출된 관리 패널, 기본 자격 증명, 설정 오류, 기술 핑거프린트를 다루는 수천 개의 템플릿이 있으며, 새 취약점이 화제가 되면 빠르게 갱신됩니다.\n\n템플릿은 HTTP, DNS, TCP, SSL, WHOIS, WebSocket을 다룰 수 있고, 로컬 파일을 검사하거나 헤드리스 브라우저를 제어하거나 JavaScript·코드 기반 점검을 실행할 수 있으며, 워크플로로 여러 템플릿을 연결할 수 있습니다. Go 바이너리는 속도 제한을 걸고 대규모 대상 목록을 동시에 스캔하며, JSON이나 Markdown으로 결과를 출력하고, Go 라이브러리로 내장하거나 CI에서 실행할 수 있습니다. 패턴으로 탐지할 수 있는 알려진 문제에 초점을 둔 도구라 수동 테스트나 크롤링 기반 DAST 도구를 대체하지는 않으며, 내가 소유하지 않은 시스템에 침투적인 템플릿을 실행하려면 허가가 필요합니다. 개발사인 ProjectDiscovery는 호스팅 플랫폼도 판매합니다.",
+      "keywords": [
+        "취약점 스캐너",
+        "보안 템플릿",
+        "yaml",
+        "cve 탐지",
+        "버그 바운티",
+        "침투 테스트"
+      ],
+      "rationale": "커뮤니티 템플릿 생태계가 큰 가치를 지닌 대표적인 템플릿 기반 스캐너로, 크롤링 방식인 ZAP의 DAST와 상호 보완적입니다."
+    },
+    "ja": {
+      "description": "大規模なセキュリティコミュニティが管理するシンプルな YAML テンプレートで、アプリケーション、API、ネットワーク、DNS、クラウドの設定をチェックする高速なテンプレート駆動型の脆弱性スキャナーです。セキュリティエンジニア、バグバウンティハンター、CI でチェックを自動化するチーム向けです。",
+      "longDescription": "Nuclei は脆弱性チェックをデータに変えます。各チェックは、送るリクエストと、レスポンスが問題を示すかどうかを判定するマッチャーを記述した YAML テンプレートなので、新しく公開された CVE や設定ミスを検出するには、スキャナーのコードを書き足すのではなく短いファイルを書くかダウンロードするだけで済むことが多いのです。別のコミュニティリポジトリには、CVE、露出した管理画面、デフォルト認証情報、設定ミス、技術のフィンガープリントを扱う数千のテンプレートがあり、新しい脆弱性が話題になるとすぐに更新されます。\n\nテンプレートは HTTP、DNS、TCP、SSL、WHOIS、WebSocket を扱えるほか、ローカルファイルの検査、ヘッドレスブラウザーの操作、JavaScript やコードベースのチェックにも対応し、ワークフローで連結できます。Go 製のバイナリはレート制限をかけつつ大量のターゲットを並行してスキャンし、JSON や Markdown で出力でき、Go ライブラリとして組み込んだり CI で動かしたりできます。パターンで検出できる既知の問題に特化しているため、手動テストやクロール型の DAST ツールの代わりにはならず、自分が所有していないシステムに侵襲的なテンプレートを実行するには許可が必要です。開発元の ProjectDiscovery はホスト型のプラットフォームも販売しています。",
+      "keywords": [
+        "脆弱性スキャナー",
+        "セキュリティテンプレート",
+        "yaml",
+        "cve 検出",
+        "バグバウンティ",
+        "ペネトレーションテスト"
+      ],
+      "rationale": "コミュニティのテンプレート群に大きな価値がある代表的なテンプレート駆動型スキャナーで、クロール型の ZAP による DAST を補完します。"
+    },
+    "zh-CN": {
+      "description": "快速的模板驱动型漏洞扫描器，借助由庞大安全社区维护的简洁 YAML 模板，检查应用、API、网络、DNS 和云配置。适合安全工程师、漏洞赏金猎人以及在 CI 中自动化安全检查的团队。",
+      "longDescription": "Nuclei 把漏洞检测变成了数据。每项检测都是一个 YAML 模板，描述要发送的请求以及判断响应是否存在问题的匹配器；因此要检测一个新披露的 CVE 或错误配置，往往只需编写或下载一个简短的文件，而不必改动扫描器代码。另有一个社区仓库收录了数千个现成模板，覆盖 CVE、暴露的管理面板、默认凭据、错误配置和技术指纹识别，每当有新漏洞引发关注时都会迅速更新。\n\n模板可以使用 HTTP、DNS、TCP、SSL、WHOIS 和 WebSocket 协议，也可以检查本地文件、驱动无头浏览器，或运行 JavaScript 及基于代码的检测，并可通过工作流串联。Go 编写的二进制程序能在限速的前提下并发扫描大量目标，输出 JSON 或 Markdown，也可以作为 Go 库嵌入或在 CI 中运行。它面向的是可通过模式识别的已知问题，不能替代人工测试或基于爬取的 DAST 工具；对不属于自己的系统运行侵入性模板需要事先获得授权。其背后的公司 ProjectDiscovery 还提供付费的托管平台。",
+      "keywords": [
+        "漏洞扫描器",
+        "安全模板",
+        "yaml",
+        "cve 检测",
+        "漏洞赏金",
+        "渗透测试"
+      ],
+      "rationale": "领先的模板驱动型扫描器，社区模板库本身就极具价值，与基于爬取的 ZAP 形成互补。"
+    },
+    "es": {
+      "description": "Escáner de vulnerabilidades rápido basado en plantillas YAML sencillas, mantenidas por una gran comunidad de seguridad, que revisa aplicaciones, APIs, redes, DNS y configuraciones en la nube. Para ingenieros de seguridad, cazadores de bug bounty y equipos con CI.",
+      "longDescription": "Nuclei convierte las comprobaciones de vulnerabilidades en datos. Cada comprobación es una plantilla YAML que describe las peticiones que hay que enviar y los matchers que deciden si una respuesta indica un problema, así que detectar un CVE recién publicado o una mala configuración suele consistir en escribir o descargar un archivo corto en lugar de nuevo código del escáner. Un repositorio comunitario aparte reúne miles de plantillas listas para usar sobre CVE, paneles expuestos, credenciales por defecto, malas configuraciones e identificación de tecnologías, y se actualiza con rapidez cuando surgen vulnerabilidades nuevas.\n\nLas plantillas pueden usar HTTP, DNS, TCP, SSL, WHOIS y WebSocket, inspeccionar archivos locales, controlar un navegador sin interfaz o ejecutar comprobaciones en JavaScript y basadas en código, y se pueden encadenar con flujos de trabajo. El binario en Go escanea listas grandes de objetivos en paralelo con limitación de velocidad, genera salida en JSON o Markdown y puede integrarse como biblioteca Go o ejecutarse en CI. Se centra en problemas conocidos y detectables por patrones; no sustituye las pruebas manuales ni una herramienta DAST con rastreo, y lanzar plantillas intrusivas contra sistemas ajenos requiere permiso. ProjectDiscovery, la empresa que lo impulsa, vende además una plataforma alojada.",
+      "keywords": [
+        "escáner de vulnerabilidades",
+        "plantillas de seguridad",
+        "yaml",
+        "detección de cve",
+        "bug bounty",
+        "pruebas de penetración"
+      ],
+      "rationale": "Escáner de referencia basado en plantillas cuyo ecosistema comunitario es en sí mismo valioso; complementa el DAST con rastreo de ZAP."
+    },
+    "de": {
+      "description": "Schneller, vorlagengesteuerter Schwachstellenscanner, der Anwendungen, APIs, Netzwerke, DNS und Cloud-Konfigurationen mit einfachen YAML-Templates einer großen Security-Community prüft. Für Sicherheitsingenieure, Bug-Bounty-Jäger und Teams mit CI-Prüfungen.",
+      "longDescription": "Nuclei macht aus Schwachstellenprüfungen Daten. Jede Prüfung ist ein YAML-Template, das die zu sendenden Anfragen und die Matcher beschreibt, die entscheiden, ob eine Antwort auf ein Problem hindeutet. Um eine frisch veröffentlichte CVE oder Fehlkonfiguration zu erkennen, genügt daher oft eine kurze Datei, die man schreibt oder herunterlädt, statt neuen Scanner-Codes. Ein separates Community-Repository enthält Tausende fertiger Templates zu CVEs, offen erreichbaren Admin-Panels, Standardzugangsdaten, Fehlkonfigurationen und Technologie-Fingerprints und wird schnell aktualisiert, wenn neue Schwachstellen die Runde machen.\n\nTemplates können HTTP, DNS, TCP, SSL, WHOIS und WebSocket sprechen, lokale Dateien untersuchen, einen Headless-Browser steuern oder JavaScript- und codebasierte Prüfungen ausführen und lassen sich über Workflows verketten. Das Go-Binary scannt große Ziellisten parallel mit Ratenbegrenzung, gibt JSON oder Markdown aus und kann als Go-Bibliothek eingebettet oder in CI ausgeführt werden. Der Fokus liegt auf bekannten, per Muster erkennbaren Problemen; manuelle Tests oder ein crawlendes DAST-Werkzeug ersetzt es nicht, und invasive Templates gegen fremde Systeme erfordern eine Erlaubnis. ProjectDiscovery, das Unternehmen dahinter, verkauft zusätzlich eine gehostete Plattform.",
+      "keywords": [
+        "Schwachstellenscanner",
+        "Security-Templates",
+        "yaml",
+        "CVE-Erkennung",
+        "Bug Bounty",
+        "Penetrationstest"
+      ],
+      "rationale": "Führender vorlagengesteuerter Scanner, dessen Community-Template-Bestand für sich schon wertvoll ist; ergänzt das crawlende DAST von ZAP."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-04-03",
+      "archived": false,
+      "openIssuesCount": 243,
+      "stargazersCount": 33601,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading template-driven scanner whose community template library is valuable in its own right; complements ZAP's crawling DAST approach."
+    },
+    "flag": "ok"
+  }
+}

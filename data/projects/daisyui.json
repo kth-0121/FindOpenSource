@@ -1,0 +1,117 @@
+{
+  "name": "daisyUI",
+  "slug": "daisyui",
+  "description": "Component library delivered as a Tailwind CSS plugin that adds semantic class names such as btn, card and modal, plus dozens of built-in themes. For developers using Tailwind who want ready-made components without long utility class lists or extra JavaScript.",
+  "repository": "https://github.com/saadeghi/daisyui",
+  "website": "https://daisyui.com",
+  "documentation": "https://daisyui.com/docs/intro/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "tailwind css",
+    "component library",
+    "css",
+    "themes",
+    "ui components",
+    "plugin"
+  ],
+  "longDescription": "daisyUI sits on top of Tailwind CSS and adds component classes, so a button can be written as btn btn-primary instead of a long string of utilities. It covers buttons, cards, navbars, menus, modals, drawers, form controls, tables, alerts and many other components, all implemented in pure CSS, which means it works with any framework or plain HTML and adds no JavaScript to the page. Tailwind utilities can still be mixed in to adjust any component.\n\nA theming system based on CSS variables ships with dozens of ready-made themes, supports custom themes and dark mode, and lets a whole site be re-skinned by changing a single attribute. daisyUI 5 targets Tailwind CSS 4 and is enabled from the stylesheet as a plugin. It fits prototypes, dashboards and content sites built with Tailwind. Because it is CSS-only, interactive behaviour such as focus management in complex widgets is left to the developer or a framework, and it requires Tailwind to be part of the build.",
+  "languages": [
+    "JavaScript",
+    "CSS"
+  ],
+  "packages": {
+    "npm": [
+      "daisyui"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "btn, card, modal 같은 의미 있는 클래스 이름과 수십 가지 내장 테마를 더해 주는 Tailwind CSS 플러그인 형태의 컴포넌트 라이브러리입니다. 긴 유틸리티 클래스 나열이나 추가 JavaScript 없이 기성 컴포넌트를 쓰고 싶은 Tailwind 사용자를 위한 도구입니다.",
+      "longDescription": "daisyUI는 Tailwind CSS 위에서 동작하며 컴포넌트 클래스를 추가해, 버튼을 긴 유틸리티 문자열 대신 btn btn-primary처럼 쓸 수 있게 해 줍니다. 버튼, 카드, 내비게이션 바, 메뉴, 모달, 드로어, 폼 컨트롤, 테이블, 알림 등 수많은 컴포넌트를 모두 순수 CSS로 구현했기 때문에 어떤 프레임워크나 일반 HTML에서도 동작하며 페이지에 JavaScript를 추가하지 않습니다. 필요하면 Tailwind 유틸리티를 섞어 어떤 컴포넌트든 조정할 수 있습니다.\n\nCSS 변수 기반 테마 시스템에는 수십 가지 기성 테마가 포함되어 있고, 사용자 정의 테마와 다크 모드를 지원하며, 속성 하나만 바꿔 사이트 전체의 스킨을 교체할 수 있습니다. daisyUI 5는 Tailwind CSS 4를 대상으로 하며 스타일시트에서 플러그인으로 활성화합니다. Tailwind로 만드는 프로토타입, 대시보드, 콘텐츠 사이트에 잘 맞습니다. CSS 전용이므로 복잡한 위젯의 포커스 관리 같은 인터랙티브 동작은 개발자나 프레임워크가 맡아야 하고, 빌드에 Tailwind가 반드시 포함되어야 합니다.",
+      "keywords": [
+        "tailwind css",
+        "컴포넌트 라이브러리",
+        "css",
+        "테마",
+        "ui 컴포넌트",
+        "플러그인"
+      ],
+      "rationale": "Tailwind CSS용 컴포넌트 계층으로 가장 인기 있는 프로젝트로, 추가 JavaScript 없는 CSS 전용 컴포넌트를 원하는 팀에게 Tailwind, shadcn/ui와 함께 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "btn、card、modal などの意味のあるクラス名と数十種類の組み込みテーマを追加する、Tailwind CSS プラグイン形式のコンポーネントライブラリです。長いユーティリティクラスの羅列や追加の JavaScript なしで既製コンポーネントを使いたい Tailwind ユーザー向けです。",
+      "longDescription": "daisyUI は Tailwind CSS の上に重なってコンポーネントクラスを追加し、ボタンを長いユーティリティの列ではなく btn btn-primary のように書けるようにします。ボタン、カード、ナビゲーションバー、メニュー、モーダル、ドロワー、フォーム部品、テーブル、アラートなど多数のコンポーネントをすべて純粋な CSS で実装しているため、どのフレームワークでも素の HTML でも動き、ページに JavaScript を追加しません。必要に応じて Tailwind のユーティリティを混ぜて、どのコンポーネントも調整できます。\n\nCSS 変数ベースのテーマシステムには数十種類の既製テーマが含まれ、カスタムテーマやダークモードにも対応し、属性をひとつ変えるだけでサイト全体の見た目を切り替えられます。daisyUI 5 は Tailwind CSS 4 を対象とし、スタイルシートからプラグインとして有効化します。Tailwind で作るプロトタイプ、ダッシュボード、コンテンツサイトに向いています。CSS のみのため、複雑なウィジェットのフォーカス管理などインタラクティブな振る舞いは開発者やフレームワーク側で扱う必要があり、ビルドに Tailwind が含まれていることが前提です。",
+      "keywords": [
+        "tailwind css",
+        "コンポーネントライブラリ",
+        "css",
+        "テーマ",
+        "ui コンポーネント",
+        "プラグイン"
+      ],
+      "rationale": "Tailwind CSS 向けのコンポーネント層として最も人気のあるプロジェクトです。追加の JavaScript なしで CSS だけのコンポーネントを使いたいチームにとって、Tailwind や shadcn/ui と並ぶ良い追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "以 Tailwind CSS 插件形式提供的组件库，加入 btn、card、modal 等语义化类名以及数十套内置主题。适合使用 Tailwind、希望直接获得现成组件，而不必堆砌冗长工具类或引入额外 JavaScript 的开发者。",
+      "longDescription": "daisyUI 构建在 Tailwind CSS 之上，添加了组件类名，于是一个按钮可以写成 btn btn-primary，而不是一长串工具类。它涵盖按钮、卡片、导航栏、菜单、模态框、抽屉、表单控件、表格、警告框等众多组件，全部用纯 CSS 实现，因此可在任何框架或纯 HTML 中使用，也不会给页面增加任何 JavaScript。需要时仍可混用 Tailwind 工具类来微调任意组件。\n\n基于 CSS 变量的主题系统自带数十套现成主题，支持自定义主题和深色模式，只需修改一个属性即可为整个网站换肤。daisyUI 5 面向 Tailwind CSS 4，在样式表中以插件方式启用。它很适合用 Tailwind 构建的原型、仪表盘和内容网站。由于只有 CSS，复杂组件中的焦点管理等交互行为需要由开发者或框架自行处理，而且构建流程中必须包含 Tailwind。",
+      "keywords": [
+        "tailwind css",
+        "组件库",
+        "css",
+        "主题",
+        "ui 组件",
+        "插件"
+      ],
+      "rationale": "Tailwind CSS 最受欢迎的组件层；对于想要纯 CSS、无需额外 JavaScript 组件的团队，是 Tailwind 和 shadcn/ui 之外的不错补充选择。"
+    },
+    "es": {
+      "description": "Librería de componentes en forma de plugin de Tailwind CSS que añade clases semánticas como btn, card y modal, además de decenas de temas integrados. Para quienes usan Tailwind y quieren componentes listos sin largas listas de clases utilitarias ni JavaScript extra.",
+      "longDescription": "daisyUI funciona sobre Tailwind CSS y añade clases de componentes, de modo que un botón puede escribirse como btn btn-primary en lugar de una larga cadena de utilidades. Cubre botones, tarjetas, barras de navegación, menús, modales, cajones laterales, controles de formulario, tablas, alertas y muchos otros componentes, todos implementados en CSS puro, así que funciona con cualquier framework o con HTML plano y no añade JavaScript a la página. Se pueden seguir combinando utilidades de Tailwind para ajustar cualquier componente.\n\nUn sistema de temas basado en variables CSS incluye decenas de temas listos, admite temas propios y modo oscuro, y permite cambiar la apariencia de todo un sitio modificando un único atributo. daisyUI 5 está pensado para Tailwind CSS 4 y se activa como plugin desde la hoja de estilos. Encaja en prototipos, paneles y sitios de contenido hechos con Tailwind. Al ser solo CSS, el comportamiento interactivo, como la gestión del foco en widgets complejos, queda en manos del desarrollador o de un framework, y requiere que Tailwind forme parte del build.",
+      "keywords": [
+        "tailwind css",
+        "librería de componentes",
+        "css",
+        "temas",
+        "componentes de ui",
+        "plugin"
+      ],
+      "rationale": "La capa de componentes más popular para Tailwind CSS; una buena opción adicional junto a Tailwind y shadcn/ui para equipos que quieren componentes solo CSS sin JavaScript adicional."
+    },
+    "de": {
+      "description": "Komponentenbibliothek als Tailwind-CSS-Plugin, die semantische Klassennamen wie btn, card und modal sowie Dutzende eingebaute Themes hinzufügt. Für Tailwind-Nutzer, die fertige Komponenten wollen, ohne lange Utility-Klassenketten oder zusätzliches JavaScript.",
+      "longDescription": "daisyUI setzt auf Tailwind CSS auf und ergänzt Komponentenklassen, sodass ein Button als btn btn-primary statt als lange Kette von Utilities geschrieben werden kann. Es deckt Buttons, Cards, Navbars, Menüs, Modals, Drawer, Formularelemente, Tabellen, Alerts und viele weitere Komponenten ab, alle in reinem CSS umgesetzt. Dadurch funktioniert es mit jedem Framework oder reinem HTML und fügt der Seite kein JavaScript hinzu. Tailwind-Utilities lassen sich weiterhin beimischen, um jede Komponente anzupassen.\n\nEin Theming-System auf Basis von CSS-Variablen bringt Dutzende fertige Themes mit, unterstützt eigene Themes und Dark Mode und erlaubt es, eine ganze Website durch Ändern eines einzigen Attributs umzugestalten. daisyUI 5 zielt auf Tailwind CSS 4 und wird im Stylesheet als Plugin aktiviert. Es passt gut zu Prototypen, Dashboards und Content-Sites mit Tailwind. Da es reines CSS ist, bleiben interaktive Aspekte wie das Fokus-Management in komplexen Widgets dem Entwickler oder einem Framework überlassen, und Tailwind muss Teil des Builds sein.",
+      "keywords": [
+        "tailwind css",
+        "Komponentenbibliothek",
+        "css",
+        "Themes",
+        "UI-Komponenten",
+        "Plugin"
+      ],
+      "rationale": "Die beliebteste Komponentenschicht für Tailwind CSS; eine gute zusätzliche Option neben Tailwind und shadcn/ui für Teams, die reine CSS-Komponenten ohne zusätzliches JavaScript wollen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-26",
+      "repoCreatedAt": "2020-11-28",
+      "archived": false,
+      "openIssuesCount": 69,
+      "stargazersCount": 43130,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The most popular component layer for Tailwind CSS; a good additional option next to Tailwind and shadcn/ui for teams wanting CSS-only components without extra JavaScript."
+    },
+    "flag": "ok"
+  }
+}

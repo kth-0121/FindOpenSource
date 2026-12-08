@@ -1,0 +1,116 @@
+{
+  "name": "Lightdash",
+  "slug": "lightdash",
+  "description": "Open-source BI platform that turns a dbt project or YAML-defined metrics layer into governed dashboards, self-service exploration, AI agents and embedded analytics, with charts and dashboards manageable as code. For data teams who work in Git.",
+  "repository": "https://github.com/lightdash/lightdash",
+  "website": "https://www.lightdash.com",
+  "documentation": "https://docs.lightdash.com",
+  "categories": [
+    "analytics"
+  ],
+  "keywords": [
+    "business intelligence",
+    "dbt",
+    "semantic layer",
+    "dashboards",
+    "bi as code",
+    "embedded analytics"
+  ],
+  "longDescription": "Lightdash is a BI tool built around a context layer: shared definitions of metrics, dimensions, joins and access rules that every chart and question draws from. Those definitions can come straight from an existing dbt project or from standalone Lightdash YAML pointed at a warehouse, so the logic analytics engineers already maintain becomes the model business users explore.\n\nOn top of that layer it offers a point-and-click explorer, dashboards, scheduled deliveries, AI agents that answer plain-language questions with inspectable queries, data apps, and SDK-based embedding with row-level security. Charts and dashboards can live as files, and the CLI, MCP server and agent skills let teams preview and validate changes on branches and in CI before merging. The core is MIT-licensed and self-hostable, while code in the backend's ee directory is under a separate source-available commercial license, and several AI and enterprise features are aimed at the hosted Lightdash Cloud.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@lightdash/cli"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "dbt 프로젝트나 YAML로 정의한 지표 계층을 거버넌스가 적용된 대시보드, 셀프서비스 탐색, AI 에이전트, 임베디드 분석으로 바꿔 주는 오픈소스 BI 플랫폼으로, 차트와 대시보드를 코드로 관리할 수 있습니다. Git으로 일하는 데이터 팀을 위한 도구입니다.",
+      "longDescription": "Lightdash는 컨텍스트 레이어, 즉 모든 차트와 질문이 참조하는 지표, 디멘션, 조인, 접근 규칙의 공통 정의를 중심으로 만들어진 BI 도구입니다. 이 정의는 기존 dbt 프로젝트에서 그대로 가져오거나 웨어하우스를 가리키는 독립형 Lightdash YAML로 작성할 수 있어, 분석 엔지니어가 이미 관리하고 있는 로직이 곧 비즈니스 사용자가 탐색하는 모델이 됩니다.\n\n그 위에 클릭만으로 데이터를 탐색하는 익스플로러, 대시보드, 예약 전송, 자연어 질문에 검증 가능한 쿼리와 함께 답하는 AI 에이전트, 데이터 앱, 행 수준 보안을 지원하는 SDK 기반 임베딩을 제공합니다. 차트와 대시보드를 파일로 관리할 수 있고, CLI, MCP 서버, 에이전트 스킬을 이용해 병합 전에 브랜치와 CI에서 변경 사항을 미리 보고 검증할 수 있습니다. 핵심 코드는 MIT 라이선스로 직접 호스팅할 수 있지만, 백엔드의 ee 디렉터리에 있는 코드는 별도의 소스 공개형 상용 라이선스를 따르며, 일부 AI 및 엔터프라이즈 기능은 호스팅형 Lightdash Cloud를 중심으로 제공됩니다.",
+      "keywords": [
+        "비즈니스 인텔리전스",
+        "dbt",
+        "시맨틱 레이어",
+        "대시보드",
+        "코드형 bi",
+        "임베디드 분석"
+      ],
+      "rationale": "dbt 네이티브의 코드형 BI 플랫폼으로, Superset과 Metabase 옆에 시맨틱 레이어 우선이라는 선택지를 더합니다."
+    },
+    "ja": {
+      "description": "dbt プロジェクトや YAML で定義したメトリクス層を、ガバナンスの効いたダッシュボード、セルフサービス探索、AI エージェント、組み込み分析に変えるオープンソースの BI 基盤で、チャートやダッシュボードをコードとして管理できます。Git で仕事をするデータチーム向けです。",
+      "longDescription": "Lightdash は、すべてのチャートや問いが参照するメトリクス、ディメンション、結合、アクセスルールの共通定義、つまりコンテキストレイヤーを中心に構築された BI ツールです。この定義は既存の dbt プロジェクトからそのまま取り込むことも、ウェアハウスを指す単独の Lightdash YAML で書くこともでき、アナリティクスエンジニアがすでに管理しているロジックが、そのままビジネスユーザーの探索するモデルになります。\n\nそのレイヤーの上で、クリック操作で探索できるエクスプローラー、ダッシュボード、定期配信、自然言語の質問に検証可能なクエリ付きで答える AI エージェント、データアプリ、行レベルセキュリティに対応した SDK ベースの埋め込みを提供します。チャートやダッシュボードはファイルとして管理でき、CLI、MCP サーバー、エージェントスキルを使ってマージ前にブランチや CI で変更をプレビュー・検証できます。コアは MIT ライセンスでセルフホスト可能ですが、バックエンドの ee ディレクトリのコードは別のソース公開型の商用ライセンスで提供され、AI 機能やエンタープライズ機能の一部はホスト型の Lightdash Cloud 向けとなっています。",
+      "keywords": [
+        "ビジネスインテリジェンス",
+        "dbt",
+        "セマンティックレイヤー",
+        "ダッシュボード",
+        "bi as code",
+        "組み込み分析"
+      ],
+      "rationale": "dbt ネイティブで BI をコードとして扱うプラットフォームで、Superset や Metabase に加えてセマンティックレイヤー重視の選択肢を提供します。"
+    },
+    "zh-CN": {
+      "description": "开源 BI 平台，可把 dbt 项目或用 YAML 定义的指标层转化为受治理的仪表盘、自助式探索、AI 智能体和嵌入式分析，图表与仪表盘都能以代码形式管理。适合在 Git 中协作的数据团队。",
+      "longDescription": "Lightdash 是一款围绕“上下文层”构建的 BI 工具：所有图表和问题都基于同一套指标、维度、连接和访问规则的共享定义。这些定义既可以直接来自现有的 dbt 项目，也可以用指向数据仓库的独立 Lightdash YAML 编写，这样分析工程师已在维护的逻辑就成为业务用户探索数据时所用的模型。\n\n在这一层之上，它提供点选式数据探索器、仪表盘、定时推送、用可检查的查询回答自然语言问题的 AI 智能体、数据应用，以及支持行级安全的基于 SDK 的嵌入能力。图表和仪表盘可以以文件形式保存，借助 CLI、MCP 服务器和智能体技能，团队可以在合并前于分支和 CI 中预览并验证改动。核心代码采用 MIT 许可、可自托管，而后端 ee 目录中的代码使用单独的源码可见商业许可，部分 AI 和企业功能主要面向托管的 Lightdash Cloud。",
+      "keywords": [
+        "商业智能",
+        "dbt",
+        "语义层",
+        "仪表盘",
+        "bi 即代码",
+        "嵌入式分析"
+      ],
+      "rationale": "原生支持 dbt 的“BI 即代码”平台，在 Superset 和 Metabase 之外提供以语义层为先的选择。"
+    },
+    "es": {
+      "description": "Plataforma de BI de código abierto que convierte un proyecto dbt o una capa de métricas en YAML en dashboards gobernados, exploración autoservicio, agentes de IA y analítica embebida, con gráficos y dashboards gestionables como código. Para equipos de datos que trabajan en Git.",
+      "longDescription": "Lightdash es una herramienta de BI construida en torno a una capa de contexto: definiciones compartidas de métricas, dimensiones, joins y reglas de acceso de las que beben todos los gráficos y preguntas. Esas definiciones pueden venir directamente de un proyecto dbt existente o de YAML propio de Lightdash apuntando a un warehouse, de modo que la lógica que ya mantienen los ingenieros analíticos se convierte en el modelo que exploran los usuarios de negocio.\n\nSobre esa capa ofrece un explorador de apuntar y hacer clic, dashboards, envíos programados, agentes de IA que responden preguntas en lenguaje natural con consultas inspeccionables, aplicaciones de datos y embebido basado en SDK con seguridad a nivel de fila. Los gráficos y dashboards pueden vivir como archivos, y la CLI, el servidor MCP y las skills para agentes permiten previsualizar y validar cambios en ramas y en CI antes de fusionarlos. El núcleo tiene licencia MIT y es autoalojable, mientras que el código del directorio ee del backend está bajo una licencia comercial de código disponible aparte, y varias funciones de IA y empresariales se orientan al servicio alojado Lightdash Cloud.",
+      "keywords": [
+        "business intelligence",
+        "dbt",
+        "capa semántica",
+        "dashboards",
+        "bi como código",
+        "analítica embebida"
+      ],
+      "rationale": "Plataforma de BI como código nativa de dbt que añade una opción centrada en la capa semántica junto a Superset y Metabase."
+    },
+    "de": {
+      "description": "Open-Source-BI-Plattform, die ein dbt-Projekt oder eine in YAML definierte Metrikschicht in kontrollierte Dashboards, Self-Service-Analysen, KI-Agenten und Embedded Analytics verwandelt; Diagramme und Dashboards lassen sich als Code pflegen. Für Datenteams, die mit Git arbeiten.",
+      "longDescription": "Lightdash ist ein BI-Werkzeug rund um einen Kontext-Layer: gemeinsame Definitionen von Metriken, Dimensionen, Joins und Zugriffsregeln, auf die jedes Diagramm und jede Frage zurückgreift. Diese Definitionen können direkt aus einem bestehenden dbt-Projekt stammen oder aus eigenständigem Lightdash-YAML, das auf ein Warehouse zeigt. So wird die Logik, die Analytics Engineers ohnehin pflegen, zum Modell, das Fachanwender erkunden.\n\nDarauf aufbauend bietet Lightdash einen Explorer per Mausklick, Dashboards, geplante Zustellungen, KI-Agenten, die Fragen in natürlicher Sprache mit nachvollziehbaren Abfragen beantworten, Data Apps sowie SDK-basiertes Embedding mit Row-Level-Security. Diagramme und Dashboards können als Dateien vorliegen, und mit CLI, MCP-Server und Agent-Skills lassen sich Änderungen vor dem Merge in Branches und in der CI prüfen und in der Vorschau ansehen. Der Kern steht unter MIT-Lizenz und ist selbst hostbar, während Code im ee-Verzeichnis des Backends einer separaten Source-Available-Lizenz unterliegt und mehrere KI- und Enterprise-Funktionen auf die gehostete Lightdash Cloud ausgerichtet sind.",
+      "keywords": [
+        "Business Intelligence",
+        "dbt",
+        "semantischer Layer",
+        "Dashboards",
+        "BI as Code",
+        "Embedded Analytics"
+      ],
+      "rationale": "dbt-native BI-as-Code-Plattform, die neben Superset und Metabase eine Option mit Fokus auf den semantischen Layer ergänzt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2021-03-19",
+      "archived": false,
+      "openIssuesCount": 1196,
+      "stargazersCount": 6281,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "dbt-native, BI-as-code platform that adds a semantic-layer-first option alongside Superset and Metabase."
+    },
+    "flag": "ok"
+  }
+}

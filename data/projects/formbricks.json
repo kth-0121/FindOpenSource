@@ -1,0 +1,116 @@
+{
+  "name": "Formbricks",
+  "slug": "formbricks",
+  "description": "Open source survey and experience management platform for running in-app, website, link and email surveys, positioned as an alternative to Qualtrics and Typeform. For product and research teams that want user feedback without handing data to a SaaS vendor.",
+  "repository": "https://github.com/formbricks/formbricks",
+  "website": "https://formbricks.com",
+  "documentation": "https://formbricks.com/docs",
+  "categories": [
+    "analytics"
+  ],
+  "keywords": [
+    "surveys",
+    "user feedback",
+    "nps",
+    "qualtrics alternative",
+    "in-app surveys",
+    "privacy"
+  ],
+  "longDescription": "Formbricks is a survey platform for collecting feedback from users and customers at different points of their journey. Instead of only sending people to a standalone form, it can show targeted surveys inside a web or mobile app, on a website, through a shareable link or in email, and it can be used through the hosted cloud or self-hosted with Docker so that responses stay on the team's own infrastructure.\n\nA no-code editor with templates covers common formats such as NPS, product-market-fit and churn surveys, while JavaScript, iOS and Android SDKs let product teams trigger surveys on specific user actions and attributes without redeploying their app. Responses can be analyzed in the dashboard or sent to tools like Slack, Notion, Zapier or n8n through integrations, webhooks and an API. Most of the code is AGPL-3.0, the client SDK packages are MIT, and features under the ee directory, such as some enterprise access controls, are under a separate commercial license.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@formbricks/js"
+    ]
+  },
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "앱 내부, 웹사이트, 링크, 이메일 설문을 운영할 수 있는 오픈소스 설문·경험 관리 플랫폼으로, Qualtrics와 Typeform의 대안을 표방합니다. 데이터를 SaaS 업체에 넘기지 않고 사용자 피드백을 모으려는 제품·리서치 팀을 위한 도구입니다.",
+      "longDescription": "Formbricks는 사용자와 고객의 여정 곳곳에서 피드백을 수집하기 위한 설문 플랫폼입니다. 단순히 별도의 양식 페이지로 사람들을 보내는 데 그치지 않고, 웹이나 모바일 앱 안, 웹사이트, 공유 링크, 이메일에서 대상에 맞춘 설문을 띄울 수 있습니다. 호스팅 클라우드로 쓰거나 Docker로 직접 호스팅해 응답 데이터를 자체 인프라에 둘 수 있습니다.\n\n템플릿이 포함된 노코드 편집기로 NPS, 제품-시장 적합성, 이탈 설문 같은 일반적인 형식을 쉽게 만들 수 있고, JavaScript, iOS, Android SDK를 이용하면 앱을 다시 배포하지 않고도 특정 사용자 행동이나 속성에 맞춰 설문을 띄울 수 있습니다. 응답은 대시보드에서 분석하거나 연동, 웹훅, API를 통해 Slack, Notion, Zapier, n8n 같은 도구로 보낼 수 있습니다. 코드 대부분은 AGPL-3.0, 클라이언트 SDK 패키지는 MIT이며, 일부 엔터프라이즈 접근 제어 등 ee 디렉터리의 기능은 별도의 상용 라이선스를 따릅니다.",
+      "keywords": [
+        "설문조사",
+        "사용자 피드백",
+        "nps",
+        "qualtrics 대안",
+        "인앱 설문",
+        "개인정보 보호"
+      ],
+      "rationale": "카탈로그에서 처음으로 설문·피드백 수집을 다루는 도구로, 웹 분석 도구들을 보완합니다. 셀프 호스팅 가능한 Qualtrics 대안으로 손꼽히는 선택지입니다."
+    },
+    "ja": {
+      "description": "アプリ内、Web サイト、リンク、メールでアンケートを実施できるオープンソースのアンケート・体験管理プラットフォームで、Qualtrics や Typeform の代替を掲げています。データを SaaS 事業者に渡さずにユーザーの声を集めたいプロダクト・リサーチチーム向けです。",
+      "longDescription": "Formbricks は、ユーザーや顧客のジャーニーのさまざまな場面でフィードバックを集めるためのアンケートプラットフォームです。単独のフォームページに誘導するだけでなく、Web やモバイルアプリの中、Web サイト上、共有リンク、メールでターゲットを絞ったアンケートを表示できます。ホスト型クラウドで使うことも、Docker でセルフホストして回答データを自社インフラ内に留めることもできます。\n\nテンプレート付きのノーコードエディターで NPS、プロダクトマーケットフィット、解約理由調査といった定番の形式を作成でき、JavaScript、iOS、Android の SDK を使えば、アプリを再デプロイせずに特定のユーザー行動や属性に応じてアンケートを出せます。回答はダッシュボードで分析するほか、連携機能、Webhook、API を通じて Slack、Notion、Zapier、n8n などに送れます。コードの大部分は AGPL-3.0、クライアント SDK パッケージは MIT で、一部のエンタープライズ向けアクセス制御など ee ディレクトリ内の機能は別の商用ライセンスです。",
+      "keywords": [
+        "アンケート",
+        "ユーザーフィードバック",
+        "nps",
+        "qualtrics 代替",
+        "アプリ内アンケート",
+        "プライバシー"
+      ],
+      "rationale": "カタログで初めてアンケートとフィードバック収集を扱うツールで、既存の Web 解析ツールを補完します。セルフホスト可能な Qualtrics 代替として有力です。"
+    },
+    "zh-CN": {
+      "description": "开源的问卷与体验管理平台，可以在应用内、网站、分享链接和邮件中投放问卷，定位为 Qualtrics 和 Typeform 的替代品。适合希望收集用户反馈、又不想把数据交给 SaaS 厂商的产品和调研团队。",
+      "longDescription": "Formbricks 是一个问卷平台，用于在用户和客户旅程的各个环节收集反馈。它不只是把人引导到一个独立的表单页面，还能在 Web 或移动应用内部、网站上、通过分享链接或邮件投放有针对性的问卷。既可以使用官方云服务，也可以用 Docker 自行部署，让回复数据留在团队自己的基础设施中。\n\n带模板的无代码编辑器可以快速创建 NPS、产品市场契合度、流失原因等常见问卷，JavaScript、iOS 和 Android SDK 则让产品团队无需重新发布应用，就能根据特定的用户行为和属性触发问卷。回复可以在仪表盘中分析，也可以通过集成、Webhook 和 API 发送到 Slack、Notion、Zapier 或 n8n 等工具。大部分代码采用 AGPL-3.0，客户端 SDK 包为 MIT 许可，而 ee 目录下的功能（例如部分企业级权限控制）适用单独的商业许可。",
+      "keywords": [
+        "问卷调查",
+        "用户反馈",
+        "nps",
+        "qualtrics 替代",
+        "应用内问卷",
+        "隐私"
+      ],
+      "rationale": "目录中第一个面向问卷和反馈收集的工具，补充了现有的网站分析工具；是可自托管的 Qualtrics 替代品中的有力选择。"
+    },
+    "es": {
+      "description": "Plataforma abierta de encuestas y gestión de la experiencia para lanzar encuestas en apps, sitios web, enlaces o correo, alternativa a Qualtrics y Typeform. Para equipos de producto e investigación que no quieren ceder sus datos a un SaaS.",
+      "longDescription": "Formbricks es una plataforma de encuestas para recoger opiniones de usuarios y clientes en distintos momentos de su recorrido. En lugar de limitarse a enviar a la gente a un formulario aparte, puede mostrar encuestas segmentadas dentro de una aplicación web o móvil, en un sitio web, mediante un enlace compartible o por correo electrónico, y se puede usar en la nube alojada o autoalojar con Docker para que las respuestas permanezcan en la infraestructura del propio equipo.\n\nUn editor sin código con plantillas cubre formatos habituales como NPS, ajuste producto-mercado o encuestas de abandono, mientras que los SDK para JavaScript, iOS y Android permiten disparar encuestas según acciones y atributos concretos del usuario sin volver a desplegar la app. Las respuestas se analizan en el panel o se envían a herramientas como Slack, Notion, Zapier o n8n mediante integraciones, webhooks y una API. La mayor parte del código es AGPL-3.0, los paquetes SDK de cliente son MIT y las funciones del directorio ee, como algunos controles de acceso empresariales, tienen una licencia comercial aparte.",
+      "keywords": [
+        "encuestas",
+        "opiniones de usuarios",
+        "nps",
+        "alternativa a qualtrics",
+        "encuestas in-app",
+        "privacidad"
+      ],
+      "rationale": "La primera herramienta de encuestas y recogida de opiniones del catálogo, complementa a las de analítica web; una de las principales alternativas autoalojables a Qualtrics."
+    },
+    "de": {
+      "description": "Open-Source-Plattform für Umfragen und Experience Management, mit der sich Umfragen in Apps, auf Websites, per Link und per E-Mail ausspielen lassen – als Alternative zu Qualtrics und Typeform. Für Produkt- und Research-Teams, die Feedback ohne SaaS-Anbieter sammeln wollen.",
+      "longDescription": "Formbricks ist eine Umfrageplattform, um Feedback von Nutzern und Kunden an verschiedenen Stellen ihrer Customer Journey einzusammeln. Statt Menschen nur auf ein separates Formular zu schicken, kann es gezielte Umfragen direkt in einer Web- oder Mobile-App, auf einer Website, über einen teilbaren Link oder per E-Mail anzeigen. Es lässt sich als gehostete Cloud nutzen oder mit Docker selbst betreiben, sodass die Antworten in der eigenen Infrastruktur bleiben.\n\nEin No-Code-Editor mit Vorlagen deckt gängige Formate wie NPS-, Product-Market-Fit- oder Abwanderungsumfragen ab, während SDKs für JavaScript, iOS und Android es Produktteams erlauben, Umfragen bei bestimmten Nutzeraktionen und -attributen auszulösen, ohne die App neu auszurollen. Antworten werden im Dashboard ausgewertet oder über Integrationen, Webhooks und eine API an Werkzeuge wie Slack, Notion, Zapier oder n8n weitergegeben. Der Großteil des Codes steht unter AGPL-3.0, die Client-SDK-Pakete unter MIT, und Funktionen im ee-Verzeichnis, etwa einige Enterprise-Zugriffskontrollen, unterliegen einer separaten kommerziellen Lizenz.",
+      "keywords": [
+        "Umfragen",
+        "Nutzerfeedback",
+        "nps",
+        "Qualtrics-Alternative",
+        "In-App-Umfragen",
+        "Datenschutz"
+      ],
+      "rationale": "Das erste Umfrage- und Feedback-Werkzeug im Katalog, das die Web-Analytics-Tools ergänzt; eine der führenden selbst hostbaren Alternativen zu Qualtrics."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2022-06-06",
+      "archived": false,
+      "openIssuesCount": 143,
+      "stargazersCount": 13345,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "First survey and feedback-collection tool in the catalog, complementing the web analytics entries; a leading self-hostable alternative to Qualtrics."
+    },
+    "flag": "ok"
+  }
+}

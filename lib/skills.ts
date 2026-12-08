@@ -32,6 +32,13 @@ export const SKILL_PACK_ORDER = [
   "neon-agent-skills",
   "callstack-agent-skills",
   "antfu-skills",
+  "expo-skills",
+  "hashicorp-agent-skills",
+  "pulumi-agent-skills",
+  "redis-agent-skills",
+  "mongodb-agent-skills",
+  "resend-skills",
+  "jeffallan-claude-skills",
   "scientific-agent-skills",
 ];
 
@@ -95,7 +102,7 @@ export const PRESETS = [
       "huggingface-skills/hf-cli",
       "huggingface-skills/huggingface-datasets",
       "huggingface-skills/trl-training",
-      "huggingface-skills/huggingface-best",
+      "huggingface-skills/hf-mem",
     ],
   },
   {

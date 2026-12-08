@@ -1,0 +1,111 @@
+{
+  "name": "Gitleaks",
+  "slug": "gitleaks",
+  "description": "Command-line scanner that finds hardcoded secrets such as passwords, API keys and tokens in Git history, directories and piped input using configurable regex and entropy rules. For developers and security teams adding secret detection to pre-commit hooks and CI.",
+  "repository": "https://github.com/gitleaks/gitleaks",
+  "website": "https://gitleaks.io",
+  "categories": [
+    "authentication",
+    "developer-tools"
+  ],
+  "keywords": [
+    "secret scanning",
+    "credentials",
+    "git",
+    "api keys",
+    "pre-commit",
+    "devsecops"
+  ],
+  "longDescription": "Gitleaks looks for credentials that should never have been committed. It can walk an entire Git history, scan a plain directory or read from standard input, and it reports each finding with the file, commit, author and the rule that matched. Detection is driven by a TOML configuration of regular expressions, keywords and entropy thresholds, and the built-in rule set recognizes a long list of common providers' key and token formats out of the box.\n\nTeams typically run it as a pre-commit hook to stop leaks before they are pushed, and in CI to scan pull requests or full repositories, using baselines, allowlists and inline ignore comments to manage known false positives. Reports can be written as JSON, CSV, JUnit or SARIF, and it ships as a single Go binary and a Docker image. Its author has declared Gitleaks feature complete: future releases are limited to security fixes while new development moves to a successor project called Betterleaks, so it is best viewed as a stable, mature tool rather than one gaining new capabilities.",
+  "languages": [
+    "Go"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "설정 가능한 정규식·엔트로피 규칙으로 Git 히스토리, 디렉터리, 파이프 입력에서 비밀번호, API 키, 토큰 같은 하드코딩된 시크릿을 찾아내는 커맨드라인 스캐너입니다. 프리커밋 훅과 CI에 시크릿 탐지를 추가하려는 개발자와 보안 팀을 위한 도구입니다.",
+      "longDescription": "Gitleaks는 절대 커밋되지 말았어야 할 자격 증명을 찾습니다. Git 히스토리 전체를 훑거나 일반 디렉터리를 검사하거나 표준 입력을 읽을 수 있고, 각 발견 사항을 파일, 커밋, 작성자, 일치한 규칙과 함께 보고합니다. 탐지는 정규식, 키워드, 엔트로피 임계값으로 이루어진 TOML 설정으로 동작하며, 기본 내장 규칙만으로도 널리 쓰이는 여러 서비스의 키와 토큰 형식을 인식합니다.\n\n보통 푸시 전에 유출을 막는 프리커밋 훅으로 쓰거나, CI에서 풀 리퀘스트나 저장소 전체를 검사하는 데 쓰며, 베이스라인, 허용 목록, 인라인 무시 주석으로 이미 알고 있는 오탐을 관리합니다. 보고서는 JSON, CSV, JUnit, SARIF로 출력할 수 있고, 단일 Go 바이너리와 Docker 이미지로 배포됩니다. 작성자는 Gitleaks가 기능적으로 완성되었다고 선언했습니다. 앞으로의 릴리스는 보안 수정에 한정되고 새로운 개발은 후속 프로젝트인 Betterleaks로 옮겨 가므로, 새 기능이 계속 붙는 도구라기보다 안정적이고 성숙한 도구로 보는 것이 맞습니다.",
+      "keywords": [
+        "시크릿 스캔",
+        "자격 증명",
+        "git",
+        "api 키",
+        "프리커밋",
+        "데브섹옵스"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 시크릿 스캐너이고 카탈로그에 같은 역할의 도구는 없지만, 이제 보안 패치만 받는 기능 완성 상태입니다."
+    },
+    "ja": {
+      "description": "設定可能な正規表現とエントロピーのルールを使って、Git の履歴、ディレクトリ、パイプ入力からパスワード、API キー、トークンなどハードコードされたシークレットを見つけるコマンドラインスキャナーです。pre-commit フックや CI にシークレット検出を加えたい開発者やセキュリティチーム向けです。",
+      "longDescription": "Gitleaks は、本来コミットされるべきではなかった認証情報を探します。Git の履歴全体をたどることも、通常のディレクトリをスキャンすることも、標準入力から読み取ることもでき、見つけたものをファイル、コミット、作成者、一致したルールとともに報告します。検出は正規表現、キーワード、エントロピーのしきい値からなる TOML の設定で動き、組み込みのルールセットだけで、よく使われる多くのサービスのキーやトークンの形式を認識できます。\n\n一般的には、プッシュ前に漏えいを止める pre-commit フックとして、また CI でプルリクエストやリポジトリ全体をスキャンするために使われ、既知の誤検知はベースライン、許可リスト、インラインの無視コメントで管理します。レポートは JSON、CSV、JUnit、SARIF で出力でき、単一の Go バイナリと Docker イメージで提供されています。作者は Gitleaks を機能的に完成したと宣言しており、今後のリリースはセキュリティ修正に限られ、新しい開発は後継プロジェクトの Betterleaks に移ります。そのため、新機能が増え続けるツールではなく、安定して成熟したツールとして捉えるのが適切です。",
+      "keywords": [
+        "シークレットスキャン",
+        "認証情報",
+        "git",
+        "api キー",
+        "pre-commit",
+        "devsecops"
+      ],
+      "rationale": "最も広く使われているオープンソースのシークレットスキャナーで、カタログに同じ役割のツールはありませんが、現在はセキュリティパッチのみの機能完成状態です。"
+    },
+    "zh-CN": {
+      "description": "命令行扫描器，借助可配置的正则和熵值规则，在 Git 历史、目录和管道输入中查找硬编码的密码、API 密钥、令牌等敏感信息。适合希望在 pre-commit 钩子和 CI 中加入密钥检测的开发者与安全团队。",
+      "longDescription": "Gitleaks 专门查找本不该被提交的凭据。它可以遍历整个 Git 历史、扫描普通目录或读取标准输入，并在报告每个发现时注明文件、提交、作者以及命中的规则。检测由一份包含正则表达式、关键字和熵阈值的 TOML 配置驱动，内置规则集开箱即可识别大量常见服务商的密钥和令牌格式。\n\n团队通常把它用作 pre-commit 钩子，在推送之前拦截泄露；或在 CI 中扫描拉取请求乃至整个仓库，并借助基线、白名单和行内忽略注释来管理已知误报。报告可输出为 JSON、CSV、JUnit 或 SARIF，程序以单个 Go 二进制文件和 Docker 镜像发布。作者已宣布 Gitleaks 功能完备：今后的版本只提供安全修复，新的开发转向后继项目 Betterleaks。因此，更适合把它看作一个稳定成熟的工具，而不是还在持续增加功能的工具。",
+      "keywords": [
+        "密钥扫描",
+        "凭据",
+        "git",
+        "api 密钥",
+        "pre-commit",
+        "devsecops"
+      ],
+      "rationale": "使用最广泛的开源密钥扫描器，目录中没有同类工具；不过它已进入功能完备、仅提供安全补丁的阶段。"
+    },
+    "es": {
+      "description": "Escáner de línea de comandos que encuentra secretos incrustados, como contraseñas, claves de API y tokens, en el historial de Git, directorios y entrada estándar, con reglas de regex y entropía configurables. Para equipos que añaden detección de secretos a pre-commit y CI.",
+      "longDescription": "Gitleaks busca credenciales que nunca debieron confirmarse en el repositorio. Puede recorrer todo un historial de Git, escanear un directorio normal o leer de la entrada estándar, y cada hallazgo indica el archivo, el commit, el autor y la regla que coincidió. La detección se basa en una configuración TOML de expresiones regulares, palabras clave y umbrales de entropía, y el conjunto de reglas incluido reconoce de serie los formatos de claves y tokens de una larga lista de proveedores habituales.\n\nLo normal es ejecutarlo como hook de pre-commit para frenar las filtraciones antes del push y en CI para revisar pull requests o repositorios completos, usando líneas base, listas de permitidos y comentarios de omisión en línea para gestionar los falsos positivos conocidos. Los informes pueden generarse en JSON, CSV, JUnit o SARIF, y se distribuye como un único binario Go y una imagen Docker. Su autor ha declarado Gitleaks como completo en funciones: las próximas versiones se limitarán a correcciones de seguridad y el desarrollo nuevo pasa a un proyecto sucesor llamado Betterleaks, así que conviene verlo como una herramienta estable y madura más que como una que seguirá ganando capacidades.",
+      "keywords": [
+        "escaneo de secretos",
+        "credenciales",
+        "git",
+        "claves de api",
+        "pre-commit",
+        "devsecops"
+      ],
+      "rationale": "El escáner de secretos de código abierto más usado y sin equivalente en el catálogo, aunque ya está completo en funciones y solo recibe parches de seguridad."
+    },
+    "de": {
+      "description": "Kommandozeilen-Scanner, der fest eincodierte Passwörter, API-Schlüssel und Tokens in Git-Historie, Verzeichnissen und Standardeingabe findet, gesteuert über konfigurierbare Regex- und Entropieregeln. Für Teams, die Secret-Erkennung in Pre-Commit und CI einbauen.",
+      "longDescription": "Gitleaks sucht nach Zugangsdaten, die nie hätten committet werden dürfen. Es kann eine komplette Git-Historie durchlaufen, ein normales Verzeichnis scannen oder von der Standardeingabe lesen und meldet jeden Fund mit Datei, Commit, Autor und der Regel, die angeschlagen hat. Die Erkennung beruht auf einer TOML-Konfiguration aus regulären Ausdrücken, Schlüsselwörtern und Entropie-Schwellwerten; der mitgelieferte Regelsatz kennt von Haus aus die Schlüssel- und Tokenformate einer langen Liste gängiger Anbieter.\n\nTeams setzen es meist als Pre-Commit-Hook ein, um Lecks vor dem Push zu stoppen, und in CI, um Pull Requests oder ganze Repositories zu prüfen; bekannte Fehlalarme lassen sich über Baselines, Allowlists und Inline-Ignore-Kommentare verwalten. Berichte gibt es als JSON, CSV, JUnit oder SARIF, ausgeliefert wird es als einzelnes Go-Binary und als Docker-Image. Der Autor hat Gitleaks für funktional abgeschlossen erklärt: Künftige Releases bringen nur noch Sicherheitskorrekturen, neue Entwicklung findet im Nachfolgeprojekt Betterleaks statt. Man sollte es daher als stabiles, ausgereiftes Werkzeug betrachten, nicht als eines, das noch neue Fähigkeiten bekommt.",
+      "keywords": [
+        "Secret-Scanning",
+        "Zugangsdaten",
+        "git",
+        "API-Schlüssel",
+        "Pre-Commit",
+        "DevSecOps"
+      ],
+      "rationale": "Der meistgenutzte quelloffene Secret-Scanner ohne Gegenstück im Katalog, inzwischen jedoch funktional abgeschlossen und nur noch mit Sicherheitspatches versorgt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-25",
+      "repoCreatedAt": "2018-01-27",
+      "archived": false,
+      "openIssuesCount": 585,
+      "stargazersCount": 31605,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The most widely used open source secret scanner with no equivalent in the catalog, though it is now feature complete and receives security patches only."
+    },
+    "flag": "ok"
+  }
+}

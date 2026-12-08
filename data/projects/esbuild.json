@@ -1,0 +1,116 @@
+{
+  "name": "esbuild",
+  "slug": "esbuild",
+  "description": "Extremely fast JavaScript and CSS bundler and minifier written in Go, with built-in TypeScript and JSX support. For developers and tool authors who want production bundles or fast transforms without a heavy configuration layer.",
+  "repository": "https://github.com/evanw/esbuild",
+  "website": "https://esbuild.github.io/",
+  "documentation": "https://esbuild.github.io/getting-started/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "bundler",
+    "minifier",
+    "javascript",
+    "typescript",
+    "build tool",
+    "go"
+  ],
+  "longDescription": "esbuild is a bundler and minifier for JavaScript and CSS, written in Go and designed from the start for speed. It parses, links and generates code using parallelism and few passes over the AST, so bundling a large application typically takes a fraction of the time older JavaScript-based bundlers need. It ships as a single native binary with JavaScript and Go APIs and a command-line interface, and is widely embedded inside other tools: Vite uses it for parts of its pipeline, and many libraries rely on it for builds and test transforms.\n\nIt bundles ES modules and CommonJS, strips TypeScript types, compiles JSX, minifies, produces source maps, and supports tree shaking, code splitting for ESM output, watch mode, a simple local server, and a plugin API for custom resolution and loading. It deliberately keeps scope narrow: TypeScript is transformed but not type-checked, transforms down to ES5 are limited, and the plugin hooks are simpler than webpack's, so complex asset pipelines may need a more configurable bundler on top. It is maintained mainly by its original author.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "npm": [
+      "esbuild"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Go로 작성된 매우 빠른 JavaScript·CSS 번들러이자 압축기로, TypeScript와 JSX를 기본 지원합니다. 복잡한 설정 없이 프로덕션 번들이나 빠른 변환이 필요한 개발자와 도구 제작자를 위한 도구입니다.",
+      "longDescription": "esbuild는 처음부터 속도를 목표로 Go로 작성된 JavaScript·CSS 번들러이자 압축기입니다. 병렬 처리를 적극 활용하고 AST를 적은 횟수만 순회하며 파싱, 링크, 코드 생성을 수행하기 때문에, 큰 애플리케이션도 기존 JavaScript 기반 번들러에 비해 훨씬 짧은 시간에 번들링합니다. 하나의 네이티브 바이너리로 배포되며 JavaScript API, Go API, 명령줄 인터페이스를 제공하고, 다른 도구 안에 내장되어 널리 쓰입니다. Vite는 파이프라인 일부에 esbuild를 사용하며, 많은 라이브러리가 빌드와 테스트 변환에 이를 활용합니다.\n\nES 모듈과 CommonJS 번들링, TypeScript 타입 제거, JSX 컴파일, 압축, 소스 맵 생성을 지원하고, 트리 셰이킹, ESM 출력용 코드 분할, 감시 모드, 간단한 로컬 서버, 사용자 정의 해석과 로딩을 위한 플러그인 API도 갖추고 있습니다. 범위는 의도적으로 좁게 유지됩니다. TypeScript는 변환만 하고 타입 검사는 하지 않으며, ES5로의 하위 변환은 제한적이고, 플러그인 훅도 webpack보다 단순하므로 복잡한 에셋 파이프라인에는 설정이 더 유연한 번들러를 위에 얹어야 할 수 있습니다. 주로 원작자 한 명이 유지보수합니다.",
+      "keywords": [
+        "번들러",
+        "압축기",
+        "javascript",
+        "typescript",
+        "빌드 도구",
+        "go"
+      ],
+      "rationale": "Vite를 비롯한 많은 도구에 내장된 초고속 번들러이자 변환기로, 단독으로도 널리 쓰입니다. 카탈로그에서는 Vite와 일부 겹치지만 하위 계층 도구로서 독자적인 가치가 있습니다."
+    },
+    "ja": {
+      "description": "Go で書かれた非常に高速な JavaScript・CSS 向けバンドラー兼ミニファイアーで、TypeScript と JSX を標準でサポートします。重い設定なしに本番用バンドルや高速な変換を求める開発者やツール作者向けです。",
+      "longDescription": "esbuild は、当初から速度を目標に Go で書かれた JavaScript と CSS のバンドラー兼ミニファイアーです。並列処理を活用し、AST を走査する回数を抑えてパース、リンク、コード生成を行うため、大きなアプリケーションでも従来の JavaScript 製バンドラーに比べてごく短時間でバンドルできます。単一のネイティブバイナリとして配布され、JavaScript API、Go API、コマンドラインインターフェースを備え、ほかのツールに組み込まれて広く使われています。Vite はパイプラインの一部に esbuild を使っており、多くのライブラリもビルドやテスト時の変換に利用しています。\n\nES モジュールと CommonJS のバンドル、TypeScript の型除去、JSX のコンパイル、ミニファイ、ソースマップ生成に対応し、ツリーシェイキング、ESM 出力でのコード分割、ウォッチモード、簡易ローカルサーバー、独自の解決や読み込みを行うプラグイン API もあります。対象範囲は意図的に絞られており、TypeScript は変換するだけで型チェックはせず、ES5 へのダウンレベル変換は限定的で、プラグインのフックも webpack より単純です。複雑なアセットパイプラインには、より柔軟に設定できるバンドラーを重ねる必要があるかもしれません。保守は主に原作者ひとりが担っています。",
+      "keywords": [
+        "バンドラー",
+        "ミニファイアー",
+        "javascript",
+        "typescript",
+        "ビルドツール",
+        "go"
+      ],
+      "rationale": "Vite をはじめ多くのツールに組み込まれた非常に高速なバンドラー兼トランスフォーマーで、単体でも広く使われています。カタログでは Vite と一部重なりますが、下位レイヤーのツールとして独自の価値があります。"
+    },
+    "zh-CN": {
+      "description": "用 Go 编写的极速 JavaScript 和 CSS 打包器与压缩器，内置 TypeScript 和 JSX 支持。适合希望不依赖繁重配置就能产出生产包或进行快速转换的开发者和工具作者。",
+      "longDescription": "esbuild 是一个用 Go 编写、从一开始就以速度为目标的 JavaScript 和 CSS 打包器与压缩器。它大量利用并行处理，并尽量减少对 AST 的遍历次数来完成解析、链接和代码生成，因此打包大型应用所需的时间通常只是传统 JavaScript 打包器的一小部分。它以单个原生二进制文件发布，提供 JavaScript API、Go API 和命令行界面，并被广泛嵌入到其他工具中：Vite 在部分流程中使用它，许多库也依赖它完成构建和测试时的代码转换。\n\n它支持打包 ES 模块和 CommonJS、去除 TypeScript 类型、编译 JSX、压缩代码、生成 source map，并提供 tree shaking、ESM 输出的代码分割、监听模式、简易本地服务器，以及用于自定义模块解析和加载的插件 API。它有意保持较窄的范围：TypeScript 只做转换不做类型检查，向 ES5 的降级转换有限，插件钩子也比 webpack 简单，因此复杂的资源处理流程可能需要在其上叠加一个更可配置的打包工具。项目主要由原作者一人维护。",
+      "keywords": [
+        "打包器",
+        "代码压缩",
+        "javascript",
+        "typescript",
+        "构建工具",
+        "go"
+      ],
+      "rationale": "被 Vite 等众多工具内置使用的极速打包与转换器，单独使用也很普遍；虽然与目录中的 Vite 有部分重叠，但作为底层工具有独立价值。"
+    },
+    "es": {
+      "description": "Bundler y minificador de JavaScript y CSS extremadamente rápido, escrito en Go y con soporte integrado para TypeScript y JSX. Para desarrolladores y autores de herramientas que quieren bundles de producción o transformaciones rápidas sin mucha configuración.",
+      "longDescription": "esbuild es un bundler y minificador de JavaScript y CSS escrito en Go y pensado desde el principio para la velocidad. Analiza, enlaza y genera código aprovechando el paralelismo y recorriendo el AST pocas veces, por lo que empaquetar una aplicación grande suele llevar una fracción del tiempo que necesitan los bundlers clásicos escritos en JavaScript. Se distribuye como un único binario nativo con APIs para JavaScript y Go y una interfaz de línea de comandos, y está integrado en muchas otras herramientas: Vite lo usa en parte de su pipeline y numerosas librerías dependen de él para sus builds y para transformar código en los tests.\n\nEmpaqueta módulos ES y CommonJS, elimina los tipos de TypeScript, compila JSX, minifica, genera source maps y ofrece tree shaking, división de código para salida ESM, modo watch, un servidor local sencillo y una API de plugins para resolver y cargar módulos a medida. Su alcance es deliberadamente acotado: transforma TypeScript pero no comprueba tipos, la transpilación a ES5 es limitada y los hooks de plugins son más simples que los de webpack, así que los pipelines de assets complejos pueden requerir un bundler más configurable por encima. Lo mantiene principalmente su autor original.",
+      "keywords": [
+        "bundler",
+        "minificador",
+        "javascript",
+        "typescript",
+        "herramienta de build",
+        "go"
+      ],
+      "rationale": "Bundler y transformador ultrarrápido integrado en Vite y en muchas otras herramientas, y muy usado también por sí solo; se solapa en parte con Vite en el catálogo, pero aporta valor propio como pieza de bajo nivel."
+    },
+    "de": {
+      "description": "Extrem schneller Bundler und Minifier für JavaScript und CSS, geschrieben in Go, mit eingebauter Unterstützung für TypeScript und JSX. Für Entwickler und Tool-Autoren, die Produktions-Bundles oder schnelle Transformationen ohne viel Konfiguration wollen.",
+      "longDescription": "esbuild ist ein Bundler und Minifier für JavaScript und CSS, in Go geschrieben und von Anfang an auf Geschwindigkeit ausgelegt. Parsen, Linken und Codegenerierung laufen stark parallelisiert und mit wenigen Durchläufen über den AST, sodass das Bündeln einer großen Anwendung meist nur einen Bruchteil der Zeit älterer JavaScript-basierter Bundler braucht. Es wird als einzelnes natives Binary mit JavaScript- und Go-API sowie Kommandozeile ausgeliefert und steckt in vielen anderen Werkzeugen: Vite nutzt es für Teile seiner Pipeline, und zahlreiche Bibliotheken verwenden es für Builds und Test-Transformationen.\n\nEs bündelt ES-Module und CommonJS, entfernt TypeScript-Typen, kompiliert JSX, minifiziert, erzeugt Source Maps und bietet Tree Shaking, Code Splitting für ESM-Ausgabe, einen Watch-Modus, einen einfachen lokalen Server sowie eine Plugin-API für eigene Auflösung und eigenes Laden von Modulen. Der Umfang ist bewusst schmal gehalten: TypeScript wird transformiert, aber nicht typgeprüft, die Transpilierung nach ES5 ist begrenzt, und die Plugin-Hooks sind einfacher als bei webpack, sodass komplexe Asset-Pipelines eventuell einen konfigurierbareren Bundler darüber brauchen. Gepflegt wird es überwiegend von seinem ursprünglichen Autor.",
+      "keywords": [
+        "Bundler",
+        "Minifier",
+        "javascript",
+        "typescript",
+        "Build-Tool",
+        "go"
+      ],
+      "rationale": "Extrem schneller Bundler und Transformer, der in Vite und vielen weiteren Werkzeugen steckt und auch eigenständig weit verbreitet ist; überschneidet sich teilweise mit Vite, hat als Low-Level-Baustein aber eigenen Wert."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-08-09",
+      "repoCreatedAt": "2016-06-14",
+      "archived": false,
+      "openIssuesCount": 750,
+      "stargazersCount": 40295,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Ultra-fast bundler and transformer embedded in Vite and many other tools and widely used on its own; partly overlaps with Vite in the catalog but stands on its own as a low-level building block."
+    },
+    "flag": "ok"
+  }
+}

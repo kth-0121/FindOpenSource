@@ -1,0 +1,116 @@
+{
+  "name": "ripgrep",
+  "slug": "ripgrep",
+  "description": "Fast line-oriented command-line search tool that recursively searches directories for a regex pattern while respecting .gitignore rules and skipping hidden and binary files. For developers who search large codebases from the terminal.",
+  "repository": "https://github.com/BurntSushi/ripgrep",
+  "documentation": "https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md",
+  "categories": [
+    "developer-tools",
+    "search"
+  ],
+  "keywords": [
+    "grep",
+    "code search",
+    "regex",
+    "command line",
+    "gitignore",
+    "rust"
+  ],
+  "longDescription": "ripgrep, invoked as rg, is a command-line tool that searches files for regular expression matches, built as a faster and more code-aware alternative to grep. By default it searches recursively, honours .gitignore, .ignore and .rgignore files, and skips hidden and binary files, so a plain search in a project directory returns relevant results without extra flags. It is written in Rust on top of a finite-automata regex engine and parallel directory traversal, which keeps it fast even with Unicode support always on.\n\nIt can filter by file type, show context lines, search across multiple lines, rewrite matched output, read text encodings such as UTF-16 and Shift_JIS, look inside compressed files and run preprocessors such as PDF text extraction. An optional PCRE2 engine adds look-around and backreferences. Its speed made it the engine behind text search in Visual Studio Code. It is not a POSIX-compliant grep replacement, so portable shell scripts are still better served by grep, and it searches files on each run rather than maintaining an index. It is dual-licensed under the Unlicense and MIT.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "cargo": [
+      "ripgrep"
+    ]
+  },
+  "license": "Unlicense",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": ".gitignore 규칙을 지키고 숨김 파일과 바이너리 파일을 건너뛰면서 디렉터리를 재귀적으로 정규식 검색하는 빠른 줄 단위 명령줄 검색 도구입니다. 터미널에서 대규모 코드베이스를 검색하는 개발자를 위한 도구입니다.",
+      "longDescription": "rg라는 명령으로 실행하는 ripgrep은 파일에서 정규식과 일치하는 부분을 찾는 명령줄 도구로, grep보다 빠르고 코드를 더 잘 이해하는 대안으로 만들어졌습니다. 기본적으로 재귀 검색을 하고 .gitignore, .ignore, .rgignore 파일을 존중하며 숨김 파일과 바이너리 파일을 건너뛰기 때문에, 프로젝트 디렉터리에서 별다른 옵션 없이 검색해도 필요한 결과만 나옵니다. 유한 오토마타 기반 정규식 엔진과 병렬 디렉터리 순회를 바탕으로 Rust로 작성되어, 유니코드 지원이 항상 켜져 있어도 빠른 속도를 유지합니다.\n\n파일 유형별 필터링, 앞뒤 문맥 출력, 여러 줄에 걸친 검색, 일치 결과 치환 출력, UTF-16이나 Shift_JIS 같은 텍스트 인코딩 읽기, 압축 파일 내부 검색, PDF 텍스트 추출 같은 전처리기 실행을 지원합니다. 선택형 PCRE2 엔진을 쓰면 전후방 탐색과 역참조도 가능합니다. 이런 속도 덕분에 Visual Studio Code의 텍스트 검색 엔진으로 채택되었습니다. POSIX 호환 grep 대체품은 아니므로 이식성이 중요한 셸 스크립트에는 여전히 grep이 낫고, 색인을 유지하지 않고 실행할 때마다 파일을 검색합니다. Unlicense와 MIT 이중 라이선스로 배포됩니다.",
+      "keywords": [
+        "grep",
+        "코드 검색",
+        "정규식",
+        "명령줄",
+        "gitignore",
+        "rust"
+      ],
+      "rationale": "현대 개발 환경의 표준 코드 검색 CLI로 VS Code 검색의 엔진이기도 합니다. 카탈로그의 검색 엔진 서버들과 달리 로컬 코드 검색이라는 고유한 역할을 합니다."
+    },
+    "ja": {
+      "description": ".gitignore のルールを守り、隠しファイルやバイナリファイルを飛ばしながら、ディレクトリを再帰的に正規表現で検索する高速な行指向のコマンドライン検索ツールです。ターミナルから大規模なコードベースを検索する開発者向けです。",
+      "longDescription": "rg コマンドで実行する ripgrep は、ファイル内の正規表現マッチを検索するコマンドラインツールで、grep より高速でコードを意識した代替として作られました。デフォルトで再帰的に検索し、.gitignore、.ignore、.rgignore を尊重し、隠しファイルとバイナリファイルをスキップするため、プロジェクトのディレクトリで特にオプションを付けずに検索しても関連する結果だけが得られます。有限オートマトンベースの正規表現エンジンと並列ディレクトリ走査を土台に Rust で書かれており、Unicode サポートが常に有効でも高速です。\n\nファイル種別でのフィルター、前後の行の表示、複数行にまたがる検索、マッチ結果を置き換えた出力、UTF-16 や Shift_JIS などのエンコーディングの読み込み、圧縮ファイル内の検索、PDF のテキスト抽出のようなプリプロセッサーの実行に対応します。オプションの PCRE2 エンジンを使えば先読み・後読みや後方参照も使えます。その速さから Visual Studio Code のテキスト検索のエンジンにも採用されています。POSIX 準拠の grep の置き換えではないため、移植性が求められるシェルスクリプトには引き続き grep が適しており、インデックスを持たず実行のたびにファイルを検索します。Unlicense と MIT のデュアルライセンスです。",
+      "keywords": [
+        "grep",
+        "コード検索",
+        "正規表現",
+        "コマンドライン",
+        "gitignore",
+        "rust"
+      ],
+      "rationale": "現代の開発環境における定番のコード検索 CLI で、VS Code の検索エンジンでもあります。カタログ内の検索エンジンサーバーとは異なり、ローカルでのコード検索という独自の役割を担います。"
+    },
+    "zh-CN": {
+      "description": "一款快速的面向行的命令行搜索工具，可递归地在目录中按正则表达式搜索，同时遵循 .gitignore 规则并跳过隐藏文件和二进制文件。适合在终端中搜索大型代码库的开发者。",
+      "longDescription": "ripgrep（命令名为 rg）是一款在文件中查找正则表达式匹配的命令行工具，旨在成为比 grep 更快、更懂代码的替代品。它默认递归搜索，遵循 .gitignore、.ignore 和 .rgignore 文件，并跳过隐藏文件和二进制文件，因此在项目目录中直接搜索、无需额外参数就能得到相关结果。它用 Rust 编写，基于有限自动机正则引擎和并行目录遍历，即使始终开启 Unicode 支持也依然很快。\n\n它支持按文件类型过滤、显示上下文行、跨多行搜索、改写匹配输出、读取 UTF-16 和 Shift_JIS 等文本编码、搜索压缩文件内容，以及运行 PDF 文本提取等预处理器。可选的 PCRE2 引擎还提供环视和反向引用。凭借出色的速度，它成为了 Visual Studio Code 文本搜索背后的引擎。它并不是符合 POSIX 的 grep 替代品，因此需要可移植性的 Shell 脚本仍更适合使用 grep；它也不维护索引，每次运行都会重新搜索文件。采用 Unlicense 与 MIT 双许可证。",
+      "keywords": [
+        "grep",
+        "代码搜索",
+        "正则表达式",
+        "命令行",
+        "gitignore",
+        "rust"
+      ],
+      "rationale": "现代开发环境中标准的代码搜索命令行工具，也是 VS Code 搜索的引擎；与目录中的搜索引擎服务器不同，它承担本地代码搜索这一独特角色。"
+    },
+    "es": {
+      "description": "Herramienta de búsqueda en línea de comandos, rápida y orientada a líneas, que recorre directorios buscando un patrón regex mientras respeta las reglas de .gitignore y omite archivos ocultos y binarios. Para quienes buscan en grandes bases de código desde la terminal.",
+      "longDescription": "ripgrep, que se invoca como rg, es una herramienta de línea de comandos que busca coincidencias de expresiones regulares en archivos, pensada como alternativa a grep más rápida y más consciente del código. Por defecto busca de forma recursiva, respeta los archivos .gitignore, .ignore y .rgignore y omite archivos ocultos y binarios, de modo que una búsqueda simple dentro de un proyecto devuelve resultados relevantes sin opciones adicionales. Está escrita en Rust sobre un motor de regex basado en autómatas finitos y un recorrido de directorios en paralelo, lo que la mantiene rápida incluso con el soporte Unicode siempre activo.\n\nPuede filtrar por tipo de archivo, mostrar líneas de contexto, buscar coincidencias que abarcan varias líneas, reescribir la salida de las coincidencias, leer codificaciones como UTF-16 y Shift_JIS, buscar dentro de archivos comprimidos y ejecutar preprocesadores como la extracción de texto de PDF. Un motor PCRE2 opcional añade lookaround y referencias inversas. Su velocidad la convirtió en el motor de la búsqueda de texto de Visual Studio Code. No es un sustituto de grep conforme a POSIX, así que para scripts de shell portables sigue siendo mejor grep, y busca en los archivos en cada ejecución en lugar de mantener un índice. Tiene doble licencia Unlicense y MIT.",
+      "keywords": [
+        "grep",
+        "búsqueda de código",
+        "regex",
+        "línea de comandos",
+        "gitignore",
+        "rust"
+      ],
+      "rationale": "La CLI de búsqueda de código de referencia en el desarrollo moderno y el motor de búsqueda de VS Code; cumple un papel propio de búsqueda local de código, distinto de los motores de búsqueda de servidor del catálogo."
+    },
+    "de": {
+      "description": "Schnelles, zeilenorientiertes Suchwerkzeug für die Kommandozeile, das Verzeichnisse rekursiv nach einem Regex-Muster durchsucht, .gitignore-Regeln beachtet und versteckte sowie binäre Dateien überspringt. Für Entwickler, die große Codebasen im Terminal durchsuchen.",
+      "longDescription": "ripgrep, aufgerufen als rg, ist ein Kommandozeilenwerkzeug, das Dateien nach Treffern regulärer Ausdrücke durchsucht, gebaut als schnellere und codebewusstere Alternative zu grep. Standardmäßig sucht es rekursiv, beachtet .gitignore-, .ignore- und .rgignore-Dateien und überspringt versteckte und binäre Dateien, sodass eine einfache Suche in einem Projektverzeichnis ohne zusätzliche Optionen relevante Ergebnisse liefert. Es ist in Rust geschrieben, baut auf einer Regex-Engine mit endlichen Automaten und paralleler Verzeichnistraversierung auf und bleibt so auch bei stets aktivierter Unicode-Unterstützung schnell.\n\nEs kann nach Dateitypen filtern, Kontextzeilen anzeigen, über mehrere Zeilen hinweg suchen, die Ausgabe von Treffern umschreiben, Kodierungen wie UTF-16 und Shift_JIS lesen, in komprimierten Dateien suchen und Präprozessoren wie eine PDF-Textextraktion ausführen. Eine optionale PCRE2-Engine ergänzt Lookarounds und Rückverweise. Dank seiner Geschwindigkeit wurde es zur Engine hinter der Textsuche in Visual Studio Code. Ein POSIX-konformer grep-Ersatz ist es nicht, für portable Shell-Skripte bleibt grep daher die bessere Wahl, und es durchsucht die Dateien bei jedem Aufruf neu statt einen Index zu pflegen. Es steht unter einer Doppellizenz aus Unlicense und MIT.",
+      "keywords": [
+        "grep",
+        "Codesuche",
+        "Regex",
+        "Kommandozeile",
+        "gitignore",
+        "rust"
+      ],
+      "rationale": "Das Standard-CLI für Codesuche in modernen Entwicklungsumgebungen und Engine der VS-Code-Suche; erfüllt mit lokaler Codesuche eine eigene Rolle neben den Suchserver-Projekten im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-24",
+      "repoCreatedAt": "2016-03-11",
+      "archived": false,
+      "openIssuesCount": 92,
+      "stargazersCount": 70874,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 89,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The standard code-search CLI of modern development and the engine behind VS Code's search; fills a distinct local code-search role next to the server search engines in the catalog."
+    },
+    "flag": "ok"
+  }
+}

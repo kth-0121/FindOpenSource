@@ -1,0 +1,116 @@
+{
+  "name": "fzf",
+  "slug": "fzf",
+  "description": "General-purpose command-line fuzzy finder that turns any list of lines, such as files, command history, processes or Git branches, into an interactive, filterable picker. For terminal users who want faster navigation in their shell and editor.",
+  "repository": "https://github.com/junegunn/fzf",
+  "website": "https://junegunn.github.io/fzf/",
+  "documentation": "https://junegunn.github.io/fzf/getting-started/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "fuzzy finder",
+    "command line",
+    "terminal",
+    "shell integration",
+    "vim plugin",
+    "productivity"
+  ],
+  "longDescription": "fzf is an interactive filter for the terminal. It reads a list of items from standard input, lets you narrow it down by typing a fuzzy query, and prints whatever you select to standard output, which means it can be wired into almost any shell workflow. It ships as a single Go binary with no dependencies and is fast enough that performance is rarely a concern.\n\nShell integration for bash, zsh, fish and Nushell adds key bindings for picking files (CTRL-T), searching command history (CTRL-R) and jumping into directories (ALT-C), plus fuzzy completion triggered by ** and TAB. A preview window can show file contents or command output alongside the list, --bind lets users attach actions to keys, and fzf can run inline below the prompt, full screen or as a popup in tmux and Zellij. A Vim and Neovim plugin builds on it, and many other tools embed it as their picker. fzf is a general building block rather than a complete file manager, so the most useful setups often come from combining it with tools such as ripgrep, fd and bat in short scripts.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/junegunn/fzf"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "파일, 명령 기록, 프로세스, Git 브랜치 등 어떤 줄 목록이든 대화형으로 걸러 고를 수 있게 해 주는 범용 명령줄 퍼지 파인더입니다. 셸과 에디터에서 더 빠르게 이동하고 싶은 터미널 사용자를 위한 도구입니다.",
+      "longDescription": "fzf는 터미널을 위한 대화형 필터입니다. 표준 입력에서 항목 목록을 읽어 들이고, 퍼지 검색어를 입력해 범위를 좁히게 한 뒤, 선택한 항목을 표준 출력으로 내보냅니다. 그래서 거의 모든 셸 워크플로에 끼워 넣을 수 있습니다. 의존성 없는 단일 Go 바이너리로 배포되며, 대부분의 경우 성능을 걱정할 필요가 없을 만큼 빠릅니다.\n\nbash, zsh, fish, Nushell용 셸 통합은 파일 선택(CTRL-T), 명령 기록 검색(CTRL-R), 디렉터리 이동(ALT-C) 키 바인딩과 **와 TAB으로 실행하는 퍼지 자동 완성을 추가합니다. 미리 보기 창에 파일 내용이나 명령 출력을 목록 옆에 띄울 수 있고, --bind로 키에 동작을 연결할 수 있으며, 프롬프트 아래 인라인, 전체 화면, tmux와 Zellij의 팝업 등으로 실행할 수 있습니다. Vim과 Neovim 플러그인이 fzf를 기반으로 하며, 다른 많은 도구도 이를 선택기로 내장합니다. fzf는 완성된 파일 관리자가 아니라 범용 구성 요소이므로, 가장 유용한 설정은 ripgrep, fd, bat 같은 도구와 짧은 스크립트로 조합할 때 나오는 경우가 많습니다.",
+      "keywords": [
+        "퍼지 파인더",
+        "명령줄",
+        "터미널",
+        "셸 통합",
+        "vim 플러그인",
+        "생산성"
+      ],
+      "rationale": "터미널 생산성 도구의 대표 격인 퍼지 파인더로, 카탈로그에 비슷한 도구가 없습니다. 셸과 에디터 워크플로를 개선하는 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "ファイル、コマンド履歴、プロセス、Git ブランチなど、あらゆる行のリストを対話的に絞り込んで選べるようにする汎用のコマンドラインファジーファインダーです。シェルやエディターでの移動を速くしたいターミナルユーザー向けです。",
+      "longDescription": "fzf はターミナル向けの対話型フィルターです。標準入力から項目のリストを読み込み、あいまいな検索語を入力して候補を絞り込ませ、選んだものを標準出力に書き出します。そのため、ほとんどどんなシェルのワークフローにも組み込めます。依存関係のない単一の Go バイナリとして配布され、ほとんどの用途で性能を気にする必要がないほど高速です。\n\nbash、zsh、fish、Nushell 向けのシェル統合では、ファイルの選択（CTRL-T）、コマンド履歴の検索（CTRL-R）、ディレクトリへの移動（ALT-C）のキーバインドと、** と TAB で起動するあいまい補完が追加されます。プレビューウィンドウでファイルの内容やコマンドの出力をリストの横に表示でき、--bind でキーに任意の動作を割り当てられ、プロンプトの下へのインライン表示、全画面、tmux や Zellij のポップアップで起動できます。Vim と Neovim 向けのプラグインが fzf の上に作られており、ほかにも多くのツールが選択 UI として組み込んでいます。fzf は完成したファイルマネージャーではなく汎用の部品なので、ripgrep、fd、bat などのツールと短いスクリプトで組み合わせたときに最も便利な環境になることが多いです。",
+      "keywords": [
+        "ファジーファインダー",
+        "コマンドライン",
+        "ターミナル",
+        "シェル統合",
+        "vim プラグイン",
+        "生産性"
+      ],
+      "rationale": "ターミナルの生産性ツールを代表するファジーファインダーで、カタログに類似のツールはありません。シェルやエディターでの作業を改善する有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "通用的命令行模糊查找器，可以把任何按行组成的列表（文件、命令历史、进程、Git 分支等）变成可交互筛选的选择器。适合希望在 Shell 和编辑器中更快导航的终端用户。",
+      "longDescription": "fzf 是一个面向终端的交互式过滤器。它从标准输入读取条目列表，让你输入模糊查询逐步缩小范围，再把选中的内容输出到标准输出，因此几乎可以接入任何 Shell 工作流。它以无依赖的单个 Go 二进制文件发布，速度很快，绝大多数场景下都无需担心性能。\n\n针对 bash、zsh、fish 和 Nushell 的 Shell 集成提供了选择文件（CTRL-T）、搜索命令历史（CTRL-R）和跳转目录（ALT-C）的快捷键，以及通过 ** 加 TAB 触发的模糊补全。预览窗口可以在列表旁显示文件内容或命令输出，--bind 允许为按键绑定动作，fzf 还可以在提示符下方内联显示、全屏运行，或在 tmux 和 Zellij 中以弹出窗口运行。Vim 和 Neovim 插件基于它构建，许多其他工具也把它嵌入作为选择器。fzf 是通用的构建模块，而不是完整的文件管理器，最实用的配置往往来自用简短脚本把它与 ripgrep、fd、bat 等工具组合起来。",
+      "keywords": [
+        "模糊查找",
+        "命令行",
+        "终端",
+        "Shell 集成",
+        "vim 插件",
+        "效率"
+      ],
+      "rationale": "终端效率工具中极具代表性的模糊查找器，目录中没有同类工具，是改善 Shell 与编辑器工作流的有力选择。"
+    },
+    "es": {
+      "description": "Buscador difuso de propósito general para la línea de comandos que convierte cualquier lista de líneas, como archivos, historial de comandos, procesos o ramas de Git, en un selector interactivo y filtrable. Para quienes quieren moverse más rápido en su shell y editor.",
+      "longDescription": "fzf es un filtro interactivo para la terminal. Lee una lista de elementos desde la entrada estándar, permite acotarla escribiendo una consulta difusa e imprime lo que se seleccione en la salida estándar, por lo que puede conectarse a casi cualquier flujo de trabajo de shell. Se distribuye como un único binario de Go sin dependencias y es lo bastante rápido como para que el rendimiento rara vez sea un problema.\n\nLa integración con bash, zsh, fish y Nushell añade atajos para elegir archivos (CTRL-T), buscar en el historial de comandos (CTRL-R) y saltar a directorios (ALT-C), además de autocompletado difuso que se activa con ** y TAB. Una ventana de vista previa puede mostrar el contenido de archivos o la salida de comandos junto a la lista, --bind permite asociar acciones a teclas y fzf puede ejecutarse en línea bajo el prompt, a pantalla completa o como ventana emergente en tmux y Zellij. Sobre él se construye un plugin para Vim y Neovim, y muchas otras herramientas lo integran como selector. fzf es una pieza genérica y no un gestor de archivos completo, así que las configuraciones más útiles suelen surgir al combinarlo con herramientas como ripgrep, fd y bat en scripts breves.",
+      "keywords": [
+        "buscador difuso",
+        "línea de comandos",
+        "terminal",
+        "integración con la shell",
+        "plugin de vim",
+        "productividad"
+      ],
+      "rationale": "Un buscador difuso emblemático entre las herramientas de productividad para la terminal, sin equivalente en el catálogo; una opción sólida para mejorar el trabajo en la shell y el editor."
+    },
+    "de": {
+      "description": "Universeller Fuzzy Finder für die Kommandozeile, der jede zeilenweise Liste, etwa Dateien, Befehlshistorie, Prozesse oder Git-Branches, in eine interaktive, filterbare Auswahl verwandelt. Für Terminal-Nutzer, die sich in Shell und Editor schneller bewegen wollen.",
+      "longDescription": "fzf ist ein interaktiver Filter für das Terminal. Er liest eine Liste von Einträgen von der Standardeingabe, lässt sie per unscharfer Suchanfrage eingrenzen und gibt die Auswahl auf der Standardausgabe aus, wodurch er sich in nahezu jeden Shell-Workflow einbauen lässt. Er kommt als einzelnes Go-Binary ohne Abhängigkeiten und ist so schnell, dass Performance selten ein Thema ist.\n\nDie Shell-Integration für bash, zsh, fish und Nushell ergänzt Tastenkürzel zum Auswählen von Dateien (CTRL-T), zum Durchsuchen der Befehlshistorie (CTRL-R) und zum Wechseln in Verzeichnisse (ALT-C) sowie eine unscharfe Vervollständigung, die mit ** und TAB ausgelöst wird. Ein Vorschaufenster zeigt Dateiinhalte oder Befehlsausgaben neben der Liste, mit --bind lassen sich Aktionen an Tasten binden, und fzf läuft wahlweise inline unter dem Prompt, im Vollbild oder als Popup in tmux und Zellij. Ein Plugin für Vim und Neovim baut darauf auf, und viele andere Werkzeuge nutzen es als Auswahldialog. fzf ist ein allgemeiner Baustein und kein vollständiger Dateimanager; die nützlichsten Setups entstehen meist, wenn man es in kurzen Skripten mit Werkzeugen wie ripgrep, fd und bat kombiniert.",
+      "keywords": [
+        "Fuzzy Finder",
+        "Kommandozeile",
+        "Terminal",
+        "Shell-Integration",
+        "vim-Plugin",
+        "Produktivität"
+      ],
+      "rationale": "Ein prägender Fuzzy Finder unter den Produktivitätswerkzeugen fürs Terminal ohne Gegenstück im Katalog; eine starke Wahl, um Arbeitsabläufe in Shell und Editor zu verbessern."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2013-10-23",
+      "archived": false,
+      "openIssuesCount": 342,
+      "stargazersCount": 84929,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "A defining fuzzy finder among terminal productivity tools with no equivalent in the catalog; a strong pick for improving shell and editor workflows."
+    },
+    "flag": "ok"
+  }
+}

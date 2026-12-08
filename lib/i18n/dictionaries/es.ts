@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "Constructor de skills", body: "Instala skills con un solo prompt" },
         search: { title: "Búsqueda", body: "Encuentra open source por función" },
-        categories: { title: "Categorías", body: "Explora 21 categorías" },
+        categories: { title: "Categorías", body: "Explora 22 categorías" },
         analyze: { title: "Analizar un repo", body: "Mira qué usa tu repo" },
         compare: { title: "Comparar", body: "Dos proyectos lado a lado" },
         contribute: { title: "Contribuir", body: "Sugiere un proyecto" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "Móvil",
       description: "Frameworks para construir aplicaciones móviles multiplataforma.",
     },
+    productivity: {
+      name: "Productividad y colaboración",
+      description: "Apps autoalojables de notas, documentos, gestión de proyectos, CRM, finanzas y otras herramientas del día a día.",
+    },
     "ai-agents": {
       name: "Agentes de IA y herramientas para agentes",
       description:
@@ -253,11 +257,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "ML en Hugging Face",
-        description: "Operaciones del Hub, datasets, entrenamiento y selección de modelos.",
+        description: "Operaciones del Hub, datasets, entrenamiento de modelos y cálculo de memoria de GPU.",
         benefits: [
           "Gestiona modelos, datasets y Spaces del Hub con la CLI hf",
           "Explora, busca y filtra datasets con la Dataset Viewer API",
-          "Post-entrena con TRL (SFT, DPO, GRPO) y encuentra el mejor modelo para una tarea según benchmarks",
+          "Post-entrena con TRL (SFT, DPO, GRPO) y calcula la memoria de GPU que necesita un modelo",
         ],
       },
       shortform: {

@@ -1,0 +1,115 @@
+{
+  "name": "Phaser",
+  "slug": "phaser",
+  "description": "Fast, free HTML5 game framework for building 2D games that run in desktop and mobile browsers with WebGL or Canvas rendering. For JavaScript and TypeScript developers making web games, playable ads and games for platforms like Discord and YouTube.",
+  "repository": "https://github.com/phaserjs/phaser",
+  "website": "https://phaser.io",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "game framework",
+    "html5 games",
+    "2d games",
+    "webgl",
+    "javascript",
+    "game development"
+  ],
+  "longDescription": "Phaser is an open source framework for making 2D games that run in web browsers on desktop and mobile. It provides the structure a game needs around rendering, including a game loop, scenes, asset loading, input from keyboard, mouse, touch and gamepads, cameras and sound, so developers can focus on gameplay in JavaScript or TypeScript rather than on browser plumbing. It is commercially developed by Phaser Studio Inc together with its open source community.\n\nBuilt-in features cover sprites and animations, tweens, particle emitters, tilemaps from editors such as Tiled, text and bitmap fonts, and both a lightweight arcade physics system and Matter.js physics. Official project templates integrate it with React, Vue, Svelte and other frameworks, and games can be published to the web, to platforms such as Discord Activities and YouTube Playables, or wrapped as mobile and desktop apps with third-party tools. Phaser targets 2D games; it is not meant for 3D, and it is a code-first framework without a built-in visual scene editor in the open source package.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "phaser"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "WebGL 또는 Canvas 렌더링으로 데스크톱과 모바일 브라우저에서 실행되는 2D 게임을 만드는 빠르고 무료인 HTML5 게임 프레임워크입니다. 웹 게임, 플레이어블 광고, Discord나 YouTube 같은 플랫폼용 게임을 만드는 JavaScript·TypeScript 개발자를 위한 도구입니다.",
+      "longDescription": "Phaser는 데스크톱과 모바일 웹 브라우저에서 실행되는 2D 게임을 만들기 위한 오픈소스 프레임워크입니다. 게임 루프, 씬, 에셋 로딩, 키보드·마우스·터치·게임패드 입력, 카메라, 사운드처럼 렌더링을 둘러싸고 게임에 필요한 구조를 제공하므로, 개발자는 브라우저의 세부 사항 대신 JavaScript나 TypeScript로 게임플레이에 집중할 수 있습니다. Phaser Studio Inc가 오픈소스 커뮤니티와 함께 상업적으로 개발합니다.\n\n스프라이트와 애니메이션, 트윈, 파티클 이미터, Tiled 같은 편집기에서 만든 타일맵, 텍스트와 비트맵 폰트, 가벼운 아케이드 물리와 Matter.js 물리를 기본 지원합니다. 공식 프로젝트 템플릿으로 React, Vue, Svelte 등과 함께 쓸 수 있고, 게임을 웹이나 Discord Activities, YouTube Playables 같은 플랫폼에 배포하거나 서드파티 도구로 모바일·데스크톱 앱으로 감쌀 수 있습니다. Phaser는 2D 게임을 대상으로 하며 3D용이 아니고, 오픈소스 패키지에는 시각적 씬 에디터가 없는 코드 중심 프레임워크입니다.",
+      "keywords": [
+        "게임 프레임워크",
+        "html5 게임",
+        "2d 게임",
+        "webgl",
+        "javascript",
+        "게임 개발"
+      ],
+      "rationale": "웹 2D 게임 개발을 위한 대표적인 프레임워크로, 단순 렌더러인 PixiJS와 달리 게임 루프, 물리, 씬을 갖춘 완결된 도구라 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "WebGL または Canvas 描画でデスクトップやモバイルのブラウザで動く 2D ゲームを作れる、高速で無料の HTML5 ゲームフレームワークです。Web ゲーム、プレイアブル広告、Discord や YouTube などのプラットフォーム向けゲームを作る JavaScript / TypeScript 開発者向けです。",
+      "longDescription": "Phaser は、デスクトップやモバイルの Web ブラウザで動く 2D ゲームを作るためのオープンソースフレームワークです。ゲームループ、シーン、アセットの読み込み、キーボード・マウス・タッチ・ゲームパッドの入力、カメラ、サウンドなど、描画の周辺でゲームに必要な仕組みを提供するため、開発者はブラウザの細かな処理ではなく JavaScript や TypeScript でゲームプレイ作りに集中できます。Phaser Studio Inc がオープンソースコミュニティとともに商業的に開発しています。\n\nスプライトとアニメーション、トゥイーン、パーティクルエミッター、Tiled などのエディターで作ったタイルマップ、テキストとビットマップフォント、軽量なアーケード物理と Matter.js による物理演算を標準で備えています。公式のプロジェクトテンプレートで React、Vue、Svelte などと組み合わせられ、ゲームを Web や Discord Activities、YouTube Playables といったプラットフォームに公開したり、サードパーティのツールでモバイル・デスクトップアプリとして包んだりできます。Phaser は 2D ゲーム向けで 3D には向かず、オープンソース版にはビジュアルなシーンエディターのないコード中心のフレームワークです。",
+      "keywords": [
+        "ゲームフレームワーク",
+        "HTML5 ゲーム",
+        "2D ゲーム",
+        "webgl",
+        "javascript",
+        "ゲーム開発"
+      ],
+      "rationale": "Web の 2D ゲーム開発を代表するフレームワークで、描画専用の PixiJS と違いゲームループ、物理演算、シーンまで揃った完結したツールとして有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个快速、免费的 HTML5 游戏框架，用于开发通过 WebGL 或 Canvas 渲染、在桌面和移动浏览器中运行的 2D 游戏。适合制作网页游戏、试玩广告以及 Discord、YouTube 等平台游戏的 JavaScript 和 TypeScript 开发者。",
+      "longDescription": "Phaser 是一个用于开发在桌面和移动 Web 浏览器中运行的 2D 游戏的开源框架。它围绕渲染提供游戏所需的整体结构，包括游戏循环、场景、资源加载、键盘、鼠标、触摸和手柄输入、相机以及声音，让开发者可以用 JavaScript 或 TypeScript 专注于玩法，而不是浏览器底层细节。它由 Phaser Studio Inc 与开源社区共同进行商业化开发。\n\n内置功能包括精灵与动画、补间动画、粒子发射器、来自 Tiled 等编辑器的瓦片地图、文本与位图字体，以及轻量的街机物理系统和 Matter.js 物理。官方项目模板可将其与 React、Vue、Svelte 等框架集成；游戏可以发布到 Web、Discord Activities、YouTube Playables 等平台，或借助第三方工具打包为移动端和桌面应用。Phaser 面向 2D 游戏，并不适合 3D；它是代码优先的框架，开源版本不包含可视化场景编辑器。",
+      "keywords": [
+        "游戏框架",
+        "HTML5 游戏",
+        "2D 游戏",
+        "webgl",
+        "javascript",
+        "游戏开发"
+      ],
+      "rationale": "Web 2D 游戏开发的代表性框架；与仅负责渲染的 PixiJS 不同，它提供游戏循环、物理和场景等完整能力，是很有力的选择。"
+    },
+    "es": {
+      "description": "Framework de juegos HTML5 rápido y gratuito para crear juegos 2D que funcionan en navegadores de escritorio y móviles con WebGL o Canvas. Para desarrolladores de JavaScript y TypeScript que crean juegos web, anuncios jugables y juegos para plataformas como Discord y YouTube.",
+      "longDescription": "Phaser es un framework de código abierto para crear juegos 2D que se ejecutan en navegadores de escritorio y móviles. Proporciona la estructura que un juego necesita alrededor del renderizado, como el bucle de juego, escenas, carga de recursos, entrada por teclado, ratón, pantalla táctil y mandos, cámaras y sonido, para que los desarrolladores se concentren en la jugabilidad con JavaScript o TypeScript y no en los detalles del navegador. Lo desarrolla comercialmente Phaser Studio Inc junto con su comunidad de código abierto.\n\nIncluye sprites y animaciones, tweens, emisores de partículas, mapas de teselas de editores como Tiled, texto y fuentes bitmap, y tanto un sistema ligero de física arcade como física con Matter.js. Las plantillas oficiales lo integran con React, Vue, Svelte y otros frameworks, y los juegos pueden publicarse en la web, en plataformas como Discord Activities y YouTube Playables, o empaquetarse como apps móviles y de escritorio con herramientas de terceros. Phaser está pensado para juegos 2D, no para 3D, y es un framework centrado en el código que no incluye un editor visual de escenas en el paquete de código abierto.",
+      "keywords": [
+        "framework de juegos",
+        "juegos html5",
+        "juegos 2d",
+        "webgl",
+        "javascript",
+        "desarrollo de videojuegos"
+      ],
+      "rationale": "El framework de referencia para juegos 2D en la web; a diferencia de PixiJS, que solo renderiza, ofrece bucle de juego, física y escenas, y es una opción sólida."
+    },
+    "de": {
+      "description": "Schnelles, kostenloses HTML5-Spieleframework für 2D-Spiele, die mit WebGL- oder Canvas-Rendering in Desktop- und Mobilbrowsern laufen. Für JavaScript- und TypeScript-Entwickler, die Webspiele, Playable Ads und Spiele für Plattformen wie Discord und YouTube bauen.",
+      "longDescription": "Phaser ist ein Open-Source-Framework für 2D-Spiele, die in Webbrowsern auf Desktop und Mobilgeräten laufen. Es liefert die Struktur, die ein Spiel rund um das Rendering braucht, also Game-Loop, Szenen, Asset-Loading, Eingaben über Tastatur, Maus, Touch und Gamepads, Kameras und Sound, sodass sich Entwickler in JavaScript oder TypeScript aufs Gameplay statt auf Browserdetails konzentrieren können. Kommerziell entwickelt wird es von Phaser Studio Inc gemeinsam mit der Open-Source-Community.\n\nEingebaut sind Sprites und Animationen, Tweens, Partikelemitter, Tilemaps aus Editoren wie Tiled, Text und Bitmap-Fonts sowie ein schlankes Arcade-Physiksystem und Matter.js-Physik. Offizielle Projektvorlagen binden es in React, Vue, Svelte und andere Frameworks ein, und Spiele lassen sich im Web, auf Plattformen wie Discord Activities und YouTube Playables veröffentlichen oder mit Drittanbieter-Tools als Mobil- und Desktop-Apps verpacken. Phaser zielt auf 2D-Spiele und nicht auf 3D und ist ein Code-first-Framework ohne visuellen Szeneneditor im Open-Source-Paket.",
+      "keywords": [
+        "Spieleframework",
+        "HTML5-Spiele",
+        "2D-Spiele",
+        "webgl",
+        "javascript",
+        "Spieleentwicklung"
+      ],
+      "rationale": "Das maßgebliche Framework für 2D-Webspiele; anders als der reine Renderer PixiJS bringt es Game-Loop, Physik und Szenen mit und ist eine starke Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2013-04-12",
+      "archived": false,
+      "openIssuesCount": 2,
+      "stargazersCount": 40978,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading framework for 2D web games; unlike the pure renderer PixiJS it provides a game loop, physics and scenes, making it a strong pick."
+    },
+    "flag": "ok"
+  }
+}

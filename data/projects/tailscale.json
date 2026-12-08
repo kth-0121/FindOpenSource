@@ -1,0 +1,117 @@
+{
+  "name": "Tailscale",
+  "slug": "tailscale",
+  "description": "Open source client, daemon and networking library behind Tailscale, the WireGuard-based mesh VPN that connects devices into a private network with identity-based access. For teams and individuals who want zero-config secure connectivity across machines.",
+  "repository": "https://github.com/tailscale/tailscale",
+  "website": "https://tailscale.com",
+  "documentation": "https://tailscale.com/docs",
+  "categories": [
+    "devops",
+    "authentication"
+  ],
+  "keywords": [
+    "wireguard",
+    "vpn",
+    "mesh network",
+    "zero trust",
+    "nat traversal",
+    "tailnet"
+  ],
+  "longDescription": "Tailscale builds a private network, called a tailnet, out of ordinary devices by giving each one a WireGuard tunnel to every peer it is allowed to reach. NAT traversal lets most connections go directly between machines, with DERP relay servers as a fallback, so there are no firewall ports to open and no central VPN concentrator to run. Users sign in with an existing identity provider, and access rules decide who can reach what.\n\nThis repository holds the tailscaled daemon, the tailscale CLI and the shared Go code used by the desktop and mobile apps, plus tsnet, a library for embedding a Tailscale node directly inside a Go program. Common uses include remote access to servers and home labs, connecting cloud and on-premises networks through subnet routers, exit nodes, SSH over the tailnet and publishing services with Serve and Funnel. The coordination server and the GUI wrappers on closed platforms are proprietary and run by Tailscale Inc., so a fully self-hosted setup typically pairs these clients with the separate Headscale project.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "tailscale.com"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "WireGuard 기반 메시 VPN인 Tailscale의 오픈소스 클라이언트, 데몬, 네트워킹 라이브러리입니다. 여러 기기를 신원 기반 접근 제어가 적용된 프라이빗 네트워크로 묶어 주며, 설정 없이 안전한 연결을 원하는 팀과 개인을 위한 도구입니다.",
+      "longDescription": "Tailscale은 각 기기에 접근이 허용된 모든 피어와의 WireGuard 터널을 만들어 일반 기기들로 tailnet이라는 프라이빗 네트워크를 구성합니다. NAT 통과 기술 덕분에 대부분의 연결은 기기끼리 직접 이루어지고, 그렇지 못할 때는 DERP 릴레이 서버를 거치므로 방화벽 포트를 열거나 중앙 VPN 집선 장비를 운영할 필요가 없습니다. 사용자는 기존 ID 공급자로 로그인하고, 접근 규칙이 누가 무엇에 접근할 수 있는지를 결정합니다.\n\n이 저장소에는 tailscaled 데몬, tailscale CLI, 데스크톱·모바일 앱이 공유하는 Go 코드, 그리고 Go 프로그램 안에 Tailscale 노드를 직접 내장할 수 있는 tsnet 라이브러리가 들어 있습니다. 서버와 홈랩 원격 접속, 서브넷 라우터를 통한 클라우드·온프레미스 네트워크 연결, 출구 노드, tailnet 위의 SSH, Serve와 Funnel을 이용한 서비스 공개 등에 많이 쓰입니다. 다만 조정 서버와 비공개 플랫폼용 GUI 래퍼는 Tailscale Inc.가 운영하는 독점 소프트웨어이므로, 완전한 셀프 호스팅을 원한다면 보통 이 클라이언트에 별도 프로젝트인 Headscale을 조합합니다.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "메시 네트워크",
+        "제로 트러스트",
+        "nat 통과",
+        "tailnet"
+      ],
+      "rationale": "가장 널리 쓰이는 WireGuard 메시 VPN의 클라이언트 측 코드로 영향력이 큽니다. 다만 조정 서버가 독점이라 완전한 셀프 호스팅에는 Headscale이 필요합니다."
+    },
+    "ja": {
+      "description": "WireGuard ベースのメッシュ VPN である Tailscale を支える、オープンソースのクライアント、デーモン、ネットワーキングライブラリです。デバイスをアイデンティティベースのアクセス制御つきプライベートネットワークにまとめます。設定なしで安全につながりたいチームや個人向けです。",
+      "longDescription": "Tailscale は、各デバイスに到達を許可されたすべてのピアとの WireGuard トンネルを張ることで、ふつうのデバイス群から tailnet と呼ばれるプライベートネットワークを作ります。NAT 越えの仕組みによってほとんどの接続はマシン同士で直接つながり、それが無理な場合は DERP リレーサーバーを経由するため、ファイアウォールのポートを開けたり中央の VPN 集約装置を運用したりする必要がありません。ユーザーは既存の ID プロバイダーでサインインし、アクセスルールが誰が何に届くかを決めます。\n\nこのリポジトリには tailscaled デーモン、tailscale CLI、デスクトップ版とモバイル版のアプリが共有する Go のコード、そして Go プログラムに Tailscale ノードを直接組み込める tsnet ライブラリが含まれています。サーバーやホームラボへのリモートアクセス、サブネットルーターによるクラウドとオンプレミスの接続、エグジットノード、tailnet 上の SSH、Serve や Funnel によるサービス公開などによく使われます。なお、コーディネーションサーバーとクローズドなプラットフォーム向けの GUI ラッパーは Tailscale Inc. が運営するプロプライエタリなソフトウェアなので、完全にセルフホストしたい場合はこのクライアントに別プロジェクトの Headscale を組み合わせるのが一般的です。",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "メッシュネットワーク",
+        "ゼロトラスト",
+        "nat 越え",
+        "tailnet"
+      ],
+      "rationale": "最も広く使われている WireGuard メッシュ VPN のクライアント側コードで影響力は大きいものの、コーディネーションサーバーはプロプライエタリなので、完全なセルフホストには Headscale が必要です。"
+    },
+    "zh-CN": {
+      "description": "Tailscale 背后的开源客户端、守护进程和网络库。Tailscale 是基于 WireGuard 的网状 VPN，可将各类设备连接成带身份访问控制的私有网络，适合想要零配置安全互联的团队和个人。",
+      "longDescription": "Tailscale 会为每台设备与其被允许访问的每个对等节点建立 WireGuard 隧道，从而把普通设备组成一个名为 tailnet 的私有网络。借助 NAT 穿透，大多数连接都能在机器之间直接建立，无法直连时再回退到 DERP 中继服务器，因此无需开放防火墙端口，也不必运维中心化的 VPN 网关。用户通过现有的身份提供商登录，由访问规则决定谁能访问什么。\n\n本仓库包含 tailscaled 守护进程、tailscale CLI、桌面端和移动端应用共用的 Go 代码，以及可将 Tailscale 节点直接嵌入 Go 程序的 tsnet 库。常见用途包括远程访问服务器和家庭实验室、通过子网路由器连接云端与本地网络、出口节点、基于 tailnet 的 SSH，以及用 Serve 和 Funnel 发布服务。需要注意的是，协调服务器和闭源平台上的 GUI 外壳属于 Tailscale 公司运营的专有软件，若要完全自托管，通常会把这些客户端与另一个项目 Headscale 搭配使用。",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "网状网络",
+        "零信任",
+        "nat 穿透",
+        "tailnet"
+      ],
+      "rationale": "最流行的 WireGuard 网状 VPN 的客户端代码，影响力很大；不过协调服务器是专有的，完全自托管需要配合 Headscale。"
+    },
+    "es": {
+      "description": "Cliente, demonio y biblioteca de red de código abierto detrás de Tailscale, la VPN mallada basada en WireGuard que une dispositivos en una red privada con acceso basado en identidad. Para equipos y personas que quieren conectividad segura sin configuración entre sus máquinas.",
+      "longDescription": "Tailscale construye una red privada, llamada tailnet, a partir de dispositivos corrientes: cada uno abre un túnel WireGuard con cada par al que tiene permiso de llegar. Gracias al atravesado de NAT, la mayoría de las conexiones van directamente entre máquinas, con servidores de relé DERP como respaldo, de modo que no hace falta abrir puertos en el cortafuegos ni mantener un concentrador VPN central. Los usuarios inician sesión con su proveedor de identidad y las reglas de acceso deciden quién llega a qué.\n\nEste repositorio contiene el demonio tailscaled, la CLI tailscale y el código Go compartido por las aplicaciones de escritorio y móviles, además de tsnet, una biblioteca para integrar un nodo de Tailscale dentro de un programa Go. Se usa a menudo para acceso remoto a servidores y homelabs, para unir redes en la nube y locales mediante routers de subred, nodos de salida, SSH sobre la tailnet y publicación de servicios con Serve y Funnel. El servidor de coordinación y las interfaces gráficas en plataformas cerradas son propietarios y los opera Tailscale Inc., así que una instalación totalmente autoalojada suele combinar estos clientes con el proyecto independiente Headscale.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "red mallada",
+        "zero trust",
+        "atravesado de nat",
+        "tailnet"
+      ],
+      "rationale": "Código cliente de la VPN mallada WireGuard más utilizada y muy influyente; el servidor de coordinación es propietario, así que para autoalojarlo todo hace falta Headscale."
+    },
+    "de": {
+      "description": "Quelloffener Client, Daemon und Netzwerkbibliothek hinter Tailscale, dem WireGuard-basierten Mesh-VPN, das Geräte zu einem privaten Netz mit identitätsbasiertem Zugriff verbindet. Für Teams und Einzelne, die sichere Verbindungen ohne Konfigurationsaufwand wollen.",
+      "longDescription": "Tailscale baut aus gewöhnlichen Geräten ein privates Netz, ein sogenanntes Tailnet, indem jedes Gerät einen WireGuard-Tunnel zu jedem Peer aufbaut, den es erreichen darf. Dank NAT-Traversal laufen die meisten Verbindungen direkt zwischen den Rechnern, DERP-Relay-Server dienen als Rückfallebene. Es müssen also keine Firewall-Ports geöffnet und kein zentraler VPN-Konzentrator betrieben werden. Nutzer melden sich über einen vorhandenen Identity Provider an, Zugriffsregeln legen fest, wer was erreichen darf.\n\nDieses Repository enthält den Daemon tailscaled, die CLI tailscale und den gemeinsamen Go-Code der Desktop- und Mobil-Apps sowie tsnet, eine Bibliothek, mit der sich ein Tailscale-Knoten direkt in ein Go-Programm einbetten lässt. Typische Einsätze sind Fernzugriff auf Server und Homelabs, die Verbindung von Cloud- und lokalen Netzen über Subnet-Router, Exit-Nodes, SSH über das Tailnet und das Veröffentlichen von Diensten mit Serve und Funnel. Der Koordinationsserver und die GUI-Hüllen auf geschlossenen Plattformen sind proprietär und werden von Tailscale Inc. betrieben. Wer alles selbst hosten will, kombiniert diese Clients daher meist mit dem separaten Projekt Headscale.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "Mesh-Netzwerk",
+        "Zero Trust",
+        "NAT-Traversal",
+        "tailnet"
+      ],
+      "rationale": "Client-Code des meistgenutzten WireGuard-Mesh-VPNs und entsprechend einflussreich; der Koordinationsserver ist jedoch proprietär, für vollständiges Self-Hosting braucht es Headscale."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-01-31",
+      "archived": false,
+      "openIssuesCount": 4825,
+      "stargazersCount": 40437,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Client side of the most widely used WireGuard mesh VPN and highly influential, though its coordination server is proprietary, so full self-hosting requires Headscale."
+    },
+    "flag": "ok"
+  }
+}

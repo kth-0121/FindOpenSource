@@ -1,0 +1,110 @@
+{
+  "name": "Gatus",
+  "slug": "gatus",
+  "description": "Developer-oriented health dashboard and status page that checks services over HTTP, TCP, ICMP, DNS, gRPC and more, evaluates results against conditions you define in YAML and sends alerts to dozens of providers. For teams who want config-as-code uptime monitoring.",
+  "repository": "https://github.com/TwiN/gatus",
+  "website": "https://gatus.io",
+  "categories": [
+    "monitoring"
+  ],
+  "keywords": [
+    "status page",
+    "uptime monitoring",
+    "health checks",
+    "alerting",
+    "synthetic monitoring",
+    "yaml"
+  ],
+  "longDescription": "Gatus is a lightweight Go service that actively probes your endpoints and publishes the results on a status page. Its premise is that metrics based on real traffic stay silent when no traffic arrives, for example when a load balancer is down, so it sends its own requests on a schedule and checks them against explicit conditions such as status code, response time, body content, resolved IP or days until certificate expiry. Everything, from endpoints to alerts, is declared in a YAML file, which makes it easy to keep in Git and deploy to Kubernetes or Docker.\n\nIt supports HTTP, TCP, ICMP, DNS, WebSocket, gRPC, STARTTLS and other checks, external endpoints that push their own results, announcements on the status page, uptime and response-time badges, and Prometheus metrics. Alerts with failure and recovery thresholds can go to Slack, Microsoft Teams, PagerDuty, Discord, email, ntfy and many other services. Results are kept in memory by default or persisted to SQLite or PostgreSQL. There is no point-and-click editor for monitors, so it suits people comfortable with config files more than those wanting a GUI; a managed hosted version is offered separately.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "HTTP, TCP, ICMP, DNS, gRPC 등으로 서비스를 점검하고 YAML로 정의한 조건에 따라 결과를 평가해 수십 가지 서비스로 알림을 보내는 개발자 중심 헬스 대시보드이자 상태 페이지입니다. 설정을 코드로 관리하는 가동 시간 모니터링을 원하는 팀에게 적합합니다.",
+      "longDescription": "Gatus는 엔드포인트를 능동적으로 점검하고 그 결과를 상태 페이지로 공개하는 가벼운 Go 서비스입니다. 실제 트래픽에 기반한 지표는 로드 밸런서가 죽은 경우처럼 트래픽 자체가 들어오지 않으면 아무 말도 하지 않는다는 문제의식에서 출발해, 정해진 주기로 직접 요청을 보내고 상태 코드, 응답 시간, 본문 내용, 해석된 IP, 인증서 만료까지 남은 일수 같은 명시적 조건으로 확인합니다. 엔드포인트부터 알림까지 모든 것을 YAML 파일로 선언하므로 Git으로 관리하고 Kubernetes나 Docker에 배포하기 쉽습니다.\n\nHTTP, TCP, ICMP, DNS, WebSocket, gRPC, STARTTLS 등의 점검과 스스로 결과를 보내오는 외부 엔드포인트, 상태 페이지 공지, 가동률과 응답 시간 배지, Prometheus 지표를 지원합니다. 실패·복구 임계값을 둔 알림은 Slack, Microsoft Teams, PagerDuty, Discord, 이메일, ntfy 등 많은 서비스로 보낼 수 있습니다. 결과는 기본적으로 메모리에 보관하며 SQLite나 PostgreSQL에 영구 저장할 수도 있습니다. 모니터를 클릭으로 편집하는 화면은 없어 GUI보다 설정 파일에 익숙한 사람에게 맞으며, 관리형 호스팅 버전은 별도로 제공됩니다.",
+      "keywords": [
+        "상태 페이지",
+        "가동 시간 모니터링",
+        "헬스 체크",
+        "알림",
+        "합성 모니터링",
+        "yaml"
+      ],
+      "rationale": "인기 있는 설정 기반 상태 페이지이자 헬스 체크 도구입니다. GUI 중심의 Uptime Kuma와 겹치지만, YAML 설정과 표현력 있는 조건으로 개발자와 Kubernetes 환경에 더 잘 맞습니다."
+    },
+    "ja": {
+      "description": "HTTP、TCP、ICMP、DNS、gRPC などでサービスをチェックし、YAML で定義した条件で結果を評価して、数十種類のサービスにアラートを送る開発者向けのヘルスダッシュボード兼ステータスページです。設定をコードとして管理する死活監視を求めるチーム向けです。",
+      "longDescription": "Gatus は、エンドポイントを能動的に確認し、その結果をステータスページで公開する軽量な Go 製サービスです。実トラフィックに基づくメトリクスは、ロードバランサーが落ちたときのようにトラフィックそのものが届かないと何も知らせてくれない、という問題意識から出発しており、定期的に自らリクエストを送り、ステータスコード、応答時間、本文の内容、名前解決された IP、証明書の残り日数といった明示的な条件で判定します。エンドポイントからアラートまですべてを YAML ファイルで宣言するため、Git で管理して Kubernetes や Docker にデプロイしやすくなっています。\n\nHTTP、TCP、ICMP、DNS、WebSocket、gRPC、STARTTLS などのチェック、結果を自ら送ってくる外部エンドポイント、ステータスページでのお知らせ、稼働率と応答時間のバッジ、Prometheus メトリクスに対応しています。失敗・復旧のしきい値を持つアラートは Slack、Microsoft Teams、PagerDuty、Discord、メール、ntfy など多くのサービスに送れます。結果は既定ではメモリーに保持され、SQLite や PostgreSQL に永続化することもできます。モニターをクリック操作で編集する画面はないため、GUI よりも設定ファイルに慣れた人向けです。マネージドのホスティング版は別途提供されています。",
+      "keywords": [
+        "ステータスページ",
+        "死活監視",
+        "ヘルスチェック",
+        "アラート",
+        "合成監視",
+        "yaml"
+      ],
+      "rationale": "人気の設定ファイル駆動型ステータスページ兼ヘルスチェックツールです。GUI 中心の Uptime Kuma と重なりますが、YAML 設定と表現力の高い条件により開発者や Kubernetes 環境にはこちらが向いています。"
+    },
+    "zh-CN": {
+      "description": "一款面向开发者的健康看板和状态页，通过 HTTP、TCP、ICMP、DNS、gRPC 等方式检查服务，按你在 YAML 中定义的条件判断结果，并向数十种服务发送告警。适合希望以配置即代码方式做可用性监控的团队。",
+      "longDescription": "Gatus 是一个轻量的 Go 服务，会主动探测你的各个端点，并把结果发布到状态页上。它的出发点是：基于真实流量的指标在没有流量到达时（例如负载均衡器宕机）会毫无反应，因此它按计划自行发送请求，并用明确的条件来检查结果，比如状态码、响应时间、响应体内容、解析出的 IP 或证书剩余有效天数。从端点到告警的一切都在 YAML 文件中声明，便于用 Git 管理并部署到 Kubernetes 或 Docker。\n\n它支持 HTTP、TCP、ICMP、DNS、WebSocket、gRPC、STARTTLS 等检查方式，支持自行推送结果的外部端点、状态页公告、可用率和响应时间徽章以及 Prometheus 指标。带有失败与恢复阈值的告警可以发送到 Slack、Microsoft Teams、PagerDuty、Discord、电子邮件、ntfy 等众多服务。结果默认保存在内存中，也可以持久化到 SQLite 或 PostgreSQL。它没有可点击编辑监控项的界面，因此更适合习惯配置文件的人，而非偏好图形界面的用户；官方另外提供托管版本。",
+      "keywords": [
+        "状态页",
+        "可用性监控",
+        "健康检查",
+        "告警",
+        "拨测监控",
+        "yaml"
+      ],
+      "rationale": "流行的配置驱动型状态页与健康检查工具。它与以图形界面为主的 Uptime Kuma 有重叠，但 YAML 配置和表达力强的条件让它更适合开发者和 Kubernetes 环境。"
+    },
+    "es": {
+      "description": "Panel de salud y página de estado orientados a desarrolladores que comprueban servicios por HTTP, TCP, ICMP, DNS, gRPC y más, evalúan los resultados según condiciones definidas en YAML y envían alertas a decenas de servicios. Para equipos que quieren monitorización como código.",
+      "longDescription": "Gatus es un servicio ligero en Go que sondea activamente tus endpoints y publica los resultados en una página de estado. Parte de la idea de que las métricas basadas en tráfico real se quedan mudas cuando no llega tráfico, por ejemplo si cae un balanceador de carga, así que envía sus propias peticiones de forma periódica y las evalúa con condiciones explícitas como el código de estado, el tiempo de respuesta, el contenido del cuerpo, la IP resuelta o los días que faltan para que caduque el certificado. Todo, desde los endpoints hasta las alertas, se declara en un archivo YAML, lo que facilita guardarlo en Git y desplegarlo en Kubernetes o Docker.\n\nAdmite comprobaciones HTTP, TCP, ICMP, DNS, WebSocket, gRPC, STARTTLS y otras, endpoints externos que envían sus propios resultados, anuncios en la página de estado, insignias de disponibilidad y tiempo de respuesta, y métricas de Prometheus. Las alertas, con umbrales de fallo y recuperación, pueden ir a Slack, Microsoft Teams, PagerDuty, Discord, correo, ntfy y muchos otros servicios. Los resultados se guardan en memoria por defecto o se persisten en SQLite o PostgreSQL. No tiene un editor visual de monitores, así que encaja mejor con quien se siente cómodo con archivos de configuración que con quien busca una GUI; aparte existe una versión alojada gestionada.",
+      "keywords": [
+        "página de estado",
+        "monitorización de disponibilidad",
+        "comprobaciones de salud",
+        "alertas",
+        "monitorización sintética",
+        "yaml"
+      ],
+      "rationale": "Popular página de estado y herramienta de comprobaciones de salud basada en configuración; se solapa con Uptime Kuma, centrado en la GUI, pero su YAML y sus condiciones expresivas lo hacen más adecuado para desarrolladores y Kubernetes."
+    },
+    "de": {
+      "description": "Entwicklerorientiertes Health-Dashboard und Statusseite, das Dienste per HTTP, TCP, ICMP, DNS, gRPC und mehr prüft, Ergebnisse anhand von in YAML definierten Bedingungen bewertet und Alarme an Dutzende Dienste schickt. Für Teams, die Uptime-Monitoring als Code wollen.",
+      "longDescription": "Gatus ist ein schlanker Go-Dienst, der Endpunkte aktiv prüft und die Ergebnisse auf einer Statusseite veröffentlicht. Ausgangspunkt ist die Beobachtung, dass Metriken auf Basis echten Traffics stumm bleiben, wenn gar kein Traffic ankommt, etwa weil ein Load Balancer ausgefallen ist. Gatus schickt deshalb regelmäßig eigene Anfragen und bewertet sie mit expliziten Bedingungen wie Statuscode, Antwortzeit, Inhalt des Bodys, aufgelöster IP oder verbleibenden Tagen bis zum Ablauf des Zertifikats. Alles, von Endpunkten bis zu Alarmen, wird in einer YAML-Datei deklariert, die sich leicht in Git pflegen und auf Kubernetes oder Docker ausrollen lässt.\n\nUnterstützt werden Prüfungen per HTTP, TCP, ICMP, DNS, WebSocket, gRPC, STARTTLS und weitere, externe Endpunkte, die ihre Ergebnisse selbst melden, Ankündigungen auf der Statusseite, Badges für Verfügbarkeit und Antwortzeit sowie Prometheus-Metriken. Alarme mit Schwellen für Ausfall und Erholung gehen an Slack, Microsoft Teams, PagerDuty, Discord, E-Mail, ntfy und viele weitere Dienste. Ergebnisse liegen standardmäßig im Speicher oder werden in SQLite bzw. PostgreSQL persistiert. Einen Klick-Editor für Monitore gibt es nicht; Gatus passt daher eher zu Leuten, die gern mit Konfigurationsdateien arbeiten, als zu GUI-Fans. Eine verwaltete gehostete Version wird separat angeboten.",
+      "keywords": [
+        "Statusseite",
+        "Uptime-Monitoring",
+        "Health Checks",
+        "Alarmierung",
+        "synthetisches Monitoring",
+        "yaml"
+      ],
+      "rationale": "Beliebte konfigurationsgetriebene Statusseite mit Health Checks; überschneidet sich mit dem GUI-orientierten Uptime Kuma, passt dank YAML-Konfiguration und ausdrucksstarker Bedingungen aber besser zu Entwicklern und Kubernetes."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-02",
+      "repoCreatedAt": "2019-09-04",
+      "archived": false,
+      "openIssuesCount": 462,
+      "stargazersCount": 13055,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular config-driven status page and health checker; it overlaps with the GUI-focused Uptime Kuma, but its YAML setup and expressive conditions suit developers and Kubernetes setups better."
+    },
+    "flag": "ok"
+  }
+}

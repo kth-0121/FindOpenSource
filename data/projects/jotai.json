@@ -1,0 +1,116 @@
+{
+  "name": "Jotai",
+  "slug": "jotai",
+  "description": "Primitive and flexible state management for React built from small, composable atoms instead of one global store. For React developers who want fine-grained updates and derived state through a useState-like API that scales from simple apps to large TypeScript codebases.",
+  "repository": "https://github.com/pmndrs/jotai",
+  "website": "https://jotai.org",
+  "documentation": "https://jotai.org/docs",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "react",
+    "state management",
+    "atoms",
+    "typescript",
+    "suspense",
+    "hooks"
+  ],
+  "longDescription": "Jotai takes an atomic approach to React state. Each piece of state is an atom created with a one-line call, components read and write atoms through a useAtom hook much like useState, and derived atoms compute values from other atoms, including asynchronous ones that work with Suspense. Because subscriptions are tracked per atom, only components that use a changed atom re-render, which avoids much of the memoization work that context-based solutions require. Atoms need no string keys, and the core API is about 2 KB.\n\nUtilities and companion packages add storage persistence, atom families, selectors, reducers and integrations with libraries such as TanStack Query, Immer, XState and URL state, while dedicated dev tools help inspect atoms. It suits apps with many independent or interdependent pieces of client state, such as editors, dashboards and complex forms. Jotai is React-focused and handles client state only, so server caching is usually paired with a dedicated data-fetching library.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "jotai"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "하나의 전역 스토어 대신 작고 조합 가능한 아톰으로 상태를 구성하는, 단순하고 유연한 React 상태 관리 라이브러리입니다. 작은 앱부터 대규모 TypeScript 코드베이스까지 확장되는 useState 같은 API로 세밀한 업데이트와 파생 상태를 원하는 React 개발자를 위한 도구입니다.",
+      "longDescription": "Jotai는 React 상태를 원자(아톰) 단위로 다룹니다. 각 상태 조각은 한 줄 호출로 만드는 아톰이며, 컴포넌트는 useState와 비슷한 useAtom 훅으로 아톰을 읽고 씁니다. 파생 아톰은 다른 아톰에서 값을 계산하며, Suspense와 함께 동작하는 비동기 아톰도 만들 수 있습니다. 구독이 아톰 단위로 추적되므로 변경된 아톰을 쓰는 컴포넌트만 다시 렌더링되어, 컨텍스트 기반 방식에서 필요한 메모이제이션 작업을 상당 부분 줄여 줍니다. 아톰에는 문자열 키가 필요 없고 핵심 API는 약 2KB입니다.\n\n유틸리티와 보조 패키지를 통해 스토리지 영속화, 아톰 패밀리, 셀렉터, 리듀서, 그리고 TanStack Query, Immer, XState, URL 상태 같은 라이브러리와의 통합을 추가할 수 있으며, 전용 개발 도구로 아톰을 살펴볼 수 있습니다. 편집기, 대시보드, 복잡한 폼처럼 서로 독립적이거나 얽혀 있는 클라이언트 상태가 많은 앱에 잘 맞습니다. Jotai는 React에 집중하고 클라이언트 상태만 다루므로, 서버 캐싱은 보통 별도의 데이터 페칭 라이브러리와 함께 처리합니다.",
+      "keywords": [
+        "react",
+        "상태 관리",
+        "아톰",
+        "typescript",
+        "suspense",
+        "훅"
+      ],
+      "rationale": "인기 있는 아토믹 방식의 React 상태 라이브러리입니다. 같은 pmndrs 커뮤니티의 Zustand와 겹치지만, 아톰 기반 모델은 세밀한 상태 관리에 실질적인 선택지를 더해 줍니다."
+    },
+    "ja": {
+      "description": "ひとつのグローバルストアではなく、小さく組み合わせ可能なアトムで状態を構成する、プリミティブで柔軟な React 向け状態管理ライブラリです。小さなアプリから大規模な TypeScript コードベースまで使える useState 風の API で、きめ細かな更新と派生状態を扱いたい開発者向けです。",
+      "longDescription": "Jotai は React の状態をアトミックに扱います。状態のひとつひとつは 1 行で作れるアトムで、コンポーネントは useState とよく似た useAtom フックでアトムを読み書きします。派生アトムは他のアトムから値を計算し、Suspense と連携する非同期アトムも作れます。購読はアトム単位で追跡されるため、変更されたアトムを使うコンポーネントだけが再レンダリングされ、コンテキストベースの手法で必要になるメモ化の手間を大きく減らせます。アトムに文字列キーは不要で、コア API は約 2KB です。\n\nユーティリティや関連パッケージにより、ストレージへの永続化、アトムファミリー、セレクター、リデューサー、TanStack Query、Immer、XState、URL の状態などとの統合を追加でき、専用の開発ツールでアトムを調べることもできます。エディター、ダッシュボード、複雑なフォームなど、独立した、あるいは相互に依存するクライアント状態を多く持つアプリに向いています。Jotai は React に特化し、クライアント状態だけを扱うため、サーバーデータのキャッシュには通常専用のデータ取得ライブラリを組み合わせます。",
+      "keywords": [
+        "react",
+        "状態管理",
+        "アトム",
+        "typescript",
+        "suspense",
+        "フック"
+      ],
+      "rationale": "人気のあるアトミックな React 状態管理ライブラリです。同じ pmndrs の Zustand と重なりますが、アトムベースのモデルはきめ細かな状態管理において確かな選択肢になります。"
+    },
+    "zh-CN": {
+      "description": "一个原子化、灵活的 React 状态管理库，用小巧、可组合的 atom 代替单一全局 store。适合希望通过类似 useState 的 API 获得细粒度更新和派生状态、并能从简单应用扩展到大型 TypeScript 代码库的 React 开发者。",
+      "longDescription": "Jotai 以原子化的方式管理 React 状态。每一份状态都是一个用一行代码创建的 atom，组件通过与 useState 十分相似的 useAtom Hook 读写 atom；派生 atom 根据其他 atom 计算值，也可以是配合 Suspense 使用的异步 atom。由于订阅按 atom 追踪，只有使用了已变更 atom 的组件才会重新渲染，省去了基于 Context 的方案中大量的记忆化工作。atom 不需要字符串键，核心 API 约 2KB。\n\n工具函数和配套包提供存储持久化、atom family、选择器、reducer，以及与 TanStack Query、Immer、XState、URL 状态等库的集成，专门的开发者工具可用于检查 atom。它适合包含大量相互独立或相互依赖的客户端状态的应用，例如编辑器、仪表盘和复杂表单。Jotai 专注于 React，且只处理客户端状态，服务端数据缓存通常需要搭配专门的数据获取库。",
+      "keywords": [
+        "react",
+        "状态管理",
+        "atom",
+        "typescript",
+        "suspense",
+        "hooks"
+      ],
+      "rationale": "流行的原子化 React 状态库；与同属 pmndrs 社区的 Zustand 有重叠，但其基于 atom 的模型为细粒度状态管理提供了实在的选择。"
+    },
+    "es": {
+      "description": "Gestión de estado primitiva y flexible para React basada en átomos pequeños y combinables en lugar de un único store global. Para quienes buscan actualizaciones de grano fino y estado derivado con una API similar a useState que escala hasta grandes proyectos TypeScript.",
+      "longDescription": "Jotai aborda el estado de React de forma atómica. Cada pieza de estado es un átomo creado con una sola línea, los componentes leen y escriben átomos con el hook useAtom, muy parecido a useState, y los átomos derivados calculan valores a partir de otros, incluidos átomos asíncronos que funcionan con Suspense. Como las suscripciones se siguen por átomo, solo se vuelven a renderizar los componentes que usan un átomo modificado, lo que evita buena parte de la memoización que exigen las soluciones basadas en context. Los átomos no necesitan claves de texto y la API principal ocupa unos 2 KB.\n\nUtilidades y paquetes complementarios añaden persistencia en almacenamiento, familias de átomos, selectores, reductores e integraciones con librerías como TanStack Query, Immer, XState y el estado de la URL, y unas herramientas de desarrollo propias ayudan a inspeccionar los átomos. Encaja en apps con muchas piezas de estado de cliente independientes o interrelacionadas, como editores, paneles y formularios complejos. Jotai está centrado en React y solo gestiona estado del cliente, así que la caché de datos del servidor suele combinarse con una librería dedicada de obtención de datos.",
+      "keywords": [
+        "react",
+        "gestión de estado",
+        "átomos",
+        "typescript",
+        "suspense",
+        "hooks"
+      ],
+      "rationale": "Popular librería de estado atómico para React; se solapa con Zustand, del mismo colectivo pmndrs, pero su modelo basado en átomos aporta una alternativa real para el estado de grano fino."
+    },
+    "de": {
+      "description": "Schlankes, flexibles State Management für React, aufgebaut aus kleinen, kombinierbaren Atoms statt eines globalen Stores. Für React-Entwickler, die feingranulare Updates und abgeleiteten Zustand mit einer useState-ähnlichen API wollen, die auch große Codebasen trägt.",
+      "longDescription": "Jotai verfolgt einen atomaren Ansatz für React-State. Jedes Stück Zustand ist ein Atom, das mit einem einzeiligen Aufruf entsteht; Komponenten lesen und schreiben Atoms über einen useAtom-Hook, ganz ähnlich wie useState, und abgeleitete Atoms berechnen Werte aus anderen Atoms, auch asynchron im Zusammenspiel mit Suspense. Da Abonnements pro Atom verfolgt werden, rendern nur Komponenten neu, die ein geändertes Atom nutzen. Das erspart viel der Memoization-Arbeit, die Context-basierte Lösungen erfordern. Atoms brauchen keine String-Keys, und die Kern-API ist etwa 2 KB groß.\n\nUtilities und Begleitpakete ergänzen Persistenz im Storage, Atom-Familien, Selektoren, Reducer sowie Integrationen mit Bibliotheken wie TanStack Query, Immer, XState und URL-State; eigene Dev-Tools helfen beim Untersuchen von Atoms. Es eignet sich für Apps mit vielen unabhängigen oder voneinander abhängigen Client-Zuständen, etwa Editoren, Dashboards und komplexe Formulare. Jotai ist auf React ausgerichtet und verwaltet nur Client-State, daher wird Server-Caching meist mit einer eigenen Data-Fetching-Bibliothek kombiniert.",
+      "keywords": [
+        "react",
+        "State Management",
+        "Atoms",
+        "typescript",
+        "suspense",
+        "Hooks"
+      ],
+      "rationale": "Beliebte atomare State-Bibliothek für React; überschneidet sich mit Zustand aus demselben pmndrs-Kollektiv, bietet mit ihrem Atom-Modell aber eine echte Alternative für feingranularen Zustand."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2020-08-11",
+      "archived": false,
+      "openIssuesCount": 2,
+      "stargazersCount": 21444,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular atomic state library for React; overlaps with Zustand from the same pmndrs collective, but its atom-based model adds real choice for fine-grained state."
+    },
+    "flag": "ok"
+  }
+}

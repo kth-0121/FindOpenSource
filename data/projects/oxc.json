@@ -1,0 +1,117 @@
+{
+  "name": "Oxc",
+  "slug": "oxc",
+  "description": "Collection of high-performance JavaScript and TypeScript tools written in Rust, including the Oxlint linter, the Oxfmt formatter, a parser, transformer, minifier and module resolver. For developers who want much faster linting and tool authors building on fast primitives.",
+  "repository": "https://github.com/oxc-project/oxc",
+  "website": "https://oxc.rs",
+  "documentation": "https://oxc.rs/docs/guide/introduction",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "linter",
+    "formatter",
+    "parser",
+    "javascript",
+    "typescript",
+    "rust"
+  ],
+  "longDescription": "Oxc, the Oxidation Compiler, is a set of JavaScript and TypeScript language tools written in Rust and developed as part of VoidZero's effort to build a unified, fast toolchain for the web. At its base is a parser and AST designed for speed, on top of which the project builds a linter, a formatter, a transformer for TypeScript, JSX and modern syntax, a minifier, and a module resolver. These pieces power other tools, most notably the Rolldown bundler used by Vite.\n\nMost developers meet it through Oxlint, a linter that implements a large set of rules ported from ESLint and popular plugins and runs far faster than ESLint, and Oxfmt, a Prettier-compatible formatter; both can be tried with a single npx command. Tool authors can use the parser, transformer and resolver as Rust crates or through Node.js bindings. The components mature at different speeds, so it is worth checking each one's status, and Oxlint does not yet cover every rule or custom plugin a large ESLint setup may rely on.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "npm": [
+      "oxlint",
+      "oxfmt"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Oxlint 린터, Oxfmt 포매터, 파서, 변환기, 압축기, 모듈 리졸버 등을 포함한 Rust 기반의 고성능 JavaScript·TypeScript 도구 모음입니다. 훨씬 빠른 린팅을 원하는 개발자와 빠른 기반 도구가 필요한 도구 제작자를 위한 프로젝트입니다.",
+      "longDescription": "Oxc(Oxidation Compiler)는 Rust로 작성된 JavaScript·TypeScript 언어 도구 모음으로, 웹을 위한 통합되고 빠른 툴체인을 만들려는 VoidZero의 노력의 일부로 개발되고 있습니다. 속도를 위해 설계된 파서와 AST를 바탕으로 린터, 포매터, TypeScript·JSX·최신 문법 변환기, 압축기, 모듈 리졸버를 제공합니다. 이 구성 요소들은 다른 도구의 기반이 되며, 대표적으로 Vite가 사용하는 Rolldown 번들러를 구동합니다.\n\n대부분의 개발자는 ESLint와 인기 플러그인에서 옮겨 온 많은 규칙을 구현하고 ESLint보다 훨씬 빠르게 동작하는 린터 Oxlint, 그리고 Prettier 호환 포매터 Oxfmt를 통해 Oxc를 접하게 되며, 둘 다 npx 명령 하나로 바로 써 볼 수 있습니다. 도구 제작자는 파서, 변환기, 리졸버를 Rust 크레이트나 Node.js 바인딩으로 활용할 수 있습니다. 구성 요소마다 성숙도가 다르므로 각각의 상태를 확인하는 것이 좋고, Oxlint는 대규모 ESLint 설정이 의존하는 모든 규칙이나 사용자 정의 플러그인을 아직 지원하지는 않습니다.",
+      "keywords": [
+        "린터",
+        "포매터",
+        "파서",
+        "javascript",
+        "typescript",
+        "rust"
+      ],
+      "rationale": "초고속 린터, 포매터, 그리고 Rolldown이 사용하는 컴파일러 기반 도구를 제공하는 Rust 툴체인입니다. 린팅과 포매팅은 카탈로그의 Biome과 겹치지만 파서와 변환기 계층이 독자적인 가치를 더합니다."
+    },
+    "ja": {
+      "description": "リンター Oxlint、フォーマッター Oxfmt、パーサー、トランスフォーマー、ミニファイアー、モジュールリゾルバーなどを含む、Rust 製の高性能な JavaScript・TypeScript ツール群です。リントを大幅に速くしたい開発者や、高速な基盤を求めるツール作者向けです。",
+      "longDescription": "Oxc（Oxidation Compiler）は Rust で書かれた JavaScript と TypeScript の言語ツール群で、Web 向けに統一された高速ツールチェーンを作る VoidZero の取り組みの一環として開発されています。速度を重視して設計されたパーサーと AST を土台に、リンター、フォーマッター、TypeScript・JSX・最新構文のトランスフォーマー、ミニファイアー、モジュールリゾルバーを提供しています。これらは他のツールの基盤にもなっており、代表例が Vite で使われる Rolldown バンドラーです。\n\n多くの開発者は、ESLint や人気プラグインから移植した多数のルールを実装し ESLint よりはるかに高速に動くリンター Oxlint と、Prettier 互換のフォーマッター Oxfmt を通じて Oxc に触れます。どちらも npx のコマンドひとつで試せます。ツール作者は、パーサー、トランスフォーマー、リゾルバーを Rust のクレートや Node.js バインディングとして利用できます。コンポーネントごとに成熟度が異なるため個別に状況を確認するのがよく、Oxlint は大規模な ESLint 構成が頼るすべてのルールやカスタムプラグインにはまだ対応していません。",
+      "keywords": [
+        "リンター",
+        "フォーマッター",
+        "パーサー",
+        "javascript",
+        "typescript",
+        "rust"
+      ],
+      "rationale": "高速なリンターとフォーマッター、さらに Rolldown が使うコンパイラ基盤を備えた Rust 製ツールチェーンです。リントと整形はカタログの Biome と重なりますが、パーサーや変換の層に独自の価値があります。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的高性能 JavaScript 和 TypeScript 工具集，包含 Oxlint 代码检查器、Oxfmt 格式化工具、解析器、转换器、压缩器和模块解析器。适合想要更快代码检查的开发者，以及需要高性能底层组件的工具作者。",
+      "longDescription": "Oxc（Oxidation Compiler，氧化编译器）是一套用 Rust 编写的 JavaScript 和 TypeScript 语言工具，作为 VoidZero 打造统一、高速 Web 工具链计划的一部分进行开发。它以面向速度设计的解析器和 AST 为基础，在其上构建了代码检查器、格式化工具、支持 TypeScript、JSX 和新语法的转换器、压缩器以及模块解析器。这些组件也是其他工具的基础，最典型的就是 Vite 所使用的 Rolldown 打包器。\n\n大多数开发者是通过 Oxlint 和 Oxfmt 接触到它的：Oxlint 实现了大量从 ESLint 及流行插件移植来的规则，运行速度远超 ESLint；Oxfmt 则是与 Prettier 兼容的格式化工具，两者都只需一条 npx 命令即可试用。工具作者可以通过 Rust crate 或 Node.js 绑定使用解析器、转换器和解析模块。各组件的成熟度并不一致，最好逐一确认状态；Oxlint 目前也还不能覆盖大型 ESLint 配置所依赖的全部规则和自定义插件。",
+      "keywords": [
+        "代码检查",
+        "格式化",
+        "解析器",
+        "javascript",
+        "typescript",
+        "rust"
+      ],
+      "rationale": "提供极速代码检查器、格式化工具以及 Rolldown 所用编译器底层的 Rust 工具链；检查和格式化与目录中的 Biome 重叠，但解析和转换层带来了独立价值。"
+    },
+    "es": {
+      "description": "Colección de herramientas de alto rendimiento para JavaScript y TypeScript escritas en Rust: el linter Oxlint, el formateador Oxfmt, un parser, transformador, minificador y resolvedor de módulos. Para quien quiere un linting mucho más rápido y para autores de herramientas.",
+      "longDescription": "Oxc, el Oxidation Compiler, es un conjunto de herramientas de lenguaje para JavaScript y TypeScript escritas en Rust y desarrolladas como parte del esfuerzo de VoidZero por construir una cadena de herramientas web unificada y rápida. Su base es un parser y un AST diseñados para la velocidad, sobre los que el proyecto construye un linter, un formateador, un transformador para TypeScript, JSX y sintaxis moderna, un minificador y un resolvedor de módulos. Estas piezas impulsan otras herramientas, sobre todo el bundler Rolldown que usa Vite.\n\nLa mayoría de desarrolladores lo conoce a través de Oxlint, un linter que implementa un gran conjunto de reglas portadas de ESLint y de plugins populares y que se ejecuta mucho más rápido que ESLint, y de Oxfmt, un formateador compatible con Prettier; ambos se prueban con un solo comando npx. Los autores de herramientas pueden usar el parser, el transformador y el resolvedor como crates de Rust o mediante bindings para Node.js. Los componentes maduran a ritmos distintos, así que conviene revisar el estado de cada uno, y Oxlint todavía no cubre todas las reglas o plugins propios en los que puede apoyarse una configuración grande de ESLint.",
+      "keywords": [
+        "linter",
+        "formateador",
+        "parser",
+        "javascript",
+        "typescript",
+        "rust"
+      ],
+      "rationale": "Cadena de herramientas en Rust con un linter y un formateador ultrarrápidos y la base de compilador que usa Rolldown; el linting y el formateo se solapan con Biome en el catálogo, pero las capas de parser y transformación aportan valor propio."
+    },
+    "de": {
+      "description": "Sammlung leistungsstarker JavaScript- und TypeScript-Werkzeuge in Rust, darunter der Linter Oxlint, der Formatter Oxfmt sowie Parser, Transformer, Minifier und Modul-Resolver. Für Entwickler, die deutlich schneller linten wollen, und für Tool-Autoren.",
+      "longDescription": "Oxc, der Oxidation Compiler, ist eine Sammlung von Sprachwerkzeugen für JavaScript und TypeScript, geschrieben in Rust und entwickelt als Teil der Bemühungen von VoidZero um eine einheitliche, schnelle Toolchain für das Web. Grundlage sind ein auf Geschwindigkeit ausgelegter Parser und AST, auf denen das Projekt einen Linter, einen Formatter, einen Transformer für TypeScript, JSX und moderne Syntax, einen Minifier und einen Modul-Resolver aufbaut. Diese Bausteine treiben auch andere Werkzeuge an, allen voran den von Vite genutzten Bundler Rolldown.\n\nDie meisten Entwickler begegnen Oxc über Oxlint, einen Linter, der einen großen Teil der Regeln aus ESLint und verbreiteten Plugins umsetzt und weit schneller läuft als ESLint, und über Oxfmt, einen Prettier-kompatiblen Formatter; beide lassen sich mit einem einzigen npx-Befehl ausprobieren. Tool-Autoren können Parser, Transformer und Resolver als Rust-Crates oder über Node.js-Bindings verwenden. Die Komponenten reifen unterschiedlich schnell, daher lohnt sich ein Blick auf den Status jeder einzelnen, und Oxlint deckt noch nicht alle Regeln oder eigenen Plugins ab, auf die ein großes ESLint-Setup angewiesen sein kann.",
+      "keywords": [
+        "Linter",
+        "Formatter",
+        "Parser",
+        "javascript",
+        "typescript",
+        "rust"
+      ],
+      "rationale": "Rust-Toolchain mit sehr schnellem Linter und Formatter sowie dem Compiler-Unterbau von Rolldown; Linting und Formatierung überschneiden sich mit Biome im Katalog, die Parser- und Transformationsschicht bringt aber eigenen Wert."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-02-09",
+      "archived": false,
+      "openIssuesCount": 1337,
+      "stargazersCount": 23823,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Rust toolchain offering a very fast linter and formatter plus the compiler layer behind Rolldown; linting and formatting overlap with Biome in the catalog, but the parser and transformer layers add distinct value."
+    },
+    "flag": "ok"
+  }
+}

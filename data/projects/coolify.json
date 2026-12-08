@@ -1,0 +1,111 @@
+{
+  "name": "Coolify",
+  "slug": "coolify",
+  "description": "Self-hostable platform as a service that deploys applications, databases and 360+ one-click services to your own servers over SSH, with automatic HTTPS and Git-based deploys. For developers who want a Heroku, Netlify or Vercel experience on infrastructure they control.",
+  "repository": "https://github.com/coollabsio/coolify",
+  "website": "https://coolify.io",
+  "documentation": "https://coolify.io/docs/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "paas",
+    "self-hosted",
+    "deployment",
+    "docker",
+    "heroku alternative",
+    "vercel alternative"
+  ],
+  "longDescription": "Coolify is an open source PaaS that turns servers you control, from a cloud VPS to a bare-metal box, a Raspberry Pi or an old laptop running Linux, into a deployment platform with a web dashboard. It connects to servers over SSH and runs workloads as Docker containers behind a built-in reverse proxy that handles custom domains and automatic HTTPS certificates. Configuration stays on your own servers, and deployed resources keep running if you stop using Coolify, which addresses the lock-in and cost concerns that push teams away from hosted platforms.\n\nApplications can be deployed from GitHub, GitLab, Bitbucket, Gitea or a Docker image using Railpack, a Dockerfile or Docker Compose, with automatic deploys on push, pull request preview environments, rolling updates, rollbacks and webhooks. It also provisions databases such as PostgreSQL, MongoDB and Redis, offers more than 360 one-click services, and includes logs, a web terminal, health checks, server metrics and notifications. It is free and open source with an optional paid Coolify Cloud; the trade-off of self-hosting is that server security, capacity and uptime remain your responsibility.",
+  "languages": [
+    "PHP"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "SSH로 연결한 내 서버에 애플리케이션, 데이터베이스, 360개 이상의 원클릭 서비스를 배포하고 자동 HTTPS와 Git 기반 배포를 지원하는 셀프 호스팅 PaaS입니다. 직접 관리하는 인프라에서 Heroku, Netlify, Vercel 같은 경험을 원하는 개발자를 위한 도구입니다.",
+      "longDescription": "Coolify는 클라우드 VPS부터 베어메탈 서버, Raspberry Pi, Linux를 설치한 오래된 노트북까지 직접 관리하는 서버를 웹 대시보드가 있는 배포 플랫폼으로 바꿔 주는 오픈소스 PaaS입니다. SSH로 서버에 접속해 워크로드를 Docker 컨테이너로 실행하고, 내장 리버스 프록시가 사용자 도메인과 HTTPS 인증서 자동 발급을 처리합니다. 설정은 내 서버에 남고 Coolify 사용을 중단해도 배포된 리소스는 계속 동작하므로, 팀이 호스팅 플랫폼을 떠나게 만드는 종속성과 비용 문제를 해결해 줍니다.\n\nGitHub, GitLab, Bitbucket, Gitea 또는 Docker 이미지에서 Railpack, Dockerfile, Docker Compose로 애플리케이션을 배포할 수 있으며, 푸시 시 자동 배포, 풀 리퀘스트 미리보기 환경, 롤링 업데이트, 롤백, 웹훅을 지원합니다. PostgreSQL, MongoDB, Redis 같은 데이터베이스도 프로비저닝하고, 360개가 넘는 원클릭 서비스를 제공하며, 로그, 웹 터미널, 헬스 체크, 서버 메트릭, 알림 기능도 갖추고 있습니다. 무료 오픈소스이며 유료 Coolify Cloud는 선택 사항입니다. 다만 셀프 호스팅인 만큼 서버 보안, 용량, 가용성은 직접 책임져야 합니다.",
+      "keywords": [
+        "paas",
+        "셀프 호스팅",
+        "배포",
+        "docker",
+        "heroku 대안",
+        "vercel 대안"
+      ],
+      "rationale": "가장 인기 있는 셀프 호스팅 PaaS로, 내 서버에서 Heroku나 Vercel 방식의 배포를 하려는 수요를 카탈로그에서 채워 줍니다. 겹치는 항목은 Dokku 정도입니다."
+    },
+    "ja": {
+      "description": "SSH で接続した自分のサーバーに、アプリケーション、データベース、360 以上のワンクリックサービスをデプロイできるセルフホスト型 PaaS で、HTTPS の自動化や Git ベースのデプロイに対応します。自前のインフラで Heroku、Netlify、Vercel のような体験を求める開発者向けです。",
+      "longDescription": "Coolify は、クラウドの VPS からベアメタルサーバー、Raspberry Pi、Linux を入れた古いノート PC まで、自分で管理するサーバーを Web ダッシュボード付きのデプロイ基盤に変えるオープンソースの PaaS です。SSH でサーバーに接続し、ワークロードを Docker コンテナとして実行します。組み込みのリバースプロキシがカスタムドメインと HTTPS 証明書の自動発行を担います。設定は自分のサーバーに残り、Coolify の利用をやめてもデプロイ済みのリソースは動き続けるため、チームがホスティング型プラットフォームから離れる理由になるロックインやコストの問題に応えます。\n\nGitHub、GitLab、Bitbucket、Gitea、または Docker イメージから、Railpack、Dockerfile、Docker Compose を使ってアプリケーションをデプロイでき、プッシュ時の自動デプロイ、プルリクエストごとのプレビュー環境、ローリングアップデート、ロールバック、Webhook に対応します。PostgreSQL、MongoDB、Redis などのデータベースも用意でき、360 を超えるワンクリックサービス、ログ、Web ターミナル、ヘルスチェック、サーバーメトリクス、通知機能も備えています。無料のオープンソースで、有料の Coolify Cloud は任意です。ただしセルフホストである以上、サーバーのセキュリティ、容量、稼働率は自分で責任を持つ必要があります。",
+      "keywords": [
+        "paas",
+        "セルフホスト",
+        "デプロイ",
+        "docker",
+        "heroku 代替",
+        "vercel 代替"
+      ],
+      "rationale": "最も人気のあるセルフホスト型 PaaS で、自前のサーバーで Heroku や Vercel 風のデプロイを行いたいというニーズをカタログで満たします。重なるのは Dokku 程度です。"
+    },
+    "zh-CN": {
+      "description": "可自托管的平台即服务，通过 SSH 把应用、数据库和 360 多个一键服务部署到你自己的服务器上，支持自动 HTTPS 和基于 Git 的部署。适合希望在自有基础设施上获得 Heroku、Netlify 或 Vercel 式体验的开发者。",
+      "longDescription": "Coolify 是一个开源 PaaS，可以把你自己掌控的服务器（从云 VPS、裸金属机器到树莓派，甚至装了 Linux 的旧笔记本）变成带 Web 控制台的部署平台。它通过 SSH 连接服务器，以 Docker 容器运行工作负载，并由内置的反向代理处理自定义域名和 HTTPS 证书的自动签发。配置始终保存在你自己的服务器上，即使不再使用 Coolify，已部署的资源也会继续运行，这正好回应了促使团队离开托管平台的锁定和成本问题。\n\n应用可以从 GitHub、GitLab、Bitbucket、Gitea 或 Docker 镜像部署，构建方式支持 Railpack、Dockerfile 或 Docker Compose，并提供推送即部署、拉取请求预览环境、滚动更新、回滚和 Webhook。它还能创建 PostgreSQL、MongoDB、Redis 等数据库，提供 360 多个一键服务，并内置日志、Web 终端、健康检查、服务器指标和通知功能。它免费开源，付费的 Coolify Cloud 为可选项；自托管的代价是服务器安全、容量和可用性都需要自己负责。",
+      "keywords": [
+        "paas",
+        "自托管",
+        "部署",
+        "docker",
+        "heroku 替代",
+        "vercel 替代"
+      ],
+      "rationale": "最受欢迎的自托管 PaaS，填补了目录中在自有服务器上实现 Heroku/Vercel 式部署的空白；与之重叠的只有 Dokku。"
+    },
+    "es": {
+      "description": "Plataforma como servicio autoalojable que despliega aplicaciones, bases de datos y más de 360 servicios de un clic en tus propios servidores por SSH, con HTTPS automático y despliegues desde Git. Para quien quiere la experiencia de Heroku o Vercel en su propia infraestructura.",
+      "longDescription": "Coolify es un PaaS de código abierto que convierte servidores bajo tu control, desde un VPS en la nube hasta una máquina bare metal, una Raspberry Pi o un portátil viejo con Linux, en una plataforma de despliegue con panel web. Se conecta a los servidores por SSH y ejecuta las cargas como contenedores Docker detrás de un proxy inverso integrado que gestiona dominios propios y certificados HTTPS automáticos. La configuración se queda en tus servidores y los recursos desplegados siguen funcionando si dejas de usar Coolify, lo que responde a las preocupaciones de dependencia y coste que alejan a los equipos de las plataformas alojadas.\n\nLas aplicaciones se despliegan desde GitHub, GitLab, Bitbucket, Gitea o una imagen Docker usando Railpack, un Dockerfile o Docker Compose, con despliegue automático al hacer push, entornos de vista previa por pull request, actualizaciones progresivas, rollbacks y webhooks. También aprovisiona bases de datos como PostgreSQL, MongoDB y Redis, ofrece más de 360 servicios de un clic e incluye logs, terminal web, comprobaciones de salud, métricas del servidor y notificaciones. Es gratuito y de código abierto, con Coolify Cloud como opción de pago; la contrapartida de autoalojar es que la seguridad, la capacidad y la disponibilidad de los servidores siguen siendo responsabilidad tuya.",
+      "keywords": [
+        "paas",
+        "autoalojado",
+        "despliegue",
+        "docker",
+        "alternativa a heroku",
+        "alternativa a vercel"
+      ],
+      "rationale": "El PaaS autoalojado más popular; cubre en el catálogo el hueco del despliegue al estilo Heroku o Vercel en servidores propios, con Dokku como único solapamiento."
+    },
+    "de": {
+      "description": "Selbst hostbare PaaS, die Anwendungen, Datenbanken und über 360 Ein-Klick-Dienste per SSH auf eigene Server bringt, mit automatischem HTTPS und Git-basierten Deployments. Für Entwickler, die ein Heroku-, Netlify- oder Vercel-Erlebnis auf eigener Infrastruktur wollen.",
+      "longDescription": "Coolify ist eine Open-Source-PaaS, die selbst verwaltete Server, vom Cloud-VPS über Bare-Metal-Maschinen bis zum Raspberry Pi oder alten Laptop mit Linux, in eine Deployment-Plattform mit Web-Dashboard verwandelt. Es verbindet sich per SSH mit den Servern und betreibt Workloads als Docker-Container hinter einem eingebauten Reverse Proxy, der eigene Domains und automatische HTTPS-Zertifikate übernimmt. Die Konfiguration bleibt auf den eigenen Servern, und bereitgestellte Ressourcen laufen weiter, auch wenn man Coolify nicht mehr nutzt. Das adressiert die Lock-in- und Kostenbedenken, die Teams von gehosteten Plattformen wegtreiben.\n\nAnwendungen lassen sich aus GitHub, GitLab, Bitbucket, Gitea oder einem Docker-Image mit Railpack, Dockerfile oder Docker Compose deployen, inklusive automatischer Deployments bei Push, Vorschauumgebungen für Pull Requests, Rolling Updates, Rollbacks und Webhooks. Außerdem stellt Coolify Datenbanken wie PostgreSQL, MongoDB und Redis bereit, bietet über 360 Ein-Klick-Dienste und bringt Logs, ein Web-Terminal, Health Checks, Servermetriken und Benachrichtigungen mit. Es ist kostenlos und quelloffen, Coolify Cloud ist ein optionales Bezahlangebot; der Preis des Selbsthostens ist, dass Sicherheit, Kapazität und Verfügbarkeit der Server in der eigenen Verantwortung bleiben.",
+      "keywords": [
+        "paas",
+        "Self-Hosting",
+        "Deployment",
+        "docker",
+        "Heroku-Alternative",
+        "Vercel-Alternative"
+      ],
+      "rationale": "Die beliebteste selbst gehostete PaaS; füllt im Katalog die Lücke für Deployments im Stil von Heroku oder Vercel auf eigenen Servern und überschneidet sich nur mit Dokku."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2021-01-25",
+      "archived": false,
+      "openIssuesCount": 54,
+      "stargazersCount": 67959,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular self-hosted PaaS, filling the catalog's gap for Heroku- or Vercel-style deployment on your own servers; Dokku is its only real overlap."
+    },
+    "flag": "ok"
+  }
+}

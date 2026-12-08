@@ -1,0 +1,116 @@
+{
+  "name": "pnpm",
+  "slug": "pnpm",
+  "description": "Fast, disk-efficient package manager for Node.js that stores each package version once in a shared content-addressable store and links it into projects. For JavaScript developers and monorepo teams who want strict, reproducible installs.",
+  "repository": "https://github.com/pnpm/pnpm",
+  "website": "https://pnpm.io",
+  "documentation": "https://pnpm.io/motivation",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "package manager",
+    "node.js",
+    "npm",
+    "monorepo",
+    "workspaces",
+    "dependencies"
+  ],
+  "longDescription": "pnpm is a package manager for the Node.js ecosystem that installs from the npm registry like npm or Yarn but lays out dependencies differently. Every version of every package is saved once in a global content-addressable store and hard-linked into each project, so many projects on one machine share disk space and repeated installs are fast. Its node_modules layout is non-flat: a package can only import the dependencies it declares, which surfaces phantom-dependency bugs that a hoisted layout hides.\n\nBuilt-in workspaces make it a common choice for monorepos, with filtering to run commands across selected packages, catalogs for sharing dependency versions, and a deterministic pnpm-lock.yaml lockfile. It also includes patching of dependencies, overrides, and the ability to install and switch Node.js versions. Because of the strict layout, some older tools that assume every package is hoisted to the top of node_modules may need configuration such as hoisting patterns or a hoisted linker before they work.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "npm": [
+      "pnpm"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "각 패키지 버전을 공유 콘텐츠 주소 저장소에 한 번만 저장하고 프로젝트에 링크하는, 빠르고 디스크 효율적인 Node.js 패키지 매니저입니다. 엄격하고 재현 가능한 설치를 원하는 JavaScript 개발자와 모노레포 팀을 위한 도구입니다.",
+      "longDescription": "pnpm은 npm이나 Yarn처럼 npm 레지스트리에서 패키지를 설치하지만 의존성을 배치하는 방식이 다른 Node.js 생태계용 패키지 매니저입니다. 모든 패키지의 각 버전은 전역 콘텐츠 주소 저장소에 한 번만 저장되고 각 프로젝트에는 하드 링크로 연결되므로, 한 머신의 여러 프로젝트가 디스크 공간을 공유하고 반복 설치도 빠릅니다. node_modules 구조가 평탄하지 않아 패키지는 자신이 선언한 의존성만 가져올 수 있으며, 호이스팅된 구조에서는 가려지던 유령 의존성 버그가 드러납니다.\n\n내장 워크스페이스 덕분에 모노레포에서 많이 쓰이며, 선택한 패키지에만 명령을 실행하는 필터링, 의존성 버전을 공유하는 카탈로그, 결정적인 pnpm-lock.yaml 잠금 파일을 제공합니다. 의존성 패치, 오버라이드, Node.js 버전 설치와 전환 기능도 포함합니다. 엄격한 구조 때문에 모든 패키지가 node_modules 최상위에 호이스팅된다고 가정하는 일부 오래된 도구는 호이스팅 패턴이나 hoisted 링커 같은 설정을 해야 제대로 동작할 수 있습니다.",
+      "keywords": [
+        "패키지 매니저",
+        "node.js",
+        "npm",
+        "모노레포",
+        "워크스페이스",
+        "의존성"
+      ],
+      "rationale": "npm을 대체하는 널리 쓰이는 패키지 매니저로, 특히 모노레포에서 많이 선택됩니다. 카탈로그에는 Bun의 내장 설치 기능 정도만 겹칩니다."
+    },
+    "ja": {
+      "description": "各パッケージのバージョンを共有のコンテンツアドレス型ストアに一度だけ保存し、プロジェクトへリンクする高速でディスク効率のよい Node.js 向けパッケージマネージャーです。厳密で再現性のあるインストールを求める JavaScript 開発者やモノレポのチーム向けです。",
+      "longDescription": "pnpm は Node.js エコシステム向けのパッケージマネージャーで、npm や Yarn と同じく npm レジストリからインストールしますが、依存関係の配置方法が異なります。あらゆるパッケージの各バージョンはグローバルなコンテンツアドレス型ストアに一度だけ保存され、各プロジェクトにはハードリンクされるため、同じマシン上の複数プロジェクトでディスク容量を共有でき、繰り返しのインストールも高速です。node_modules はフラットではない構造で、パッケージは自分が宣言した依存関係しか import できないため、巻き上げ（hoisting）された構造では隠れてしまう幽霊依存のバグが表に出ます。\n\n組み込みのワークスペース機能によりモノレポでよく使われ、選んだパッケージだけにコマンドを実行するフィルタリング、依存バージョンを共有するカタログ、決定的なロックファイル pnpm-lock.yaml を備えています。依存パッケージへのパッチ、オーバーライド、Node.js のバージョンのインストールと切り替えも可能です。厳密な構造のため、すべてのパッケージが node_modules の最上位に巻き上げられている前提の古いツールでは、hoisting パターンや hoisted リンカーなどの設定が必要になる場合があります。",
+      "keywords": [
+        "パッケージマネージャー",
+        "node.js",
+        "npm",
+        "モノレポ",
+        "ワークスペース",
+        "依存関係"
+      ],
+      "rationale": "npm の代わりとして広く使われるパッケージマネージャーで、特にモノレポでよく選ばれます。カタログ内で重なるのは Bun に組み込まれたインストール機能くらいです。"
+    },
+    "zh-CN": {
+      "description": "一个快速且节省磁盘的 Node.js 包管理器，每个包版本只在共享的内容寻址存储中保存一次，再链接到各个项目。适合追求严格、可复现安装的 JavaScript 开发者和 monorepo 团队。",
+      "longDescription": "pnpm 是面向 Node.js 生态的包管理器，和 npm、Yarn 一样从 npm 仓库安装依赖，但依赖的组织方式不同。每个包的每个版本只会在全局内容寻址存储中保存一次，再以硬链接的方式放入各个项目，因此同一台机器上的多个项目可以共享磁盘空间，重复安装也很快。它的 node_modules 不是扁平结构：一个包只能导入自己声明过的依赖，这能暴露出在提升（hoist）式布局中被掩盖的幽灵依赖问题。\n\n内置的 workspace 功能让它成为 monorepo 的常见选择，支持按条件筛选包来执行命令、用 catalog 统一共享依赖版本，并提供确定性的 pnpm-lock.yaml 锁文件。此外还支持给依赖打补丁、版本覆盖（overrides），以及安装和切换 Node.js 版本。由于布局严格，一些假设所有包都被提升到 node_modules 顶层的老工具，可能需要配置提升规则或改用 hoisted 链接方式才能正常工作。",
+      "keywords": [
+        "包管理器",
+        "node.js",
+        "npm",
+        "monorepo",
+        "工作区",
+        "依赖管理"
+      ],
+      "rationale": "被广泛采用的 npm 替代方案，在 monorepo 中尤其常见；目录中只有 Bun 自带的安装功能与之部分重叠。"
+    },
+    "es": {
+      "description": "Gestor de paquetes para Node.js rápido y eficiente en disco que guarda cada versión de un paquete una sola vez en un almacén compartido direccionado por contenido y la enlaza en los proyectos. Para equipos JavaScript y monorepos que quieren instalaciones estrictas.",
+      "longDescription": "pnpm es un gestor de paquetes para el ecosistema de Node.js que instala desde el registro de npm, como npm o Yarn, pero organiza las dependencias de otra manera. Cada versión de cada paquete se guarda una sola vez en un almacén global direccionado por contenido y se enlaza mediante hard links en cada proyecto, así que varios proyectos en la misma máquina comparten espacio en disco y las instalaciones repetidas son rápidas. Su node_modules no es plano: un paquete solo puede importar las dependencias que declara, lo que saca a la luz errores de dependencias fantasma que un diseño elevado (hoisted) oculta.\n\nSus workspaces integrados lo convierten en una opción habitual para monorepos, con filtros para ejecutar comandos en paquetes concretos, catálogos para compartir versiones de dependencias y un lockfile determinista, pnpm-lock.yaml. También permite parchear dependencias, definir overrides e instalar y cambiar de versión de Node.js. Por su estructura estricta, algunas herramientas antiguas que esperan todos los paquetes en la raíz de node_modules pueden necesitar ajustes, como patrones de hoisting o el linker hoisted, para funcionar.",
+      "keywords": [
+        "gestor de paquetes",
+        "node.js",
+        "npm",
+        "monorepo",
+        "workspaces",
+        "dependencias"
+      ],
+      "rationale": "Alternativa a npm muy adoptada y especialmente popular en monorepos; en el catálogo solo se solapa en parte con el instalador integrado de Bun."
+    },
+    "de": {
+      "description": "Schneller, speicherschonender Paketmanager für Node.js, der jede Paketversion nur einmal in einem gemeinsamen inhaltsadressierten Store ablegt und in Projekte verlinkt. Für JavaScript-Entwickler und Monorepo-Teams, die strikte, reproduzierbare Installationen wollen.",
+      "longDescription": "pnpm ist ein Paketmanager für das Node.js-Ökosystem, der wie npm oder Yarn aus der npm-Registry installiert, Abhängigkeiten aber anders anordnet. Jede Version jedes Pakets wird nur einmal in einem globalen, inhaltsadressierten Store gespeichert und per Hardlink in die Projekte eingebunden. So teilen sich viele Projekte auf einem Rechner den Speicherplatz, und wiederholte Installationen gehen schnell. Das node_modules-Layout ist nicht flach: Ein Paket kann nur die Abhängigkeiten importieren, die es selbst deklariert, wodurch Phantom-Abhängigkeiten auffallen, die ein gehoistetes Layout verdeckt.\n\nDurch eingebaute Workspaces ist pnpm eine verbreitete Wahl für Monorepos, mit Filtern zum Ausführen von Befehlen in ausgewählten Paketen, Catalogs zum Teilen von Abhängigkeitsversionen und der deterministischen Lockdatei pnpm-lock.yaml. Dazu kommen das Patchen von Abhängigkeiten, Overrides sowie das Installieren und Wechseln von Node.js-Versionen. Wegen des strikten Layouts brauchen manche ältere Werkzeuge, die alle Pakete oben in node_modules erwarten, zusätzliche Konfiguration wie Hoisting-Muster oder den hoisted Linker.",
+      "keywords": [
+        "Paketmanager",
+        "node.js",
+        "npm",
+        "Monorepo",
+        "Workspaces",
+        "Abhängigkeiten"
+      ],
+      "rationale": "Weit verbreitete npm-Alternative, besonders beliebt in Monorepos; im Katalog überschneidet sie sich nur teilweise mit dem eingebauten Installer von Bun."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2016-01-28",
+      "archived": false,
+      "openIssuesCount": 11,
+      "stargazersCount": 37227,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Widely adopted npm alternative, especially popular for monorepos; within the catalog it only partly overlaps with Bun's built-in installer."
+    },
+    "flag": "ok"
+  }
+}

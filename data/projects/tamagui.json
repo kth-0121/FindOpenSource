@@ -1,0 +1,118 @@
+{
+  "name": "Tamagui",
+  "slug": "tamagui",
+  "description": "Style library, optimizing compiler and optional UI kit for sharing components and design tokens between React web apps and React Native. For teams building universal apps that want one styling system across platforms without giving up performance.",
+  "repository": "https://github.com/tamagui/tamagui",
+  "website": "https://tamagui.dev",
+  "documentation": "https://tamagui.dev/docs/intro/introduction",
+  "categories": [
+    "ui",
+    "mobile"
+  ],
+  "keywords": [
+    "react native",
+    "ui kit",
+    "design system",
+    "styling",
+    "cross-platform",
+    "compiler"
+  ],
+  "longDescription": "Tamagui is a set of TypeScript libraries for writing user interfaces once and running them on both the web with React and on iOS and Android with React Native. Its core is a universal style system with design tokens, themes, media queries and shorthand props, so the same styled components and design system can be shared across a codebase that targets several platforms.\n\nAn optional optimizing compiler analyzes styled components at build time and flattens many of them into plain div elements with atomic CSS on the web or into views with hoisted style objects on native, reducing runtime styling overhead. On top of this sits the tamagui UI kit with accessible, themeable components such as buttons, dialogs, popovers, sheets, selects and forms, and pluggable animation drivers. Starter templates range from simple examples to full monorepos with Expo and Next.js. The compiler adds build configuration that can be tricky with some bundlers, and teams that only target the web or only native may find a single-platform styling library simpler.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "tamagui",
+      "@tamagui/core"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "React 웹 앱과 React Native 사이에서 컴포넌트와 디자인 토큰을 공유하기 위한 스타일 라이브러리, 최적화 컴파일러, 선택형 UI 키트입니다. 성능을 포기하지 않고 여러 플랫폼에서 하나의 스타일링 시스템을 쓰고 싶은 유니버설 앱 개발팀을 위한 도구입니다.",
+      "longDescription": "Tamagui는 사용자 인터페이스를 한 번 작성해 웹에서는 React로, iOS와 Android에서는 React Native로 실행할 수 있게 해 주는 TypeScript 라이브러리 모음입니다. 핵심은 디자인 토큰, 테마, 미디어 쿼리, 축약 속성을 갖춘 유니버설 스타일 시스템으로, 여러 플랫폼을 대상으로 하는 코드베이스 전반에서 같은 스타일 컴포넌트와 디자인 시스템을 공유할 수 있습니다.\n\n선택적으로 쓸 수 있는 최적화 컴파일러는 빌드 시점에 스타일 컴포넌트를 분석해, 웹에서는 상당수를 아토믹 CSS가 적용된 단순한 div로, 네이티브에서는 스타일 객체가 끌어올려진 View로 평탄화하여 런타임 스타일링 부담을 줄입니다. 그 위에 버튼, 대화상자, 팝오버, 시트, 셀렉트, 폼 등 접근성과 테마를 지원하는 컴포넌트로 이루어진 tamagui UI 키트와 교체 가능한 애니메이션 드라이버가 있습니다. 스타터 템플릿은 간단한 예제부터 Expo와 Next.js를 포함한 완전한 모노레포까지 다양합니다. 컴파일러는 일부 번들러에서 까다로울 수 있는 빌드 설정을 요구하며, 웹이나 네이티브 한쪽만 대상으로 하는 팀이라면 단일 플랫폼용 스타일링 라이브러리가 더 간단할 수 있습니다.",
+      "keywords": [
+        "react native",
+        "ui 키트",
+        "디자인 시스템",
+        "스타일링",
+        "크로스 플랫폼",
+        "컴파일러"
+      ],
+      "rationale": "웹과 네이티브에서 코드를 공유하는 React 앱을 위한 대표적인 유니버설 UI 키트로, 아직 작은 모바일 카테고리에 좋은 추가 선택지가 됩니다."
+    },
+    "ja": {
+      "description": "React の Web アプリと React Native の間でコンポーネントとデザイントークンを共有するためのスタイルライブラリ、最適化コンパイラー、オプションの UI キットです。パフォーマンスを犠牲にせず、複数のプラットフォームでひとつのスタイリングシステムを使いたいユニバーサルアプリの開発チーム向けです。",
+      "longDescription": "Tamagui は、ユーザーインターフェースを一度書けば、Web では React、iOS と Android では React Native で動かせるようにする TypeScript ライブラリ群です。中核にあるのはデザイントークン、テーマ、メディアクエリ、ショートハンドのプロパティを備えたユニバーサルなスタイルシステムで、複数のプラットフォームを対象とするコードベース全体で同じスタイル付きコンポーネントとデザインシステムを共有できます。\n\nオプションの最適化コンパイラーはビルド時にスタイル付きコンポーネントを解析し、Web ではその多くをアトミック CSS を当てた素の div に、ネイティブではスタイルオブジェクトを巻き上げた View に平坦化して、実行時のスタイリング負荷を減らします。その上に、ボタン、ダイアログ、ポップオーバー、シート、セレクト、フォームなどアクセシブルでテーマ対応のコンポーネントを揃えた tamagui UI キットと、差し替え可能なアニメーションドライバーがあります。スターターテンプレートは簡単なサンプルから Expo と Next.js を含む本格的なモノレポまで用意されています。コンパイラーは一部のバンドラーで扱いにくいビルド設定を伴い、Web かネイティブの一方だけを対象とするチームには単一プラットフォーム向けのスタイリングライブラリの方がシンプルな場合があります。",
+      "keywords": [
+        "react native",
+        "UI キット",
+        "デザインシステム",
+        "スタイリング",
+        "クロスプラットフォーム",
+        "コンパイラー"
+      ],
+      "rationale": "Web とネイティブでコードを共有する React アプリ向けの代表的なユニバーサル UI キットで、まだ小さいモバイルカテゴリに良い追加の選択肢となります。"
+    },
+    "zh-CN": {
+      "description": "一套样式库、优化编译器和可选 UI 组件库，用于在 React Web 应用与 React Native 之间共享组件和设计令牌。适合希望在多个平台上使用同一套样式系统、同时不牺牲性能的通用应用开发团队。",
+      "longDescription": "Tamagui 是一组 TypeScript 库，让你只需编写一次用户界面，就能在 Web 上用 React、在 iOS 和 Android 上用 React Native 运行。其核心是一套通用样式系统，提供设计令牌、主题、媒体查询和简写属性，使面向多个平台的代码库可以共享相同的样式组件和设计系统。\n\n可选的优化编译器会在构建时分析样式组件，在 Web 上将其中许多扁平化为带原子化 CSS 的普通 div，在原生端则变成样式对象被提升的 View，从而减少运行时的样式开销。在此之上是 tamagui UI 组件库，提供按钮、对话框、弹出层、底部面板、选择器和表单等支持无障碍和主题的组件，以及可替换的动画驱动。入门模板从简单示例到集成 Expo 和 Next.js 的完整 monorepo 应有尽有。编译器会带来额外的构建配置，在某些打包工具中可能较为棘手；只面向 Web 或只面向原生的团队，使用单平台样式库可能更简单。",
+      "keywords": [
+        "react native",
+        "UI 组件库",
+        "设计系统",
+        "样式",
+        "跨平台",
+        "编译器"
+      ],
+      "rationale": "面向 Web 与原生共享代码的 React 应用的代表性通用 UI 组件库，为仍较单薄的移动类别提供了不错的补充选择。"
+    },
+    "es": {
+      "description": "Biblioteca de estilos, compilador optimizador y kit de UI opcional para compartir componentes y tokens de diseño entre apps web con React y React Native. Para equipos que crean apps universales y quieren un único sistema de estilos en todas las plataformas sin perder rendimiento.",
+      "longDescription": "Tamagui es un conjunto de bibliotecas de TypeScript para escribir interfaces una sola vez y ejecutarlas tanto en la web con React como en iOS y Android con React Native. Su núcleo es un sistema de estilos universal con tokens de diseño, temas, media queries y propiedades abreviadas, de modo que los mismos componentes estilizados y el mismo sistema de diseño se comparten en un código que apunta a varias plataformas.\n\nUn compilador optimizador opcional analiza los componentes estilizados en tiempo de compilación y convierte muchos de ellos en simples elementos div con CSS atómico en la web o en vistas con objetos de estilo extraídos en nativo, lo que reduce el coste de los estilos en tiempo de ejecución. Encima se sitúa el kit de UI tamagui, con componentes accesibles y personalizables mediante temas como botones, diálogos, popovers, hojas inferiores, selectores y formularios, además de controladores de animación intercambiables. Las plantillas de inicio van desde ejemplos sencillos hasta monorepos completos con Expo y Next.js. El compilador añade configuración de compilación que puede complicarse con algunos bundlers, y a los equipos que solo apuntan a web o solo a nativo puede resultarles más sencilla una biblioteca de estilos para una sola plataforma.",
+      "keywords": [
+        "react native",
+        "kit de ui",
+        "sistema de diseño",
+        "estilos",
+        "multiplataforma",
+        "compilador"
+      ],
+      "rationale": "El principal kit de UI universal para apps React que comparten código entre web y nativo; una buena opción adicional para una categoría móvil todavía reducida."
+    },
+    "de": {
+      "description": "Styling-Bibliothek, optimierender Compiler und optionales UI-Kit, um Komponenten und Design-Tokens zwischen React-Web-Apps und React Native zu teilen. Für Teams, die universelle Apps bauen und ein Styling-System für alle Plattformen wollen, ohne Leistung einzubüßen.",
+      "longDescription": "Tamagui ist eine Sammlung von TypeScript-Bibliotheken, mit denen sich Benutzeroberflächen einmal schreiben und sowohl im Web mit React als auch unter iOS und Android mit React Native ausführen lassen. Kern ist ein universelles Styling-System mit Design-Tokens, Themes, Media Queries und Kurzschreibweisen für Props, sodass dieselben gestylten Komponenten und dasselbe Designsystem in einer Codebasis für mehrere Plattformen geteilt werden können.\n\nEin optionaler optimierender Compiler analysiert gestylte Komponenten zur Build-Zeit und flacht viele davon im Web zu einfachen div-Elementen mit atomarem CSS bzw. nativ zu Views mit herausgezogenen Style-Objekten ab, was den Styling-Aufwand zur Laufzeit senkt. Darauf baut das UI-Kit tamagui mit barrierefreien, themefähigen Komponenten wie Buttons, Dialogen, Popovers, Sheets, Selects und Formularen sowie austauschbaren Animationstreibern auf. Starter-Vorlagen reichen von einfachen Beispielen bis zu vollständigen Monorepos mit Expo und Next.js. Der Compiler bringt Build-Konfiguration mit, die bei manchen Bundlern knifflig sein kann, und Teams, die nur Web oder nur nativ entwickeln, fahren mit einer Styling-Bibliothek für eine Plattform oft einfacher.",
+      "keywords": [
+        "react native",
+        "UI-Kit",
+        "Designsystem",
+        "Styling",
+        "plattformübergreifend",
+        "Compiler"
+      ],
+      "rationale": "Das führende universelle UI-Kit für React-Apps, die Code zwischen Web und nativ teilen; eine gute zusätzliche Option für die noch kleine Mobile-Kategorie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2020-10-16",
+      "archived": false,
+      "openIssuesCount": 96,
+      "stargazersCount": 14330,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The leading universal UI kit for React apps that share code between web and native; a good additional option for a still-small mobile category."
+    },
+    "flag": "ok"
+  }
+}

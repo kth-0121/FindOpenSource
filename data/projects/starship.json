@@ -1,0 +1,116 @@
+{
+  "name": "Starship",
+  "slug": "starship",
+  "description": "Fast, highly customizable shell prompt written in Rust that works the same way in Bash, Zsh, Fish, PowerShell, Nushell and other shells. For developers who want git status, language versions and cloud context at a glance.",
+  "repository": "https://github.com/starship/starship",
+  "website": "https://starship.rs",
+  "documentation": "https://starship.rs/guide/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "shell prompt",
+    "terminal",
+    "cli",
+    "zsh",
+    "powershell",
+    "customization"
+  ],
+  "longDescription": "Starship is a cross-shell prompt: a single compiled binary that each shell calls to render the prompt line. Because the same program and the same starship.toml file drive Bash, Zsh, Fish, PowerShell, Nushell, Elvish, Xonsh, Ion, Tcsh and Cmd via Clink, people who move between machines and operating systems get an identical prompt everywhere instead of maintaining separate, shell-specific theme frameworks.\n\nThe prompt is assembled from modules that appear only when relevant: git branch and status, the active Node.js, Python, Rust or Go version, Kubernetes and AWS contexts, command duration, exit codes, battery and more. Each module can be restyled, reformatted or turned off, and ready-made presets cover common looks, several of which assume a Nerd Font for icons. Starship only draws the prompt; completion, history and plugins remain the shell's job. In very large repositories the git modules can add noticeable latency, which is tunable through timeouts.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "cargo": [
+      "starship"
+    ]
+  },
+  "license": "ISC",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 빠르고 자유롭게 꾸밀 수 있는 셸 프롬프트로, Bash, Zsh, Fish, PowerShell, Nushell 등 여러 셸에서 똑같이 동작합니다. git 상태, 언어 버전, 클라우드 컨텍스트를 한눈에 보고 싶은 개발자를 위한 도구입니다.",
+      "longDescription": "Starship은 크로스 셸 프롬프트입니다. 컴파일된 실행 파일 하나를 각 셸이 호출해 프롬프트 줄을 그리는 방식입니다. 같은 프로그램과 같은 starship.toml 파일로 Bash, Zsh, Fish, PowerShell, Nushell, Elvish, Xonsh, Ion, Tcsh, 그리고 Clink를 통한 Cmd까지 모두 다루기 때문에, 여러 컴퓨터와 운영체제를 오가는 사람도 셸마다 다른 테마 프레임워크를 관리하지 않고 어디서나 똑같은 프롬프트를 쓸 수 있습니다.\n\n프롬프트는 필요할 때만 나타나는 모듈로 구성됩니다. git 브랜치와 상태, 현재 사용 중인 Node.js, Python, Rust, Go 버전, Kubernetes와 AWS 컨텍스트, 명령 실행 시간, 종료 코드, 배터리 등이 있습니다. 각 모듈은 스타일과 형식을 바꾸거나 끌 수 있고, 자주 쓰이는 모양은 미리 만들어진 프리셋으로 제공되는데 그중 일부는 아이콘 표시를 위해 Nerd Font를 전제로 합니다. Starship은 프롬프트만 그리며 자동 완성, 기록, 플러그인은 여전히 셸의 몫입니다. 아주 큰 저장소에서는 git 모듈 때문에 지연이 눈에 띌 수 있는데, 타임아웃 설정으로 조정할 수 있습니다.",
+      "keywords": [
+        "셸 프롬프트",
+        "터미널",
+        "cli",
+        "zsh",
+        "powershell",
+        "커스터마이징"
+      ],
+      "rationale": "어떤 셸에서도 쓸 수 있는 가장 인기 있는 프롬프트로, 카탈로그에 비슷한 도구가 없어 터미널 환경을 다듬는 개발자에게 뚜렷한 가치를 줍니다."
+    },
+    "ja": {
+      "description": "Rust で書かれた高速でカスタマイズ性の高いシェルプロンプトで、Bash、Zsh、Fish、PowerShell、Nushell などのシェルで同じように動きます。git の状態や言語バージョン、クラウドのコンテキストをひと目で確認したい開発者向けです。",
+      "longDescription": "Starship はクロスシェル対応のプロンプトです。コンパイル済みの単一バイナリを各シェルが呼び出し、プロンプト行を描画します。同じプログラムと同じ starship.toml で Bash、Zsh、Fish、PowerShell、Nushell、Elvish、Xonsh、Ion、Tcsh、さらに Clink 経由の Cmd までを扱えるため、複数のマシンや OS を行き来する人も、シェルごとのテーマフレームワークを個別に管理することなく、どこでも同じプロンプトを使えます。\n\nプロンプトは必要なときだけ表示されるモジュールで組み立てられます。git のブランチと状態、使用中の Node.js、Python、Rust、Go のバージョン、Kubernetes や AWS のコンテキスト、コマンドの実行時間、終了コード、バッテリー残量などです。各モジュールはスタイルや書式を変えたり無効にしたりでき、よく使われる見た目はプリセットとして用意されています（一部はアイコン表示に Nerd Font を前提とします）。Starship が担うのはプロンプトの描画だけで、補完や履歴、プラグインは引き続きシェルの役割です。非常に大きなリポジトリでは git 関連モジュールによる遅延が目立つことがありますが、タイムアウト設定で調整できます。",
+      "keywords": [
+        "シェルプロンプト",
+        "ターミナル",
+        "cli",
+        "zsh",
+        "powershell",
+        "カスタマイズ"
+      ],
+      "rationale": "あらゆるシェルで使える最も人気のあるプロンプトで、カタログに類似ツールがなく、ターミナル環境を整える開発者にとって明確な価値があります。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的快速、高度可定制的 Shell 提示符，在 Bash、Zsh、Fish、PowerShell、Nushell 等多种 Shell 中表现一致。适合想一眼看到 git 状态、语言版本和云环境上下文的开发者。",
+      "longDescription": "Starship 是一个跨 Shell 的提示符：它是一个编译好的独立二进制程序，由各个 Shell 调用来渲染提示行。由于同一个程序和同一份 starship.toml 就能驱动 Bash、Zsh、Fish、PowerShell、Nushell、Elvish、Xonsh、Ion、Tcsh 以及通过 Clink 使用的 Cmd，经常在不同机器和操作系统之间切换的人可以在任何地方得到完全相同的提示符，而不必分别维护各个 Shell 专属的主题框架。\n\n提示符由按需显示的模块组成：git 分支与状态，当前使用的 Node.js、Python、Rust 或 Go 版本，Kubernetes 和 AWS 上下文，命令耗时，退出码，电池电量等。每个模块都可以修改样式、调整格式或关闭，常见的外观也有现成的预设，其中一些需要 Nerd Font 来显示图标。Starship 只负责绘制提示符，补全、历史记录和插件仍由 Shell 自己处理。在非常大的仓库中，git 相关模块可能带来明显延迟，可以通过超时设置进行调整。",
+      "keywords": [
+        "shell 提示符",
+        "终端",
+        "cli",
+        "zsh",
+        "powershell",
+        "个性化定制"
+      ],
+      "rationale": "适用于任意 Shell 的最受欢迎的提示符工具，目录中没有类似项目，对打磨终端环境的开发者有明确价值。"
+    },
+    "es": {
+      "description": "Prompt de shell rápido y muy personalizable escrito en Rust que funciona igual en Bash, Zsh, Fish, PowerShell, Nushell y otras shells. Para desarrolladores que quieren ver de un vistazo el estado de git, las versiones de lenguajes y el contexto cloud.",
+      "longDescription": "Starship es un prompt multishell: un único binario compilado al que cada shell llama para dibujar la línea del prompt. Como el mismo programa y el mismo archivo starship.toml sirven para Bash, Zsh, Fish, PowerShell, Nushell, Elvish, Xonsh, Ion, Tcsh y Cmd mediante Clink, quien trabaja en varias máquinas y sistemas operativos obtiene un prompt idéntico en todas partes, sin mantener frameworks de temas distintos para cada shell.\n\nEl prompt se compone de módulos que solo aparecen cuando son relevantes: rama y estado de git, la versión activa de Node.js, Python, Rust o Go, contextos de Kubernetes y AWS, duración de comandos, códigos de salida, batería y más. Cada módulo se puede reestilizar, reformatear o desactivar, y hay presets listos para los estilos más comunes, algunos de los cuales requieren una Nerd Font para los iconos. Starship solo dibuja el prompt; el autocompletado, el historial y los plugins siguen siendo cosa de la shell. En repositorios muy grandes los módulos de git pueden añadir una latencia apreciable, ajustable mediante timeouts.",
+      "keywords": [
+        "prompt de shell",
+        "terminal",
+        "cli",
+        "zsh",
+        "powershell",
+        "personalización"
+      ],
+      "rationale": "El prompt multishell más popular; no hay nada parecido en el catálogo y aporta un valor claro a quienes pulen su entorno de terminal."
+    },
+    "de": {
+      "description": "Schneller, stark anpassbarer Shell-Prompt in Rust, der in Bash, Zsh, Fish, PowerShell, Nushell und weiteren Shells gleich funktioniert. Für Entwickler, die Git-Status, Sprachversionen und Cloud-Kontext auf einen Blick sehen wollen.",
+      "longDescription": "Starship ist ein Shell-übergreifender Prompt: ein einzelnes kompiliertes Binary, das jede Shell aufruft, um die Prompt-Zeile zu zeichnen. Da dasselbe Programm und dieselbe starship.toml Bash, Zsh, Fish, PowerShell, Nushell, Elvish, Xonsh, Ion, Tcsh und über Clink auch Cmd bedienen, bekommt man auf allen Rechnern und Betriebssystemen denselben Prompt, ohne für jede Shell ein eigenes Theme-Framework pflegen zu müssen.\n\nDer Prompt setzt sich aus Modulen zusammen, die nur bei Bedarf erscheinen: Git-Branch und -Status, die aktive Version von Node.js, Python, Rust oder Go, Kubernetes- und AWS-Kontexte, Befehlsdauer, Exit-Codes, Akkustand und mehr. Jedes Modul lässt sich umgestalten, umformatieren oder abschalten, und fertige Presets decken gängige Looks ab, wobei einige eine Nerd Font für Icons voraussetzen. Starship zeichnet nur den Prompt; Vervollständigung, Verlauf und Plugins bleiben Aufgabe der Shell. In sehr großen Repositories können die Git-Module spürbare Verzögerungen verursachen, die sich über Timeouts eingrenzen lassen.",
+      "keywords": [
+        "Shell-Prompt",
+        "Terminal",
+        "cli",
+        "zsh",
+        "powershell",
+        "Anpassung"
+      ],
+      "rationale": "Der beliebteste Prompt für beliebige Shells; im Katalog gibt es nichts Vergleichbares, und er bietet klaren Mehrwert für alle, die ihre Terminalumgebung optimieren."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2019-04-02",
+      "archived": false,
+      "openIssuesCount": 1054,
+      "stargazersCount": 61228,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular cross-shell prompt; nothing similar is in the catalog, and it gives clear value to developers polishing their terminal setup."
+    },
+    "flag": "ok"
+  }
+}

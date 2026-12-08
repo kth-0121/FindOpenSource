@@ -103,5 +103,10 @@
     "slug": "mobile",
     "name": "Mobile",
     "description": "Frameworks for building cross-platform mobile applications."
+  },
+  {
+    "slug": "productivity",
+    "name": "Productivity & Collaboration",
+    "description": "Self-hostable notes, docs, project management, CRM, finance and other everyday team apps."
   }
 ]

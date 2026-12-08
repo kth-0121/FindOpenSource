@@ -1,0 +1,111 @@
+{
+  "name": "Testcontainers",
+  "slug": "testcontainers",
+  "description": "Java library that starts real databases, message brokers, browsers and other services in throwaway Docker containers for integration tests. For JVM developers who want to test against real dependencies instead of mocks or in-memory substitutes.",
+  "repository": "https://github.com/testcontainers/testcontainers-java",
+  "website": "https://testcontainers.com",
+  "documentation": "https://java.testcontainers.org/",
+  "categories": [
+    "testing"
+  ],
+  "keywords": [
+    "integration testing",
+    "docker",
+    "java",
+    "junit",
+    "jvm",
+    "test infrastructure"
+  ],
+  "longDescription": "Testcontainers for Java manages the lifecycle of Docker containers from inside a test suite. A test declares the services it needs, for example PostgreSQL, Kafka, Redis or a Selenium browser, and the library pulls the images, starts the containers, waits until they are ready, exposes connection details and removes everything afterward. This replaces shared test environments and lightweight fakes that behave differently from production.\n\nIt integrates with JUnit 4, JUnit 5 and Spock and offers ready-made modules for many databases, message brokers and cloud emulators such as LocalStack, plus generic containers and Docker Compose support for anything else; Spring Boot and Quarkus build on it directly. It needs a Docker-compatible runtime on developer machines and CI agents, which adds startup time and can be awkward in locked-down environments. Sibling projects bring the same approach to Go, .NET, Node.js, Python and other languages, and the project is now backed by Docker, Inc.",
+  "languages": [
+    "Java"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "통합 테스트를 위해 실제 데이터베이스, 메시지 브로커, 브라우저 등 각종 서비스를 일회용 Docker 컨테이너로 띄워 주는 Java 라이브러리입니다. 목이나 인메모리 대체품 대신 실제 의존성을 대상으로 테스트하려는 JVM 개발자를 위한 도구입니다.",
+      "longDescription": "Testcontainers for Java는 테스트 코드 안에서 Docker 컨테이너의 수명 주기를 관리합니다. 테스트가 PostgreSQL, Kafka, Redis, Selenium 브라우저 등 필요한 서비스를 선언하면, 라이브러리가 이미지를 받아 컨테이너를 시작하고 준비될 때까지 기다린 뒤 접속 정보를 넘겨주고, 끝나면 모두 정리합니다. 덕분에 공유 테스트 환경이나 운영 환경과 다르게 동작하는 가벼운 가짜 구현을 대신할 수 있습니다.\n\nJUnit 4, JUnit 5, Spock과 통합되며, 여러 데이터베이스와 메시지 브로커, LocalStack 같은 클라우드 에뮬레이터용 모듈을 기본 제공하고, 그 밖의 것은 범용 컨테이너와 Docker Compose 지원으로 다룰 수 있습니다. Spring Boot와 Quarkus도 이를 직접 활용합니다. 개발자 PC와 CI 에이전트에 Docker 호환 런타임이 필요하므로 시작 시간이 늘어나고, 제약이 많은 환경에서는 다루기 까다로울 수 있습니다. 같은 방식을 Go, .NET, Node.js, Python 등으로 옮긴 자매 프로젝트가 있으며, 현재는 Docker, Inc.가 프로젝트를 지원합니다.",
+      "keywords": [
+        "통합 테스트",
+        "docker",
+        "java",
+        "junit",
+        "jvm",
+        "테스트 인프라"
+      ],
+      "rationale": "JVM 통합 테스트에서 실제 의존성을 실행하는 표준 방법입니다. 카탈로그에 비슷한 도구가 없으며 기존 단위·엔드투엔드 테스트 도구를 보완합니다."
+    },
+    "ja": {
+      "description": "結合テストのために、本物のデータベース、メッセージブローカー、ブラウザなどのサービスを使い捨ての Docker コンテナで起動する Java ライブラリです。モックやインメモリの代替品ではなく実際の依存先に対してテストしたい JVM 開発者向けです。",
+      "longDescription": "Testcontainers for Java は、テストスイートの中から Docker コンテナのライフサイクルを管理します。テストが PostgreSQL、Kafka、Redis、Selenium のブラウザなど必要なサービスを宣言すると、ライブラリがイメージを取得してコンテナを起動し、準備ができるまで待ってから接続情報を渡し、終了後にはすべて片付けます。これにより、共有のテスト環境や、本番とは振る舞いが異なる軽量なフェイクを置き換えられます。\n\nJUnit 4、JUnit 5、Spock と統合でき、多くのデータベースやメッセージブローカー、LocalStack のようなクラウドエミュレーター向けのモジュールが用意されているほか、汎用コンテナと Docker Compose 対応でそれ以外のものも扱えます。Spring Boot や Quarkus もこれを直接活用しています。開発マシンと CI エージェントに Docker 互換のランタイムが必要なため起動時間が増え、制約の厳しい環境では扱いにくいこともあります。同じ手法を Go、.NET、Node.js、Python などに展開した姉妹プロジェクトがあり、現在は Docker, Inc. がプロジェクトを支えています。",
+      "keywords": [
+        "結合テスト",
+        "docker",
+        "java",
+        "junit",
+        "jvm",
+        "テスト基盤"
+      ],
+      "rationale": "JVM の結合テストで本物の依存先を動かすための標準的な手段です。カタログに類似ツールはなく、既存のユニットテストや E2E テストのツールを補完します。"
+    },
+    "zh-CN": {
+      "description": "一个 Java 库，可在一次性的 Docker 容器中启动真实的数据库、消息代理、浏览器等服务，用于集成测试。适合希望针对真实依赖而不是模拟对象或内存替代品进行测试的 JVM 开发者。",
+      "longDescription": "Testcontainers for Java 在测试套件内部管理 Docker 容器的生命周期。测试只需声明所需的服务，例如 PostgreSQL、Kafka、Redis 或 Selenium 浏览器，库就会拉取镜像、启动容器、等待其就绪、提供连接信息，并在结束后清理一切。这样就可以取代共享测试环境，以及与生产环境行为不一致的轻量级假实现。\n\n它与 JUnit 4、JUnit 5 和 Spock 集成，为众多数据库、消息代理以及 LocalStack 等云模拟器提供现成模块，其他服务则可以通过通用容器和 Docker Compose 支持来处理；Spring Boot 和 Quarkus 也直接基于它构建相关功能。它要求开发机和 CI 代理上有兼容 Docker 的运行时，这会增加启动时间，在受限环境中也可能不太方便。同样的思路还有面向 Go、.NET、Node.js、Python 等语言的姐妹项目，目前该项目由 Docker, Inc. 支持。",
+      "keywords": [
+        "集成测试",
+        "docker",
+        "java",
+        "junit",
+        "jvm",
+        "测试基础设施"
+      ],
+      "rationale": "在 JVM 集成测试中运行真实依赖的标准方案；目录中没有类似工具，可与现有的单元测试和端到端测试工具互补。"
+    },
+    "es": {
+      "description": "Biblioteca de Java que arranca bases de datos, brokers de mensajería, navegadores y otros servicios reales en contenedores Docker desechables para pruebas de integración. Para desarrolladores JVM que prefieren probar contra dependencias reales y no contra mocks.",
+      "longDescription": "Testcontainers para Java gestiona el ciclo de vida de contenedores Docker desde dentro de una suite de pruebas. Una prueba declara los servicios que necesita, por ejemplo PostgreSQL, Kafka, Redis o un navegador Selenium, y la biblioteca descarga las imágenes, arranca los contenedores, espera a que estén listos, expone los datos de conexión y lo elimina todo al terminar. Así sustituye a entornos de prueba compartidos y a dobles ligeros que se comportan distinto que en producción.\n\nSe integra con JUnit 4, JUnit 5 y Spock y ofrece módulos listos para muchas bases de datos, brokers de mensajería y emuladores de nube como LocalStack, además de contenedores genéricos y soporte de Docker Compose para todo lo demás; Spring Boot y Quarkus se apoyan directamente en él. Requiere un runtime compatible con Docker en las máquinas de desarrollo y en los agentes de CI, lo que añade tiempo de arranque y puede complicarse en entornos restringidos. Proyectos hermanos llevan el mismo enfoque a Go, .NET, Node.js, Python y otros lenguajes, y hoy el proyecto cuenta con el respaldo de Docker, Inc.",
+      "keywords": [
+        "pruebas de integración",
+        "docker",
+        "java",
+        "junit",
+        "jvm",
+        "infraestructura de pruebas"
+      ],
+      "rationale": "La forma estándar de ejecutar dependencias reales en pruebas de integración JVM; no hay nada parecido en el catálogo y complementa sus herramientas de pruebas unitarias y de extremo a extremo."
+    },
+    "de": {
+      "description": "Java-Bibliothek, die echte Datenbanken, Message Broker, Browser und andere Dienste für Integrationstests in Wegwerf-Docker-Containern startet. Für JVM-Entwickler, die gegen echte Abhängigkeiten statt gegen Mocks oder In-Memory-Ersatz testen wollen.",
+      "longDescription": "Testcontainers für Java verwaltet den Lebenszyklus von Docker-Containern direkt aus einer Testsuite heraus. Ein Test deklariert die benötigten Dienste, etwa PostgreSQL, Kafka, Redis oder einen Selenium-Browser, und die Bibliothek lädt die Images, startet die Container, wartet, bis sie bereit sind, stellt die Verbindungsdaten bereit und räumt danach alles wieder ab. Das ersetzt gemeinsam genutzte Testumgebungen und leichtgewichtige Fakes, die sich anders verhalten als die Produktion.\n\nEs integriert sich in JUnit 4, JUnit 5 und Spock und bietet fertige Module für viele Datenbanken, Message Broker und Cloud-Emulatoren wie LocalStack, dazu generische Container und Docker-Compose-Unterstützung für alles andere; Spring Boot und Quarkus bauen direkt darauf auf. Auf Entwicklerrechnern und CI-Agenten wird eine Docker-kompatible Laufzeit benötigt, was Startzeit kostet und in abgeschotteten Umgebungen umständlich sein kann. Schwesterprojekte übertragen den Ansatz auf Go, .NET, Node.js, Python und weitere Sprachen; heute steht Docker, Inc. hinter dem Projekt.",
+      "keywords": [
+        "Integrationstests",
+        "Docker",
+        "Java",
+        "JUnit",
+        "JVM",
+        "Testinfrastruktur"
+      ],
+      "rationale": "Der Standardweg, echte Abhängigkeiten in JVM-Integrationstests zu betreiben; im Katalog gibt es nichts Vergleichbares, und es ergänzt die vorhandenen Unit- und End-to-End-Testwerkzeuge."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-30",
+      "repoCreatedAt": "2015-04-12",
+      "archived": false,
+      "openIssuesCount": 664,
+      "stargazersCount": 8788,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The standard way to run real dependencies in JVM integration tests; nothing similar is in the catalog, and it complements its unit and end-to-end testing tools."
+    },
+    "flag": "ok"
+  }
+}

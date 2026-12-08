@@ -1,0 +1,116 @@
+{
+  "name": "Redux",
+  "slug": "redux",
+  "description": "Predictable global state container for JavaScript apps built on a single store, pure reducer functions and dispatched actions. For teams building larger React or other UI applications who need traceable state changes, middleware and strong developer tooling.",
+  "repository": "https://github.com/reduxjs/redux",
+  "website": "https://redux.js.org",
+  "documentation": "https://redux.js.org/introduction/getting-started",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "state management",
+    "react",
+    "javascript",
+    "flux",
+    "reducers",
+    "devtools"
+  ],
+  "longDescription": "Redux keeps application state in a single store that can only be changed by dispatching plain action objects, which reducer functions handle by returning new state. This strict, one-directional flow makes every state change explicit and easy to log, test and replay, and it enables tools such as the Redux DevTools with time-travel debugging. The core library is tiny, independent of any view layer, and runs on the client, on the server and in React Native.\n\nThis repository contains the Redux core. The maintainers recommend writing new code with Redux Toolkit, which wraps the core with simpler store setup, slice-based reducers that allow immutable updates through Immer, and RTK Query for data fetching, used together with the React Redux bindings. Redux fits large applications with complex shared state and many contributors. For small apps its patterns can feel heavy, and lighter stores or server-state libraries often cover the same needs with less code.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "redux"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "단일 스토어, 순수 리듀서 함수, 디스패치되는 액션을 바탕으로 한 JavaScript 앱용 예측 가능한 전역 상태 컨테이너입니다. 상태 변화를 추적할 수 있어야 하고 미들웨어와 강력한 개발 도구가 필요한, 규모가 큰 React 등 UI 애플리케이션을 만드는 팀을 위한 도구입니다.",
+      "longDescription": "Redux는 애플리케이션 상태를 단일 스토어에 보관하며, 이 상태는 일반 액션 객체를 디스패치해야만 바뀔 수 있고 리듀서 함수가 새 상태를 반환하는 방식으로 이를 처리합니다. 이처럼 엄격한 단방향 흐름 덕분에 모든 상태 변화가 명시적이 되고 기록, 테스트, 재생이 쉬워지며, 시간 여행 디버깅을 지원하는 Redux DevTools 같은 도구를 쓸 수 있습니다. 핵심 라이브러리는 아주 작고 특정 뷰 계층에 종속되지 않으며 클라이언트, 서버, React Native에서 모두 동작합니다.\n\n이 저장소에는 Redux 코어가 들어 있습니다. 메인테이너들은 새 코드를 Redux Toolkit으로 작성하도록 권장하는데, Redux Toolkit은 더 간단한 스토어 설정, Immer를 통해 불변 업데이트를 쉽게 해 주는 슬라이스 기반 리듀서, 데이터 페칭을 위한 RTK Query로 코어를 감싸며 React Redux 바인딩과 함께 사용됩니다. 공유 상태가 복잡하고 기여자가 많은 대규모 애플리케이션에 잘 맞습니다. 작은 앱에서는 패턴이 무겁게 느껴질 수 있고, 더 가벼운 스토어나 서버 상태 라이브러리가 더 적은 코드로 같은 요구를 충족하는 경우가 많습니다.",
+      "keywords": [
+        "상태 관리",
+        "react",
+        "javascript",
+        "flux",
+        "리듀서",
+        "개발자 도구"
+      ],
+      "rationale": "방대한 생태계를 가진 React의 고전적인 상태 관리 라이브러리입니다. 카탈로그의 Zustand와 겹치지만 대규모 애플리케이션을 위한 대표적인 선택지로 여전히 의미가 있습니다."
+    },
+    "ja": {
+      "description": "単一のストア、純粋なリデューサー関数、ディスパッチされるアクションに基づく、JavaScript アプリ向けの予測可能なグローバル状態コンテナです。状態変化を追跡でき、ミドルウェアや強力な開発ツールを必要とする大規模な React などの UI アプリを作るチーム向けです。",
+      "longDescription": "Redux はアプリケーションの状態を単一のストアに保持し、その状態はプレーンなアクションオブジェクトをディスパッチすることでしか変更できず、リデューサー関数が新しい状態を返すことでそれを処理します。この厳格な単方向のデータフローにより、すべての状態変化が明示的になってログ、テスト、再生が容易になり、タイムトラベルデバッグができる Redux DevTools のようなツールも使えます。コアライブラリはごく小さく、特定のビュー層に依存せず、クライアント、サーバー、React Native のいずれでも動作します。\n\nこのリポジトリには Redux のコアが含まれています。メンテナーは新しいコードを Redux Toolkit で書くことを推奨しており、Redux Toolkit はより簡単なストア設定、Immer によるイミュータブルな更新を可能にするスライスベースのリデューサー、データ取得のための RTK Query でコアを包み、React Redux バインディングと組み合わせて使います。共有状態が複雑で関わる開発者の多い大規模アプリに向いています。小さなアプリではパターンが重く感じられることがあり、より軽量なストアやサーバー状態ライブラリのほうが少ないコードで同じ要件を満たせることも少なくありません。",
+      "keywords": [
+        "状態管理",
+        "react",
+        "javascript",
+        "flux",
+        "リデューサー",
+        "開発ツール"
+      ],
+      "rationale": "巨大なエコシステムを持つ React の古典的な状態管理ライブラリです。カタログ内の Zustand と重なりますが、大規模アプリ向けの代表的な選択肢として依然として価値があります。"
+    },
+    "zh-CN": {
+      "description": "一个可预测的 JavaScript 应用全局状态容器，基于单一 store、纯 reducer 函数和派发的 action。适合构建较大型 React 或其他 UI 应用、需要可追踪的状态变化、中间件和强大开发者工具的团队。",
+      "longDescription": "Redux 把应用状态保存在单一 store 中，状态只能通过派发普通的 action 对象来改变，由 reducer 函数返回新状态来处理。这种严格的单向数据流让每一次状态变化都清晰明确，便于记录、测试和回放，并支持带时间旅行调试功能的 Redux DevTools 等工具。核心库非常小巧，不依赖任何视图层，可运行在客户端、服务器和 React Native 中。\n\n本仓库包含 Redux 核心。维护者推荐使用 Redux Toolkit 编写新代码：它在核心之上封装了更简单的 store 配置、借助 Immer 实现不可变更新的基于 slice 的 reducer，以及用于数据获取的 RTK Query，并与 React Redux 绑定配合使用。Redux 适合共享状态复杂、参与者众多的大型应用。对小型应用来说，它的模式可能显得繁重，更轻量的状态库或服务端状态库往往能用更少的代码满足同样的需求。",
+      "keywords": [
+        "状态管理",
+        "react",
+        "javascript",
+        "flux",
+        "reducer",
+        "开发者工具"
+      ],
+      "rationale": "React 经典的状态管理库，生态极为庞大；与目录中的 Zustand 有重叠，但仍是大型应用的代表性选择。"
+    },
+    "es": {
+      "description": "Contenedor de estado global predecible para apps JavaScript basado en un único store, funciones reductoras puras y acciones despachadas. Para equipos con aplicaciones React u otras UI de cierto tamaño que necesitan cambios de estado trazables, middleware y buenas herramientas.",
+      "longDescription": "Redux guarda el estado de la aplicación en un único store que solo puede modificarse despachando objetos de acción simples, que las funciones reductoras procesan devolviendo un estado nuevo. Este flujo unidireccional y estricto hace que cada cambio de estado sea explícito y fácil de registrar, probar y reproducir, y permite herramientas como Redux DevTools con depuración por viaje en el tiempo. La librería principal es diminuta, no depende de ninguna capa de vista y funciona en el cliente, en el servidor y en React Native.\n\nEste repositorio contiene el núcleo de Redux. Sus mantenedores recomiendan escribir el código nuevo con Redux Toolkit, que envuelve el núcleo con una configuración del store más sencilla, reductores basados en slices que permiten actualizaciones inmutables mediante Immer y RTK Query para obtener datos, y se usa junto con los bindings de React Redux. Redux encaja en aplicaciones grandes con estado compartido complejo y muchos colaboradores. En apps pequeñas sus patrones pueden resultar pesados, y stores más ligeros o librerías de estado del servidor suelen cubrir lo mismo con menos código.",
+      "keywords": [
+        "gestión de estado",
+        "react",
+        "javascript",
+        "flux",
+        "reductores",
+        "herramientas de desarrollo"
+      ],
+      "rationale": "La librería clásica de gestión de estado para React, con un ecosistema enorme; se solapa con Zustand en el catálogo, pero sigue siendo una elección representativa para aplicaciones grandes."
+    },
+    "de": {
+      "description": "Vorhersagbarer globaler State-Container für JavaScript-Apps auf Basis eines einzigen Stores, reiner Reducer-Funktionen und dispatchter Actions. Für Teams mit größeren React- oder anderen UI-Apps, die nachvollziehbare Zustandsänderungen, Middleware und gutes Tooling brauchen.",
+      "longDescription": "Redux hält den Anwendungszustand in einem einzigen Store, der sich nur durch das Dispatchen einfacher Action-Objekte ändern lässt; Reducer-Funktionen verarbeiten diese, indem sie einen neuen Zustand zurückgeben. Dieser strikte, unidirektionale Ablauf macht jede Zustandsänderung explizit und leicht zu loggen, zu testen und abzuspielen und ermöglicht Werkzeuge wie die Redux DevTools mit Time-Travel-Debugging. Die Kernbibliothek ist winzig, von keiner View-Schicht abhängig und läuft auf dem Client, auf dem Server und in React Native.\n\nDieses Repository enthält den Redux-Kern. Die Maintainer empfehlen, neuen Code mit Redux Toolkit zu schreiben, das den Kern um einfacheres Store-Setup, Slice-basierte Reducer mit unveränderlichen Updates über Immer und RTK Query für den Datenabruf ergänzt und zusammen mit den React-Redux-Bindings genutzt wird. Redux passt zu großen Anwendungen mit komplexem geteiltem Zustand und vielen Beteiligten. In kleinen Apps können seine Muster schwerfällig wirken, und leichtere Stores oder Server-State-Bibliotheken decken dieselben Anforderungen oft mit weniger Code ab.",
+      "keywords": [
+        "State Management",
+        "react",
+        "javascript",
+        "flux",
+        "Reducer",
+        "Entwicklerwerkzeuge"
+      ],
+      "rationale": "Die klassische State-Management-Bibliothek für React mit riesigem Ökosystem; überschneidet sich mit Zustand im Katalog, bleibt aber eine repräsentative Wahl für große Anwendungen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-24",
+      "repoCreatedAt": "2015-05-29",
+      "archived": false,
+      "openIssuesCount": 19,
+      "stargazersCount": 61436,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The classic state management library for React with a vast ecosystem; overlaps with Zustand in the catalog but remains a representative choice for large applications."
+    },
+    "flag": "ok"
+  }
+}

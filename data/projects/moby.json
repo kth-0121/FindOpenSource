@@ -1,0 +1,116 @@
+{
+  "name": "Moby (Docker Engine)",
+  "slug": "moby",
+  "description": "The open source upstream of Docker Engine, providing the container daemon, image management, networking, volumes and the Docker Engine API. For contributors and platform builders who want to work on, build or embed the engine that powers Docker.",
+  "repository": "https://github.com/moby/moby",
+  "website": "https://mobyproject.org/",
+  "documentation": "https://docs.docker.com/engine/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "docker",
+    "containers",
+    "container engine",
+    "dockerd",
+    "docker api",
+    "containerization"
+  ],
+  "longDescription": "Moby is the open source project Docker set up to hold the components that make up Docker Engine, and the moby/moby repository is the codebase from which the dockerd daemon is built. It implements the long-running service that pulls and stores images, creates and supervises containers through containerd, manages networks and volumes, and exposes the Docker Engine REST API that the docker CLI, Docker Compose and countless other tools talk to. Docker Engine releases are tagged directly in this repository.\n\nBeyond the daemon, the repository publishes the Go client and API type modules used by programs that drive Docker programmatically. The project describes itself as aimed at engineers and integrators rather than end users: it is not where Docker Desktop or other commercial products are supported, and the docker CLI, BuildKit and Compose live in their own repositories. Typical reasons to come here are building a custom engine, debugging daemon behaviour, following API changes, or contributing to the container engine that a large share of development and CI workloads still rely on.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/moby/moby"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Docker Engine의 오픈소스 업스트림으로, 컨테이너 데몬, 이미지 관리, 네트워킹, 볼륨, Docker Engine API를 제공합니다. Docker를 움직이는 엔진을 직접 개발하거나 빌드하거나 다른 제품에 내장하려는 기여자와 플랫폼 개발자를 위한 프로젝트입니다.",
+      "longDescription": "Moby는 Docker Engine을 이루는 구성 요소를 담기 위해 Docker가 만든 오픈소스 프로젝트이며, moby/moby 저장소는 dockerd 데몬을 빌드하는 코드베이스입니다. 이미지를 받아 저장하고, containerd를 통해 컨테이너를 생성하고 관리하며, 네트워크와 볼륨을 다루고, docker CLI와 Docker Compose를 비롯한 수많은 도구가 호출하는 Docker Engine REST API를 제공하는 상주 서비스를 구현합니다. Docker Engine 릴리스도 이 저장소에서 바로 태그됩니다.\n\n데몬 외에도 프로그램에서 Docker를 제어할 때 쓰는 Go 클라이언트와 API 타입 모듈을 배포합니다. 프로젝트 스스로 최종 사용자보다는 엔지니어와 통합 개발자를 대상으로 한다고 밝히고 있어, Docker Desktop 같은 상용 제품의 지원 창구가 아니며 docker CLI, BuildKit, Compose는 각각 별도 저장소에 있습니다. 맞춤형 엔진을 빌드하거나, 데몬 동작을 디버깅하거나, API 변경을 추적하거나, 개발과 CI 작업의 상당 부분이 여전히 의존하는 컨테이너 엔진에 기여하려는 경우에 찾게 되는 곳입니다.",
+      "keywords": [
+        "docker",
+        "컨테이너",
+        "컨테이너 엔진",
+        "dockerd",
+        "docker api",
+        "컨테이너화"
+      ],
+      "rationale": "Docker를 움직이는 엔진으로, 개발과 CI에서 여전히 가장 널리 쓰이는 컨테이너 런타임입니다. Docker의 핵심 코드베이스로서 containerd, Podman을 보완합니다."
+    },
+    "ja": {
+      "description": "Docker Engine のオープンソースのアップストリームで、コンテナデーモン、イメージ管理、ネットワーク、ボリューム、Docker Engine API を提供します。Docker を動かすエンジンの開発やビルド、組み込みに取り組むコントリビューターやプラットフォーム開発者向けです。",
+      "longDescription": "Moby は、Docker Engine を構成するコンポーネントをまとめるために Docker が立ち上げたオープンソースプロジェクトで、moby/moby リポジトリは dockerd デーモンをビルドするためのコードベースです。イメージの取得と保存、containerd を介したコンテナの作成と監視、ネットワークとボリュームの管理を行い、docker CLI や Docker Compose をはじめ数多くのツールが呼び出す Docker Engine REST API を公開する常駐サービスを実装しています。Docker Engine のリリースもこのリポジトリで直接タグ付けされます。\n\nデーモン以外にも、プログラムから Docker を操作するための Go クライアントと API 型のモジュールを公開しています。プロジェクト自身、エンドユーザーではなくエンジニアやインテグレーター向けだと明言しており、Docker Desktop などの商用製品のサポート窓口ではありません。docker CLI、BuildKit、Compose はそれぞれ別のリポジトリにあります。独自のエンジンをビルドする、デーモンの挙動をデバッグする、API の変更を追う、あるいは開発や CI の多くがいまも頼るコンテナエンジンに貢献する、といった目的で訪れる場所です。",
+      "keywords": [
+        "docker",
+        "コンテナ",
+        "コンテナエンジン",
+        "dockerd",
+        "docker api",
+        "コンテナ化"
+      ],
+      "rationale": "Docker を支えるエンジンで、開発や CI ではいまも最も広く使われるコンテナランタイムです。Docker の中核コードベースとして containerd や Podman を補完します。"
+    },
+    "zh-CN": {
+      "description": "Docker Engine 的开源上游项目，提供容器守护进程、镜像管理、网络、存储卷以及 Docker Engine API。适合希望参与开发、自行构建或嵌入驱动 Docker 的引擎的贡献者和平台构建者。",
+      "longDescription": "Moby 是 Docker 为承载 Docker Engine 各组成部分而设立的开源项目，moby/moby 仓库就是构建 dockerd 守护进程的代码库。它实现了一个常驻服务，负责拉取和存储镜像、通过 containerd 创建并监管容器、管理网络和存储卷，并对外提供 Docker Engine REST API，docker CLI、Docker Compose 以及无数其他工具都通过这个 API 与之交互。Docker Engine 的版本也直接在这个仓库中打标签发布。\n\n除守护进程外，仓库还发布了供程序以编程方式操作 Docker 的 Go 客户端和 API 类型模块。项目明确表示其面向工程师和集成者而非最终用户：这里不是 Docker Desktop 等商业产品的支持渠道，docker CLI、BuildKit 和 Compose 也各自位于独立的仓库。人们来到这里，通常是为了构建定制引擎、调试守护进程行为、跟进 API 变化，或为大量开发和 CI 工作负载仍在依赖的容器引擎做贡献。",
+      "keywords": [
+        "docker",
+        "容器",
+        "容器引擎",
+        "dockerd",
+        "docker api",
+        "容器化"
+      ],
+      "rationale": "驱动 Docker 的引擎，在开发和 CI 中仍是使用最广泛的容器运行时；作为 Docker 的核心代码库，与 containerd 和 Podman 形成互补。"
+    },
+    "es": {
+      "description": "El proyecto upstream de código abierto de Docker Engine, que aporta el daemon de contenedores, la gestión de imágenes, redes, volúmenes y la API de Docker Engine. Para colaboradores y creadores de plataformas que quieren trabajar en el motor de Docker, compilarlo o integrarlo.",
+      "longDescription": "Moby es el proyecto de código abierto que Docker creó para reunir los componentes de Docker Engine, y el repositorio moby/moby es el código a partir del cual se compila el daemon dockerd. Implementa el servicio de larga duración que descarga y almacena imágenes, crea y supervisa contenedores a través de containerd, gestiona redes y volúmenes y expone la API REST de Docker Engine con la que hablan la CLI docker, Docker Compose e innumerables herramientas más. Las versiones de Docker Engine se etiquetan directamente en este repositorio.\n\nAdemás del daemon, el repositorio publica los módulos de Go con el cliente y los tipos de la API que usan los programas que controlan Docker de forma programática. El propio proyecto se define como orientado a ingenieros e integradores, no a usuarios finales: no es el lugar de soporte de Docker Desktop ni de otros productos comerciales, y la CLI docker, BuildKit y Compose viven en sus propios repositorios. Se suele llegar aquí para compilar un motor a medida, depurar el comportamiento del daemon, seguir los cambios de la API o contribuir al motor de contenedores del que aún depende gran parte del desarrollo y la CI.",
+      "keywords": [
+        "docker",
+        "contenedores",
+        "motor de contenedores",
+        "dockerd",
+        "api de docker",
+        "contenerización"
+      ],
+      "rationale": "El motor que hay detrás de Docker, todavía el entorno de contenedores más usado en desarrollo y CI; complementa a containerd y Podman como el código central de Docker."
+    },
+    "de": {
+      "description": "Das Open-Source-Upstream-Projekt der Docker Engine mit Container-Daemon, Image-Verwaltung, Netzwerken, Volumes und der Docker Engine API. Für Mitwirkende und Plattformentwickler, die an der Engine hinter Docker arbeiten, sie selbst bauen oder einbetten wollen.",
+      "longDescription": "Moby ist das Open-Source-Projekt, das Docker ins Leben gerufen hat, um die Bausteine der Docker Engine zu bündeln, und das Repository moby/moby ist die Codebasis, aus der der Daemon dockerd gebaut wird. Es implementiert den dauerhaft laufenden Dienst, der Images herunterlädt und speichert, Container über containerd erzeugt und überwacht, Netzwerke und Volumes verwaltet und die Docker Engine REST API bereitstellt, mit der die docker-CLI, Docker Compose und unzählige weitere Werkzeuge sprechen. Releases der Docker Engine werden direkt in diesem Repository getaggt.\n\nNeben dem Daemon veröffentlicht das Repository Go-Module mit dem Client und den API-Typen für Programme, die Docker programmatisch steuern. Das Projekt richtet sich nach eigener Aussage an Ingenieure und Integratoren statt an Endanwender: Es ist keine Supportstelle für Docker Desktop oder andere kommerzielle Produkte, und docker-CLI, BuildKit und Compose liegen in eigenen Repositories. Typische Gründe, hierherzukommen, sind der Bau einer eigenen Engine, das Debuggen des Daemon-Verhaltens, das Verfolgen von API-Änderungen oder Beiträge zu der Container-Engine, auf die ein großer Teil von Entwicklung und CI weiterhin setzt.",
+      "keywords": [
+        "docker",
+        "Container",
+        "Container-Engine",
+        "dockerd",
+        "Docker-API",
+        "Containerisierung"
+      ],
+      "rationale": "Die Engine hinter Docker und weiterhin die meistgenutzte Container-Laufzeit in Entwicklung und CI; ergänzt containerd und Podman als zentrale Docker-Codebasis."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2013-01-18",
+      "archived": false,
+      "openIssuesCount": 3993,
+      "stargazersCount": 72362,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The engine behind Docker and still the most widely used container runtime for development and CI; complements containerd and Podman as the core Docker codebase."
+    },
+    "flag": "ok"
+  }
+}

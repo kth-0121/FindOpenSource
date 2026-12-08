@@ -1,0 +1,115 @@
+{
+  "name": "lazygit",
+  "slug": "lazygit",
+  "description": "Terminal user interface for Git that makes staging lines, interactive rebasing, cherry-picking and other everyday operations quick keyboard actions. For developers who live in the terminal and want Git's power without memorising commands.",
+  "repository": "https://github.com/jesseduffield/lazygit",
+  "documentation": "https://github.com/jesseduffield/lazygit/tree/master/docs",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "git",
+    "terminal ui",
+    "tui",
+    "interactive rebase",
+    "version control",
+    "command line"
+  ],
+  "longDescription": "lazygit is a terminal UI that sits on top of the regular git command and presents a repository as a set of panels: working-tree files, branches, commits, stashes and more. Its author built it out of frustration that common Git tasks, such as staging part of a file or reordering commits, require editing patch or TODO files by hand, and it turns those tasks into single keystrokes with immediate visual feedback.\n\nYou can stage individual lines or hunks, run an interactive rebase by moving, squashing, fixing up or dropping commits directly in the commit list, amend an older commit, cherry-pick between branches, run git bisect, manage worktrees and build custom patches from parts of earlier commits. A commit graph, commit comparison, filtering, an undo feature backed by the reflog and user-defined custom commands round it out, all configurable through a YAML file. It is a front end rather than a Git replacement, so it needs git installed and covers the common workflows best; rarer operations still fall back to the command line.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/jesseduffield/lazygit"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "줄 단위 스테이징, 대화형 리베이스, 체리픽 등 일상적인 Git 작업을 빠른 키보드 조작으로 바꿔 주는 Git용 터미널 UI입니다. 터미널에서 주로 일하며 명령을 외우지 않고도 Git의 강력함을 누리고 싶은 개발자를 위한 도구입니다.",
+      "longDescription": "lazygit은 일반 git 명령 위에서 동작하는 터미널 UI로, 저장소를 작업 트리 파일, 브랜치, 커밋, 스태시 등의 패널로 보여 줍니다. 파일 일부만 스테이징하거나 커밋 순서를 바꾸는 흔한 Git 작업에 패치 파일이나 TODO 파일을 직접 편집해야 하는 데 불만을 느낀 제작자가 만들었으며, 이런 작업을 즉각적인 시각적 피드백과 함께 키 한 번으로 처리하게 해 줍니다.\n\n개별 줄이나 헝크 단위 스테이징, 커밋 목록에서 바로 커밋을 옮기거나 squash, fixup, drop하는 대화형 리베이스, 이전 커밋 수정(amend), 브랜치 간 체리픽, git bisect 실행, 워크트리 관리, 이전 커밋의 일부로 사용자 정의 패치 만들기를 지원합니다. 커밋 그래프, 커밋 비교, 필터링, reflog 기반 실행 취소, 사용자 정의 명령도 갖추고 있으며 모두 YAML 파일로 설정할 수 있습니다. Git을 대체하는 것이 아니라 프런트엔드이므로 git이 설치되어 있어야 하고, 흔한 워크플로에 가장 강하며 드문 작업은 여전히 명령줄로 해야 합니다.",
+      "keywords": [
+        "git",
+        "터미널 ui",
+        "tui",
+        "대화형 리베이스",
+        "버전 관리",
+        "명령줄"
+      ],
+      "rationale": "가장 인기 있는 Git 터미널 UI로, Git 자체를 보완하는 일상 작업 도구입니다. 카탈로그에 비슷한 Git 클라이언트가 없어 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "行単位のステージング、インタラクティブリベース、チェリーピックなど日々の Git 操作を素早いキーボード操作に変える、Git 用のターミナル UI です。ターミナル中心で作業し、コマンドを覚えずに Git の力を使いたい開発者向けです。",
+      "longDescription": "lazygit は通常の git コマンドの上で動くターミナル UI で、リポジトリをワークツリーのファイル、ブランチ、コミット、スタッシュなどのパネルとして表示します。ファイルの一部だけをステージしたりコミットを並べ替えたりといったよくある Git の作業に、パッチファイルや TODO ファイルの手作業での編集が必要なことに不満を抱いた作者が作ったもので、こうした作業を即座に視覚的なフィードバックが得られるワンキー操作に変えてくれます。\n\n行やハンク単位のステージング、コミット一覧上で直接コミットを移動・squash・fixup・drop できるインタラクティブリベース、過去のコミットの修正（amend）、ブランチ間のチェリーピック、git bisect の実行、ワークツリーの管理、過去のコミットの一部からカスタムパッチを作る機能に対応しています。さらにコミットグラフ、コミットの比較、フィルター、reflog を使った取り消し、ユーザー定義のカスタムコマンドも備え、いずれも YAML ファイルで設定できます。Git の代替ではなくフロントエンドなので git のインストールが必要で、一般的なワークフローを最も得意とし、まれな操作は引き続きコマンドラインで行うことになります。",
+      "keywords": [
+        "git",
+        "ターミナル ui",
+        "tui",
+        "インタラクティブリベース",
+        "バージョン管理",
+        "コマンドライン"
+      ],
+      "rationale": "最も人気のある Git 用ターミナル UI で、Git 本体を補う日常的な作業ツールです。カタログに類似の Git クライアントはなく、有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款 Git 终端界面，把按行暂存、交互式变基、cherry-pick 等日常操作变成快捷的键盘动作。适合常驻终端、希望无需记命令也能发挥 Git 全部能力的开发者。",
+      "longDescription": "lazygit 是运行在普通 git 命令之上的终端界面，把仓库以工作区文件、分支、提交、stash 等多个面板的形式呈现出来。作者对常见 Git 任务（如只暂存文件的一部分或调整提交顺序）需要手动编辑补丁文件或 TODO 文件感到不满，于是开发了它，把这些操作变成带有即时可视反馈的单次按键。\n\n它支持按行或按块暂存、直接在提交列表中移动、squash、fixup 或 drop 提交来完成交互式变基、修改较早的提交（amend）、在分支之间 cherry-pick、运行 git bisect、管理工作树，以及用以往提交的部分内容构建自定义补丁。此外还提供提交图、提交比较、过滤、基于 reflog 的撤销以及用户自定义命令，全部可以通过 YAML 文件配置。它是前端而非 Git 的替代品，因此需要安装 git；它最擅长常见工作流，少见的操作仍需回到命令行完成。",
+      "keywords": [
+        "git",
+        "终端界面",
+        "tui",
+        "交互式变基",
+        "版本控制",
+        "命令行"
+      ],
+      "rationale": "最受欢迎的 Git 终端界面，是对 Git 本身的日常补充工具；目录中没有类似的 Git 客户端，是有力的选择。"
+    },
+    "es": {
+      "description": "Interfaz de terminal para Git que convierte en acciones rápidas de teclado tareas cotidianas como preparar líneas sueltas, el rebase interactivo o el cherry-pick. Para desarrolladores que viven en la terminal y quieren el poder de Git sin memorizar comandos.",
+      "longDescription": "lazygit es una interfaz de terminal que funciona sobre el comando git habitual y muestra el repositorio como un conjunto de paneles: archivos del árbol de trabajo, ramas, commits, stashes y más. Su autor la creó harto de que tareas comunes de Git, como preparar solo parte de un archivo o reordenar commits, exigieran editar a mano archivos de parches o de TODO, y las convierte en pulsaciones únicas con respuesta visual inmediata.\n\nPermite preparar líneas o fragmentos individuales, hacer un rebase interactivo moviendo, combinando (squash, fixup) o descartando commits directamente en la lista, enmendar un commit antiguo, hacer cherry-pick entre ramas, ejecutar git bisect, gestionar worktrees y construir parches personalizados a partir de partes de commits anteriores. Lo completan un grafo de commits, la comparación de commits, filtros, una función de deshacer basada en el reflog y comandos personalizados, todo configurable mediante un archivo YAML. Es una interfaz y no un sustituto de Git, así que necesita git instalado y brilla en los flujos de trabajo habituales; las operaciones menos comunes siguen requiriendo la línea de comandos.",
+      "keywords": [
+        "git",
+        "interfaz de terminal",
+        "tui",
+        "rebase interactivo",
+        "control de versiones",
+        "línea de comandos"
+      ],
+      "rationale": "La interfaz de terminal para Git más popular, una herramienta diaria que complementa a Git; no hay un cliente Git similar en el catálogo, así que es una opción sólida."
+    },
+    "de": {
+      "description": "Terminal-Oberfläche für Git, die Alltagsaufgaben wie das Stagen einzelner Zeilen, interaktives Rebasen und Cherry-Picking zu schnellen Tastaturaktionen macht. Für Entwickler, die im Terminal arbeiten und Git nutzen wollen, ohne Befehle auswendig zu lernen.",
+      "longDescription": "lazygit ist eine Terminal-Oberfläche, die auf dem normalen git-Befehl aufsetzt und ein Repository als Gruppe von Panels darstellt: Dateien im Arbeitsverzeichnis, Branches, Commits, Stashes und mehr. Der Autor entwickelte sie aus Frust darüber, dass gängige Git-Aufgaben wie das Stagen eines Teils einer Datei oder das Umsortieren von Commits das manuelle Bearbeiten von Patch- oder TODO-Dateien erfordern, und macht daraus einzelne Tastendrücke mit sofortigem visuellem Feedback.\n\nMan kann einzelne Zeilen oder Hunks stagen, einen interaktiven Rebase durchführen, indem man Commits direkt in der Commit-Liste verschiebt, per squash oder fixup zusammenführt oder verwirft, ältere Commits nachbessern, zwischen Branches cherry-picken, git bisect ausführen, Worktrees verwalten und eigene Patches aus Teilen früherer Commits bauen. Ein Commit-Graph, der Vergleich von Commits, Filter, eine Undo-Funktion auf Basis des Reflogs und benutzerdefinierte Befehle runden das ab, alles über eine YAML-Datei konfigurierbar. Es ist ein Frontend und kein Git-Ersatz: git muss installiert sein, die Stärken liegen bei gängigen Workflows, und seltenere Operationen erledigt man weiterhin auf der Kommandozeile.",
+      "keywords": [
+        "git",
+        "Terminal-UI",
+        "tui",
+        "interaktives Rebase",
+        "Versionskontrolle",
+        "Kommandozeile"
+      ],
+      "rationale": "Die beliebteste Terminal-Oberfläche für Git und ein Alltagswerkzeug, das Git selbst ergänzt; im Katalog gibt es keinen vergleichbaren Git-Client, daher eine starke Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2018-05-19",
+      "archived": false,
+      "openIssuesCount": 1056,
+      "stargazersCount": 84381,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 83,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular terminal UI for Git, an everyday tool that complements Git itself; there is no comparable Git client in the catalog, making it a strong pick."
+    },
+    "flag": "ok"
+  }
+}

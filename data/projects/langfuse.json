@@ -1,0 +1,121 @@
+{
+  "name": "Langfuse",
+  "slug": "langfuse",
+  "description": "Open source LLM engineering platform for tracing, evaluating and monitoring AI applications and agents, with prompt management, datasets, cost tracking and OpenTelemetry-based ingestion. Self-hostable or available as a managed cloud service.",
+  "repository": "https://github.com/langfuse/langfuse",
+  "website": "https://langfuse.com",
+  "documentation": "https://langfuse.com/docs",
+  "categories": [
+    "ai",
+    "monitoring"
+  ],
+  "keywords": [
+    "llm observability",
+    "tracing",
+    "evaluation",
+    "prompt management",
+    "opentelemetry",
+    "ai agents"
+  ],
+  "longDescription": "Langfuse gives teams building on language models a shared place to see what their applications actually do. SDKs for Python and JavaScript/TypeScript, integrations with frameworks such as LangChain, LlamaIndex, the OpenAI SDK, LiteLLM and the Vercel AI SDK, and a native OpenTelemetry endpoint capture traces of model calls, retrieval steps, tool use and agent actions, together with latency, token usage and cost.\n\nOn top of those traces it offers evaluations through LLM-as-a-judge, code evaluators, user feedback and manual labeling, datasets for running experiments, versioned prompt management with client-side caching, custom dashboards and a public API; newer beta features include an AI gateway and skill management. It can be self-hosted with Docker Compose for a quick start or with Helm on Kubernetes for production, which also means operating its supporting data stores, including ClickHouse, PostgreSQL and Redis. The core is MIT-licensed, while code in the ee directories is under a separate commercial license; since 2026 the project has been part of ClickHouse.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "langfuse",
+      "@langfuse/tracing"
+    ],
+    "pypi": [
+      "langfuse"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "AI 애플리케이션과 에이전트를 추적·평가·모니터링하는 오픈소스 LLM 엔지니어링 플랫폼으로, 프롬프트 관리, 데이터셋, 비용 추적, OpenTelemetry 기반 수집을 제공합니다. 직접 호스팅하거나 관리형 클라우드 서비스로 쓸 수 있습니다.",
+      "longDescription": "Langfuse는 언어 모델로 무언가를 만드는 팀이 애플리케이션이 실제로 어떻게 동작하는지 함께 볼 수 있는 곳입니다. Python과 JavaScript/TypeScript SDK, LangChain, LlamaIndex, OpenAI SDK, LiteLLM, Vercel AI SDK 같은 프레임워크 연동, 그리고 기본 제공되는 OpenTelemetry 엔드포인트를 통해 모델 호출, 검색 단계, 도구 사용, 에이전트 동작의 트레이스를 지연 시간, 토큰 사용량, 비용과 함께 수집합니다.\n\n이 트레이스를 바탕으로 LLM-as-a-judge, 코드 평가기, 사용자 피드백, 수동 라벨링을 통한 평가, 실험용 데이터셋, 클라이언트 측 캐싱을 지원하는 버전 관리형 프롬프트 관리, 사용자 정의 대시보드, 공개 API를 제공하며, 새로운 베타 기능으로 AI 게이트웨이와 스킬 관리도 있습니다. 빠르게 시작하려면 Docker Compose로, 운영 환경에서는 Kubernetes에 Helm으로 직접 호스팅할 수 있는데, 이 경우 ClickHouse, PostgreSQL, Redis 같은 보조 데이터 저장소도 함께 운영해야 합니다. 핵심은 MIT 라이선스이고 ee 디렉터리의 코드는 별도의 상용 라이선스를 따르며, 2026년부터 ClickHouse에 속해 있습니다.",
+      "keywords": [
+        "llm 관측성",
+        "트레이싱",
+        "평가",
+        "프롬프트 관리",
+        "opentelemetry",
+        "ai 에이전트"
+      ],
+      "rationale": "대표적인 오픈소스 LLM 관측성·평가 플랫폼으로, 운영 환경 트레이싱과 프롬프트 관리로 카탈로그의 MLflow와 평가 도구들을 보완합니다."
+    },
+    "ja": {
+      "description": "AI アプリケーションやエージェントのトレース、評価、監視を行うオープンソースの LLM エンジニアリング基盤で、プロンプト管理、データセット、コスト追跡、OpenTelemetry ベースの取り込みを備えます。セルフホストのほか、マネージドクラウドとしても利用できます。",
+      "longDescription": "Langfuse は、言語モデルを使って開発するチームが、アプリケーションが実際に何をしているかを共有して確認できる場を提供します。Python と JavaScript/TypeScript の SDK、LangChain、LlamaIndex、OpenAI SDK、LiteLLM、Vercel AI SDK などのフレームワーク連携、そしてネイティブの OpenTelemetry エンドポイントを通じて、モデル呼び出し、検索ステップ、ツール利用、エージェントの動作のトレースを、レイテンシ、トークン使用量、コストとともに収集します。\n\nこれらのトレースをもとに、LLM-as-a-judge、コード評価器、ユーザーフィードバック、手動ラベリングによる評価、実験用のデータセット、クライアント側キャッシュ付きのバージョン管理されたプロンプト管理、カスタムダッシュボード、公開 API を提供します。新しいベータ機能として AI ゲートウェイとスキル管理もあります。手早く始めるなら Docker Compose、本番環境なら Kubernetes 上の Helm でセルフホストできますが、その場合は ClickHouse、PostgreSQL、Redis などの補助的なデータストアも運用する必要があります。コアは MIT ライセンスで、ee ディレクトリのコードは別の商用ライセンスです。2026 年からプロジェクトは ClickHouse の傘下にあります。",
+      "keywords": [
+        "llm オブザーバビリティ",
+        "トレーシング",
+        "評価",
+        "プロンプト管理",
+        "opentelemetry",
+        "ai エージェント"
+      ],
+      "rationale": "代表的なオープンソースの LLM オブザーバビリティ・評価基盤で、本番トレーシングとプロンプト管理によりカタログ内の MLflow や評価ツールを補完します。"
+    },
+    "zh-CN": {
+      "description": "开源 LLM 工程平台，用于追踪、评估和监控 AI 应用与智能体，提供提示词管理、数据集、费用追踪和基于 OpenTelemetry 的数据接入，可自行托管，也可使用托管云服务。",
+      "longDescription": "Langfuse 为基于语言模型开发的团队提供一个共同的地方，查看应用实际在做什么。通过 Python 和 JavaScript/TypeScript SDK，与 LangChain、LlamaIndex、OpenAI SDK、LiteLLM、Vercel AI SDK 等框架的集成，以及原生的 OpenTelemetry 端点，它可以采集模型调用、检索步骤、工具使用和智能体操作的链路追踪，并记录延迟、token 用量和费用。\n\n在这些追踪数据之上，它提供基于 LLM-as-a-judge、代码评估器、用户反馈和人工标注的评估，用于运行实验的数据集，带客户端缓存的版本化提示词管理，自定义仪表盘和公开 API；较新的测试版功能还包括 AI 网关和技能管理。快速上手可用 Docker Compose 自托管，生产环境可在 Kubernetes 上用 Helm 部署，这也意味着要同时运维 ClickHouse、PostgreSQL 和 Redis 等配套数据存储。核心代码采用 MIT 许可，ee 目录下的代码采用单独的商业许可；自 2026 年起，该项目归属 ClickHouse。",
+      "keywords": [
+        "llm 可观测性",
+        "链路追踪",
+        "评估",
+        "提示词管理",
+        "opentelemetry",
+        "ai 智能体"
+      ],
+      "rationale": "领先的开源 LLM 可观测性与评估平台，以生产环境追踪和提示词管理补充了目录中的 MLflow 和各类评估工具。"
+    },
+    "es": {
+      "description": "Plataforma de ingeniería de LLM de código abierto para trazar, evaluar y monitorizar aplicaciones y agentes de IA, con gestión de prompts, datasets, seguimiento de costes e ingesta basada en OpenTelemetry. Se puede autoalojar o usar como servicio gestionado en la nube.",
+      "longDescription": "Langfuse ofrece a los equipos que construyen sobre modelos de lenguaje un lugar común donde ver lo que sus aplicaciones hacen realmente. Mediante SDKs para Python y JavaScript/TypeScript, integraciones con frameworks como LangChain, LlamaIndex, el SDK de OpenAI, LiteLLM y el Vercel AI SDK, y un endpoint nativo de OpenTelemetry, captura trazas de llamadas a modelos, pasos de recuperación, uso de herramientas y acciones de agentes, junto con latencia, consumo de tokens y coste.\n\nSobre esas trazas ofrece evaluaciones mediante LLM como juez, evaluadores de código, feedback de usuarios y etiquetado manual, datasets para ejecutar experimentos, gestión de prompts versionada con caché en el cliente, paneles personalizados y una API pública; entre sus funciones beta más recientes hay un gateway de IA y gestión de skills. Puede autoalojarse con Docker Compose para empezar rápido o con Helm en Kubernetes para producción, lo que también implica operar sus almacenes de datos de apoyo, como ClickHouse, PostgreSQL y Redis. El núcleo tiene licencia MIT, mientras que el código de los directorios ee está bajo una licencia comercial aparte; desde 2026 el proyecto forma parte de ClickHouse.",
+      "keywords": [
+        "observabilidad de llm",
+        "trazas",
+        "evaluación",
+        "gestión de prompts",
+        "opentelemetry",
+        "agentes de ia"
+      ],
+      "rationale": "Plataforma de observabilidad y evaluación de LLM de código abierto de referencia; complementa a MLflow y a las herramientas de evaluación del catálogo con trazas en producción y gestión de prompts."
+    },
+    "de": {
+      "description": "Open-Source-Plattform für LLM-Engineering zum Tracen, Evaluieren und Überwachen von KI-Anwendungen und Agenten, mit Prompt-Verwaltung, Datensätzen, Kostenverfolgung und OpenTelemetry-basierter Erfassung. Selbst hostbar oder als verwalteter Cloud-Dienst nutzbar.",
+      "longDescription": "Langfuse gibt Teams, die mit Sprachmodellen entwickeln, einen gemeinsamen Ort, an dem sie sehen, was ihre Anwendungen tatsächlich tun. Über SDKs für Python und JavaScript/TypeScript, Integrationen mit Frameworks wie LangChain, LlamaIndex, dem OpenAI SDK, LiteLLM und dem Vercel AI SDK sowie einen nativen OpenTelemetry-Endpunkt erfasst es Traces von Modellaufrufen, Retrieval-Schritten, Werkzeugnutzung und Agentenaktionen samt Latenz, Token-Verbrauch und Kosten.\n\nAuf diesen Traces bietet es Evaluierungen per LLM-as-a-Judge, Code-Evaluatoren, Nutzerfeedback und manuelles Labeling, Datensätze für Experimente, versionierte Prompt-Verwaltung mit clientseitigem Caching, eigene Dashboards und eine öffentliche API; neuere Beta-Funktionen sind ein KI-Gateway und eine Skill-Verwaltung. Selbst gehostet wird es für den schnellen Einstieg per Docker Compose oder für die Produktion per Helm auf Kubernetes, was auch den Betrieb der zugehörigen Datenspeicher wie ClickHouse, PostgreSQL und Redis bedeutet. Der Kern steht unter MIT-Lizenz, Code in den ee-Verzeichnissen unter einer separaten kommerziellen Lizenz; seit 2026 gehört das Projekt zu ClickHouse.",
+      "keywords": [
+        "LLM-Observability",
+        "Tracing",
+        "Evaluierung",
+        "Prompt-Verwaltung",
+        "opentelemetry",
+        "KI-Agenten"
+      ],
+      "rationale": "Führende Open-Source-Plattform für LLM-Observability und -Evaluierung; ergänzt MLflow und die Evaluierungswerkzeuge im Katalog um Produktions-Tracing und Prompt-Verwaltung."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2023-05-18",
+      "archived": false,
+      "openIssuesCount": 1295,
+      "stargazersCount": 38292,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading open source LLM observability and evaluation platform; complements MLflow and the evaluation tools in the catalog with production tracing and prompt management."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "mpv",
+  "slug": "mpv",
+  "description": "Lightweight, scriptable command-line media player for Linux, Windows, macOS and BSD that plays almost any audio or video format with high-quality GPU rendering. Also available as libmpv for embedding playback in other applications.",
+  "repository": "https://github.com/mpv-player/mpv",
+  "website": "https://mpv.io",
+  "documentation": "https://mpv.io/manual/stable/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "media player",
+    "video player",
+    "libmpv",
+    "hardware decoding",
+    "scripting",
+    "command line"
+  ],
+  "longDescription": "mpv is a free media player descended from MPlayer and mplayer2 that favors a minimal interface and strong defaults over a feature-heavy GUI. It relies on FFmpeg for demuxing and decoding, so it handles nearly every common container and codec, and its GPU-based video output provides high-quality scaling, color management, HDR tone mapping and hardware-accelerated decoding. Many enthusiasts use it as their everyday video player, and a number of third-party front ends are built on top of it.\n\nBehavior is controlled through a configuration file, key bindings and a small on-screen controller, and it can be extended with Lua or JavaScript scripts and custom GLSL shaders. A JSON IPC interface allows remote control, and libmpv lets developers embed the player in their own programs. The keyboard- and config-driven design has a learning curve for people expecting a traditional menu-based player, and it does not include media library management.",
+  "languages": [
+    "C"
+  ],
+  "license": "GPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Linux, Windows, macOS, BSD에서 동작하는 가볍고 스크립트로 확장 가능한 명령줄 미디어 플레이어로, 고품질 GPU 렌더링으로 거의 모든 오디오·동영상 형식을 재생합니다. 다른 애플리케이션에 재생 기능을 넣을 수 있는 libmpv도 제공합니다.",
+      "longDescription": "mpv는 MPlayer와 mplayer2에서 갈라져 나온 무료 미디어 플레이어로, 기능이 많은 GUI보다 최소한의 인터페이스와 잘 다듬어진 기본값을 지향합니다. 디먹싱과 디코딩에 FFmpeg를 사용하므로 흔히 쓰이는 거의 모든 컨테이너와 코덱을 처리하며, GPU 기반 영상 출력으로 고품질 스케일링, 색 관리, HDR 톤 매핑, 하드웨어 가속 디코딩을 제공합니다. 많은 애호가가 일상적인 동영상 플레이어로 쓰고 있고, 이를 기반으로 만든 서드파티 프런트엔드도 여럿 있습니다.\n\n동작은 설정 파일, 키 바인딩, 작은 화면 컨트롤러로 조정하며, Lua나 JavaScript 스크립트와 사용자 정의 GLSL 셰이더로 확장할 수 있습니다. JSON IPC 인터페이스로 외부에서 제어할 수 있고, libmpv를 쓰면 개발자가 자신의 프로그램에 플레이어를 내장할 수 있습니다. 키보드와 설정 파일 중심의 설계라 전통적인 메뉴형 플레이어에 익숙한 사람에게는 익히는 데 시간이 걸리며, 미디어 라이브러리 관리 기능은 없습니다.",
+      "keywords": [
+        "미디어 플레이어",
+        "동영상 플레이어",
+        "libmpv",
+        "하드웨어 디코딩",
+        "스크립팅",
+        "명령줄"
+      ],
+      "rationale": "높은 평가를 받는 스크립트 가능한 미디어 플레이어로 카탈로그에 데스크톱 재생 영역을 더합니다. FFmpeg나 Video.js 같은 웹 플레이어와 겹치기보다는 이를 보완합니다."
+    },
+    "ja": {
+      "description": "Linux、Windows、macOS、BSD で動く軽量でスクリプト拡張可能なコマンドライン型メディアプレーヤーで、高品質な GPU レンダリングにより、ほぼあらゆる音声・動画形式を再生できます。他のアプリケーションに再生機能を組み込める libmpv も提供しています。",
+      "longDescription": "mpv は MPlayer と mplayer2 の流れをくむ無料のメディアプレーヤーで、多機能な GUI よりも最小限のインターフェースと練られたデフォルト設定を重視しています。デマックスとデコードに FFmpeg を使うため、一般的なコンテナやコーデックのほぼすべてに対応し、GPU ベースの映像出力によって高品質なスケーリング、カラーマネジメント、HDR トーンマッピング、ハードウェアデコードを実現します。日常使いの動画プレーヤーとして愛用する人が多く、mpv をベースにしたサードパーティ製フロントエンドもいくつもあります。\n\n動作は設定ファイル、キーバインド、小さなオンスクリーンコントローラーで調整し、Lua や JavaScript のスクリプト、独自の GLSL シェーダーで拡張できます。JSON IPC インターフェースで外部から操作でき、libmpv を使えば開発者が自分のプログラムにプレーヤーを組み込めます。キーボードと設定ファイル中心の設計のため、従来のメニュー型プレーヤーに慣れた人には学習が必要で、メディアライブラリの管理機能はありません。",
+      "keywords": [
+        "メディアプレーヤー",
+        "動画プレーヤー",
+        "libmpv",
+        "ハードウェアデコード",
+        "スクリプト",
+        "コマンドライン"
+      ],
+      "rationale": "評価の高いスクリプト対応メディアプレーヤーで、カタログにデスクトップでの再生を加えます。FFmpeg や Video.js のような Web プレーヤーと重複するのではなく補完する存在です。"
+    },
+    "zh-CN": {
+      "description": "一款轻量、可脚本化的命令行媒体播放器，支持 Linux、Windows、macOS 和 BSD，借助高质量 GPU 渲染播放几乎所有音视频格式。还提供 libmpv，可将播放功能嵌入其他应用。",
+      "longDescription": "mpv 是源自 MPlayer 和 mplayer2 的免费媒体播放器，相比功能繁多的图形界面，它更看重极简的界面和精心调校的默认设置。它使用 FFmpeg 进行解封装和解码，因此几乎能处理所有常见的容器和编解码器；基于 GPU 的视频输出提供高质量缩放、色彩管理、HDR 色调映射和硬件加速解码。许多发烧友把它当作日常视频播放器，也有不少第三方前端基于它构建。\n\n它的行为通过配置文件、快捷键和一个小巧的屏幕控制器来调整，并可以用 Lua 或 JavaScript 脚本以及自定义 GLSL 着色器进行扩展。JSON IPC 接口支持外部控制，libmpv 则让开发者把播放器嵌入自己的程序。以键盘和配置文件为核心的设计，对于习惯传统菜单式播放器的人来说需要一定学习成本，而且它不提供媒体库管理功能。",
+      "keywords": [
+        "媒体播放器",
+        "视频播放器",
+        "libmpv",
+        "硬件解码",
+        "脚本",
+        "命令行"
+      ],
+      "rationale": "备受好评的可脚本化媒体播放器，为目录补充了桌面播放能力；它与 FFmpeg 以及 Video.js 等网页播放器是互补而非重叠关系。"
+    },
+    "es": {
+      "description": "Reproductor multimedia ligero, programable y de línea de comandos para Linux, Windows, macOS y BSD que reproduce casi cualquier formato de audio o vídeo con renderizado por GPU de alta calidad. También existe como libmpv para integrar la reproducción en otras aplicaciones.",
+      "longDescription": "mpv es un reproductor multimedia libre heredero de MPlayer y mplayer2 que prioriza una interfaz mínima y buenos valores por defecto frente a una GUI cargada de opciones. Usa FFmpeg para demultiplexar y decodificar, así que maneja casi cualquier contenedor y códec habitual, y su salida de vídeo basada en GPU ofrece escalado de alta calidad, gestión del color, mapeo de tonos HDR y decodificación acelerada por hardware. Muchos entusiastas lo usan como reproductor diario y hay varias interfaces de terceros construidas sobre él.\n\nSu comportamiento se ajusta con un archivo de configuración, atajos de teclado y un pequeño controlador en pantalla, y se puede ampliar con scripts en Lua o JavaScript y shaders GLSL propios. Una interfaz JSON IPC permite controlarlo desde fuera, y libmpv permite a los desarrolladores integrar el reproductor en sus programas. Su diseño centrado en el teclado y la configuración exige cierto aprendizaje a quien espera un reproductor clásico con menús, y no incluye gestión de bibliotecas multimedia.",
+      "keywords": [
+        "reproductor multimedia",
+        "reproductor de vídeo",
+        "libmpv",
+        "decodificación por hardware",
+        "scripting",
+        "línea de comandos"
+      ],
+      "rationale": "Un reproductor multimedia programable muy valorado que aporta reproducción de escritorio al catálogo; complementa a FFmpeg y a reproductores web como Video.js en lugar de solaparse con ellos."
+    },
+    "de": {
+      "description": "Schlanker, skriptfähiger Mediaplayer für die Kommandozeile unter Linux, Windows, macOS und BSD, der fast jedes Audio- und Videoformat mit hochwertigem GPU-Rendering abspielt. Als libmpv lässt sich die Wiedergabe auch in andere Anwendungen einbetten.",
+      "longDescription": "mpv ist ein freier Mediaplayer aus der Linie von MPlayer und mplayer2, der eine minimale Oberfläche und durchdachte Voreinstellungen einer überladenen GUI vorzieht. Für Demuxing und Dekodierung nutzt er FFmpeg und kommt so mit nahezu allen gängigen Containern und Codecs zurecht; die GPU-basierte Videoausgabe bietet hochwertige Skalierung, Farbmanagement, HDR-Tonemapping und hardwarebeschleunigte Dekodierung. Viele Enthusiasten nutzen ihn als täglichen Videoplayer, und mehrere Frontends von Drittanbietern bauen auf ihm auf.\n\nGesteuert wird er über eine Konfigurationsdatei, Tastenbelegungen und einen kleinen On-Screen-Controller; erweitern lässt er sich mit Lua- oder JavaScript-Skripten und eigenen GLSL-Shadern. Eine JSON-IPC-Schnittstelle erlaubt die Fernsteuerung, und mit libmpv können Entwickler den Player in eigene Programme einbetten. Das tastatur- und konfigurationsgetriebene Konzept erfordert Einarbeitung, wenn man einen klassischen menübasierten Player erwartet, und eine Medienbibliothek bringt er nicht mit.",
+      "keywords": [
+        "Mediaplayer",
+        "Videoplayer",
+        "libmpv",
+        "Hardware-Dekodierung",
+        "Skripting",
+        "Kommandozeile"
+      ],
+      "rationale": "Ein hoch geschätzter, skriptfähiger Mediaplayer, der dem Katalog die Desktop-Wiedergabe hinzufügt; er ergänzt FFmpeg und Web-Player wie Video.js, statt sich mit ihnen zu überschneiden."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2012-10-13",
+      "archived": false,
+      "openIssuesCount": 1226,
+      "stargazersCount": 38478,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A highly regarded scriptable media player that adds desktop playback to the catalog; it complements FFmpeg and web players like Video.js rather than overlapping them."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "WireMock",
+  "slug": "wiremock",
+  "description": "Open source HTTP API mocking tool that stubs, records and verifies requests, running embedded in JVM tests or as a standalone server or Docker container. For developers and testers isolating services from unreliable or unavailable dependencies.",
+  "repository": "https://github.com/wiremock/wiremock",
+  "website": "https://wiremock.org",
+  "documentation": "https://wiremock.org/docs/",
+  "categories": [
+    "testing",
+    "api"
+  ],
+  "keywords": [
+    "api mocking",
+    "http stubbing",
+    "service virtualization",
+    "mock server",
+    "java",
+    "integration testing"
+  ],
+  "longDescription": "WireMock simulates HTTP APIs so that applications can be developed and tested without calling the real services they depend on. Stubs match requests by URL, method, headers, query parameters and body, including JSON and XML matching, and return canned responses that can be templated from request data. It can also record traffic from a real API and play it back, verify which calls were made, and inject delays or faults to test resilience.\n\nIt runs as a JUnit extension inside Java and Kotlin tests, as a standalone process configured through JSON files or a REST admin API, or as a Docker image, which makes it usable from any language. Stateful scenarios model multi-step interactions, and extensions add custom behavior. The open source core is maintained by WireMock Inc., which also sells a hosted product, WireMock Cloud. It is centered on HTTP APIs; gRPC and GraphQL support comes through extensions.",
+  "languages": [
+    "Java"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "요청을 스텁하고 녹화하고 검증하는 오픈소스 HTTP API 모킹 도구로, JVM 테스트에 내장하거나 독립 서버 또는 Docker 컨테이너로 실행할 수 있습니다. 불안정하거나 사용할 수 없는 의존성으로부터 서비스를 분리하려는 개발자와 테스터를 위한 도구입니다.",
+      "longDescription": "WireMock은 HTTP API를 시뮬레이션해서 애플리케이션이 의존하는 실제 서비스를 호출하지 않고도 개발하고 테스트할 수 있게 해 줍니다. 스텁은 URL, 메서드, 헤더, 쿼리 파라미터, 본문(JSON·XML 매칭 포함)으로 요청을 매칭하고, 요청 데이터를 이용해 템플릿으로 만들 수 있는 미리 준비된 응답을 돌려줍니다. 실제 API의 트래픽을 녹화해 재생하고, 어떤 호출이 이루어졌는지 검증하며, 지연이나 장애를 주입해 복원력을 테스트할 수도 있습니다.\n\nJava와 Kotlin 테스트 안에서 JUnit 확장으로, JSON 파일이나 REST 관리 API로 설정하는 독립 프로세스로, 또는 Docker 이미지로 실행할 수 있어 어떤 언어에서든 사용할 수 있습니다. 상태 기반 시나리오로 여러 단계의 상호작용을 모델링하고, 확장으로 사용자 정의 동작을 추가할 수 있습니다. 오픈소스 코어는 WireMock Inc.가 관리하며, 이 회사는 호스팅 제품인 WireMock Cloud도 판매합니다. HTTP API가 중심이며 gRPC와 GraphQL은 확장을 통해 지원합니다.",
+      "keywords": [
+        "api 모킹",
+        "http 스텁",
+        "서비스 가상화",
+        "목 서버",
+        "java",
+        "통합 테스트"
+      ],
+      "rationale": "가장 널리 쓰이는 HTTP API 모킹 도구입니다. 카탈로그의 MockServer와 겹치지만 더 인기 있고 더 활발하게 지원되는 선택지입니다."
+    },
+    "ja": {
+      "description": "リクエストのスタブ、記録、検証ができるオープンソースの HTTP API モックツールで、JVM のテストに組み込むほか、スタンドアロンのサーバーや Docker コンテナとしても動かせます。不安定な依存先や利用できない依存先からサービスを切り離したい開発者やテスター向けです。",
+      "longDescription": "WireMock は HTTP API をシミュレートし、アプリケーションが依存する本物のサービスを呼ばずに開発やテストができるようにします。スタブは URL、メソッド、ヘッダー、クエリパラメーター、ボディ(JSON や XML のマッチングを含む)でリクエストを照合し、リクエストのデータを使ってテンプレート化できる定型レスポンスを返します。本物の API の通信を記録して再生したり、どの呼び出しが行われたかを検証したり、遅延や障害を注入して耐障害性をテストしたりすることもできます。\n\nJava や Kotlin のテスト内で JUnit 拡張として、JSON ファイルや REST の管理 API で設定するスタンドアロンのプロセスとして、あるいは Docker イメージとして動かせるため、どの言語からでも利用できます。ステートフルなシナリオで複数ステップのやり取りを表現でき、拡張機能で独自の振る舞いを追加できます。オープンソースのコアは WireMock Inc. が維持しており、同社はホスト型製品の WireMock Cloud も販売しています。HTTP API が中心で、gRPC や GraphQL は拡張機能で対応します。",
+      "keywords": [
+        "api モック",
+        "http スタブ",
+        "サービス仮想化",
+        "モックサーバー",
+        "java",
+        "結合テスト"
+      ],
+      "rationale": "最も広く使われている HTTP API モックツールです。カタログ内の MockServer と重なりますが、より人気があり、より活発にサポートされている選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款开源 HTTP API 模拟工具，可以对请求进行打桩、录制和校验，既能嵌入 JVM 测试中运行，也能作为独立服务器或 Docker 容器运行。适合需要将服务与不稳定或不可用的依赖隔离开的开发者和测试人员。",
+      "longDescription": "WireMock 用于模拟 HTTP API，让应用无需调用其依赖的真实服务即可开发和测试。桩会根据 URL、方法、请求头、查询参数和请求体（包括 JSON 和 XML 匹配）来匹配请求，并返回可以基于请求数据进行模板化的预设响应。它还可以录制真实 API 的流量并回放、校验发生了哪些调用，以及注入延迟或故障来测试系统的韧性。\n\n它可以作为 JUnit 扩展运行在 Java 和 Kotlin 测试中，也可以作为通过 JSON 文件或 REST 管理 API 配置的独立进程运行，或者以 Docker 镜像运行，因此任何语言都能使用。有状态场景可以模拟多步骤交互，扩展机制可以添加自定义行为。开源核心由 WireMock Inc. 维护，该公司还销售托管产品 WireMock Cloud。它以 HTTP API 为中心，gRPC 和 GraphQL 通过扩展支持。",
+      "keywords": [
+        "api 模拟",
+        "http 打桩",
+        "服务虚拟化",
+        "mock 服务器",
+        "java",
+        "集成测试"
+      ],
+      "rationale": "使用最广泛的 HTTP API 模拟工具；与目录中的 MockServer 有重叠，但更受欢迎、维护也更活跃。"
+    },
+    "es": {
+      "description": "Herramienta de código abierto para simular APIs HTTP que crea stubs, graba y verifica peticiones, y se ejecuta integrada en pruebas JVM o como servidor independiente o contenedor Docker. Para quienes aíslan servicios de dependencias inestables o no disponibles.",
+      "longDescription": "WireMock simula APIs HTTP para que las aplicaciones puedan desarrollarse y probarse sin llamar a los servicios reales de los que dependen. Los stubs reconocen peticiones por URL, método, cabeceras, parámetros de consulta y cuerpo, incluida la comparación de JSON y XML, y devuelven respuestas predefinidas que pueden generarse con plantillas a partir de los datos de la petición. También puede grabar el tráfico de una API real y reproducirlo, verificar qué llamadas se hicieron e inyectar retrasos o fallos para probar la resiliencia.\n\nSe ejecuta como extensión de JUnit dentro de pruebas en Java y Kotlin, como proceso independiente configurado con archivos JSON o una API REST de administración, o como imagen de Docker, lo que permite usarlo desde cualquier lenguaje. Los escenarios con estado modelan interacciones de varios pasos y las extensiones añaden comportamiento propio. El núcleo de código abierto lo mantiene WireMock Inc., que también vende un producto alojado, WireMock Cloud. Se centra en APIs HTTP; gRPC y GraphQL se soportan mediante extensiones.",
+      "keywords": [
+        "simulación de apis",
+        "stubs http",
+        "virtualización de servicios",
+        "servidor mock",
+        "java",
+        "pruebas de integración"
+      ],
+      "rationale": "La herramienta de simulación de APIs HTTP más usada; se solapa con MockServer en el catálogo, pero es la opción más popular y con un soporte más activo."
+    },
+    "de": {
+      "description": "Open-Source-Werkzeug zum Mocken von HTTP-APIs, das Anfragen stubbt, aufzeichnet und verifiziert und eingebettet in JVM-Tests, als eigenständiger Server oder als Docker-Container läuft. Für Teams, die Dienste von unzuverlässigen oder fehlenden Abhängigkeiten entkoppeln.",
+      "longDescription": "WireMock simuliert HTTP-APIs, damit Anwendungen entwickelt und getestet werden können, ohne die echten Dienste aufzurufen, von denen sie abhängen. Stubs erkennen Anfragen anhand von URL, Methode, Headern, Query-Parametern und Body, einschließlich JSON- und XML-Abgleich, und liefern vorbereitete Antworten, die sich per Template aus Anfragedaten erzeugen lassen. Außerdem kann es Datenverkehr einer echten API aufzeichnen und wiedergeben, prüfen, welche Aufrufe erfolgt sind, und Verzögerungen oder Fehler einspeisen, um die Resilienz zu testen.\n\nEs läuft als JUnit-Erweiterung in Java- und Kotlin-Tests, als eigenständiger Prozess, der über JSON-Dateien oder eine REST-Admin-API konfiguriert wird, oder als Docker-Image und ist damit aus jeder Sprache nutzbar. Zustandsbehaftete Szenarien bilden mehrstufige Abläufe ab, Erweiterungen ergänzen eigenes Verhalten. Den Open-Source-Kern pflegt WireMock Inc., das zusätzlich das gehostete Produkt WireMock Cloud verkauft. Der Fokus liegt auf HTTP-APIs; gRPC und GraphQL werden über Erweiterungen unterstützt.",
+      "keywords": [
+        "API-Mocking",
+        "HTTP-Stubbing",
+        "Service-Virtualisierung",
+        "Mock-Server",
+        "Java",
+        "Integrationstests"
+      ],
+      "rationale": "Das meistgenutzte Werkzeug zum Mocken von HTTP-APIs; überschneidet sich im Katalog mit MockServer, ist aber die populärere und aktiver betreute Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2011-10-09",
+      "archived": false,
+      "openIssuesCount": 512,
+      "stargazersCount": 7460,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The most widely used HTTP API mocking tool; it overlaps with MockServer in the catalog but is the more popular and more actively supported choice."
+    },
+    "flag": "ok"
+  }
+}

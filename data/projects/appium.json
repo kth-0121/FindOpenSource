@@ -1,0 +1,117 @@
+{
+  "name": "Appium",
+  "slug": "appium",
+  "description": "Open source automation framework that drives native, hybrid and mobile web apps on iOS and Android, as well as desktop and TV platforms, through the W3C WebDriver protocol. For QA engineers writing cross-platform UI tests in their language of choice.",
+  "repository": "https://github.com/appium/appium",
+  "website": "https://appium.io",
+  "documentation": "https://appium.io/docs/en/latest/",
+  "categories": [
+    "testing",
+    "mobile"
+  ],
+  "keywords": [
+    "mobile testing",
+    "test automation",
+    "webdriver",
+    "ios",
+    "android",
+    "ui testing"
+  ],
+  "longDescription": "Appium is an OpenJS Foundation project that brings the WebDriver model used for browser testing to mobile and other UI platforms. A Node.js server receives standard WebDriver commands and passes them to platform-specific drivers, such as XCUITest for iOS and UiAutomator2 or Espresso for Android, so tests do not have to be compiled into the app and can be written with client libraries for Java, Python, JavaScript, Ruby, C# and other languages.\n\nSince version 2 the core is a slim server, and drivers and plugins are installed separately, which also makes room for drivers targeting Windows, macOS, Flutter, Roku and smart TVs. Appium Inspector helps explore element hierarchies, and tests can run on local emulators, real devices or cloud device farms. Setup involves platform SDKs, code signing and device configuration, and black-box UI tests are slower and more brittle than platform-native test frameworks, so Appium fits end-to-end checks best.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "appium"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "W3C WebDriver 프로토콜로 iOS와 Android의 네이티브·하이브리드·모바일 웹 앱은 물론 데스크톱과 TV 플랫폼까지 조작하는 오픈소스 자동화 프레임워크입니다. 원하는 언어로 크로스플랫폼 UI 테스트를 작성하는 QA 엔지니어를 위한 도구입니다.",
+      "longDescription": "Appium은 브라우저 테스트에 쓰이는 WebDriver 모델을 모바일과 그 밖의 UI 플랫폼으로 넓힌 OpenJS Foundation 프로젝트입니다. Node.js 서버가 표준 WebDriver 명령을 받아 iOS용 XCUITest, Android용 UiAutomator2나 Espresso 같은 플랫폼별 드라이버로 전달하므로, 테스트를 앱에 함께 컴파일할 필요가 없고 Java, Python, JavaScript, Ruby, C# 등 여러 언어의 클라이언트 라이브러리로 작성할 수 있습니다.\n\n버전 2부터 코어는 가벼운 서버가 되었고 드라이버와 플러그인은 따로 설치하므로, Windows, macOS, Flutter, Roku, 스마트 TV를 위한 드라이버도 쓸 수 있습니다. Appium Inspector로 요소 계층을 살펴볼 수 있고, 테스트는 로컬 에뮬레이터, 실제 기기, 클라우드 디바이스 팜에서 실행할 수 있습니다. 플랫폼 SDK, 코드 서명, 기기 설정 등 준비 작업이 필요하고, 블랙박스 UI 테스트는 플랫폼 고유 테스트 프레임워크보다 느리고 깨지기 쉬우므로 엔드투엔드 검증에 가장 잘 맞습니다.",
+      "keywords": [
+        "모바일 테스트",
+        "테스트 자동화",
+        "webdriver",
+        "ios",
+        "android",
+        "ui 테스트"
+      ],
+      "rationale": "모바일 UI 테스트 자동화의 표준 오픈소스 도구로, 카탈로그의 브라우저 중심 테스트 도구와 모바일 프레임워크 사이의 빈틈을 메워 줍니다."
+    },
+    "ja": {
+      "description": "W3C WebDriver プロトコルを通じて、iOS と Android のネイティブ、ハイブリッド、モバイル Web アプリに加え、デスクトップや TV プラットフォームも操作するオープンソースの自動化フレームワークです。好きな言語でクロスプラットフォームの UI テストを書く QA エンジニア向けです。",
+      "longDescription": "Appium は、ブラウザテストで使われる WebDriver のモデルをモバイルやその他の UI プラットフォームに広げた OpenJS Foundation のプロジェクトです。Node.js のサーバーが標準的な WebDriver コマンドを受け取り、iOS 向けの XCUITest や Android 向けの UiAutomator2、Espresso といったプラットフォーム別のドライバーに渡すため、テストをアプリに組み込んでコンパイルする必要がなく、Java、Python、JavaScript、Ruby、C# などのクライアントライブラリで記述できます。\n\nバージョン 2 からはコアが軽量なサーバーになり、ドライバーとプラグインは個別にインストールする方式になったため、Windows、macOS、Flutter、Roku、スマート TV 向けのドライバーも利用できます。Appium Inspector で要素の階層を調べられ、テストはローカルのエミュレーター、実機、クラウドのデバイスファームで実行できます。プラットフォーム SDK、コード署名、デバイス設定などの準備が必要で、ブラックボックスの UI テストはプラットフォーム純正のテストフレームワークより遅く壊れやすいため、エンドツーエンドの確認に最も向いています。",
+      "keywords": [
+        "モバイルテスト",
+        "テスト自動化",
+        "webdriver",
+        "ios",
+        "android",
+        "UI テスト"
+      ],
+      "rationale": "モバイル UI テスト自動化の標準的なオープンソースツールで、カタログ内のブラウザ向けテストツールとモバイルフレームワークの間の空白を埋めます。"
+    },
+    "zh-CN": {
+      "description": "一个开源自动化框架，通过 W3C WebDriver 协议驱动 iOS 和 Android 上的原生、混合和移动 Web 应用，还支持桌面和电视平台。适合用自己熟悉的语言编写跨平台 UI 测试的 QA 工程师。",
+      "longDescription": "Appium 是 OpenJS Foundation 旗下的项目，它把浏览器测试中使用的 WebDriver 模型扩展到移动端和其他 UI 平台。Node.js 服务器接收标准 WebDriver 命令，并将其转交给特定平台的驱动，例如 iOS 的 XCUITest、Android 的 UiAutomator2 或 Espresso，因此测试无需编译进应用，可以使用 Java、Python、JavaScript、Ruby、C# 等语言的客户端库编写。\n\n从第 2 版开始，核心变成精简的服务器，驱动和插件单独安装，这也为面向 Windows、macOS、Flutter、Roku 和智能电视的驱动留出了空间。Appium Inspector 可用于查看元素层级，测试可以在本地模拟器、真机或云端设备农场上运行。搭建环境需要平台 SDK、代码签名和设备配置；黑盒 UI 测试也比平台原生测试框架更慢、更脆弱，因此 Appium 最适合端到端验证。",
+      "keywords": [
+        "移动测试",
+        "测试自动化",
+        "webdriver",
+        "ios",
+        "android",
+        "ui 测试"
+      ],
+      "rationale": "移动 UI 测试自动化的标准开源工具，填补了目录中面向浏览器的测试工具与移动开发框架之间的空白。"
+    },
+    "es": {
+      "description": "Framework de automatización de código abierto que controla apps nativas, híbridas y web móviles en iOS y Android, además de escritorio y TV, mediante el protocolo W3C WebDriver. Para ingenieros de QA que escriben pruebas de UI multiplataforma en su lenguaje preferido.",
+      "longDescription": "Appium es un proyecto de la OpenJS Foundation que lleva el modelo WebDriver de las pruebas de navegador al móvil y a otras plataformas de interfaz. Un servidor Node.js recibe comandos WebDriver estándar y los pasa a drivers específicos de cada plataforma, como XCUITest para iOS y UiAutomator2 o Espresso para Android, de modo que las pruebas no tienen que compilarse dentro de la app y pueden escribirse con bibliotecas cliente para Java, Python, JavaScript, Ruby, C# y otros lenguajes.\n\nDesde la versión 2 el núcleo es un servidor ligero y los drivers y plugins se instalan por separado, lo que también abre la puerta a drivers para Windows, macOS, Flutter, Roku y smart TV. Appium Inspector ayuda a explorar la jerarquía de elementos, y las pruebas pueden ejecutarse en emuladores locales, dispositivos reales o granjas de dispositivos en la nube. La puesta en marcha exige SDK de cada plataforma, firma de código y configuración de dispositivos, y las pruebas de UI de caja negra son más lentas y frágiles que los frameworks nativos, así que Appium encaja mejor en comprobaciones de extremo a extremo.",
+      "keywords": [
+        "pruebas móviles",
+        "automatización de pruebas",
+        "webdriver",
+        "ios",
+        "android",
+        "pruebas de ui"
+      ],
+      "rationale": "La herramienta de código abierto de referencia para automatizar pruebas de UI móvil; cubre el hueco entre las herramientas de pruebas para navegador del catálogo y sus frameworks móviles."
+    },
+    "de": {
+      "description": "Open-Source-Automatisierungsframework, das native, hybride und mobile Web-Apps unter iOS und Android sowie Desktop- und TV-Plattformen über das W3C-WebDriver-Protokoll steuert. Für QA-Ingenieure, die plattformübergreifende UI-Tests in ihrer bevorzugten Sprache schreiben.",
+      "longDescription": "Appium ist ein Projekt der OpenJS Foundation, das das aus Browsertests bekannte WebDriver-Modell auf Mobilgeräte und andere UI-Plattformen überträgt. Ein Node.js-Server nimmt standardisierte WebDriver-Befehle entgegen und reicht sie an plattformspezifische Treiber weiter, etwa XCUITest für iOS und UiAutomator2 oder Espresso für Android. Tests müssen daher nicht in die App kompiliert werden und lassen sich mit Client-Bibliotheken für Java, Python, JavaScript, Ruby, C# und weitere Sprachen schreiben.\n\nSeit Version 2 ist der Kern ein schlanker Server, Treiber und Plugins werden separat installiert – das öffnet auch Raum für Treiber für Windows, macOS, Flutter, Roku und Smart-TVs. Appium Inspector hilft beim Erkunden von Elementhierarchien, und Tests laufen auf lokalen Emulatoren, echten Geräten oder Gerätefarmen in der Cloud. Die Einrichtung erfordert Plattform-SDKs, Code-Signierung und Gerätekonfiguration, und Black-Box-UI-Tests sind langsamer und anfälliger als plattformeigene Testframeworks, weshalb Appium sich am besten für End-to-End-Prüfungen eignet.",
+      "keywords": [
+        "Mobile Testing",
+        "Testautomatisierung",
+        "WebDriver",
+        "iOS",
+        "Android",
+        "UI-Tests"
+      ],
+      "rationale": "Das Standardwerkzeug für automatisierte mobile UI-Tests; schließt die Lücke zwischen den browserorientierten Testwerkzeugen und den Mobile-Frameworks im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2013-01-09",
+      "archived": false,
+      "openIssuesCount": 45,
+      "stargazersCount": 22301,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The standard open source tool for mobile UI test automation; it fills the gap between the catalog's browser-focused testing tools and its mobile frameworks."
+    },
+    "flag": "ok"
+  }
+}

@@ -18,8 +18,8 @@ Busca "autenticación", "chat", "CMS", "base de datos vectorial" o "web scraping
 lista curada de proyectos open source que resuelven ese problema — con la información necesaria
 (licencia, lenguaje, enlaces) para evaluarlos rápidamente.
 
-El catálogo incluye **340+ proyectos curados** en 21 categorías, además de **450+ skills para
-agentes** de 18 skill packs que puedes combinar en un único comando de instalación.
+El catálogo incluye **500+ proyectos curados** en 22 categorías, además de **600+ skills para
+agentes** de 25 skill packs que puedes combinar en un único comando de instalación.
 
 FindOpenSource es un directorio totalmente estático, mantenido por la comunidad. No hay login,
 ni base de datos, ni servicio backend. Cada proyecto es un simple archivo JSON, revisado y
@@ -52,7 +52,7 @@ fusionado a través de pull requests en GitHub.
 - **Valoraciones de Catalog Value** — cada proyecto tiene una valoración de 0 a 5 con una
   justificación escrita de por qué vale la pena incluirlo, además de etiquetas de madurez y
   gobernanza. Consulta [`docs/project-evaluation.md`](docs/project-evaluation.md).
-- **Constructor de skills para agentes** — elige skills de 18 packs (Anthropic, Vercel,
+- **Constructor de skills para agentes** — elige skills de 25 packs (Anthropic, Vercel,
   Superpowers, ...), elige tu agente (Claude Code, Codex, Cursor, ...) y copia un único comando
   de instalación o un prompt. Las selecciones son enlaces compartibles
   (`/es/skills?skills=superpowers/brainstorming`).
@@ -60,7 +60,7 @@ fusionado a través de pull requests en GitHub.
   revisar antes de instalar y todas las skills que incluye (`/es/skills/superpowers`).
 - **Setups de desarrolladores** — setups completos de Claude Code que desarrolladores conocidos
   han publicado como open source, cada uno con su propio instalador oficial (`/es/setups`).
-- **Navegación por categorías** — 21 categorías curadas, desde IA y agentes de IA hasta DevOps.
+- **Navegación por categorías** — 22 categorías curadas, desde IA y agentes de IA hasta DevOps.
 - **Estático y rápido** — construido con el App Router de Next.js; cada página localizada de
   proyecto, categoría y comparación se genera de forma estática en tiempo de build.
 - **Optimizado para SEO** — metadatos por locale, OpenGraph, enlaces alternativos hreflang,
@@ -167,7 +167,7 @@ locale a una existente) — no hace falta tocar el algoritmo de búsqueda en sí
 2. Añade un nuevo archivo de diccionario en `lib/i18n/dictionaries/` que implemente la
    interfaz `Dictionary` (TypeScript marcará cualquier clave faltante) y regístralo en
    `get-dictionary.ts`.
-3. Añade las traducciones de categoría para los 21 slugs dentro del campo `categories` del
+3. Añade las traducciones de categoría para los 22 slugs dentro del campo `categories` del
    nuevo diccionario.
 4. Opcionalmente, añade sinónimos para el nuevo locale en `keyword-taxonomy.ts`.
 5. Ejecuta `npm run build` — las rutas estáticas del nuevo locale se generan automáticamente

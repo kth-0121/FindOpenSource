@@ -1,0 +1,111 @@
+{
+  "name": "Logseq",
+  "slug": "logseq",
+  "description": "Privacy-first outliner for personal knowledge management, built around daily journals, bidirectional links and block references, with plugins and themes. For researchers, writers and developers who want a networked note system that keeps their data local.",
+  "repository": "https://github.com/logseq/logseq",
+  "website": "https://logseq.com",
+  "documentation": "https://docs.logseq.com/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "knowledge management",
+    "outliner",
+    "note-taking",
+    "backlinks",
+    "markdown",
+    "second brain"
+  ],
+  "longDescription": "Logseq is a knowledge management app in which every note is an outline of blocks. You typically write into a daily journal page and link ideas with [[page]] references; pages collect their backlinks automatically, and any block can be referenced or embedded elsewhere, so notes grow into a connected graph rather than a folder hierarchy. In the long-standing file-based mode, pages are plain Markdown or Org-mode files on your disk, which makes them easy to version, sync with tools you already use and read without Logseq.\n\nBeyond outlining it offers task management with scheduled and deadline items, a query language for pulling blocks together by tags or properties, a graph view, PDF annotation linked to notes, whiteboards, flashcards for spaced repetition, and a large ecosystem of community plugins and themes. Desktop apps run on Windows, macOS and Linux, with mobile apps and a web version available. A newer database-backed version adds structured properties and real-time collaboration, but its maintainers describe it as beta with possible data loss, so regular backups are advised.",
+  "languages": [
+    "Clojure"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "데일리 저널, 양방향 링크, 블록 참조를 중심으로 개인 지식을 관리하는 프라이버시 우선 아웃라이너이며 플러그인과 테마를 지원합니다. 데이터를 로컬에 두면서 서로 연결된 노트 체계를 원하는 연구자, 작가, 개발자를 위한 앱입니다.",
+      "longDescription": "Logseq는 모든 노트를 블록 단위의 개요로 작성하는 지식 관리 앱입니다. 보통 데일리 저널 페이지에 글을 쓰면서 [[페이지]] 참조로 아이디어를 연결하며, 각 페이지에는 백링크가 자동으로 모이고 어떤 블록이든 다른 곳에서 참조하거나 삽입할 수 있습니다. 그래서 노트가 폴더 계층이 아니라 서로 연결된 그래프로 자라납니다. 오래 쓰여 온 파일 기반 모드에서는 페이지가 디스크에 있는 일반 Markdown 또는 Org-mode 파일이므로, 버전 관리를 하거나 이미 쓰는 도구로 동기화하거나 Logseq 없이 읽기도 쉽습니다.\n\n개요 작성 외에도 예정일과 마감일이 있는 작업 관리, 태그나 속성으로 블록을 모아 보는 쿼리 언어, 그래프 보기, 노트와 연결되는 PDF 주석, 화이트보드, 간격 반복 학습용 플래시카드, 그리고 커뮤니티가 만든 풍부한 플러그인과 테마를 제공합니다. 데스크톱 앱은 Windows, macOS, Linux에서 실행되며 모바일 앱과 웹 버전도 있습니다. 새로 나온 데이터베이스 기반 버전은 구조화된 속성과 실시간 협업을 더하지만, 메인테이너들이 데이터 손실 가능성이 있는 베타라고 밝히고 있으므로 정기적인 백업이 권장됩니다.",
+      "keywords": [
+        "지식 관리",
+        "아웃라이너",
+        "노트 앱",
+        "백링크",
+        "markdown",
+        "세컨드 브레인"
+      ],
+      "rationale": "대표적인 오픈소스 아웃라이너이자 네트워크형 노트 도구로, 블록 단위 연결과 로컬 파일 방식이 문서 중심의 Notion 대안들과 확실히 구별됩니다."
+    },
+    "ja": {
+      "description": "デイリージャーナル、双方向リンク、ブロック参照を軸に個人の知識を管理する、プライバシー重視のアウトライナーで、プラグインやテーマにも対応しています。データを手元に置いたまま、つながり合うノート体系を作りたい研究者、書き手、開発者向けです。",
+      "longDescription": "Logseq は、すべてのノートをブロックのアウトラインとして書くナレッジ管理アプリです。通常はデイリージャーナルのページに書き込みながら [[ページ]] 参照でアイデアをつなぎ、各ページにはバックリンクが自動的に集まり、どのブロックも別の場所から参照したり埋め込んだりできます。そのためノートはフォルダー階層ではなく、互いにつながったグラフとして育っていきます。長く使われてきたファイルベースのモードでは、ページはディスク上のプレーンな Markdown や Org-mode のファイルなので、バージョン管理や手持ちのツールでの同期、Logseq なしでの閲覧も簡単です。\n\nアウトライン以外にも、予定日や締め切り付きのタスク管理、タグやプロパティでブロックを集めるクエリ言語、グラフビュー、ノートと結び付く PDF 注釈、ホワイトボード、間隔反復学習用のフラッシュカード、そしてコミュニティによる豊富なプラグインとテーマがあります。デスクトップアプリは Windows、macOS、Linux で動作し、モバイルアプリと Web 版も用意されています。新しいデータベース版は構造化されたプロパティやリアルタイム共同編集を加えますが、メンテナー自身がデータ消失の可能性があるベータ版と位置付けているため、定期的なバックアップが推奨されます。",
+      "keywords": [
+        "ナレッジ管理",
+        "アウトライナー",
+        "ノートアプリ",
+        "バックリンク",
+        "markdown",
+        "セカンドブレイン"
+      ],
+      "rationale": "代表的なオープンソースのアウトライナー兼ネットワーク型ノートツールで、ブロック単位のリンクとローカルファイル方式が、ドキュメント中心の Notion 代替とははっきり異なります。"
+    },
+    "zh-CN": {
+      "description": "一款注重隐私的大纲式个人知识管理工具，以每日日志、双向链接和块引用为核心，并支持插件和主题。适合希望数据留在本地、同时构建互相关联笔记体系的研究者、写作者和开发者。",
+      "longDescription": "Logseq 是一款知识管理应用，每条笔记都是由块组成的大纲。通常你会在每日日志页面中书写，并用 [[页面]] 引用把想法连接起来；页面会自动汇集反向链接，任何块都可以在别处被引用或嵌入，因此笔记会逐渐长成一张相互关联的网络，而不是文件夹层级。在长期使用的基于文件的模式下，页面就是磁盘上的普通 Markdown 或 Org-mode 文件，便于做版本管理、用现有工具同步，也能脱离 Logseq 直接阅读。\n\n除了大纲编辑，它还提供带计划日期和截止日期的任务管理、按标签或属性汇总块的查询语言、图谱视图、与笔记关联的 PDF 批注、白板、用于间隔重复的抽认卡，以及丰富的社区插件和主题。桌面应用支持 Windows、macOS 和 Linux，另有移动应用和网页版。较新的数据库版本增加了结构化属性和实时协作，但维护者明确表示它仍是可能丢失数据的测试版，因此建议定期备份。",
+      "keywords": [
+        "知识管理",
+        "大纲笔记",
+        "笔记应用",
+        "反向链接",
+        "markdown",
+        "第二大脑"
+      ],
+      "rationale": "具有代表性的开源大纲与网络化笔记工具，块级链接和本地文件方式使它与以文档为中心的 Notion 类替代品明显不同。"
+    },
+    "es": {
+      "description": "Outliner centrado en la privacidad para gestionar el conocimiento personal, basado en diarios, enlaces bidireccionales y referencias a bloques, con plugins y temas. Para investigadores, escritores y desarrolladores que quieren notas enlazadas con sus datos en local.",
+      "longDescription": "Logseq es una aplicación de gestión del conocimiento en la que cada nota es un esquema de bloques. Lo habitual es escribir en la página del diario del día y enlazar ideas con referencias [[página]]; cada página reúne automáticamente sus enlaces entrantes y cualquier bloque puede referenciarse o incrustarse en otro sitio, de modo que las notas crecen como un grafo conectado en lugar de una jerarquía de carpetas. En el veterano modo basado en archivos, las páginas son ficheros Markdown u Org-mode normales en tu disco, fáciles de versionar, sincronizar con las herramientas que ya usas y leer sin Logseq.\n\nAdemás del esquema, ofrece gestión de tareas con fechas programadas y límites, un lenguaje de consultas para reunir bloques por etiquetas o propiedades, vista de grafo, anotación de PDF vinculada a las notas, pizarras, tarjetas de repetición espaciada y un gran ecosistema de plugins y temas de la comunidad. Hay apps de escritorio para Windows, macOS y Linux, además de apps móviles y una versión web. Una versión más reciente basada en base de datos añade propiedades estructuradas y colaboración en tiempo real, pero sus mantenedores la describen como beta con posible pérdida de datos, por lo que se recomiendan copias de seguridad periódicas.",
+      "keywords": [
+        "gestión del conocimiento",
+        "outliner",
+        "toma de notas",
+        "enlaces inversos",
+        "markdown",
+        "segundo cerebro"
+      ],
+      "rationale": "Outliner y herramienta de notas enlazadas de código abierto de referencia; sus enlaces a nivel de bloque y sus archivos locales la distinguen claramente de las alternativas a Notion centradas en documentos."
+    },
+    "de": {
+      "description": "Datenschutzorientierter Outliner für persönliches Wissensmanagement mit Tagesjournalen, bidirektionalen Links, Blockreferenzen, Plugins und Themes. Für Forschende, Schreibende und Entwickler, die ein vernetztes Notizsystem mit lokal gespeicherten Daten wollen.",
+      "longDescription": "Logseq ist eine Wissensmanagement-App, in der jede Notiz eine Gliederung aus Blöcken ist. Meist schreibt man in die Journalseite des Tages und verknüpft Gedanken über [[Seiten]]-Verweise; jede Seite sammelt ihre Rückverweise automatisch, und jeder Block lässt sich anderswo referenzieren oder einbetten. So wachsen Notizen zu einem vernetzten Graphen statt zu einer Ordnerhierarchie. Im bewährten dateibasierten Modus sind Seiten gewöhnliche Markdown- oder Org-mode-Dateien auf der Festplatte, die sich leicht versionieren, mit vorhandenen Werkzeugen synchronisieren und auch ohne Logseq lesen lassen.\n\nNeben dem Gliedern bietet Logseq Aufgabenverwaltung mit Termin- und Fristangaben, eine Abfragesprache, die Blöcke nach Tags oder Eigenschaften zusammenführt, eine Graphansicht, mit Notizen verknüpfte PDF-Annotationen, Whiteboards, Karteikarten für verteiltes Lernen und ein großes Ökosystem an Community-Plugins und Themes. Desktop-Apps gibt es für Windows, macOS und Linux, dazu Mobil-Apps und eine Webversion. Eine neuere datenbankgestützte Version bringt strukturierte Eigenschaften und Echtzeit-Zusammenarbeit, wird von den Maintainern aber als Beta mit möglichem Datenverlust bezeichnet; regelmäßige Backups sind daher ratsam.",
+      "keywords": [
+        "Wissensmanagement",
+        "Outliner",
+        "Notizen",
+        "Rückverweise",
+        "markdown",
+        "zweites Gehirn"
+      ],
+      "rationale": "Maßgeblicher Open-Source-Outliner für vernetzte Notizen; Verknüpfungen auf Blockebene und lokale Dateien unterscheiden ihn klar von dokumentzentrierten Notion-Alternativen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-05-23",
+      "archived": false,
+      "openIssuesCount": 944,
+      "stargazersCount": 45811,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading open source outliner and networked note tool; block-level linking and local files make it clearly different from the document-centric Notion alternatives."
+    },
+    "flag": "ok"
+  }
+}

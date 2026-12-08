@@ -1,0 +1,115 @@
+{
+  "name": "Calibre-Web",
+  "slug": "calibre-web",
+  "description": "Web app for browsing, reading and downloading ebooks from an existing Calibre library, with user accounts, an OPDS feed, Kobo sync and send-to-e-reader. For Calibre users who want to reach their book collection from any browser or reading device without running the desktop app.",
+  "repository": "https://github.com/janeczku/calibre-web",
+  "documentation": "https://github.com/janeczku/calibre-web/wiki",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "ebooks",
+    "calibre",
+    "ebook server",
+    "opds",
+    "self-hosted",
+    "kobo sync"
+  ],
+  "longDescription": "Calibre-Web puts a browser interface in front of a library managed by Calibre, the popular desktop ebook manager. Instead of keeping its own catalog, it reads Calibre's metadata database directly, so books, covers, series, tags and custom columns appear exactly as they were organised on the desktop. That makes it a common way to reach a home ebook collection from phones, tablets and e-readers, or to share it with family, while keeping Calibre as the place where the library is curated.\n\nIt offers search and filtering, shelves, metadata editing and online metadata lookup, in-browser reading for several formats, uploads, and per-user permissions with options to hide content by category. E-readers can browse it through an OPDS feed, receive books by email with one click, sign in with a magic link or sync with Kobo devices, and authentication can use LDAP, GitHub or Google OAuth, or a reverse proxy. Format conversion depends on Calibre's own binaries being installed, the interface is built on the older Bootstrap 3, and it requires a valid Calibre database to start from.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "calibreweb"
+    ]
+  },
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "기존 Calibre 라이브러리의 전자책을 탐색하고 읽고 내려받는 웹 앱으로, 사용자 계정, OPDS 피드, Kobo 동기화, 전자책 리더로 보내기를 지원합니다. 데스크톱 앱을 켜지 않고도 어떤 브라우저나 리더기에서든 책에 접근하고 싶은 Calibre 사용자에게 적합합니다.",
+      "longDescription": "Calibre-Web은 인기 데스크톱 전자책 관리 프로그램인 Calibre가 관리하는 라이브러리 앞에 브라우저 인터페이스를 붙여 줍니다. 자체 카탈로그를 따로 두지 않고 Calibre의 메타데이터 데이터베이스를 직접 읽기 때문에, 책, 표지, 시리즈, 태그, 사용자 정의 열이 데스크톱에서 정리한 그대로 나타납니다. 그래서 라이브러리 정리는 계속 Calibre에서 하면서 집에 있는 전자책 컬렉션을 휴대폰, 태블릿, 전자책 리더기에서 보거나 가족과 공유하는 방법으로 흔히 쓰입니다.\n\n검색과 필터, 책장, 메타데이터 편집과 온라인 메타데이터 조회, 여러 형식의 브라우저 내 읽기, 업로드, 카테고리별 콘텐츠 숨기기가 가능한 사용자별 권한을 제공합니다. 전자책 리더기에서는 OPDS 피드로 탐색하거나, 클릭 한 번으로 이메일을 통해 책을 받거나, 매직 링크로 로그인하거나, Kobo 기기와 동기화할 수 있으며, 인증은 LDAP, GitHub·Google OAuth, 리버스 프록시를 사용할 수 있습니다. 형식 변환은 Calibre 바이너리가 설치되어 있어야 하고, 인터페이스는 오래된 Bootstrap 3 기반이며, 시작하려면 유효한 Calibre 데이터베이스가 필요합니다.",
+      "keywords": [
+        "전자책",
+        "calibre",
+        "전자책 서버",
+        "opds",
+        "셀프 호스팅",
+        "kobo 동기화"
+      ],
+      "rationale": "Calibre 라이브러리를 웹에서 쓰기 위한 오랜 표준 도구입니다. 전자책 측면에서는 Kavita와 겹치지만, 기존 Calibre 사용자에게는 여전히 가장 자연스러운 선택입니다."
+    },
+    "ja": {
+      "description": "既存の Calibre ライブラリーにある電子書籍を閲覧・読書・ダウンロードできる Web アプリで、ユーザーアカウント、OPDS フィード、Kobo 同期、電子書籍リーダーへの送信に対応しています。デスクトップアプリを起動せずに、どのブラウザーや端末からでも蔵書にアクセスしたい Calibre ユーザー向けです。",
+      "longDescription": "Calibre-Web は、人気のデスクトップ電子書籍管理ソフト Calibre が管理するライブラリーの前面にブラウザー用のインターフェースを用意します。独自のカタログは持たず Calibre のメタデータデータベースを直接読むため、本、表紙、シリーズ、タグ、カスタム列がデスクトップで整理したとおりに表示されます。そのため、ライブラリーの整理はこれまでどおり Calibre で行いつつ、自宅の電子書籍コレクションをスマートフォン、タブレット、電子書籍リーダーから読んだり家族と共有したりする手段としてよく使われています。\n\n検索とフィルター、本棚、メタデータの編集とオンラインでのメタデータ取得、複数形式のブラウザー内読書、アップロード、カテゴリー単位でコンテンツを隠せるユーザーごとの権限を備えています。電子書籍リーダーからは OPDS フィードで閲覧したり、ワンクリックでメール経由で本を受け取ったり、マジックリンクでログインしたり、Kobo 端末と同期したりでき、認証には LDAP、GitHub・Google の OAuth、リバースプロキシを利用できます。形式変換には Calibre 本体のバイナリが必要で、UI は古い Bootstrap 3 ベース、利用開始には有効な Calibre データベースが必要です。",
+      "keywords": [
+        "電子書籍",
+        "calibre",
+        "電子書籍サーバー",
+        "opds",
+        "セルフホスト",
+        "kobo 同期"
+      ],
+      "rationale": "Calibre ライブラリーを Web で使うための長年の定番ツールです。電子書籍の面では Kavita と重なりますが、既存の Calibre ユーザーにとっては今も最も自然な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个用于浏览、阅读和下载现有 Calibre 书库中电子书的 Web 应用，支持用户账号、OPDS 订阅、Kobo 同步和发送到电子阅读器。适合希望不打开桌面程序、就能在任意浏览器或阅读设备上访问藏书的 Calibre 用户。",
+      "longDescription": "Calibre-Web 为热门桌面电子书管理软件 Calibre 所管理的书库提供一个浏览器界面。它不维护自己的目录，而是直接读取 Calibre 的元数据数据库，因此书籍、封面、系列、标签和自定义列都会与桌面端整理的结果完全一致。这让它成为一种常见做法：继续在 Calibre 中整理书库，同时通过手机、平板和电子阅读器访问家里的电子书收藏，或与家人共享。\n\n它提供搜索与筛选、书架、元数据编辑和在线元数据获取、多种格式的浏览器内阅读、上传，以及可按分类隐藏内容的按用户权限。电子阅读器可以通过 OPDS 订阅浏览书库、一键通过邮件接收图书、使用魔法链接登录或与 Kobo 设备同步；身份认证支持 LDAP、GitHub 或 Google OAuth 以及反向代理。格式转换依赖已安装的 Calibre 程序，界面基于较旧的 Bootstrap 3，并且必须先有一个有效的 Calibre 数据库才能使用。",
+      "keywords": [
+        "电子书",
+        "calibre",
+        "电子书服务器",
+        "opds",
+        "自托管",
+        "kobo 同步"
+      ],
+      "rationale": "在 Web 上使用 Calibre 书库的老牌标准工具。电子书方面与 Kavita 有重叠，但对现有 Calibre 用户来说仍是最自然的选择。"
+    },
+    "es": {
+      "description": "App web para explorar, leer y descargar ebooks de una biblioteca de Calibre existente, con cuentas de usuario, feed OPDS, sincronización con Kobo y envío al lector. Para usuarios de Calibre que quieren acceder a sus libros desde cualquier navegador o dispositivo.",
+      "longDescription": "Calibre-Web añade una interfaz de navegador a una biblioteca gestionada con Calibre, el popular gestor de ebooks de escritorio. En lugar de mantener su propio catálogo, lee directamente la base de datos de metadatos de Calibre, de modo que libros, portadas, series, etiquetas y columnas personalizadas aparecen tal como se organizaron en el escritorio. Por eso es una forma habitual de acceder a una colección doméstica desde móviles, tabletas y lectores electrónicos, o de compartirla con la familia, sin dejar de usar Calibre para cuidar la biblioteca.\n\nOfrece búsqueda y filtros, estanterías, edición de metadatos y búsqueda de metadatos en línea, lectura en el navegador de varios formatos, subidas y permisos por usuario con opción de ocultar contenido por categoría. Los lectores electrónicos pueden explorarla mediante un feed OPDS, recibir libros por correo con un clic, iniciar sesión con un enlace mágico o sincronizarse con dispositivos Kobo, y la autenticación admite LDAP, OAuth de GitHub o Google, o un proxy inverso. La conversión de formatos depende de tener instalados los binarios de Calibre, la interfaz se basa en el antiguo Bootstrap 3 y necesita una base de datos de Calibre válida para empezar.",
+      "keywords": [
+        "ebooks",
+        "calibre",
+        "servidor de ebooks",
+        "opds",
+        "autoalojado",
+        "sincronización kobo"
+      ],
+      "rationale": "La herramienta veterana de referencia para usar una biblioteca de Calibre en la web; en ebooks se solapa con Kavita, pero sigue siendo la opción más natural para quien ya usa Calibre."
+    },
+    "de": {
+      "description": "Web-App zum Durchsuchen, Lesen und Herunterladen von E-Books aus einer vorhandenen Calibre-Bibliothek, mit Benutzerkonten, OPDS-Feed, Kobo-Sync und Senden an E-Reader. Für Calibre-Nutzer, die ohne Desktop-App von jedem Browser oder Lesegerät auf ihre Bücher zugreifen wollen.",
+      "longDescription": "Calibre-Web stellt einer mit Calibre, dem beliebten Desktop-E-Book-Manager, verwalteten Bibliothek eine Browseroberfläche voran. Statt einen eigenen Katalog zu führen, liest es die Metadaten-Datenbank von Calibre direkt, sodass Bücher, Cover, Reihen, Tags und benutzerdefinierte Spalten genau so erscheinen, wie sie am Desktop geordnet wurden. Damit ist es ein verbreiteter Weg, eine heimische E-Book-Sammlung von Smartphone, Tablet und E-Reader aus zu nutzen oder mit der Familie zu teilen, während Calibre der Ort bleibt, an dem die Bibliothek gepflegt wird.\n\nEs bietet Suche und Filter, Regale, Metadatenbearbeitung und Online-Metadatenabruf, Lesen mehrerer Formate im Browser, Uploads sowie Rechte pro Nutzer mit der Möglichkeit, Inhalte nach Kategorie auszublenden. E-Reader können über einen OPDS-Feed stöbern, Bücher per Klick per E-Mail empfangen, sich per Magic Link anmelden oder mit Kobo-Geräten synchronisieren; zur Authentifizierung stehen LDAP, OAuth über GitHub oder Google sowie ein Reverse Proxy bereit. Formatkonvertierungen setzen installierte Calibre-Binaries voraus, die Oberfläche basiert auf dem älteren Bootstrap 3, und als Ausgangspunkt ist eine gültige Calibre-Datenbank nötig.",
+      "keywords": [
+        "E-Books",
+        "calibre",
+        "E-Book-Server",
+        "opds",
+        "Self-Hosting",
+        "Kobo-Sync"
+      ],
+      "rationale": "Das langjährige Standardwerkzeug, um eine Calibre-Bibliothek im Web zu nutzen; bei E-Books überschneidet es sich mit Kavita, bleibt für bestehende Calibre-Nutzer aber die naheliegendste Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-08-02",
+      "archived": false,
+      "openIssuesCount": 410,
+      "stargazersCount": 18662,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 77,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The long-standing standard for serving a Calibre library on the web; it overlaps with Kavita for ebooks, but remains the most natural choice for existing Calibre users."
+    },
+    "flag": "ok"
+  }
+}

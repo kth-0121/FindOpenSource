@@ -1,0 +1,111 @@
+{
+  "name": "PhotoPrism",
+  "slug": "photoprism",
+  "description": "Self-hosted photo and video library that indexes your existing folders, labels pictures with on-device AI, recognizes faces and places shots on world maps. For people who want a private, searchable alternative to Google Photos running on their own hardware.",
+  "repository": "https://github.com/photoprism/photoprism",
+  "website": "https://www.photoprism.app",
+  "documentation": "https://docs.photoprism.app/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "photo management",
+    "self-hosted",
+    "face recognition",
+    "photo library",
+    "google photos alternative",
+    "raw images"
+  ],
+  "longDescription": "PhotoPrism is a web-based app for browsing, organising and sharing a personal collection of photos and videos. Instead of requiring you to import everything into its own storage, it can index the folders where your pictures already live, read Exif and XMP metadata (including Google Photos exports), and handle RAW files and common video formats. The interface is a progressive web app, so it works on desktop browsers and can be installed on phones and tablets.\n\nImages are labelled automatically by content and location using locally run models, faces are detected and grouped into people, and combinable search filters cover dates, cameras, colours, labels and more. Albums, moments, Live Photos, private sharing links and a WebDAV endpoint for desktop file managers round out the feature set, while mobile apps such as PhotoSync can upload new shots in the background. It is written in Go, runs in Docker on x86 and ARM including the Raspberry Pi, and uses MariaDB or SQLite. The community edition is AGPL-licensed; some features, such as the interactive world maps, are reserved for paying members or commercial editions.",
+  "languages": [
+    "Go"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "기존 폴더를 그대로 색인하고, 기기 안에서 동작하는 AI로 사진에 라벨을 붙이며, 얼굴을 인식하고 촬영 위치를 세계 지도에 표시하는 셀프 호스팅 사진·동영상 라이브러리입니다. 자기 하드웨어에서 돌아가는 비공개 Google Photos 대안을 원하는 사람을 위한 도구입니다.",
+      "longDescription": "PhotoPrism은 개인 사진과 동영상 컬렉션을 둘러보고 정리하고 공유하는 웹 기반 앱입니다. 모든 파일을 자체 저장소로 가져올 필요 없이 사진이 이미 있는 폴더를 그대로 색인할 수 있고, Google Photos 내보내기를 포함한 Exif와 XMP 메타데이터를 읽으며, RAW 파일과 일반적인 동영상 형식도 처리합니다. 인터페이스는 프로그레시브 웹 앱이라 데스크톱 브라우저에서 쓸 수 있고 휴대폰이나 태블릿에 설치할 수도 있습니다.\n\n로컬에서 실행되는 모델이 내용과 위치에 따라 이미지에 자동으로 라벨을 붙이고, 얼굴을 감지해 인물별로 묶으며, 날짜, 카메라, 색상, 라벨 등을 조합해 검색할 수 있는 필터를 제공합니다. 앨범, 모먼트, Live Photos, 비공개 공유 링크, 데스크톱 파일 관리자용 WebDAV 엔드포인트도 갖추고 있으며, PhotoSync 같은 모바일 앱으로 새 사진을 백그라운드에서 업로드할 수 있습니다. Go로 작성되었고 Raspberry Pi를 포함한 x86 및 ARM 환경에서 Docker로 실행되며 MariaDB나 SQLite를 사용합니다. 커뮤니티 에디션은 AGPL 라이선스이지만, 인터랙티브 세계 지도 같은 일부 기능은 유료 회원이나 상용 에디션에서만 제공됩니다.",
+      "keywords": [
+        "사진 관리",
+        "셀프 호스팅",
+        "얼굴 인식",
+        "사진 라이브러리",
+        "google photos 대안",
+        "raw 이미지"
+      ],
+      "rationale": "잘 알려진 셀프 호스팅 사진 관리 앱이지만 카탈로그에 이미 있는 Immich와 상당 부분 겹칩니다. 휴대폰 백업보다 기존 폴더 색인에 초점을 둔다는 점에서 의미 있는 대안입니다."
+    },
+    "ja": {
+      "description": "既存のフォルダーをそのまま索引付けし、端末上で動く AI で写真にラベルを付け、顔を認識し、撮影場所を世界地図に表示するセルフホスト型の写真・動画ライブラリです。自前のハードウェアで動くプライベートな Google Photos の代替を求める人向けです。",
+      "longDescription": "PhotoPrism は、個人の写真や動画のコレクションを閲覧・整理・共有するための Web ベースのアプリです。すべてを独自のストレージに取り込む必要はなく、写真がすでに置かれているフォルダーをそのまま索引付けでき、Google Photos のエクスポートを含む Exif や XMP のメタデータを読み取り、RAW ファイルや一般的な動画形式も扱えます。インターフェースはプログレッシブ Web アプリなので、デスクトップのブラウザーで使えるほか、スマートフォンやタブレットにインストールすることもできます。\n\nローカルで動くモデルが内容や場所に応じて画像に自動でラベルを付け、顔を検出して人物ごとにまとめ、日付、カメラ、色、ラベルなどを組み合わせて絞り込める検索フィルターを備えています。アルバム、モーメント、Live Photos、限定公開の共有リンク、デスクトップのファイルマネージャー向けの WebDAV エンドポイントもあり、PhotoSync などのモバイルアプリで新しい写真をバックグラウンドでアップロードできます。Go で書かれており、Raspberry Pi を含む x86 と ARM の環境で Docker を使って動作し、MariaDB または SQLite を使います。コミュニティ版は AGPL ライセンスですが、インタラクティブな世界地図など一部の機能は有料会員や商用エディション向けに限定されています。",
+      "keywords": [
+        "写真管理",
+        "セルフホスト",
+        "顔認識",
+        "フォトライブラリ",
+        "google photos 代替",
+        "raw 画像"
+      ],
+      "rationale": "定評のあるセルフホスト型写真管理アプリですが、カタログに既にある Immich と大きく重なります。スマホのバックアップよりも既存フォルダーの索引付けを重視する点で、意味のある代替になります。"
+    },
+    "zh-CN": {
+      "description": "一款自托管的照片和视频库，可直接索引现有文件夹，用本地运行的 AI 为照片打标签、识别人脸，并把拍摄地点标注在世界地图上。适合希望在自己的硬件上运行私密、可搜索的 Google Photos 替代品的用户。",
+      "longDescription": "PhotoPrism 是一个基于 Web 的应用，用于浏览、整理和分享个人的照片与视频收藏。它不要求把所有文件导入自己的存储，而是可以直接索引照片原本所在的文件夹，读取 Exif 和 XMP 元数据（包括 Google Photos 导出的数据），并支持 RAW 文件和常见视频格式。界面是一个渐进式 Web 应用，既能在桌面浏览器中使用，也能安装到手机和平板上。\n\n本地运行的模型会根据内容和地点自动为图片打标签，检测人脸并按人物归类，还提供可组合的搜索过滤条件，涵盖日期、相机、颜色、标签等。相册、时刻、实况照片、私密分享链接以及供桌面文件管理器使用的 WebDAV 端点让功能更加完整，PhotoSync 等移动应用还能在后台上传新照片。它用 Go 编写，可通过 Docker 运行在包括树莓派在内的 x86 和 ARM 设备上，使用 MariaDB 或 SQLite。社区版采用 AGPL 许可，但交互式世界地图等部分功能仅向付费会员或商业版本开放。",
+      "keywords": [
+        "照片管理",
+        "自托管",
+        "人脸识别",
+        "照片库",
+        "google photos 替代",
+        "raw 图像"
+      ],
+      "rationale": "知名的自托管照片管理应用，但与目录中已有的 Immich 有较大重叠；它侧重于索引现有文件夹而非手机备份，因此仍是有意义的替代选择。"
+    },
+    "es": {
+      "description": "Biblioteca de fotos y vídeos autoalojada que indexa tus carpetas existentes, etiqueta imágenes con IA local, reconoce caras y sitúa las fotos en mapas. Para quien busca una alternativa privada a Google Photos que funcione en su propio hardware.",
+      "longDescription": "PhotoPrism es una aplicación web para explorar, organizar y compartir una colección personal de fotos y vídeos. En lugar de obligarte a importar todo a su propio almacenamiento, puede indexar las carpetas donde ya están tus imágenes, leer metadatos Exif y XMP (incluidas las exportaciones de Google Photos) y manejar archivos RAW y formatos de vídeo habituales. La interfaz es una aplicación web progresiva, así que funciona en navegadores de escritorio y se puede instalar en móviles y tabletas.\n\nLas imágenes se etiquetan automáticamente por contenido y ubicación con modelos que se ejecutan en local, las caras se detectan y se agrupan por personas, y los filtros de búsqueda combinables abarcan fechas, cámaras, colores, etiquetas y más. Álbumes, momentos, Live Photos, enlaces privados para compartir y un punto de acceso WebDAV para los exploradores de archivos completan el conjunto, mientras que apps móviles como PhotoSync suben las fotos nuevas en segundo plano. Está escrito en Go, se ejecuta en Docker sobre x86 y ARM, incluida la Raspberry Pi, y usa MariaDB o SQLite. La edición comunitaria tiene licencia AGPL; algunas funciones, como los mapas interactivos, están reservadas a miembros de pago o a ediciones comerciales.",
+      "keywords": [
+        "gestión de fotos",
+        "autoalojado",
+        "reconocimiento facial",
+        "biblioteca de fotos",
+        "alternativa a google photos",
+        "imágenes raw"
+      ],
+      "rationale": "Conocida aplicación autoalojada de gestión de fotos, aunque se solapa bastante con Immich, ya presente en el catálogo; su enfoque en indexar carpetas existentes en vez de copias del móvil la convierte en una alternativa con sentido."
+    },
+    "de": {
+      "description": "Selbst gehostete Foto- und Videobibliothek, die vorhandene Ordner indexiert, Bilder mit lokal laufender KI verschlagwortet, Gesichter erkennt und Aufnahmen auf Weltkarten zeigt. Für alle, die eine private Google-Photos-Alternative auf eigener Hardware suchen.",
+      "longDescription": "PhotoPrism ist eine webbasierte App zum Durchsuchen, Ordnen und Teilen einer privaten Foto- und Videosammlung. Statt alles in einen eigenen Speicher importieren zu müssen, kann sie die Ordner indexieren, in denen die Bilder bereits liegen, liest Exif- und XMP-Metadaten (auch aus Google-Photos-Exporten) und kommt mit RAW-Dateien und gängigen Videoformaten zurecht. Die Oberfläche ist eine Progressive Web App, läuft also im Desktop-Browser und lässt sich auf Smartphones und Tablets installieren.\n\nLokal ausgeführte Modelle versehen Bilder automatisch mit Labels nach Inhalt und Ort, Gesichter werden erkannt und Personen zugeordnet, und kombinierbare Suchfilter decken Datum, Kamera, Farben, Labels und mehr ab. Alben, Momente, Live Photos, private Freigabelinks und ein WebDAV-Zugang für Dateimanager ergänzen den Funktionsumfang; mobile Apps wie PhotoSync laden neue Aufnahmen im Hintergrund hoch. PhotoPrism ist in Go geschrieben, läuft per Docker auf x86 und ARM einschließlich Raspberry Pi und nutzt MariaDB oder SQLite. Die Community-Edition steht unter der AGPL; einige Funktionen wie die interaktiven Weltkarten sind zahlenden Mitgliedern oder kommerziellen Editionen vorbehalten.",
+      "keywords": [
+        "Fotoverwaltung",
+        "selbst gehostet",
+        "Gesichtserkennung",
+        "Fotobibliothek",
+        "google-photos-alternative",
+        "raw-bilder"
+      ],
+      "rationale": "Bekannte selbst gehostete Fotoverwaltung, die sich aber stark mit dem bereits gelisteten Immich überschneidet; der Fokus auf das Indexieren vorhandener Ordner statt Handy-Backups macht sie dennoch zu einer sinnvollen Alternative."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2018-01-27",
+      "archived": false,
+      "openIssuesCount": 464,
+      "stargazersCount": 40517,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Well-known self-hosted photo manager, but it overlaps substantially with Immich, already in the catalog; its focus on indexing existing folders rather than phone backup keeps it a meaningful alternative."
+    },
+    "flag": "ok"
+  }
+}

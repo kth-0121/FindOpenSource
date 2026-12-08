@@ -1,0 +1,111 @@
+{
+  "name": "RAGFlow",
+  "slug": "ragflow",
+  "description": "Open source retrieval-augmented generation engine with deep document understanding, template-based chunking, agentic retrieval and cited answers. For teams building knowledge bases, document Q&A and agents over complex enterprise files.",
+  "repository": "https://github.com/infiniflow/ragflow",
+  "website": "https://ragflow.io",
+  "documentation": "https://ragflow.io/docs/",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "rag",
+    "retrieval augmented generation",
+    "document parsing",
+    "knowledge base",
+    "llm",
+    "ai agents"
+  ],
+  "longDescription": "RAGFlow is a self-hosted retrieval-augmented generation engine aimed at the hardest part of most RAG projects: turning messy source material into reliable context for a language model. It parses PDFs, scanned documents, Word, PowerPoint and Excel files, images, web pages and structured data, then splits them with template-based chunking strategies whose results can be inspected and corrected by hand before they are indexed.\n\nAround that ingestion layer it adds configurable LLM and embedding providers, multiple recall paths with fused re-ranking, multi-step agentic retrieval with adjustable reasoning depth, knowledge compilation into artifacts such as wikis, graphs and timelines, agent capabilities and APIs for integration. Answers come with traceable citations to the underlying chunks. Typical uses are internal knowledge assistants and document Q&A over large corpora. It reached 1.0 in November 2026; it is a multi-service deployment, usually run with Docker Compose, and the suggested starting point is a machine with 16 GB of RAM.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "심층 문서 이해, 템플릿 기반 청킹, 에이전트형 검색, 출처가 달린 답변을 제공하는 오픈소스 RAG(검색 증강 생성) 엔진입니다. 복잡한 기업 문서를 바탕으로 지식 베이스, 문서 Q&A, 에이전트를 만드는 팀을 위한 도구입니다.",
+      "longDescription": "RAGFlow는 대부분의 RAG 프로젝트에서 가장 어려운 부분, 즉 정리되지 않은 원본 자료를 언어 모델이 믿고 쓸 수 있는 컨텍스트로 바꾸는 일에 초점을 둔 셀프 호스팅 검색 증강 생성 엔진입니다. PDF, 스캔 문서, Word, PowerPoint, Excel 파일, 이미지, 웹 페이지, 정형 데이터를 파싱한 뒤 템플릿 기반 청킹 전략으로 나누며, 색인하기 전에 그 결과를 직접 확인하고 손으로 고칠 수 있습니다.\n\n이 수집 계층 위에 LLM과 임베딩 제공자 설정, 융합 재순위화를 곁들인 다중 리콜 경로, 추론 깊이를 조절할 수 있는 다단계 에이전트형 검색, 위키·그래프·타임라인 같은 산출물로 지식을 정리하는 지식 컴파일, 에이전트 기능, 연동용 API를 더했습니다. 답변에는 근거가 된 청크로 거슬러 올라갈 수 있는 인용이 붙습니다. 사내 지식 어시스턴트나 대규모 문서 Q&A에 주로 쓰입니다. 2026년 11월에 1.0에 도달했으며, 여러 서비스로 구성되어 보통 Docker Compose로 실행하고 권장 시작 사양은 RAM 16GB 정도의 머신입니다.",
+      "keywords": [
+        "rag",
+        "검색 증강 생성",
+        "문서 파싱",
+        "지식 베이스",
+        "llm",
+        "ai 에이전트"
+      ],
+      "rationale": "강력한 문서 파싱과 출처 인용 답변을 갖춘 대표적인 셀프 호스팅 RAG 엔진으로, 카탈로그에 이미 있는 범용 프레임워크나 채팅 앱에 없는 전용 문서 이해 파이프라인을 더해 줍니다."
+    },
+    "ja": {
+      "description": "高度な文書理解、テンプレートベースのチャンク分割、エージェント型検索、出典付きの回答を備えたオープンソースの RAG（検索拡張生成）エンジンです。複雑な社内文書をもとにナレッジベースや文書 Q&A、エージェントを構築するチーム向けです。",
+      "longDescription": "RAGFlow は、多くの RAG プロジェクトで最も難しい部分、つまり雑多な元資料を言語モデルが信頼して使えるコンテキストに変える工程に焦点を当てたセルフホスト型の検索拡張生成エンジンです。PDF、スキャン文書、Word、PowerPoint、Excel、画像、Web ページ、構造化データを解析し、テンプレートベースのチャンク分割で切り分けます。インデックス化する前に、その結果を確認して手作業で修正することもできます。\n\nこの取り込み層の上に、LLM と埋め込みモデルの設定、融合リランキングを組み合わせた複数の検索経路、推論の深さを調整できる多段階のエージェント型検索、Wiki・グラフ・タイムラインなどの成果物へ知識をまとめるナレッジコンパイル、エージェント機能、連携用 API を備えています。回答には、根拠となったチャンクまでたどれる引用が付きます。社内ナレッジアシスタントや大量文書に対する Q&A が典型的な用途です。2026 年 11 月に 1.0 に到達しました。複数のサービスで構成され、通常は Docker Compose で動かし、推奨される出発点は RAM 16GB 程度のマシンです。",
+      "keywords": [
+        "rag",
+        "検索拡張生成",
+        "文書解析",
+        "ナレッジベース",
+        "llm",
+        "ai エージェント"
+      ],
+      "rationale": "強力な文書解析と出典付き回答を備えた代表的なセルフホスト型 RAG エンジンで、カタログ内の汎用フレームワークやチャットアプリにはない専用の文書理解パイプラインを加えます。"
+    },
+    "zh-CN": {
+      "description": "开源的检索增强生成（RAG）引擎，具备深度文档理解、基于模板的分块、智能体式检索和带引用的回答，适合基于复杂企业文档构建知识库、文档问答和智能体的团队。",
+      "longDescription": "RAGFlow 是一个可自托管的检索增强生成引擎，专注于大多数 RAG 项目中最难的环节：把杂乱的原始资料变成语言模型可以信赖的上下文。它能解析 PDF、扫描件、Word、PowerPoint、Excel、图片、网页和结构化数据，再用基于模板的分块策略进行切分，并且在建立索引之前可以查看分块结果并手动修正。\n\n在这一数据接入层之上，它提供可配置的 LLM 和嵌入模型、结合融合重排序的多路召回、可调节推理深度的多步智能体式检索、把知识编译成 Wiki、图谱、时间线等产物的知识编译功能、智能体能力以及用于集成的 API。回答会附带可追溯到底层分块的引用。典型用途是企业内部知识助手和大规模文档问答。它在 2026 年 11 月发布了 1.0；整体由多个服务组成，通常用 Docker Compose 部署，建议的起步配置是 16 GB 内存的机器。",
+      "keywords": [
+        "rag",
+        "检索增强生成",
+        "文档解析",
+        "知识库",
+        "llm",
+        "ai 智能体"
+      ],
+      "rationale": "领先的自托管 RAG 引擎，文档解析能力强且回答带引用；在目录已有的通用框架和聊天应用之外，补充了专门的文档理解流水线。"
+    },
+    "es": {
+      "description": "Motor de generación aumentada por recuperación (RAG) de código abierto con comprensión profunda de documentos, troceado por plantillas, recuperación agéntica y respuestas con citas. Para equipos que crean bases de conocimiento, Q&A documental y agentes sobre archivos complejos.",
+      "longDescription": "RAGFlow es un motor de generación aumentada por recuperación autoalojado que se centra en la parte más difícil de casi cualquier proyecto RAG: convertir material de origen desordenado en un contexto fiable para un modelo de lenguaje. Analiza PDF, documentos escaneados, archivos de Word, PowerPoint y Excel, imágenes, páginas web y datos estructurados, y los divide con estrategias de troceado basadas en plantillas cuyos resultados se pueden revisar y corregir a mano antes de indexarlos.\n\nSobre esa capa de ingesta añade proveedores configurables de LLM y embeddings, varias vías de recuperación con reordenación fusionada, recuperación agéntica en varios pasos con profundidad de razonamiento ajustable, compilación del conocimiento en artefactos como wikis, grafos y líneas de tiempo, capacidades de agente y APIs para integrarlo. Las respuestas incluyen citas rastreables hasta los fragmentos de origen. Se usa sobre todo para asistentes de conocimiento internos y preguntas y respuestas sobre grandes corpus documentales. Alcanzó la versión 1.0 en noviembre de 2026; se despliega como varios servicios, normalmente con Docker Compose, y el punto de partida recomendado es una máquina con 16 GB de RAM.",
+      "keywords": [
+        "rag",
+        "generación aumentada por recuperación",
+        "análisis de documentos",
+        "base de conocimiento",
+        "llm",
+        "agentes de ia"
+      ],
+      "rationale": "Motor RAG autoalojado de referencia, con un sólido análisis de documentos y respuestas con citas; aporta una canalización dedicada de comprensión documental que no ofrecen los frameworks y apps de chat del catálogo."
+    },
+    "de": {
+      "description": "Open-Source-Engine für Retrieval-Augmented Generation mit tiefem Dokumentverständnis, vorlagenbasiertem Chunking, agentischer Suche und Antworten mit Quellenangaben. Für Teams, die Wissensdatenbanken, Dokumenten-Q&A und Agenten auf komplexen Unternehmensdateien aufbauen.",
+      "longDescription": "RAGFlow ist eine selbst gehostete Engine für Retrieval-Augmented Generation, die sich auf den schwierigsten Teil der meisten RAG-Projekte konzentriert: unordentliches Ausgangsmaterial in verlässlichen Kontext für ein Sprachmodell zu verwandeln. Sie verarbeitet PDFs, gescannte Dokumente, Word-, PowerPoint- und Excel-Dateien, Bilder, Webseiten und strukturierte Daten und zerlegt sie mit vorlagenbasierten Chunking-Strategien, deren Ergebnisse sich vor der Indexierung prüfen und von Hand korrigieren lassen.\n\nAuf dieser Ingestion-Schicht bietet sie konfigurierbare LLM- und Embedding-Anbieter, mehrere Recall-Pfade mit fusioniertem Re-Ranking, mehrstufige agentische Suche mit einstellbarer Denktiefe, Wissenskompilierung in Artefakte wie Wikis, Graphen und Zeitleisten, Agentenfunktionen sowie APIs zur Integration. Antworten enthalten nachvollziehbare Verweise auf die zugrunde liegenden Chunks. Typische Einsätze sind interne Wissensassistenten und Fragen und Antworten über große Dokumentbestände. Version 1.0 erschien im November 2026; RAGFlow besteht aus mehreren Diensten, läuft meist per Docker Compose, und als Ausgangspunkt wird ein Rechner mit 16 GB RAM empfohlen.",
+      "keywords": [
+        "rag",
+        "Retrieval-Augmented Generation",
+        "Dokumentanalyse",
+        "Wissensdatenbank",
+        "llm",
+        "KI-Agenten"
+      ],
+      "rationale": "Führende selbst gehostete RAG-Engine mit starker Dokumentanalyse und belegten Antworten; ergänzt die allgemeinen Frameworks und Chat-Apps im Katalog um eine eigene Pipeline für Dokumentverständnis."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-12-12",
+      "archived": false,
+      "openIssuesCount": 1340,
+      "stargazersCount": 95252,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading self-hosted RAG engine with strong document parsing and cited answers; adds a dedicated document-understanding pipeline beyond the general frameworks and chat apps already listed."
+    },
+    "flag": "ok"
+  }
+}

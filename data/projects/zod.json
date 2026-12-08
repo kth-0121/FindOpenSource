@@ -1,0 +1,117 @@
+{
+  "name": "Zod",
+  "slug": "zod",
+  "description": "TypeScript-first schema declaration and validation library that infers static types from schemas, so a single definition both validates runtime data and types your code. For TypeScript developers validating API input, forms, configuration and LLM output.",
+  "repository": "https://github.com/colinhacks/zod",
+  "website": "https://zod.dev",
+  "documentation": "https://zod.dev/api",
+  "categories": [
+    "developer-tools",
+    "api"
+  ],
+  "keywords": [
+    "typescript",
+    "schema validation",
+    "type inference",
+    "runtime validation",
+    "json schema",
+    "parsing"
+  ],
+  "longDescription": "Zod lets developers describe the shape of data with a chainable schema API covering strings, numbers, objects, arrays, unions, records, enums and more, and then parse unknown input against it. Successful parsing returns typed data, failures return detailed structured errors, and the static TypeScript type is inferred directly from the schema, removing the need to maintain separate interfaces and validators. It has no dependencies and runs in Node.js, browsers, Deno, Bun and edge runtimes.\n\nVersion 4 brought large performance gains, a smaller tree-shakable Zod Mini variant, built-in JSON Schema conversion and schema metadata. Zod has become a common building block across the TypeScript ecosystem: it validates request bodies in web frameworks, powers form resolvers, defines procedure inputs in tRPC, and describes tool inputs and structured outputs in AI SDKs. It only checks data you explicitly parse, and very large or deeply recursive schemas can slow down the TypeScript compiler in big codebases.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "zod"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "스키마에서 정적 타입을 추론해, 하나의 정의로 런타임 데이터 검증과 코드 타입 지정을 동시에 해결하는 TypeScript 우선 스키마 선언·검증 라이브러리입니다. API 입력, 폼, 설정, LLM 출력을 검증하는 TypeScript 개발자를 위한 도구입니다.",
+      "longDescription": "Zod는 문자열, 숫자, 객체, 배열, 유니온, 레코드, 열거형 등을 다루는 체이닝 가능한 스키마 API로 데이터의 형태를 기술하고, 알 수 없는 입력을 그 스키마로 파싱하게 해 줍니다. 파싱에 성공하면 타입이 지정된 데이터를, 실패하면 자세한 구조화된 오류를 돌려주며, 정적 TypeScript 타입은 스키마에서 바로 추론되므로 인터페이스와 검증기를 따로 관리할 필요가 없습니다. 의존성이 없고 Node.js, 브라우저, Deno, Bun, 엣지 런타임에서 모두 동작합니다.\n\n버전 4에서는 성능이 크게 향상되었고, 더 작고 트리 셰이킹이 가능한 Zod Mini, 내장 JSON Schema 변환, 스키마 메타데이터가 추가되었습니다. Zod는 TypeScript 생태계 전반의 기본 구성 요소가 되어, 웹 프레임워크에서 요청 본문을 검증하고, 폼 리졸버를 구동하며, tRPC에서 프로시저 입력을 정의하고, AI SDK에서 도구 입력과 구조화된 출력을 기술하는 데 쓰입니다. 명시적으로 파싱한 데이터만 검사하며, 매우 크거나 깊게 재귀하는 스키마는 대규모 코드베이스에서 TypeScript 컴파일러를 느리게 만들 수 있습니다.",
+      "keywords": [
+        "typescript",
+        "스키마 검증",
+        "타입 추론",
+        "런타임 검증",
+        "json schema",
+        "파싱"
+      ],
+      "rationale": "tRPC, 폼 라이브러리, AI SDK가 두루 사용하는 TypeScript의 사실상 표준 스키마 검증 라이브러리로, 카탈로그에 없던 검증 계층을 더하는 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "スキーマから静的型を推論し、ひとつの定義で実行時のデータ検証とコードの型付けを両立させる TypeScript ファーストのスキーマ宣言・バリデーションライブラリです。API 入力、フォーム、設定、LLM の出力を検証する TypeScript 開発者向けです。",
+      "longDescription": "Zod では、文字列、数値、オブジェクト、配列、ユニオン、レコード、列挙型などを扱うチェーン可能なスキーマ API でデータの形を記述し、未知の入力をそのスキーマでパースできます。パースに成功すれば型付きのデータが、失敗すれば詳細な構造化エラーが返り、TypeScript の静的型はスキーマから直接推論されるため、インターフェースとバリデーターを別々に保守する必要がありません。依存関係はなく、Node.js、ブラウザ、Deno、Bun、エッジランタイムで動作します。\n\nバージョン 4 では大幅な性能向上に加え、より小さくツリーシェイキング可能な Zod Mini、組み込みの JSON Schema 変換、スキーマのメタデータが導入されました。Zod は TypeScript エコシステム全体の基本部品となっており、Web フレームワークでのリクエストボディの検証、フォームのリゾルバー、tRPC のプロシージャ入力の定義、AI SDK でのツール入力や構造化出力の記述などに使われています。検証されるのは明示的にパースしたデータだけで、非常に大きいスキーマや深く再帰するスキーマは、大規模なコードベースで TypeScript コンパイラーを遅くすることがあります。",
+      "keywords": [
+        "typescript",
+        "スキーマバリデーション",
+        "型推論",
+        "実行時検証",
+        "json schema",
+        "パース"
+      ],
+      "rationale": "tRPC、フォームライブラリ、AI SDK などで広く使われる TypeScript の事実上標準のスキーマバリデーションライブラリで、カタログに欠けていた検証レイヤーを加える有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个 TypeScript 优先的 schema 声明与校验库，可从 schema 推断静态类型，一份定义既能校验运行时数据，又能为代码提供类型。适合需要校验 API 输入、表单、配置和 LLM 输出的 TypeScript 开发者。",
+      "longDescription": "Zod 让开发者用可链式调用的 schema API 描述数据结构，涵盖字符串、数字、对象、数组、联合类型、记录、枚举等，然后用它解析未知输入。解析成功返回带类型的数据，失败则返回详细的结构化错误；静态 TypeScript 类型直接从 schema 推断而来，无需分别维护接口定义和校验器。它没有任何依赖，可运行在 Node.js、浏览器、Deno、Bun 和边缘运行时中。\n\n第 4 版带来了大幅性能提升、体积更小且支持 tree-shaking 的 Zod Mini、内置 JSON Schema 转换以及 schema 元数据。Zod 已成为 TypeScript 生态中的通用构件：在 Web 框架中校验请求体、驱动表单 resolver、在 tRPC 中定义过程输入，并在 AI SDK 中描述工具输入和结构化输出。它只会检查你显式解析的数据；在大型代码库中，非常庞大或深度递归的 schema 可能会拖慢 TypeScript 编译器。",
+      "keywords": [
+        "typescript",
+        "schema 校验",
+        "类型推断",
+        "运行时校验",
+        "json schema",
+        "解析"
+      ],
+      "rationale": "TypeScript 事实上的标准 schema 校验库，被 tRPC、表单库和 AI SDK 广泛采用；为目录补上此前缺失的校验层，是很有力的选择。"
+    },
+    "es": {
+      "description": "Librería de declaración y validación de esquemas pensada para TypeScript que infiere tipos estáticos desde los esquemas: una sola definición valida datos en tiempo de ejecución y tipa el código. Para validar entradas de API, formularios, configuración y salidas de LLM.",
+      "longDescription": "Zod permite describir la forma de los datos con una API de esquemas encadenable que cubre cadenas, números, objetos, arrays, uniones, registros, enumeraciones y más, y después analizar cualquier entrada desconocida con ella. Si el análisis tiene éxito devuelve datos tipados; si falla, errores estructurados y detallados. El tipo estático de TypeScript se infiere directamente del esquema, así que no hace falta mantener interfaces y validadores por separado. No tiene dependencias y funciona en Node.js, navegadores, Deno, Bun y entornos edge.\n\nLa versión 4 trajo grandes mejoras de rendimiento, una variante más pequeña y compatible con tree-shaking llamada Zod Mini, conversión integrada a JSON Schema y metadatos de esquema. Zod se ha convertido en una pieza común del ecosistema TypeScript: valida cuerpos de peticiones en frameworks web, impulsa resolvers de formularios, define entradas de procedimientos en tRPC y describe entradas de herramientas y salidas estructuradas en SDKs de IA. Solo comprueba los datos que se analizan explícitamente, y los esquemas muy grandes o profundamente recursivos pueden ralentizar el compilador de TypeScript en bases de código extensas.",
+      "keywords": [
+        "typescript",
+        "validación de esquemas",
+        "inferencia de tipos",
+        "validación en tiempo de ejecución",
+        "json schema",
+        "análisis de datos"
+      ],
+      "rationale": "La librería de validación de esquemas de facto en TypeScript, usada por tRPC, librerías de formularios y SDKs de IA; una opción sólida que aporta una capa de validación que faltaba en el catálogo."
+    },
+    "de": {
+      "description": "TypeScript-first-Bibliothek zur Deklaration und Validierung von Schemas, die statische Typen aus Schemas ableitet, sodass eine Definition Laufzeitdaten prüft und den Code typisiert. Für TypeScript-Entwickler, die API-Eingaben, Formulare, Konfiguration und LLM-Ausgaben validieren.",
+      "longDescription": "Mit Zod beschreiben Entwickler die Form von Daten über eine verkettbare Schema-API für Strings, Zahlen, Objekte, Arrays, Unions, Records, Enums und mehr und parsen anschließend unbekannte Eingaben dagegen. Erfolgreiches Parsen liefert typisierte Daten, Fehlschläge detaillierte, strukturierte Fehler, und der statische TypeScript-Typ wird direkt aus dem Schema abgeleitet. So entfällt die Pflege getrennter Interfaces und Validatoren. Zod hat keine Abhängigkeiten und läuft in Node.js, Browsern, Deno, Bun und Edge-Runtimes.\n\nVersion 4 brachte deutliche Performance-Gewinne, die kleinere, tree-shakebare Variante Zod Mini, eine eingebaute Konvertierung nach JSON Schema und Schema-Metadaten. Zod ist zu einem gängigen Baustein im TypeScript-Ökosystem geworden: Es validiert Request-Bodies in Webframeworks, treibt Formular-Resolver an, definiert Prozedur-Eingaben in tRPC und beschreibt Tool-Eingaben und strukturierte Ausgaben in AI-SDKs. Geprüft werden nur Daten, die ausdrücklich geparst werden, und sehr große oder tief rekursive Schemas können den TypeScript-Compiler in großen Codebasen ausbremsen.",
+      "keywords": [
+        "typescript",
+        "Schema-Validierung",
+        "Typinferenz",
+        "Laufzeitvalidierung",
+        "json schema",
+        "Parsing"
+      ],
+      "rationale": "Die De-facto-Bibliothek für Schema-Validierung in TypeScript, genutzt von tRPC, Formularbibliotheken und AI-SDKs; eine starke Wahl, die dem Katalog eine bisher fehlende Validierungsschicht hinzufügt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-02",
+      "repoCreatedAt": "2020-03-07",
+      "archived": false,
+      "openIssuesCount": 139,
+      "stargazersCount": 44644,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto schema validation library for TypeScript, used by tRPC, form libraries and AI SDKs; a strong pick that adds a validation layer the catalog has been missing."
+    },
+    "flag": "ok"
+  }
+}

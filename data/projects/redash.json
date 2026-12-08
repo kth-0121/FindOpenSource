@@ -1,0 +1,112 @@
+{
+  "name": "Redash",
+  "slug": "redash",
+  "description": "Browser-based tool for querying data sources with SQL or their native query languages, turning results into visualizations and sharing them in dashboards with scheduled refreshes and alerts. For teams that want lightweight, query-first analytics.",
+  "repository": "https://github.com/getredash/redash",
+  "website": "https://redash.io",
+  "documentation": "https://redash.io/help/",
+  "categories": [
+    "analytics"
+  ],
+  "keywords": [
+    "sql",
+    "dashboards",
+    "data visualization",
+    "business intelligence",
+    "query editor",
+    "self-hosted"
+  ],
+  "longDescription": "Redash is a browser-based application for SQL users who want to explore data and share what they find. Users write queries against connected sources in an editor with a schema browser and autocomplete, then turn the results into charts, tables, maps and other visualizations that can be combined into dashboards and shared by URL across the organization.\n\nIt supports more than 35 SQL and NoSQL data sources, including PostgreSQL, MySQL, BigQuery, Redshift, Athena, ClickHouse, Elasticsearch and Google Sheets, and an extensible data source API allows adding others. Queries can refresh on a schedule, alerts fire when results meet a condition, and a REST API exposes everything the UI can do. After Databricks acquired Redash in 2020 and retired the hosted service, the open-source project continued as a community-maintained effort with periodic releases. It suits teams comfortable writing queries, since it has no visual query builder or semantic layer.",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "SQL이나 각 데이터 소스의 고유 쿼리 언어로 데이터를 조회하고, 결과를 시각화해 정기 새로고침과 알림이 있는 대시보드로 공유하는 브라우저 기반 도구입니다. 가볍고 쿼리 중심적인 분석을 원하는 팀에 적합합니다.",
+      "longDescription": "Redash는 데이터를 탐색하고 발견한 내용을 공유하려는 SQL 사용자를 위한 브라우저 기반 애플리케이션입니다. 스키마 브라우저와 자동 완성을 갖춘 편집기에서 연결된 데이터 소스에 쿼리를 작성한 뒤, 결과를 차트, 표, 지도 등 다양한 시각화로 바꾸고 이를 대시보드로 묶어 URL로 조직 전체에 공유할 수 있습니다.\n\nPostgreSQL, MySQL, BigQuery, Redshift, Athena, ClickHouse, Elasticsearch, Google Sheets 등 35개가 넘는 SQL·NoSQL 데이터 소스를 지원하며, 확장 가능한 데이터 소스 API로 다른 소스도 추가할 수 있습니다. 쿼리를 일정에 따라 새로 고치고, 결과가 조건을 만족하면 알림을 보내며, UI에서 할 수 있는 모든 작업을 REST API로도 할 수 있습니다. 2020년 Databricks가 Redash를 인수하고 호스팅 서비스를 종료한 뒤, 오픈소스 프로젝트는 커뮤니티 주도로 유지되며 주기적으로 릴리스되고 있습니다. 시각적 쿼리 빌더나 시맨틱 레이어가 없으므로 쿼리 작성에 익숙한 팀에 잘 맞습니다.",
+      "keywords": [
+        "sql",
+        "대시보드",
+        "데이터 시각화",
+        "비즈니스 인텔리전스",
+        "쿼리 편집기",
+        "셀프 호스팅"
+      ],
+      "rationale": "쿼리 중심의 SQL 대시보드 도구로, Superset과 Metabase와 겹치지만 SQL 중심 팀에게는 여전히 가벼운 선택지입니다."
+    },
+    "ja": {
+      "description": "SQL や各データソース固有のクエリ言語でデータを問い合わせ、結果を可視化して、定期更新やアラート付きのダッシュボードで共有できるブラウザベースのツールです。軽量でクエリ中心の分析を求めるチームに向いています。",
+      "longDescription": "Redash は、データを探索して得られた知見を共有したい SQL ユーザー向けのブラウザベースのアプリケーションです。スキーマブラウザと自動補完を備えたエディタで接続先のデータソースにクエリを書き、結果をチャート、テーブル、地図などの可視化に変換し、それらをダッシュボードにまとめて URL で組織内に共有できます。\n\nPostgreSQL、MySQL、BigQuery、Redshift、Athena、ClickHouse、Elasticsearch、Google Sheets など 35 種類以上の SQL・NoSQL データソースに対応し、拡張可能なデータソース API で他のソースも追加できます。クエリの定期更新、結果が条件を満たしたときのアラート、UI で可能な操作をすべて行える REST API も備えています。2020 年に Databricks が Redash を買収してホスト型サービスを終了した後も、オープンソースプロジェクトはコミュニティによって保守され、定期的にリリースされています。ビジュアルなクエリビルダーやセマンティックレイヤーはないため、クエリを書くことに慣れたチームに適しています。",
+      "keywords": [
+        "sql",
+        "ダッシュボード",
+        "データ可視化",
+        "ビジネスインテリジェンス",
+        "クエリエディタ",
+        "セルフホスト"
+      ],
+      "rationale": "クエリ中心の SQL ダッシュボードツールで、Superset や Metabase と重なるものの、SQL を主体とするチームにとっては今も軽量な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "基于浏览器的数据查询工具，可用 SQL 或各数据源的原生查询语言查询数据，将结果可视化，并通过支持定时刷新和告警的仪表盘共享。适合想要轻量、以查询为中心的分析方式的团队。",
+      "longDescription": "Redash 是一款面向 SQL 用户的浏览器应用，帮助他们探索数据并分享发现。用户在带有模式浏览器和自动补全的编辑器中针对已连接的数据源编写查询，然后把结果转换成图表、表格、地图等可视化，再组合成仪表盘，通过 URL 在组织内共享。\n\n它支持超过 35 种 SQL 和 NoSQL 数据源，包括 PostgreSQL、MySQL、BigQuery、Redshift、Athena、ClickHouse、Elasticsearch 和 Google Sheets，并可通过可扩展的数据源 API 接入更多来源。查询可以按计划刷新，结果满足条件时会触发告警，界面上能做的一切也都能通过 REST API 完成。2020 年 Databricks 收购 Redash 并停止托管服务后，开源项目转由社区维护，并持续定期发布新版本。由于没有可视化查询构建器和语义层，它更适合习惯编写查询的团队。",
+      "keywords": [
+        "sql",
+        "仪表盘",
+        "数据可视化",
+        "商业智能",
+        "查询编辑器",
+        "自托管"
+      ],
+      "rationale": "以查询为中心的 SQL 仪表盘工具；与 Superset 和 Metabase 有重叠，但对以 SQL 为主的团队来说仍是更轻量的选择。"
+    },
+    "es": {
+      "description": "Herramienta web para consultar fuentes de datos con SQL o su lenguaje nativo, convertir los resultados en visualizaciones y compartirlos en dashboards con actualizaciones programadas y alertas. Para equipos que quieren una analítica ligera centrada en consultas.",
+      "longDescription": "Redash es una aplicación web para usuarios de SQL que quieren explorar datos y compartir lo que encuentran. Se escriben consultas contra las fuentes conectadas en un editor con explorador de esquemas y autocompletado, y luego los resultados se convierten en gráficos, tablas, mapas y otras visualizaciones que se combinan en dashboards y se comparten por URL en toda la organización.\n\nAdmite más de 35 fuentes SQL y NoSQL, entre ellas PostgreSQL, MySQL, BigQuery, Redshift, Athena, ClickHouse, Elasticsearch y Google Sheets, y una API de fuentes de datos extensible permite añadir otras. Las consultas pueden refrescarse de forma programada, las alertas saltan cuando los resultados cumplen una condición y una API REST expone todo lo que permite la interfaz. Tras la compra de Redash por Databricks en 2020 y el cierre del servicio alojado, el proyecto de código abierto siguió adelante mantenido por la comunidad, con versiones periódicas. Encaja con equipos acostumbrados a escribir consultas, ya que no tiene constructor visual de consultas ni capa semántica.",
+      "keywords": [
+        "sql",
+        "dashboards",
+        "visualización de datos",
+        "business intelligence",
+        "editor de consultas",
+        "autoalojado"
+      ],
+      "rationale": "Herramienta de dashboards SQL centrada en consultas; se solapa con Superset y Metabase, pero sigue siendo una opción más ligera para equipos centrados en SQL."
+    },
+    "de": {
+      "description": "Browserbasiertes Werkzeug, um Datenquellen per SQL oder ihrer nativen Abfragesprache abzufragen, Ergebnisse zu visualisieren und in Dashboards mit geplanter Aktualisierung und Alerts zu teilen. Für Teams, die schlanke, abfragezentrierte Analysen wollen.",
+      "longDescription": "Redash ist eine Browseranwendung für SQL-Nutzer, die Daten erkunden und ihre Erkenntnisse teilen wollen. Abfragen an angebundene Quellen entstehen in einem Editor mit Schema-Browser und Autovervollständigung; die Ergebnisse werden zu Diagrammen, Tabellen, Karten und weiteren Visualisierungen, die sich zu Dashboards kombinieren und per URL im ganzen Unternehmen teilen lassen.\n\nUnterstützt werden mehr als 35 SQL- und NoSQL-Datenquellen, darunter PostgreSQL, MySQL, BigQuery, Redshift, Athena, ClickHouse, Elasticsearch und Google Sheets; über eine erweiterbare Datenquellen-API lassen sich weitere ergänzen. Abfragen können zeitgesteuert aktualisiert werden, Alerts lösen aus, wenn Ergebnisse eine Bedingung erfüllen, und eine REST-API bietet alles, was auch die Oberfläche kann. Nachdem Databricks Redash 2020 übernommen und den gehosteten Dienst eingestellt hatte, wird das Open-Source-Projekt von der Community weitergepflegt und erscheint in regelmäßigen Releases. Es passt zu Teams, die gern Abfragen schreiben, denn einen visuellen Query-Builder oder semantischen Layer gibt es nicht.",
+      "keywords": [
+        "sql",
+        "Dashboards",
+        "Datenvisualisierung",
+        "Business Intelligence",
+        "Abfrageeditor",
+        "Self-Hosted"
+      ],
+      "rationale": "Abfragezentriertes SQL-Dashboard-Werkzeug; überschneidet sich mit Superset und Metabase, bleibt aber eine schlankere Option für SQL-orientierte Teams."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2013-10-28",
+      "archived": false,
+      "openIssuesCount": 795,
+      "stargazersCount": 28914,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 2,
+      "rationale": "Query-first SQL dashboarding tool; overlaps with Superset and Metabase but remains a lighter option for SQL-centric teams."
+    },
+    "flag": "ok"
+  }
+}

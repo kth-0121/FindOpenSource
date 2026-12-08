@@ -1,0 +1,116 @@
+{
+  "name": "SWC",
+  "slug": "swc",
+  "description": "Speedy Web Compiler: a very fast TypeScript and JavaScript compiler written in Rust, usable as a Babel replacement from Node.js or as a set of Rust crates. For frameworks, build tools and projects that need fast transpilation and minification.",
+  "repository": "https://github.com/swc-project/swc",
+  "website": "https://swc.rs",
+  "documentation": "https://swc.rs/docs/getting-started",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "compiler",
+    "transpiler",
+    "typescript",
+    "javascript",
+    "minifier",
+    "rust"
+  ],
+  "longDescription": "SWC, short for Speedy Web Compiler, is a JavaScript and TypeScript compiler written in Rust. It parses modern JavaScript, TypeScript and JSX and transforms them into code that targets older environments, much like Babel, but runs many times faster thanks to native code and parallelism. It is both a Node.js package and a collection of Rust crates, which is why it shows up inside other tools: Next.js and Deno use it, and Rspack relies on it for its built-in transforms.\n\nMost users reach it through @swc/core or integrations such as swc-loader and @swc/jest, configuring it with an .swcrc file to strip types, compile JSX, apply syntax down-levelling, transform module formats and minify output. Rust developers can use its parser and AST directly, and it supports plugins compiled to WebAssembly. Like other fast transpilers it does not type-check TypeScript, so tsc or an editor still handles that, and Wasm plugins are tied to specific swc_core versions, which can make upgrades fiddly.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "npm": [
+      "@swc/core"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Speedy Web Compiler의 약자로, Rust로 작성된 매우 빠른 TypeScript·JavaScript 컴파일러입니다. Node.js에서 Babel 대체로 쓰거나 Rust 크레이트로 사용할 수 있습니다. 빠른 트랜스파일과 압축이 필요한 프레임워크, 빌드 도구, 프로젝트를 위한 도구입니다.",
+      "longDescription": "SWC(Speedy Web Compiler)는 Rust로 작성된 JavaScript·TypeScript 컴파일러입니다. 최신 JavaScript, TypeScript, JSX를 파싱해 구형 환경을 대상으로 하는 코드로 변환한다는 점에서 Babel과 비슷하지만, 네이티브 코드와 병렬 처리 덕분에 몇 배나 빠르게 동작합니다. Node.js 패키지이면서 동시에 Rust 크레이트 모음이기도 해서 다른 도구 안에서 자주 쓰입니다. Next.js와 Deno가 SWC를 사용하며, Rspack도 내장 변환에 SWC를 활용합니다.\n\n대부분의 사용자는 @swc/core나 swc-loader, @swc/jest 같은 통합 패키지를 통해 SWC를 사용하며, .swcrc 파일로 타입 제거, JSX 컴파일, 문법 하위 변환, 모듈 형식 변환, 출력 압축을 설정합니다. Rust 개발자는 파서와 AST를 직접 사용할 수 있고, WebAssembly로 컴파일된 플러그인도 지원합니다. 다른 고속 트랜스파일러처럼 TypeScript 타입 검사는 하지 않으므로 tsc나 에디터가 여전히 그 역할을 맡아야 하며, Wasm 플러그인이 특정 swc_core 버전에 묶여 있어 업그레이드가 번거로울 수 있습니다.",
+      "keywords": [
+        "컴파일러",
+        "트랜스파일러",
+        "typescript",
+        "javascript",
+        "압축기",
+        "rust"
+      ],
+      "rationale": "Next.js, Deno, Rspack 등의 내부에서 쓰이는 핵심 Rust 기반 JavaScript·TypeScript 컴파일러로, 카탈로그의 번들러들과 겹치지 않는 트랜스파일 계층을 담당합니다."
+    },
+    "ja": {
+      "description": "Speedy Web Compiler の略で、Rust 製の非常に高速な TypeScript・JavaScript コンパイラーです。Node.js から Babel の代わりとして、または Rust のクレート群として利用できます。高速なトランスパイルやミニファイを必要とするフレームワーク、ビルドツール、プロジェクト向けです。",
+      "longDescription": "SWC（Speedy Web Compiler）は Rust で書かれた JavaScript と TypeScript のコンパイラーです。最新の JavaScript、TypeScript、JSX をパースして古い環境向けのコードに変換する点は Babel に似ていますが、ネイティブコードと並列処理によって何倍も高速に動きます。Node.js のパッケージであると同時に Rust のクレート群でもあるため、他のツールの内部でよく使われています。Next.js や Deno が SWC を採用し、Rspack も組み込みの変換に利用しています。\n\n多くのユーザーは @swc/core や swc-loader、@swc/jest といった統合パッケージを通じて使い、.swcrc ファイルで型の除去、JSX のコンパイル、構文のダウンレベル変換、モジュール形式の変換、出力のミニファイを設定します。Rust の開発者はパーサーや AST を直接使うことができ、WebAssembly にコンパイルしたプラグインにも対応しています。他の高速トランスパイラーと同様に TypeScript の型チェックは行わないため、その役割は引き続き tsc やエディターが担います。また Wasm プラグインは特定の swc_core のバージョンに縛られるので、アップグレードが面倒になることがあります。",
+      "keywords": [
+        "コンパイラー",
+        "トランスパイラー",
+        "typescript",
+        "javascript",
+        "ミニファイアー",
+        "rust"
+      ],
+      "rationale": "Next.js、Deno、Rspack などの内部で使われている中核的な Rust 製 JavaScript・TypeScript コンパイラーで、カタログ内のバンドラーとは重ならないトランスパイルの層を担います。"
+    },
+    "zh-CN": {
+      "description": "SWC 即 Speedy Web Compiler，是用 Rust 编写的极速 TypeScript 和 JavaScript 编译器，既可在 Node.js 中替代 Babel，也可作为一组 Rust crate 使用。适合需要快速转译和代码压缩的框架、构建工具和项目。",
+      "longDescription": "SWC（Speedy Web Compiler）是用 Rust 编写的 JavaScript 和 TypeScript 编译器。它解析现代 JavaScript、TypeScript 和 JSX，并转换为面向旧环境的代码，作用与 Babel 类似，但得益于原生代码和并行处理，速度要快好几倍。它既是 Node.js 包，也是一组 Rust crate，因此常被嵌入其他工具中：Next.js 和 Deno 都在使用它，Rspack 的内置转换也依赖它。\n\n大多数用户通过 @swc/core 或 swc-loader、@swc/jest 等集成来使用它，并用 .swcrc 文件配置类型擦除、JSX 编译、语法降级、模块格式转换和产物压缩。Rust 开发者可以直接使用它的解析器和 AST，它还支持编译为 WebAssembly 的插件。与其他快速转译器一样，它不做 TypeScript 类型检查，这部分仍需交给 tsc 或编辑器；此外 Wasm 插件与特定的 swc_core 版本绑定，升级时可能比较麻烦。",
+      "keywords": [
+        "编译器",
+        "转译器",
+        "typescript",
+        "javascript",
+        "代码压缩",
+        "rust"
+      ],
+      "rationale": "Next.js、Deno、Rspack 等工具内部使用的核心 Rust JavaScript/TypeScript 编译器，承担的是与目录中打包器不重叠的转译层。"
+    },
+    "es": {
+      "description": "Speedy Web Compiler: compilador de TypeScript y JavaScript muy rápido escrito en Rust, que sirve como sustituto de Babel desde Node.js o como conjunto de crates de Rust. Para frameworks, herramientas de build y proyectos que necesitan transpilar y minificar rápido.",
+      "longDescription": "SWC, abreviatura de Speedy Web Compiler, es un compilador de JavaScript y TypeScript escrito en Rust. Analiza JavaScript moderno, TypeScript y JSX y los transforma en código para entornos más antiguos, de forma parecida a Babel, pero mucho más rápido gracias al código nativo y al paralelismo. Es a la vez un paquete de Node.js y una colección de crates de Rust, por lo que aparece dentro de otras herramientas: Next.js y Deno lo usan, y Rspack se apoya en él para sus transformaciones integradas.\n\nLa mayoría de usuarios lo utiliza mediante @swc/core o integraciones como swc-loader y @swc/jest, configurándolo con un archivo .swcrc para eliminar tipos, compilar JSX, rebajar la sintaxis, transformar formatos de módulos y minificar la salida. Los desarrolladores de Rust pueden usar directamente su parser y su AST, y admite plugins compilados a WebAssembly. Como otros transpiladores rápidos, no comprueba los tipos de TypeScript, así que esa tarea sigue en manos de tsc o del editor, y los plugins Wasm están ligados a versiones concretas de swc_core, lo que puede complicar las actualizaciones.",
+      "keywords": [
+        "compilador",
+        "transpilador",
+        "typescript",
+        "javascript",
+        "minificador",
+        "rust"
+      ],
+      "rationale": "Compilador central de JavaScript y TypeScript en Rust que funciona dentro de Next.js, Deno y Rspack; cubre la capa de transpilación sin solaparse con los bundlers del catálogo."
+    },
+    "de": {
+      "description": "Speedy Web Compiler: sehr schneller TypeScript- und JavaScript-Compiler in Rust, nutzbar als Babel-Ersatz unter Node.js oder als Sammlung von Rust-Crates. Für Frameworks, Build-Tools und Projekte, die schnelles Transpilieren und Minifizieren brauchen.",
+      "longDescription": "SWC, kurz für Speedy Web Compiler, ist ein JavaScript- und TypeScript-Compiler in Rust. Er parst modernes JavaScript, TypeScript und JSX und wandelt es in Code für ältere Umgebungen um, ähnlich wie Babel, läuft dank nativem Code und Parallelisierung aber um ein Vielfaches schneller. SWC ist zugleich ein Node.js-Paket und eine Sammlung von Rust-Crates und steckt deshalb in anderen Werkzeugen: Next.js und Deno verwenden es, und Rspack nutzt es für seine eingebauten Transformationen.\n\nDie meisten Nutzer greifen über @swc/core oder Integrationen wie swc-loader und @swc/jest darauf zu und konfigurieren über eine .swcrc-Datei das Entfernen von Typen, das Kompilieren von JSX, das Herunterstufen von Syntax, die Umwandlung von Modulformaten und das Minifizieren. Rust-Entwickler können Parser und AST direkt verwenden, außerdem werden nach WebAssembly kompilierte Plugins unterstützt. Wie andere schnelle Transpiler prüft SWC keine TypeScript-Typen, das übernehmen weiterhin tsc oder der Editor, und Wasm-Plugins sind an bestimmte swc_core-Versionen gebunden, was Upgrades mühsam machen kann.",
+      "keywords": [
+        "Compiler",
+        "Transpiler",
+        "typescript",
+        "javascript",
+        "Minifier",
+        "rust"
+      ],
+      "rationale": "Zentraler JavaScript- und TypeScript-Compiler in Rust, der in Next.js, Deno und Rspack arbeitet; er deckt die Transpilierungsschicht ab, ohne sich mit den Bundlern im Katalog zu überschneiden."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2017-12-22",
+      "archived": false,
+      "openIssuesCount": 368,
+      "stargazersCount": 34223,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Core Rust compiler for JavaScript and TypeScript that runs inside Next.js, Deno and Rspack; covers the transpilation layer without overlapping the catalog's bundlers."
+    },
+    "flag": "ok"
+  }
+}

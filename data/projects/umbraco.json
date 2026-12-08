@@ -1,0 +1,112 @@
+{
+  "name": "Umbraco CMS",
+  "slug": "umbraco",
+  "description": "Free and open source content management system built on ASP.NET Core, with a flexible backoffice for editors and full control over markup for developers. A natural choice for .NET teams building company websites, intranets and headless content APIs.",
+  "repository": "https://github.com/umbraco/Umbraco-CMS",
+  "website": "https://umbraco.com",
+  "documentation": "https://docs.umbraco.com/umbraco-cms",
+  "categories": [
+    "cms"
+  ],
+  "keywords": [
+    "cms",
+    ".net",
+    "asp.net core",
+    "headless cms",
+    "c#",
+    "website"
+  ],
+  "longDescription": "Umbraco is a long-established CMS for the Microsoft .NET ecosystem. Developers model content with document types and compositions, render pages with Razor views or serve content headlessly through the Delivery API, and deploy to any infrastructure that runs .NET on Windows, Linux or macOS. Editors work in a backoffice that supports multilingual content, scheduled publishing, previews, media management and granular permissions.\n\nThe project is led by Umbraco HQ, a Danish company, together with a large community that publishes packages and extensions. The backoffice has been rebuilt with web components and TypeScript, so it can be extended with custom property editors, dashboards and workflows. The CMS core is MIT licensed, while Umbraco HQ sells commercial add-ons such as Umbraco Forms, Deploy and Workflow and runs a hosted Umbraco Cloud. It suits teams already invested in .NET best.",
+  "languages": [
+    "C#",
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "ASP.NET Core 기반의 무료 오픈소스 콘텐츠 관리 시스템으로, 편집자에게는 유연한 백오피스를, 개발자에게는 마크업에 대한 완전한 제어권을 제공합니다. 회사 웹사이트, 인트라넷, 헤드리스 콘텐츠 API를 만드는 .NET 팀에게 자연스러운 선택입니다.",
+      "longDescription": "Umbraco는 Microsoft .NET 생태계에서 오랫동안 자리를 지켜 온 CMS입니다. 개발자는 문서 유형과 컴포지션으로 콘텐츠를 모델링하고, Razor 뷰로 페이지를 렌더링하거나 Delivery API로 헤드리스 방식의 콘텐츠를 제공하며, Windows, Linux, macOS에서 .NET이 돌아가는 어떤 인프라에도 배포할 수 있습니다. 편집자는 다국어 콘텐츠, 예약 발행, 미리보기, 미디어 관리, 세분화된 권한을 지원하는 백오피스에서 작업합니다.\n\n프로젝트는 덴마크 기업 Umbraco HQ가 패키지와 확장 기능을 공개하는 대규모 커뮤니티와 함께 이끌고 있습니다. 백오피스는 웹 컴포넌트와 TypeScript로 새로 만들어져 사용자 정의 속성 편집기, 대시보드, 워크플로로 확장할 수 있습니다. CMS 코어는 MIT 라이선스이며, Umbraco HQ는 Umbraco Forms, Deploy, Workflow 같은 상용 애드온과 호스팅형 Umbraco Cloud를 판매합니다. 이미 .NET에 투자한 팀에 가장 잘 맞습니다.",
+      "keywords": [
+        "cms",
+        ".net",
+        "asp.net core",
+        "헤드리스 cms",
+        "c#",
+        "웹사이트"
+      ],
+      "rationale": ".NET용 대표 오픈소스 CMS로, JavaScript·PHP·Python 기반 CMS가 다루지 못하는 Microsoft 스택 팀을 위한 선택지를 cms 카테고리에 더합니다."
+    },
+    "ja": {
+      "description": "ASP.NET Core 上に構築された無料のオープンソース CMS で、編集者には柔軟な管理画面を、開発者にはマークアップの完全な制御を提供します。企業サイト、イントラネット、ヘッドレスなコンテンツ API を作る .NET チームにとって自然な選択肢です。",
+      "longDescription": "Umbraco は Microsoft .NET エコシステムで長い実績を持つ CMS です。開発者はドキュメントタイプとコンポジションでコンテンツをモデル化し、Razor ビューでページを描画するか Delivery API でヘッドレスにコンテンツを配信し、Windows、Linux、macOS 上で .NET が動くあらゆるインフラにデプロイできます。編集者は、多言語コンテンツ、予約公開、プレビュー、メディア管理、きめ細かな権限設定に対応したバックオフィスで作業します。\n\nプロジェクトはデンマークの企業 Umbraco HQ が、パッケージや拡張機能を公開する大きなコミュニティとともに主導しています。バックオフィスは Web コンポーネントと TypeScript で作り直されており、カスタムのプロパティエディター、ダッシュボード、ワークフローで拡張できます。CMS のコアは MIT ライセンスですが、Umbraco HQ は Umbraco Forms、Deploy、Workflow といった商用アドオンやホスト型の Umbraco Cloud を販売しています。すでに .NET に投資しているチームに最も適しています。",
+      "keywords": [
+        "cms",
+        ".net",
+        "asp.net core",
+        "ヘッドレス cms",
+        "c#",
+        "Web サイト"
+      ],
+      "rationale": ".NET 向けの代表的なオープンソース CMS で、JavaScript、PHP、Python 系の CMS ではカバーできない Microsoft スタックのチーム向けの選択肢を cms カテゴリーに加えます。"
+    },
+    "zh-CN": {
+      "description": "基于 ASP.NET Core 的免费开源内容管理系统，为编辑提供灵活的后台，为开发者提供对页面标记的完全控制。是构建企业网站、内网门户和无头内容 API 的 .NET 团队的自然之选。",
+      "longDescription": "Umbraco 是 Microsoft .NET 生态中历史悠久的 CMS。开发者通过文档类型和组合来建模内容，用 Razor 视图渲染页面，或通过 Delivery API 以无头方式提供内容，并可部署到任何能在 Windows、Linux 或 macOS 上运行 .NET 的基础设施上。编辑在后台中工作，后台支持多语言内容、定时发布、预览、媒体管理和细粒度权限。\n\n该项目由丹麦公司 Umbraco HQ 与一个活跃发布扩展包的庞大社区共同推动。后台已用 Web Components 和 TypeScript 重写，可以通过自定义属性编辑器、仪表板和工作流进行扩展。CMS 核心采用 MIT 许可证，而 Umbraco HQ 销售 Umbraco Forms、Deploy、Workflow 等商业插件，并运营托管服务 Umbraco Cloud。它最适合已经深度使用 .NET 的团队。",
+      "keywords": [
+        "cms",
+        ".net",
+        "asp.net core",
+        "无头 cms",
+        "c#",
+        "网站"
+      ],
+      "rationale": "领先的 .NET 开源 CMS，为 cms 类别补充了面向 Microsoft 技术栈团队的选项，这是 JavaScript、PHP 和 Python 系 CMS 无法覆盖的。"
+    },
+    "es": {
+      "description": "Sistema de gestión de contenidos libre y de código abierto basado en ASP.NET Core, con un backoffice flexible para editores y control total del marcado para desarrolladores. Opción natural para equipos .NET que crean webs corporativas, intranets y APIs de contenido headless.",
+      "longDescription": "Umbraco es un CMS veterano del ecosistema Microsoft .NET. Los desarrolladores modelan el contenido con tipos de documento y composiciones, renderizan páginas con vistas Razor o sirven contenido headless mediante la Delivery API, y despliegan en cualquier infraestructura que ejecute .NET en Windows, Linux o macOS. Los editores trabajan en un backoffice con contenido multilingüe, publicación programada, vistas previas, gestión de medios y permisos detallados.\n\nEl proyecto lo lidera Umbraco HQ, una empresa danesa, junto con una amplia comunidad que publica paquetes y extensiones. El backoffice se ha reconstruido con web components y TypeScript, de modo que se puede ampliar con editores de propiedades, paneles y flujos de trabajo propios. El núcleo del CMS tiene licencia MIT, mientras que Umbraco HQ vende complementos comerciales como Umbraco Forms, Deploy y Workflow, y ofrece el servicio alojado Umbraco Cloud. Encaja mejor en equipos que ya apuestan por .NET.",
+      "keywords": [
+        "cms",
+        ".net",
+        "asp.net core",
+        "cms headless",
+        "c#",
+        "sitio web"
+      ],
+      "rationale": "El principal CMS de código abierto para .NET; aporta a la categoría cms una opción para equipos con stack de Microsoft que los CMS de JavaScript, PHP y Python no cubren."
+    },
+    "de": {
+      "description": "Freies Open-Source-Content-Management-System auf Basis von ASP.NET Core mit flexiblem Backoffice für Redakteure und voller Kontrolle über das Markup für Entwickler. Die naheliegende Wahl für .NET-Teams, die Firmenwebsites, Intranets und Headless-Content-APIs bauen.",
+      "longDescription": "Umbraco ist ein seit Langem etabliertes CMS für das Microsoft-.NET-Ökosystem. Entwickler modellieren Inhalte mit Dokumenttypen und Kompositionen, rendern Seiten mit Razor-Views oder liefern Inhalte headless über die Delivery API aus und deployen auf jede Infrastruktur, die .NET unter Windows, Linux oder macOS ausführt. Redakteure arbeiten in einem Backoffice mit mehrsprachigen Inhalten, zeitgesteuerter Veröffentlichung, Vorschau, Medienverwaltung und fein abgestuften Berechtigungen.\n\nGeführt wird das Projekt vom dänischen Unternehmen Umbraco HQ zusammen mit einer großen Community, die Pakete und Erweiterungen veröffentlicht. Das Backoffice wurde mit Web Components und TypeScript neu gebaut und lässt sich um eigene Property-Editoren, Dashboards und Workflows erweitern. Der CMS-Kern steht unter MIT-Lizenz, während Umbraco HQ kommerzielle Add-ons wie Umbraco Forms, Deploy und Workflow sowie das gehostete Umbraco Cloud verkauft. Am besten passt es zu Teams, die bereits auf .NET setzen.",
+      "keywords": [
+        "CMS",
+        ".NET",
+        "ASP.NET Core",
+        "Headless CMS",
+        "C#",
+        "Website"
+      ],
+      "rationale": "Das führende Open-Source-CMS für .NET; ergänzt die CMS-Kategorie um eine Option für Teams mit Microsoft-Stack, die JavaScript-, PHP- und Python-CMS nicht abdecken."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2013-06-10",
+      "archived": false,
+      "openIssuesCount": 605,
+      "stargazersCount": 5293,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The leading open source CMS for .NET, giving the cms category an option for Microsoft-stack teams that the JavaScript, PHP and Python CMSs do not cover."
+    },
+    "flag": "ok"
+  }
+}

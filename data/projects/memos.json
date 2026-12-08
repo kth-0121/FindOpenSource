@@ -1,0 +1,112 @@
+{
+  "name": "Memos",
+  "slug": "memos",
+  "description": "Lightweight self-hosted note-taking app that collects quick Markdown notes in a personal timeline, with tags, per-note privacy and optional public sharing. For people who want a private, Twitter-like place for everyday thoughts that runs on their own server.",
+  "repository": "https://github.com/usememos/memos",
+  "website": "https://usememos.com",
+  "documentation": "https://usememos.com/docs",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "note-taking",
+    "markdown",
+    "self-hosted",
+    "personal timeline",
+    "journaling",
+    "knowledge capture"
+  ],
+  "longDescription": "Memos is an open source note-taking app built for short, frequent entries rather than long documents. Each memo is written in Markdown and pinned to the day it was created, so notes accumulate into a scrollable timeline that works like a private microblog or journal, and tags tie related thoughts together across days. Everything lives on a server you run, deployed as a single Docker container or binary that keeps its data in one folder.\n\nEach memo can be kept private, shared with other users of the same instance, or published to the web, and multiple people can write side by side while keeping their own memos. Attachments, search, filters and a REST API cover day-to-day use, and the project offers a web clipper, a Telegram bot and an MCP server for feeding notes in from browsers, chat and AI tools. It suits quick capture, logs and lightweight journaling; people who need nested pages, wiki-style document hierarchies or real-time collaborative editing will find it intentionally minimal.",
+  "languages": [
+    "Go",
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "짧은 Markdown 메모를 개인 타임라인에 모아 주는 가벼운 셀프 호스팅 노트 앱으로, 태그, 메모별 공개 범위, 선택적 공개 공유를 지원합니다. 일상의 생각을 기록할 비공개 트위터 같은 공간을 자기 서버에서 운영하고 싶은 사람에게 적합합니다.",
+      "longDescription": "Memos는 긴 문서보다 짧고 자주 쓰는 기록에 맞춰 만든 오픈소스 노트 앱입니다. 각 메모는 Markdown으로 작성되어 작성한 날짜에 고정되므로, 메모가 쌓이면 비공개 마이크로블로그나 일기처럼 스크롤해서 볼 수 있는 타임라인이 되고, 태그는 여러 날에 걸친 관련 생각들을 이어 줍니다. 모든 데이터는 직접 운영하는 서버에 저장되며, 하나의 폴더에 데이터를 보관하는 단일 Docker 컨테이너나 바이너리로 배포됩니다.\n\n메모마다 비공개로 두거나, 같은 인스턴스의 다른 사용자와 공유하거나, 웹에 공개할 수 있고, 여러 사람이 각자의 메모를 유지하면서 함께 쓸 수도 있습니다. 첨부 파일, 검색, 필터, REST API로 일상적인 사용을 지원하며, 브라우저, 채팅, AI 도구에서 메모를 보낼 수 있도록 웹 클리퍼, Telegram 봇, MCP 서버도 제공합니다. 빠른 기록, 로그, 가벼운 일기 쓰기에 잘 맞지만, 중첩 페이지나 위키식 문서 계층, 실시간 공동 편집이 필요한 사람에게는 의도적으로 단순한 도구입니다.",
+      "keywords": [
+        "노트 앱",
+        "markdown",
+        "셀프 호스팅",
+        "개인 타임라인",
+        "일기",
+        "아이디어 기록"
+      ],
+      "rationale": "가장 인기 있는 셀프 호스팅 빠른 메모 앱 중 하나로, 새로 생긴 생산성 카테고리를 여는 프로젝트이며 카탈로그의 위키나 CMS 프로젝트와 겹치지 않습니다."
+    },
+    "ja": {
+      "description": "短い Markdown メモを個人のタイムラインに集める、軽量なセルフホスト型ノートアプリです。タグ、メモごとの公開範囲、任意の公開共有に対応し、日々の考えを書き留める非公開の Twitter のような場所を自分のサーバーで持ちたい人向けです。",
+      "longDescription": "Memos は、長い文書ではなく短く頻繁な書き込みのために作られたオープンソースのノートアプリです。各メモは Markdown で書かれ、作成した日に紐づくため、メモが増えるにつれて非公開のマイクロブログや日記のようにスクロールして振り返れるタイムラインになり、タグが日をまたいで関連する考えをつなぎます。データはすべて自分で運用するサーバーに置かれ、1つのフォルダーにデータをまとめる単一の Docker コンテナまたはバイナリとしてデプロイできます。\n\nメモごとに非公開にする、同じインスタンスの他のユーザーと共有する、Web に公開する、を選べ、複数人がそれぞれ自分のメモを持ちながら並んで書くこともできます。添付ファイル、検索、フィルター、REST API が日常の利用を支え、ブラウザー、チャット、AI ツールからメモを取り込むための Web クリッパー、Telegram ボット、MCP サーバーも提供されています。素早いメモ、ログ、気軽な日記には向いていますが、入れ子のページや Wiki のような文書階層、リアルタイムの共同編集を求める人には意図的にミニマルな作りです。",
+      "keywords": [
+        "メモアプリ",
+        "markdown",
+        "セルフホスト",
+        "個人タイムライン",
+        "日記",
+        "アイデア記録"
+      ],
+      "rationale": "最も人気のあるセルフホスト型クイックメモアプリのひとつで、新設の生産性カテゴリーの起点となるプロジェクトです。カタログ内の Wiki や CMS とは重なりません。"
+    },
+    "zh-CN": {
+      "description": "一款轻量的自托管笔记应用，把简短的 Markdown 笔记汇集到个人时间线中，支持标签、按条设置隐私以及可选的公开分享。适合想在自己的服务器上拥有一个私密的、类似推特的空间来记录日常想法的人。",
+      "longDescription": "Memos 是一款开源笔记应用，专为简短而频繁的记录设计，而不是长篇文档。每条 memo 用 Markdown 书写，并固定在创建当天，因此笔记会积累成一条可以滚动回顾的时间线，像私人微博或日记一样；标签则把不同日期里相关的想法串联起来。所有数据都存放在你自己运行的服务器上，可以用单个 Docker 容器或二进制文件部署，数据集中在一个文件夹里。\n\n每条 memo 可以设为私密、分享给同一实例的其他用户，或公开到网上；多人可以在同一处书写，同时各自保留自己的 memo。附件、搜索、筛选和 REST API 覆盖了日常使用，项目还提供网页剪藏插件、Telegram 机器人和 MCP 服务器，方便从浏览器、聊天工具和 AI 工具写入笔记。它适合快速记录、日志和轻量日记；如果需要嵌套页面、维基式的文档层级或实时协同编辑，它刻意保持的简洁会显得不够用。",
+      "keywords": [
+        "笔记应用",
+        "markdown",
+        "自托管",
+        "个人时间线",
+        "日记",
+        "灵感记录"
+      ],
+      "rationale": "最受欢迎的自托管快速笔记应用之一，是新设立的效率与协作分类的开篇项目，与目录中的维基和 CMS 项目没有重叠。"
+    },
+    "es": {
+      "description": "App ligera de notas autoalojada que reúne notas breves en Markdown en una línea de tiempo personal, con etiquetas, privacidad por nota y publicación opcional. Para quien quiere un espacio privado al estilo de Twitter para sus ideas diarias en su propio servidor.",
+      "longDescription": "Memos es una aplicación de notas de código abierto pensada para entradas cortas y frecuentes, no para documentos largos. Cada memo se escribe en Markdown y queda asociado al día en que se creó, de modo que las notas forman una línea de tiempo que se recorre como un microblog privado o un diario, y las etiquetas conectan ideas relacionadas a lo largo de los días. Todo vive en un servidor propio, desplegado como un único contenedor Docker o binario que guarda sus datos en una sola carpeta.\n\nCada memo puede ser privado, compartirse con otros usuarios de la misma instancia o publicarse en la web, y varias personas pueden escribir en paralelo conservando cada una sus propios memos. Adjuntos, búsqueda, filtros y una API REST cubren el uso diario, y el proyecto ofrece un web clipper, un bot de Telegram y un servidor MCP para añadir notas desde el navegador, el chat o herramientas de IA. Es ideal para capturas rápidas, registros y diarios ligeros; quien necesite páginas anidadas, jerarquías de documentos tipo wiki o edición colaborativa en tiempo real lo encontrará deliberadamente minimalista.",
+      "keywords": [
+        "toma de notas",
+        "markdown",
+        "autoalojado",
+        "línea de tiempo personal",
+        "diario",
+        "captura de ideas"
+      ],
+      "rationale": "Una de las apps de notas rápidas autoalojadas más populares; inaugura la nueva categoría de productividad y no se solapa con los wikis ni los CMS del catálogo."
+    },
+    "de": {
+      "description": "Schlanke, selbst gehostete Notiz-App, die kurze Markdown-Notizen in einer persönlichen Timeline sammelt, mit Tags, Sichtbarkeit pro Notiz und optionaler Veröffentlichung. Für alle, die einen privaten, Twitter-ähnlichen Ort für Alltagsgedanken auf dem eigenen Server wollen.",
+      "longDescription": "Memos ist eine quelloffene Notiz-App für kurze, häufige Einträge statt langer Dokumente. Jedes Memo wird in Markdown geschrieben und dem Tag seiner Entstehung zugeordnet, sodass sich die Notizen zu einer Timeline fügen, die man wie einen privaten Microblog oder ein Tagebuch durchscrollt; Tags verbinden zusammengehörige Gedanken über mehrere Tage hinweg. Alle Daten liegen auf einem selbst betriebenen Server, bereitgestellt als einzelner Docker-Container oder einzelnes Binary, das seine Daten in einem Ordner hält.\n\nJedes Memo kann privat bleiben, mit anderen Nutzern derselben Instanz geteilt oder im Web veröffentlicht werden, und mehrere Personen können nebeneinander schreiben und behalten dabei ihre eigenen Memos. Anhänge, Suche, Filter und eine REST-API decken den Alltag ab; dazu bietet das Projekt einen Web-Clipper, einen Telegram-Bot und einen MCP-Server, um Notizen aus Browser, Chat und KI-Werkzeugen einzuspeisen. Es eignet sich für schnelles Festhalten, Protokolle und leichtes Journaling; wer verschachtelte Seiten, Wiki-artige Dokumenthierarchien oder kollaboratives Echtzeit-Editing braucht, findet es bewusst minimalistisch.",
+      "keywords": [
+        "Notizen",
+        "markdown",
+        "Self-Hosting",
+        "persönliche Timeline",
+        "Journaling",
+        "Ideen festhalten"
+      ],
+      "rationale": "Eine der beliebtesten selbst gehosteten Apps für schnelle Notizen; sie eröffnet die neue Produktivitätskategorie und überschneidet sich nicht mit den Wikis und CMS im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2021-12-08",
+      "archived": false,
+      "openIssuesCount": 96,
+      "stargazersCount": 64927,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most popular self-hosted quick-note apps; it anchors the new productivity category and does not overlap with the catalog's wiki or CMS projects."
+    },
+    "flag": "ok"
+  }
+}

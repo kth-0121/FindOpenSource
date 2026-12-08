@@ -1,0 +1,111 @@
+{
+  "name": "Rust",
+  "slug": "rust",
+  "description": "Systems programming language focused on memory safety, performance and fearless concurrency without a garbage collector. This repository holds the rustc compiler, standard library and documentation, for developers writing fast, reliable software.",
+  "repository": "https://github.com/rust-lang/rust",
+  "website": "https://www.rust-lang.org",
+  "documentation": "https://doc.rust-lang.org/book/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "programming language",
+    "compiler",
+    "memory safety",
+    "systems programming",
+    "concurrency",
+    "cargo"
+  ],
+  "longDescription": "Rust is a compiled systems programming language that aims to give C and C++ level performance and control while ruling out whole categories of memory bugs at compile time. Its ownership and borrowing rules let the compiler verify that references are valid and that data is not shared unsafely between threads, so programs avoid use-after-free errors and data races without needing a garbage collector. The project is developed by the open Rust Project, with the Rust Foundation providing organizational support.\n\nThis repository contains rustc, the standard library, rustdoc and the official books; the Cargo build tool and package manager, rustup and crates.io surround it as part of the standard toolchain. Rust is used for command-line tools, web services, embedded firmware, WebAssembly, operating system components and performance-critical parts of larger systems. Learning the borrow checker takes time, compile times on large projects can be long, and code that must bypass the compiler's guarantees has to use explicitly marked unsafe blocks. The code is dual-licensed under MIT and Apache-2.0.",
+  "languages": [
+    "Rust"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "가비지 컬렉터 없이 메모리 안전성, 성능, 안전한 동시성을 추구하는 시스템 프로그래밍 언어입니다. 이 저장소에는 rustc 컴파일러, 표준 라이브러리, 문서가 들어 있으며, 빠르고 신뢰할 수 있는 소프트웨어를 만드는 개발자를 위한 언어입니다.",
+      "longDescription": "Rust는 C와 C++ 수준의 성능과 제어력을 제공하면서도 여러 부류의 메모리 버그를 컴파일 시점에 원천 차단하는 것을 목표로 하는 컴파일형 시스템 프로그래밍 언어입니다. 소유권과 빌림 규칙 덕분에 컴파일러가 참조의 유효성과 스레드 간 데이터 공유의 안전성을 검증할 수 있어, 가비지 컬렉터 없이도 해제 후 사용(use-after-free) 오류와 데이터 경쟁을 피할 수 있습니다. 개방형 조직인 Rust Project가 개발하며, Rust Foundation이 조직 차원의 지원을 맡고 있습니다.\n\n이 저장소에는 rustc, 표준 라이브러리, rustdoc, 공식 도서가 들어 있고, 빌드 도구이자 패키지 관리자인 Cargo, rustup, crates.io가 표준 툴체인으로 함께 제공됩니다. 명령줄 도구, 웹 서비스, 임베디드 펌웨어, WebAssembly, 운영체제 구성 요소, 대형 시스템의 성능이 중요한 부분 등에 쓰입니다. 빌림 검사기에 익숙해지기까지 시간이 걸리고, 대형 프로젝트에서는 컴파일 시간이 길어질 수 있으며, 컴파일러의 보장을 우회해야 하는 코드는 명시적으로 표시한 unsafe 블록을 써야 합니다. 코드는 MIT와 Apache-2.0 이중 라이선스로 배포됩니다.",
+      "keywords": [
+        "프로그래밍 언어",
+        "컴파일러",
+        "메모리 안전성",
+        "시스템 프로그래밍",
+        "동시성",
+        "cargo"
+      ],
+      "rationale": "메모리 안전한 시스템 프로그래밍을 대표하는 언어로, 카탈로그의 많은 Rust 기반 도구의 토대입니다. 개발자 도구 카테고리의 핵심 항목입니다."
+    },
+    "ja": {
+      "description": "ガベージコレクターなしでメモリ安全性、性能、安全な並行性を実現するシステムプログラミング言語です。このリポジトリには rustc コンパイラ、標準ライブラリ、ドキュメントが含まれ、高速で信頼性の高いソフトウェアを書く開発者向けです。",
+      "longDescription": "Rust は、C や C++ に匹敵する性能と制御性を提供しつつ、さまざまな種類のメモリバグをコンパイル時に排除することを目指したコンパイル型のシステムプログラミング言語です。所有権と借用のルールにより、参照が有効であることやスレッド間でデータが安全でない形で共有されていないことをコンパイラが検証できるため、ガベージコレクターなしで解放後使用（use-after-free）やデータ競合を防げます。開発はオープンな Rust Project が担い、Rust Foundation が組織面で支えています。\n\nこのリポジトリには rustc、標準ライブラリ、rustdoc、公式ドキュメントの書籍が含まれ、ビルドツール兼パッケージマネージャーの Cargo、rustup、crates.io が標準ツールチェーンとして周囲を固めています。コマンドラインツール、Web サービス、組み込みファームウェア、WebAssembly、OS のコンポーネント、大規模システムの性能が重要な部分などに使われています。借用チェッカーに慣れるには時間がかかり、大きなプロジェクトではコンパイルに時間がかかることもあります。コンパイラの保証を回避する必要があるコードは、明示的に unsafe と記したブロックで書く必要があります。コードは MIT と Apache-2.0 のデュアルライセンスです。",
+      "keywords": [
+        "プログラミング言語",
+        "コンパイラ",
+        "メモリ安全性",
+        "システムプログラミング",
+        "並行処理",
+        "cargo"
+      ],
+      "rationale": "メモリ安全なシステムプログラミングを代表する言語で、カタログ内の多くの Rust 製ツールの土台です。開発者ツールカテゴリの中核となる項目です。"
+    },
+    "zh-CN": {
+      "description": "一门注重内存安全、性能和无畏并发、且无需垃圾回收器的系统编程语言。本仓库包含 rustc 编译器、标准库和文档，适合编写高速、可靠软件的开发者。",
+      "longDescription": "Rust 是一门编译型系统编程语言，目标是在提供 C/C++ 级别性能与控制力的同时，在编译期杜绝多类内存错误。借助所有权与借用规则，编译器能够验证引用始终有效、数据不会在线程间被不安全地共享，因此程序无需垃圾回收器也能避免释放后使用（use-after-free）和数据竞争。该语言由开放的 Rust Project 开发，Rust Foundation 提供组织层面的支持。\n\n本仓库包含 rustc、标准库、rustdoc 以及官方书籍；构建工具兼包管理器 Cargo、rustup 和 crates.io 则作为标准工具链的一部分配套提供。Rust 被用于命令行工具、Web 服务、嵌入式固件、WebAssembly、操作系统组件，以及大型系统中对性能要求极高的部分。掌握借用检查器需要时间，大型项目的编译时间可能较长；需要绕开编译器保证的代码必须写在显式标注的 unsafe 块中。代码采用 MIT 与 Apache-2.0 双许可证。",
+      "keywords": [
+        "编程语言",
+        "编译器",
+        "内存安全",
+        "系统编程",
+        "并发",
+        "cargo"
+      ],
+      "rationale": "内存安全系统编程的代表性语言，是目录中众多 Rust 工具的基础，属于开发者工具分类的核心条目。"
+    },
+    "es": {
+      "description": "Lenguaje de programación de sistemas centrado en la seguridad de memoria, el rendimiento y la concurrencia sin miedo, sin recolector de basura. Este repositorio contiene el compilador rustc, la biblioteca estándar y la documentación, para quien escribe software rápido y fiable.",
+      "longDescription": "Rust es un lenguaje compilado de programación de sistemas que busca ofrecer el rendimiento y el control de C y C++ eliminando en tiempo de compilación categorías enteras de errores de memoria. Sus reglas de propiedad y préstamo permiten al compilador verificar que las referencias son válidas y que los datos no se comparten de forma insegura entre hilos, de modo que los programas evitan errores de uso tras liberación y condiciones de carrera sin necesidad de recolector de basura. Lo desarrolla el Rust Project, una organización abierta, con el apoyo organizativo de la Rust Foundation.\n\nEste repositorio contiene rustc, la biblioteca estándar, rustdoc y los libros oficiales; la herramienta de compilación y gestor de paquetes Cargo, rustup y crates.io completan la cadena de herramientas estándar. Rust se usa en herramientas de línea de comandos, servicios web, firmware embebido, WebAssembly, componentes de sistemas operativos y partes críticas en rendimiento de sistemas mayores. Dominar el borrow checker lleva tiempo, la compilación de proyectos grandes puede ser lenta y el código que necesita saltarse las garantías del compilador debe ir en bloques unsafe marcados explícitamente. El código tiene doble licencia MIT y Apache-2.0.",
+      "keywords": [
+        "lenguaje de programación",
+        "compilador",
+        "seguridad de memoria",
+        "programación de sistemas",
+        "concurrencia",
+        "cargo"
+      ],
+      "rationale": "El lenguaje de referencia para la programación de sistemas con seguridad de memoria y la base de muchas herramientas Rust del catálogo; una entrada central de herramientas para desarrolladores."
+    },
+    "de": {
+      "description": "Systemprogrammiersprache mit Fokus auf Speichersicherheit, Performance und furchtloser Nebenläufigkeit, ganz ohne Garbage Collector. Dieses Repository enthält den Compiler rustc, die Standardbibliothek und die Dokumentation, für Entwickler schneller, zuverlässiger Software.",
+      "longDescription": "Rust ist eine kompilierte Systemprogrammiersprache, die Performance und Kontrolle auf dem Niveau von C und C++ bieten und dabei ganze Klassen von Speicherfehlern schon beim Kompilieren ausschließen will. Dank der Regeln für Ownership und Borrowing kann der Compiler prüfen, dass Referenzen gültig sind und Daten nicht unsicher zwischen Threads geteilt werden. So vermeiden Programme Use-after-free-Fehler und Data Races, ohne einen Garbage Collector zu benötigen. Entwickelt wird die Sprache vom offenen Rust Project, organisatorisch unterstützt von der Rust Foundation.\n\nDieses Repository enthält rustc, die Standardbibliothek, rustdoc und die offiziellen Bücher; das Build-Tool und der Paketmanager Cargo, rustup und crates.io bilden zusammen damit die Standard-Toolchain. Rust wird für Kommandozeilentools, Webdienste, Embedded-Firmware, WebAssembly, Betriebssystemkomponenten und performancekritische Teile größerer Systeme eingesetzt. Der Umgang mit dem Borrow Checker will gelernt sein, große Projekte können lange kompilieren, und Code, der die Garantien des Compilers umgehen muss, gehört in ausdrücklich gekennzeichnete unsafe-Blöcke. Der Code steht unter einer Doppellizenz aus MIT und Apache-2.0.",
+      "keywords": [
+        "Programmiersprache",
+        "Compiler",
+        "Speichersicherheit",
+        "Systemprogrammierung",
+        "Nebenläufigkeit",
+        "cargo"
+      ],
+      "rationale": "Die maßgebliche Sprache für speichersichere Systemprogrammierung und Grundlage vieler Rust-Werkzeuge im Katalog; ein zentraler Eintrag der Entwicklerwerkzeuge."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2010-06-16",
+      "archived": false,
+      "openIssuesCount": 12670,
+      "stargazersCount": 122511,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The defining memory-safe systems language and the foundation for many Rust-based tools in this catalog; a core developer-tools entry."
+    },
+    "flag": "ok"
+  }
+}

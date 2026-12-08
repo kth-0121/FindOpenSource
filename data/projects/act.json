@@ -1,0 +1,117 @@
+{
+  "name": "act",
+  "slug": "act",
+  "description": "Command-line tool that runs GitHub Actions workflows locally in Docker containers, so you can test changes to .github/workflows without committing and pushing. For developers and DevOps engineers who want faster CI feedback or a local task runner.",
+  "repository": "https://github.com/nektos/act",
+  "website": "https://nektosact.com",
+  "documentation": "https://nektosact.com/introduction.html",
+  "categories": [
+    "devops",
+    "developer-tools"
+  ],
+  "keywords": [
+    "github actions",
+    "ci/cd",
+    "local testing",
+    "docker",
+    "workflows",
+    "cli"
+  ],
+  "longDescription": "act reads the workflow files in a repository's .github/workflows directory and executes them on your own machine. It works out the jobs and their dependencies, pulls or builds the container images the steps need through the Docker API, and runs each job in a container with environment variables and a filesystem layout modeled on GitHub's hosted runners. The result is that a broken workflow can be debugged in seconds rather than through a cycle of commit, push and wait, and existing workflows can double as a local task runner in place of a Makefile.\n\nYou can list jobs, trigger specific events with custom payloads, run a single job, pass secrets and variables, and choose which runner image maps to each runs-on label, from small images to large ones that mirror much of GitHub's tooling. It requires Docker or a compatible engine. Parity with GitHub is good but not complete: some contexts and platform features behave differently or are missing, and macOS and Windows runners are not emulated, so a green local run does not guarantee a green run on GitHub.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/nektos/act"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "GitHub Actions 워크플로를 Docker 컨테이너에서 로컬로 실행하는 명령줄 도구로, 커밋하고 푸시하지 않고도 .github/workflows 변경을 시험해 볼 수 있습니다. 더 빠른 CI 피드백이나 로컬 작업 실행기가 필요한 개발자와 DevOps 엔지니어를 위한 도구입니다.",
+      "longDescription": "act는 저장소의 .github/workflows 디렉터리에 있는 워크플로 파일을 읽어 내 컴퓨터에서 실행합니다. 작업과 그 의존 관계를 파악하고, 각 단계에 필요한 컨테이너 이미지를 Docker API로 내려받거나 빌드한 다음, GitHub 호스팅 러너를 본뜬 환경 변수와 파일 시스템 구조를 갖춘 컨테이너에서 각 작업을 실행합니다. 덕분에 고장 난 워크플로를 커밋, 푸시, 대기를 반복하지 않고 몇 초 만에 디버깅할 수 있고, 기존 워크플로를 Makefile 대신 로컬 작업 실행기로 활용할 수도 있습니다.\n\n작업 목록을 보고, 사용자 지정 페이로드로 특정 이벤트를 발생시키고, 작업 하나만 실행하고, 시크릿과 변수를 전달하고, runs-on 레이블마다 어떤 러너 이미지를 쓸지 정할 수 있습니다. 이미지는 작은 것부터 GitHub의 도구 대부분을 갖춘 큰 것까지 고를 수 있습니다. Docker 또는 호환 엔진이 필요합니다. GitHub과의 호환성은 좋지만 완벽하지는 않습니다. 일부 컨텍스트와 플랫폼 기능은 다르게 동작하거나 빠져 있고, macOS와 Windows 러너는 에뮬레이션하지 않으므로 로컬에서 성공했다고 GitHub에서도 반드시 성공하는 것은 아닙니다.",
+      "keywords": [
+        "github actions",
+        "ci/cd",
+        "로컬 테스트",
+        "docker",
+        "워크플로",
+        "cli"
+      ],
+      "rationale": "GitHub Actions 워크플로를 로컬에서 실행하는 사실상의 표준 도구로, 카탈로그에 겹치는 항목이 없고 CI를 다루는 많은 팀에 실질적인 도움이 됩니다."
+    },
+    "ja": {
+      "description": "GitHub Actions のワークフローを Docker コンテナ内でローカル実行するコマンドラインツールで、コミットやプッシュをせずに .github/workflows の変更を試せます。CI のフィードバックを速くしたい人や、ローカルのタスクランナーが欲しい開発者・DevOps エンジニア向けです。",
+      "longDescription": "act はリポジトリの .github/workflows ディレクトリにあるワークフローファイルを読み込み、手元のマシンで実行します。ジョブとその依存関係を解析し、各ステップに必要なコンテナイメージを Docker API 経由で取得またはビルドしたうえで、GitHub ホストランナーを模した環境変数とファイルシステム構成のコンテナで各ジョブを実行します。そのため、壊れたワークフローをコミット、プッシュ、待機の繰り返しではなく数秒でデバッグでき、既存のワークフローを Makefile の代わりにローカルのタスクランナーとして使うこともできます。\n\nジョブの一覧表示、独自ペイロードによる特定イベントの発火、単一ジョブの実行、シークレットや変数の受け渡し、runs-on ラベルごとに使うランナーイメージの指定ができ、イメージは小さなものから GitHub のツール群を広く備えた大きなものまで選べます。Docker または互換エンジンが必要です。GitHub との互換性は高いものの完全ではなく、一部のコンテキストやプラットフォーム機能は挙動が異なるか未対応で、macOS や Windows のランナーはエミュレートされません。ローカルで成功しても GitHub 上で成功するとは限りません。",
+      "keywords": [
+        "github actions",
+        "ci/cd",
+        "ローカルテスト",
+        "docker",
+        "ワークフロー",
+        "cli"
+      ],
+      "rationale": "GitHub Actions のワークフローをローカル実行する事実上の定番ツールで、カタログに重なる項目がなく、CI を扱う多くのチームに実用的な価値があります。"
+    },
+    "zh-CN": {
+      "description": "在本地 Docker 容器中运行 GitHub Actions 工作流的命令行工具，无需提交和推送就能测试 .github/workflows 的改动。适合想要更快获得 CI 反馈或需要本地任务运行器的开发者和 DevOps 工程师。",
+      "longDescription": "act 会读取仓库 .github/workflows 目录中的工作流文件，并在你自己的机器上执行。它会分析各个作业及其依赖关系，通过 Docker API 拉取或构建步骤所需的容器镜像，然后在容器中运行每个作业，环境变量和文件系统布局都参照 GitHub 托管运行器设置。这样一来，出问题的工作流可以在几秒内完成调试，而不必反复提交、推送、等待；现有的工作流还可以代替 Makefile，充当本地任务运行器。\n\n你可以列出作业、用自定义负载触发特定事件、只运行单个作业、传入密钥和变量，并为每个 runs-on 标签指定使用的运行器镜像，镜像从小型到包含 GitHub 大部分工具的大型版本都有。它需要 Docker 或兼容的容器引擎。与 GitHub 的兼容性不错但并不完全：部分上下文和平台功能表现不同或缺失，也不会模拟 macOS 和 Windows 运行器，因此本地运行通过并不保证在 GitHub 上也能通过。",
+      "keywords": [
+        "github actions",
+        "ci/cd",
+        "本地测试",
+        "docker",
+        "工作流",
+        "cli"
+      ],
+      "rationale": "在本地运行 GitHub Actions 工作流的事实标准工具，目录中没有重叠项目，对大量使用 CI 的团队有切实帮助。"
+    },
+    "es": {
+      "description": "Herramienta de línea de comandos que ejecuta en local, dentro de contenedores Docker, los workflows de GitHub Actions para probar cambios en .github/workflows sin hacer commit ni push. Para desarrolladores y equipos DevOps que quieren feedback de CI más rápido.",
+      "longDescription": "act lee los archivos de workflow del directorio .github/workflows de un repositorio y los ejecuta en tu propia máquina. Determina los jobs y sus dependencias, descarga o construye mediante la API de Docker las imágenes de contenedor que necesitan los pasos y ejecuta cada job en un contenedor con variables de entorno y una estructura de archivos que imitan los runners alojados de GitHub. Así, un workflow roto puede depurarse en segundos en lugar de con ciclos de commit, push y espera, y los workflows existentes pueden servir además como ejecutor de tareas local en lugar de un Makefile.\n\nPermite listar jobs, disparar eventos concretos con payloads propios, ejecutar un solo job, pasar secretos y variables y elegir qué imagen de runner corresponde a cada etiqueta runs-on, desde imágenes pequeñas hasta otras grandes que reproducen buena parte de las herramientas de GitHub. Necesita Docker o un motor compatible. La paridad con GitHub es buena pero no total: algunos contextos y funciones de la plataforma se comportan distinto o faltan, y no emula runners de macOS ni de Windows, así que un resultado verde en local no garantiza uno verde en GitHub.",
+      "keywords": [
+        "github actions",
+        "ci/cd",
+        "pruebas locales",
+        "docker",
+        "workflows",
+        "cli"
+      ],
+      "rationale": "La herramienta de referencia para ejecutar workflows de GitHub Actions en local; no se solapa con nada del catálogo y resulta útil para los muchos equipos que trabajan con CI."
+    },
+    "de": {
+      "description": "Kommandozeilenwerkzeug, das GitHub-Actions-Workflows lokal in Docker-Containern ausführt, damit sich Änderungen an .github/workflows ohne Commit und Push testen lassen. Für Entwickler und DevOps-Teams, die schnelleres CI-Feedback oder einen lokalen Task-Runner wollen.",
+      "longDescription": "act liest die Workflow-Dateien im Verzeichnis .github/workflows eines Repositorys und führt sie auf dem eigenen Rechner aus. Es ermittelt die Jobs und ihre Abhängigkeiten, lädt oder baut über die Docker-API die Container-Images, die die Schritte benötigen, und führt jeden Job in einem Container aus, dessen Umgebungsvariablen und Dateisystem den gehosteten Runnern von GitHub nachempfunden sind. So lässt sich ein kaputter Workflow in Sekunden debuggen statt in Runden aus Commit, Push und Warten, und vorhandene Workflows können zugleich als lokaler Task-Runner anstelle eines Makefiles dienen.\n\nMan kann Jobs auflisten, bestimmte Events mit eigenen Payloads auslösen, einen einzelnen Job starten, Secrets und Variablen übergeben und festlegen, welches Runner-Image zu welchem runs-on-Label gehört, von kleinen Images bis zu großen, die einen Großteil der GitHub-Werkzeuge abbilden. Benötigt wird Docker oder eine kompatible Engine. Die Übereinstimmung mit GitHub ist gut, aber nicht vollständig: Manche Kontexte und Plattformfunktionen verhalten sich anders oder fehlen, und macOS- sowie Windows-Runner werden nicht emuliert. Ein grüner lokaler Lauf garantiert also keinen grünen Lauf auf GitHub.",
+      "keywords": [
+        "github actions",
+        "CI/CD",
+        "lokales Testen",
+        "docker",
+        "Workflows",
+        "cli"
+      ],
+      "rationale": "Das Standardwerkzeug, um GitHub-Actions-Workflows lokal auszuführen; ohne Überschneidung im Katalog und für die vielen Teams, die mit CI arbeiten, von echtem Nutzen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2019-01-02",
+      "archived": false,
+      "openIssuesCount": 310,
+      "stargazersCount": 72889,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The go-to tool for running GitHub Actions workflows locally; it has no overlap in the catalog and helps the many teams that work with CI."
+    },
+    "flag": "ok"
+  }
+}

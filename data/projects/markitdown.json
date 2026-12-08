@@ -1,0 +1,115 @@
+{
+  "name": "MarkItDown",
+  "slug": "markitdown",
+  "description": "Lightweight Python library and CLI from Microsoft that converts PDF, Word, PowerPoint, Excel, HTML, EPUB, images, audio and more into Markdown that LLMs read well. For developers preparing documents for RAG, indexing and text analysis pipelines.",
+  "repository": "https://github.com/microsoft/markitdown",
+  "categories": [
+    "ai",
+    "developer-tools"
+  ],
+  "keywords": [
+    "markdown",
+    "document conversion",
+    "pdf",
+    "llm",
+    "python",
+    "rag"
+  ],
+  "longDescription": "MarkItDown converts a wide range of files into Markdown, a format language models handle well because it keeps headings, lists, tables and links while staying close to plain text and token-efficient. It reads PDF, Word, PowerPoint and Excel documents, HTML, CSV, JSON and XML, EPUB books, ZIP archives whose contents it walks through, and YouTube URLs, and it can extract metadata from images and audio. It works both as a command-line tool that writes Markdown to standard output or a file and as a Python library.\n\nFormat support is split into optional dependency groups so installs stay small. It can call an LLM client to describe images, use Azure Document Intelligence or Content Understanding for harder documents, and load third-party plugins such as an OCR plugin. It suits ingestion steps in RAG and search pipelines where speed and simplicity matter more than faithful layout. Its output is meant for machines rather than polished human reading, image captioning and transcription rely on external services, and because it runs with the privileges of the calling process, untrusted inputs need care. It is still on 0.1.x releases.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "markitdown"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "PDF, Word, PowerPoint, Excel, HTML, EPUB, 이미지, 오디오 등을 LLM이 잘 읽는 Markdown으로 변환하는 Microsoft의 가벼운 Python 라이브러리이자 CLI입니다. RAG, 색인, 텍스트 분석 파이프라인에 넣을 문서를 준비하는 개발자를 위한 도구입니다.",
+      "longDescription": "MarkItDown은 다양한 파일을 Markdown으로 변환합니다. Markdown은 제목, 목록, 표, 링크를 유지하면서도 일반 텍스트에 가깝고 토큰 효율이 좋아 언어 모델이 잘 다루는 형식입니다. PDF, Word, PowerPoint, Excel 문서, HTML, CSV, JSON, XML, EPUB 책, 내부 파일을 차례로 처리하는 ZIP 압축 파일, YouTube URL을 읽을 수 있고, 이미지와 오디오에서 메타데이터를 추출할 수 있습니다. Markdown을 표준 출력이나 파일로 쓰는 명령줄 도구로도, Python 라이브러리로도 쓸 수 있습니다.\n\n형식별 지원은 선택적 의존성 그룹으로 나뉘어 있어 설치를 가볍게 유지할 수 있습니다. 이미지 설명을 위해 LLM 클라이언트를 호출하거나, 까다로운 문서에는 Azure Document Intelligence나 Content Understanding을 쓰고, OCR 플러그인 같은 서드파티 플러그인을 불러올 수도 있습니다. 정확한 레이아웃 재현보다 속도와 단순함이 중요한 RAG·검색 파이프라인의 수집 단계에 잘 맞습니다. 출력은 사람이 읽기 좋게 다듬은 문서가 아니라 기계용이며, 이미지 캡션과 음성 전사는 외부 서비스에 의존합니다. 또한 호출한 프로세스의 권한으로 실행되므로 신뢰할 수 없는 입력은 주의해서 다뤄야 합니다. 아직 0.1.x 버전대입니다.",
+      "keywords": [
+        "markdown",
+        "문서 변환",
+        "pdf",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "LLM 파이프라인용으로 인기 있는 간결한 파일-Markdown 변환기입니다. Docling과 겹치지만 더 가볍고 단순해 유용한 대안이 됩니다."
+    },
+    "ja": {
+      "description": "PDF、Word、PowerPoint、Excel、HTML、EPUB、画像、音声などを LLM が読みやすい Markdown に変換する、Microsoft の軽量な Python ライブラリ兼 CLI です。RAG やインデックス作成、テキスト分析のパイプライン向けに文書を準備する開発者向けです。",
+      "longDescription": "MarkItDown は、さまざまなファイルを Markdown に変換します。Markdown は見出し、リスト、表、リンクを保ちながらプレーンテキストに近く、トークン効率も良いため、言語モデルが扱いやすい形式です。PDF、Word、PowerPoint、Excel の文書、HTML、CSV、JSON、XML、EPUB の書籍、中身を順に処理する ZIP アーカイブ、YouTube の URL を読み込め、画像や音声からメタデータも取り出せます。Markdown を標準出力やファイルに書き出すコマンドラインツールとしても、Python ライブラリとしても使えます。\n\n形式ごとのサポートはオプションの依存関係グループに分かれているため、インストールを小さく保てます。画像の説明に LLM クライアントを呼び出したり、難しい文書には Azure Document Intelligence や Content Understanding を使ったり、OCR プラグインなどのサードパーティ製プラグインを読み込んだりもできます。レイアウトの忠実な再現よりも速さと手軽さが重要な、RAG や検索パイプラインの取り込み工程に向いています。出力は人が読むための整った文書ではなく機械向けで、画像キャプションや文字起こしは外部サービスに依存します。また呼び出し元プロセスの権限で動作するため、信頼できない入力には注意が必要です。まだ 0.1.x のリリースです。",
+      "keywords": [
+        "markdown",
+        "文書変換",
+        "pdf",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "LLM パイプライン向けに人気のある、最小限のファイル→Markdown 変換ツールです。Docling と重なりますが、より軽量でシンプルなため有用な代替になります。"
+    },
+    "zh-CN": {
+      "description": "微软推出的轻量级 Python 库和命令行工具，可将 PDF、Word、PowerPoint、Excel、HTML、EPUB、图片、音频等转换为 LLM 易于读取的 Markdown，适合为 RAG、索引和文本分析流水线准备文档的开发者。",
+      "longDescription": "MarkItDown 能把各种文件转换为 Markdown。Markdown 保留了标题、列表、表格和链接，同时又接近纯文本、节省 token，因此语言模型处理起来很顺手。它可以读取 PDF、Word、PowerPoint、Excel 文档，HTML、CSV、JSON 和 XML，EPUB 电子书，会逐个处理其中文件的 ZIP 压缩包，以及 YouTube 链接，还能从图片和音频中提取元数据。它既可以作为把 Markdown 输出到标准输出或文件的命令行工具使用，也可以作为 Python 库调用。\n\n各种格式的支持被拆分为可选依赖组，安装体积可以保持很小。它可以调用 LLM 客户端为图片生成描述，对较难处理的文档使用 Azure Document Intelligence 或 Content Understanding，并能加载 OCR 插件等第三方插件。它适合 RAG 和搜索流水线的数据接入环节，在这些场景中速度和简单比还原版式更重要。它的输出面向机器而不是供人阅读的精排文档，图片描述和语音转写依赖外部服务；而且它以调用进程的权限运行，处理不可信输入时需要小心。目前仍处于 0.1.x 版本。",
+      "keywords": [
+        "markdown",
+        "文档转换",
+        "pdf",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "面向 LLM 流水线的热门极简文件转 Markdown 工具；与 Docling 有重叠，但更轻量、更简单，是有用的替代选择。"
+    },
+    "es": {
+      "description": "Biblioteca y CLI ligera de Python de Microsoft que convierte PDF, Word, PowerPoint, Excel, HTML, EPUB, imágenes, audio y más a Markdown fácil de leer para los LLM. Para desarrolladores que preparan documentos para RAG, indexación y análisis de texto.",
+      "longDescription": "MarkItDown convierte una gran variedad de archivos a Markdown, un formato que los modelos de lenguaje manejan bien porque conserva títulos, listas, tablas y enlaces sin alejarse del texto plano y con un uso eficiente de tokens. Lee documentos PDF, Word, PowerPoint y Excel, HTML, CSV, JSON y XML, libros EPUB, archivos ZIP cuyo contenido recorre y URLs de YouTube, y puede extraer metadatos de imágenes y audio. Funciona tanto como herramienta de línea de comandos que escribe Markdown en la salida estándar o en un archivo como en forma de biblioteca de Python.\n\nEl soporte de formatos se divide en grupos de dependencias opcionales para que la instalación sea pequeña. Puede llamar a un cliente LLM para describir imágenes, usar Azure Document Intelligence o Content Understanding con documentos difíciles y cargar plugins de terceros, como uno de OCR. Encaja en las fases de ingesta de pipelines de RAG y búsqueda donde importan más la velocidad y la sencillez que una maquetación fiel. Su salida está pensada para máquinas y no para una lectura humana pulida, los subtítulos de imágenes y la transcripción dependen de servicios externos y, como se ejecuta con los privilegios del proceso que lo llama, las entradas no fiables requieren cuidado. Sigue en versiones 0.1.x.",
+      "keywords": [
+        "markdown",
+        "conversión de documentos",
+        "pdf",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "Conversor mínimo y popular de archivos a Markdown para pipelines de LLM; se solapa con Docling, pero es más ligero y sencillo, lo que lo convierte en una alternativa útil."
+    },
+    "de": {
+      "description": "Schlanke Python-Bibliothek und CLI von Microsoft, die PDF, Word, PowerPoint, Excel, HTML, EPUB, Bilder, Audio und mehr in Markdown umwandelt, das LLMs gut lesen. Für Entwickler, die Dokumente für RAG, Indexierung und Textanalyse-Pipelines aufbereiten.",
+      "longDescription": "MarkItDown wandelt eine breite Palette von Dateien in Markdown um, ein Format, mit dem Sprachmodelle gut umgehen, weil es Überschriften, Listen, Tabellen und Links bewahrt, nah am Klartext bleibt und Tokens spart. Es liest PDF-, Word-, PowerPoint- und Excel-Dokumente, HTML, CSV, JSON und XML, EPUB-Bücher, ZIP-Archive, deren Inhalt es durchläuft, sowie YouTube-URLs und kann Metadaten aus Bildern und Audio auslesen. Es lässt sich als Kommandozeilenwerkzeug nutzen, das Markdown auf die Standardausgabe oder in eine Datei schreibt, und als Python-Bibliothek.\n\nDie Formatunterstützung ist in optionale Abhängigkeitsgruppen aufgeteilt, damit Installationen klein bleiben. Es kann einen LLM-Client für Bildbeschreibungen aufrufen, für schwierige Dokumente Azure Document Intelligence oder Content Understanding nutzen und Drittanbieter-Plugins wie ein OCR-Plugin laden. Es passt zu Ingestion-Schritten in RAG- und Such-Pipelines, bei denen Tempo und Einfachheit wichtiger sind als ein originalgetreues Layout. Die Ausgabe ist für Maschinen gedacht, nicht für gepflegte Lektüre, Bildbeschreibungen und Transkription hängen von externen Diensten ab, und weil es mit den Rechten des aufrufenden Prozesses läuft, verlangen nicht vertrauenswürdige Eingaben Vorsicht. Es befindet sich noch bei 0.1.x-Versionen.",
+      "keywords": [
+        "markdown",
+        "Dokumentkonvertierung",
+        "pdf",
+        "llm",
+        "python",
+        "rag"
+      ],
+      "rationale": "Beliebter, minimalistischer Datei-zu-Markdown-Konverter für LLM-Pipelines; überschneidet sich mit Docling, ist aber leichter und einfacher und damit eine nützliche Alternative."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2024-11-13",
+      "archived": false,
+      "openIssuesCount": 892,
+      "stargazersCount": 200137,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 69,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular, minimal file-to-Markdown converter for LLM pipelines; overlaps with Docling but is lighter and simpler, making it a useful alternative."
+    },
+    "flag": "ok"
+  }
+}

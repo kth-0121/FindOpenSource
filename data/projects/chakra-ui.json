@@ -1,0 +1,116 @@
+{
+  "name": "Chakra UI",
+  "slug": "chakra-ui",
+  "description": "Accessible React component library with style props and a token-based theming system, built on Ark UI primitives and Emotion. For React teams building SaaS products and design systems who want composable, themeable components that also work with Next.js.",
+  "repository": "https://github.com/chakra-ui/chakra-ui",
+  "website": "https://chakra-ui.com",
+  "documentation": "https://chakra-ui.com/docs/get-started/installation",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "react",
+    "component library",
+    "design system",
+    "accessibility",
+    "theming",
+    "style props"
+  ],
+  "longDescription": "Chakra UI provides a broad set of accessible React components, from buttons, inputs and layout primitives to dialogs, menus, tabs, tooltips and data-display elements. Styling is done through style props and a token-based theme, so spacing, colors, typography and responsive values can be set directly on components while staying consistent with the design system. Version 3 rebuilt the library on Ark UI for component behaviour and introduced recipes and slot recipes for defining component variants.\n\nIt supports light and dark modes, works with React Server Components in Next.js, and offers a CLI that generates typed theme tokens and adds ready-made snippets for common composite components. Typical uses include SaaS dashboards, internal tools and product interfaces where teams want to shape their own design system rather than accept a fixed visual style. It relies on Emotion for runtime CSS-in-JS, which adds some overhead compared with zero-runtime approaches, and the move from v2 to v3 involved many breaking changes.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@chakra-ui/react"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "스타일 프롭과 토큰 기반 테마 시스템을 갖춘 접근성 높은 React 컴포넌트 라이브러리로, Ark UI 프리미티브와 Emotion 위에 만들어졌습니다. 조합 가능하고 테마를 바꿀 수 있으며 Next.js에서도 동작하는 컴포넌트가 필요한 SaaS 제품·디자인 시스템 팀을 위한 도구입니다.",
+      "longDescription": "Chakra UI는 버튼, 입력, 레이아웃 프리미티브부터 다이얼로그, 메뉴, 탭, 툴팁, 데이터 표시 요소까지 접근성을 갖춘 다양한 React 컴포넌트를 제공합니다. 스타일링은 스타일 프롭과 토큰 기반 테마로 이뤄지므로 간격, 색상, 타이포그래피, 반응형 값을 컴포넌트에 직접 지정하면서도 디자인 시스템의 일관성을 유지할 수 있습니다. 버전 3에서는 컴포넌트 동작을 Ark UI 기반으로 다시 만들고, 컴포넌트 변형을 정의하는 레시피와 슬롯 레시피를 도입했습니다.\n\n라이트·다크 모드를 지원하고 Next.js의 React Server Components와 함께 동작하며, 타입이 지정된 테마 토큰을 생성하고 자주 쓰는 복합 컴포넌트 스니펫을 추가해 주는 CLI도 제공합니다. 정해진 시각 스타일을 그대로 쓰기보다 자체 디자인 시스템을 다듬고 싶은 팀의 SaaS 대시보드, 사내 도구, 제품 인터페이스에 주로 쓰입니다. 런타임 CSS-in-JS로 Emotion을 사용하므로 제로 런타임 방식보다 약간의 오버헤드가 있고, v2에서 v3로 넘어오면서 호환성을 깨는 변경이 많았습니다.",
+      "keywords": [
+        "react",
+        "컴포넌트 라이브러리",
+        "디자인 시스템",
+        "접근성",
+        "테마",
+        "스타일 프롭"
+      ],
+      "rationale": "강력한 테마 모델을 갖춘 인기 있는 접근성 중심 React 컴포넌트 시스템입니다. 카탈로그의 MUI, Mantine과 겹치지만 스타일 프롭 방식이 여전히 실질적인 선택의 폭을 더해 줍니다."
+    },
+    "ja": {
+      "description": "スタイルプロップとトークンベースのテーマシステムを備えたアクセシブルな React コンポーネントライブラリで、Ark UI のプリミティブと Emotion の上に構築されています。組み合わせやすくテーマを変えられ、Next.js でも動くコンポーネントを求める SaaS やデザインシステムのチーム向けです。",
+      "longDescription": "Chakra UI は、ボタン、入力、レイアウト用プリミティブからダイアログ、メニュー、タブ、ツールチップ、データ表示要素まで、アクセシビリティに配慮した幅広い React コンポーネントを提供します。スタイリングはスタイルプロップとトークンベースのテーマで行うため、余白、色、タイポグラフィ、レスポンシブな値をコンポーネントに直接指定しながら、デザインシステムとしての一貫性を保てます。バージョン 3 ではコンポーネントの振る舞いを Ark UI ベースで作り直し、バリアントを定義するレシピとスロットレシピを導入しました。\n\nライト・ダークモードに対応し、Next.js の React Server Components とも併用でき、型付きのテーマトークンを生成したりよく使う複合コンポーネントのスニペットを追加したりする CLI も用意されています。決まった見た目をそのまま使うより自分たちのデザインシステムを作り込みたいチームの、SaaS ダッシュボード、社内ツール、プロダクト UI によく使われます。ランタイムの CSS-in-JS として Emotion を使うため、ゼロランタイムの手法に比べて多少のオーバーヘッドがあり、v2 から v3 への移行では多くの破壊的変更がありました。",
+      "keywords": [
+        "react",
+        "コンポーネントライブラリ",
+        "デザインシステム",
+        "アクセシビリティ",
+        "テーマ",
+        "スタイルプロップ"
+      ],
+      "rationale": "強力なテーマモデルを持つ人気のアクセシブルな React コンポーネントシステムです。カタログ内の MUI や Mantine と重なりますが、スタイルプロップ方式は選択肢として確かな価値があります。"
+    },
+    "zh-CN": {
+      "description": "一个注重无障碍的 React 组件库，提供样式属性和基于设计令牌的主题系统，构建于 Ark UI 基础组件和 Emotion 之上。适合需要可组合、可定制主题且兼容 Next.js 组件的 SaaS 产品和设计系统团队。",
+      "longDescription": "Chakra UI 提供一整套无障碍的 React 组件，从按钮、输入框、布局基础组件，到对话框、菜单、标签页、提示框和数据展示元素。样式通过样式属性和基于设计令牌的主题来完成，因此可以直接在组件上设置间距、颜色、字体和响应式取值，同时保持设计系统的一致性。第 3 版基于 Ark UI 重写了组件行为，并引入了用于定义组件变体的 recipe 与 slot recipe。\n\n它支持浅色和深色模式，可与 Next.js 中的 React Server Components 配合使用，还提供 CLI 来生成带类型的主题令牌，并添加常用复合组件的现成代码片段。典型场景包括 SaaS 仪表盘、内部工具和产品界面，适合希望打造自有设计系统、而非接受固定视觉风格的团队。它依赖 Emotion 实现运行时 CSS-in-JS，相比零运行时方案会带来一定开销，而且从 v2 升级到 v3 涉及大量破坏性变更。",
+      "keywords": [
+        "react",
+        "组件库",
+        "设计系统",
+        "无障碍",
+        "主题",
+        "样式属性"
+      ],
+      "rationale": "流行的无障碍 React 组件系统，主题模型出色；与目录中的 MUI 和 Mantine 有重叠，但其样式属性方案仍提供了实在的选择空间。"
+    },
+    "es": {
+      "description": "Librería de componentes React accesibles con style props y un sistema de temas basado en tokens, construida sobre las primitivas de Ark UI y Emotion. Para equipos React con productos SaaS y sistemas de diseño que buscan componentes combinables y compatibles con Next.js.",
+      "longDescription": "Chakra UI ofrece un amplio conjunto de componentes React accesibles, desde botones, campos y primitivas de layout hasta diálogos, menús, pestañas, tooltips y elementos de visualización de datos. El estilo se aplica mediante style props y un tema basado en tokens, de modo que el espaciado, los colores, la tipografía y los valores responsive se definen directamente en los componentes sin perder la coherencia del sistema de diseño. La versión 3 reconstruyó la librería sobre Ark UI para el comportamiento de los componentes e introdujo recipes y slot recipes para definir variantes.\n\nAdmite modos claro y oscuro, funciona con React Server Components en Next.js y ofrece una CLI que genera tokens de tema tipados y añade fragmentos listos para componentes compuestos habituales. Se usa en paneles SaaS, herramientas internas e interfaces de producto donde los equipos quieren dar forma a su propio sistema de diseño en lugar de aceptar un estilo visual fijo. Depende de Emotion para CSS-in-JS en tiempo de ejecución, lo que añade cierta sobrecarga frente a enfoques sin runtime, y el paso de la v2 a la v3 trajo muchos cambios incompatibles.",
+      "keywords": [
+        "react",
+        "librería de componentes",
+        "sistema de diseño",
+        "accesibilidad",
+        "temas",
+        "style props"
+      ],
+      "rationale": "Sistema de componentes React accesible y popular, con un buen modelo de temas; se solapa con MUI y Mantine en el catálogo, pero su enfoque de style props sigue aportando una alternativa real."
+    },
+    "de": {
+      "description": "Barrierearme React-Komponentenbibliothek mit Style Props und tokenbasiertem Theming, aufgebaut auf Ark-UI-Primitives und Emotion. Für React-Teams mit SaaS-Produkten und Designsystemen, die kombinierbare, anpassbare Komponenten suchen, die auch mit Next.js laufen.",
+      "longDescription": "Chakra UI bietet eine breite Palette barrierearmer React-Komponenten, von Buttons, Eingabefeldern und Layout-Primitives bis zu Dialogen, Menüs, Tabs, Tooltips und Elementen zur Datendarstellung. Gestylt wird über Style Props und ein tokenbasiertes Theme, sodass Abstände, Farben, Typografie und responsive Werte direkt an Komponenten gesetzt werden können und trotzdem zum Designsystem passen. Version 3 baute das Komponentenverhalten auf Ark UI neu auf und führte Recipes und Slot Recipes zur Definition von Varianten ein.\n\nEs unterstützt Light- und Dark-Mode, funktioniert mit React Server Components in Next.js und bringt eine CLI mit, die typisierte Theme-Tokens erzeugt und fertige Snippets für gängige zusammengesetzte Komponenten hinzufügt. Typische Einsätze sind SaaS-Dashboards, interne Tools und Produktoberflächen, bei denen Teams ihr eigenes Designsystem formen statt einen festen Look zu übernehmen. Es nutzt Emotion für CSS-in-JS zur Laufzeit, was gegenüber Zero-Runtime-Ansätzen etwas Overhead bedeutet, und der Umstieg von v2 auf v3 brachte viele Breaking Changes.",
+      "keywords": [
+        "react",
+        "Komponentenbibliothek",
+        "Designsystem",
+        "Barrierefreiheit",
+        "Theming",
+        "Style Props"
+      ],
+      "rationale": "Beliebtes, barrierearmes React-Komponentensystem mit starkem Theming-Modell; überschneidet sich mit MUI und Mantine im Katalog, bietet mit seinem Style-Props-Ansatz aber dennoch eine echte Alternative."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2019-08-17",
+      "archived": false,
+      "openIssuesCount": 23,
+      "stargazersCount": 40781,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular accessible React component system with a strong theming model; overlaps with MUI and Mantine already in the catalog, but its style-props approach still adds real choice."
+    },
+    "flag": "ok"
+  }
+}

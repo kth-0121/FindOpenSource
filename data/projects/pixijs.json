@@ -1,0 +1,117 @@
+{
+  "name": "PixiJS",
+  "slug": "pixijs",
+  "description": "Fast 2D rendering engine for the web that draws sprites, text, vector graphics and filters with WebGL or WebGPU through a simple scene graph API. For developers building browser games, interactive ads, data art and other rich 2D experiences.",
+  "repository": "https://github.com/pixijs/pixijs",
+  "website": "https://pixijs.com",
+  "documentation": "https://pixijs.com/8.x/guides",
+  "categories": [
+    "ui",
+    "media"
+  ],
+  "keywords": [
+    "2d rendering",
+    "webgl",
+    "webgpu",
+    "canvas",
+    "html5 games",
+    "graphics"
+  ],
+  "longDescription": "PixiJS is a TypeScript library for rendering 2D graphics in the browser at high frame rates. It hides the details of WebGL and WebGPU behind a scene graph of containers, sprites, text and vector shapes, batching draw calls so that thousands of moving objects can be animated smoothly, and it falls back gracefully where the newest GPU APIs are not available.\n\nIt includes an asset loader, texture atlases and spritesheets, bitmap and canvas text, a Graphics API for shapes, masks and blend modes, shader-based filters, a particle container for large numbers of sprites, and a unified pointer event system with accessibility helpers. Teams use it for HTML5 games, playable ads, interactive storytelling, visualizations and creative coding, and it is embedded inside other tools and frameworks. PixiJS is deliberately a renderer rather than a full game engine: physics, audio, scene management and editor tooling come from separate libraries or from frameworks built on top of it.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "pixi.js"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "간단한 씬 그래프 API로 스프라이트, 텍스트, 벡터 그래픽, 필터를 WebGL 또는 WebGPU로 그리는 웹용 고속 2D 렌더링 엔진입니다. 브라우저 게임, 인터랙티브 광고, 데이터 아트 등 풍부한 2D 경험을 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "PixiJS는 브라우저에서 높은 프레임 속도로 2D 그래픽을 렌더링하는 TypeScript 라이브러리입니다. 컨테이너, 스프라이트, 텍스트, 벡터 도형으로 이루어진 씬 그래프 뒤에 WebGL과 WebGPU의 세부 사항을 감추고, 드로우 콜을 묶어 처리해 수천 개의 움직이는 객체도 부드럽게 애니메이션할 수 있습니다. 최신 GPU API를 쓸 수 없는 환경에서도 자연스럽게 대체 경로로 동작합니다.\n\n에셋 로더, 텍스처 아틀라스와 스프라이트시트, 비트맵·캔버스 텍스트, 도형·마스크·블렌드 모드를 위한 Graphics API, 셰이더 기반 필터, 대량의 스프라이트를 위한 파티클 컨테이너, 접근성 도우미를 갖춘 통합 포인터 이벤트 시스템을 포함합니다. HTML5 게임, 플레이어블 광고, 인터랙티브 스토리텔링, 시각화, 크리에이티브 코딩에 쓰이며 다른 도구와 프레임워크에 내장되기도 합니다. PixiJS는 의도적으로 완전한 게임 엔진이 아닌 렌더러로 설계되어 있어, 물리, 오디오, 씬 관리, 에디터 도구는 별도 라이브러리나 그 위에 만들어진 프레임워크가 담당합니다.",
+      "keywords": [
+        "2d 렌더링",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "html5 게임",
+        "그래픽"
+      ],
+      "rationale": "웹에서 가장 널리 쓰이는 2D 렌더러로, 3D 중심의 three.js와 겹치지 않으면서 게임, 광고, 인터랙티브 그래픽에 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "シンプルなシーングラフ API で、スプライト、テキスト、ベクターグラフィックス、フィルターを WebGL や WebGPU で描画する Web 向けの高速 2D レンダリングエンジンです。ブラウザゲーム、インタラクティブ広告、データアートなど表現力の高い 2D 体験を作る開発者向けです。",
+      "longDescription": "PixiJS は、ブラウザ上で高いフレームレートの 2D グラフィックスを描画する TypeScript ライブラリです。コンテナ、スプライト、テキスト、ベクター図形からなるシーングラフの裏に WebGL や WebGPU の細部を隠し、描画呼び出しをバッチ処理することで、数千もの動くオブジェクトでもなめらかにアニメーションできます。最新の GPU API が使えない環境でも無理なくフォールバックします。\n\nアセットローダー、テクスチャアトラスとスプライトシート、ビットマップ／キャンバステキスト、図形・マスク・ブレンドモードを扱う Graphics API、シェーダーベースのフィルター、大量のスプライト向けのパーティクルコンテナ、アクセシビリティ補助付きの統一ポインターイベントを備えています。HTML5 ゲーム、プレイアブル広告、インタラクティブなストーリーテリング、可視化、クリエイティブコーディングに使われ、他のツールやフレームワークに組み込まれることもあります。PixiJS はあえて完全なゲームエンジンではなくレンダラーとして作られており、物理演算、オーディオ、シーン管理、エディターは別のライブラリや PixiJS の上に構築されたフレームワークが担います。",
+      "keywords": [
+        "2D レンダリング",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "HTML5 ゲーム",
+        "グラフィックス"
+      ],
+      "rationale": "Web で最も広く使われている 2D レンダラーで、3D 中心の three.js とは重ならず、ゲーム、広告、インタラクティブなグラフィックスに有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "面向 Web 的高速 2D 渲染引擎，通过简单的场景图 API，用 WebGL 或 WebGPU 绘制精灵、文本、矢量图形和滤镜。适合开发浏览器游戏、互动广告、数据艺术等丰富 2D 体验的开发者。",
+      "longDescription": "PixiJS 是一个在浏览器中以高帧率渲染 2D 图形的 TypeScript 库。它把 WebGL 和 WebGPU 的细节隐藏在由容器、精灵、文本和矢量图形构成的场景图之后，并对绘制调用进行批处理，即使有成千上万个运动对象也能流畅动画；在无法使用最新 GPU API 的环境中也能平稳回退。\n\n它包含资源加载器、纹理图集和精灵表、位图与 Canvas 文本、用于图形、遮罩和混合模式的 Graphics API、基于着色器的滤镜、用于海量精灵的粒子容器，以及带无障碍辅助的统一指针事件系统。它被用于 HTML5 游戏、试玩广告、互动叙事、可视化和创意编程，也常被嵌入到其他工具和框架中。PixiJS 有意定位为渲染器而非完整的游戏引擎：物理、音频、场景管理和编辑器工具需要由其他库或基于它构建的框架提供。",
+      "keywords": [
+        "2D 渲染",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "HTML5 游戏",
+        "图形"
+      ],
+      "rationale": "Web 上使用最广泛的 2D 渲染器，与侧重 3D 的 three.js 不重叠，是游戏、广告和互动图形领域的有力选择。"
+    },
+    "es": {
+      "description": "Motor de renderizado 2D rápido para la web que dibuja sprites, texto, gráficos vectoriales y filtros con WebGL o WebGPU mediante una sencilla API de grafo de escena. Para quienes crean juegos para navegador, anuncios interactivos, arte con datos y otras experiencias 2D.",
+      "longDescription": "PixiJS es una biblioteca de TypeScript para renderizar gráficos 2D en el navegador con altas tasas de fotogramas. Oculta los detalles de WebGL y WebGPU tras un grafo de escena de contenedores, sprites, texto y formas vectoriales, y agrupa las llamadas de dibujo para que miles de objetos en movimiento se animen con fluidez, con una alternativa elegante cuando las API de GPU más recientes no están disponibles.\n\nIncluye un cargador de recursos, atlas de texturas y hojas de sprites, texto bitmap y de canvas, una API Graphics para formas, máscaras y modos de fusión, filtros basados en shaders, un contenedor de partículas para grandes cantidades de sprites y un sistema unificado de eventos de puntero con ayudas de accesibilidad. Se usa en juegos HTML5, anuncios jugables, narrativa interactiva, visualizaciones y programación creativa, y se integra dentro de otras herramientas y frameworks. PixiJS es deliberadamente un renderizador y no un motor de juegos completo: la física, el audio, la gestión de escenas y el editor vienen de bibliotecas aparte o de frameworks construidos sobre él.",
+      "keywords": [
+        "renderizado 2d",
+        "webgl",
+        "webgpu",
+        "canvas",
+        "juegos html5",
+        "gráficos"
+      ],
+      "rationale": "El renderizador 2D más usado en la web; no se solapa con three.js, centrado en 3D, y es una opción sólida para juegos, anuncios y gráficos interactivos."
+    },
+    "de": {
+      "description": "Schnelle 2D-Rendering-Engine für das Web, die Sprites, Text, Vektorgrafik und Filter per WebGL oder WebGPU über eine einfache Szenengraph-API zeichnet. Für Entwickler von Browserspielen, interaktiver Werbung, Datenkunst und anderen anspruchsvollen 2D-Erlebnissen.",
+      "longDescription": "PixiJS ist eine TypeScript-Bibliothek, die 2D-Grafik im Browser mit hohen Bildraten rendert. Sie verbirgt die Details von WebGL und WebGPU hinter einem Szenengraphen aus Containern, Sprites, Text und Vektorformen und bündelt Draw-Calls, sodass sich Tausende bewegter Objekte flüssig animieren lassen. Wo die neuesten GPU-APIs fehlen, weicht sie sauber auf Alternativen aus.\n\nEnthalten sind ein Asset-Loader, Texturatlanten und Spritesheets, Bitmap- und Canvas-Text, eine Graphics-API für Formen, Masken und Blend-Modi, Shader-basierte Filter, ein Partikelcontainer für sehr viele Sprites und ein einheitliches Pointer-Event-System mit Barrierefreiheitshilfen. Eingesetzt wird PixiJS für HTML5-Spiele, Playable Ads, interaktives Storytelling, Visualisierungen und Creative Coding, und es steckt in anderen Werkzeugen und Frameworks. PixiJS ist bewusst ein Renderer und keine vollständige Game-Engine: Physik, Audio, Szenenverwaltung und Editor kommen aus separaten Bibliotheken oder darauf aufbauenden Frameworks.",
+      "keywords": [
+        "2D-Rendering",
+        "webgl",
+        "webgpu",
+        "Canvas",
+        "HTML5-Spiele",
+        "Grafik"
+      ],
+      "rationale": "Der meistgenutzte 2D-Renderer im Web; überschneidet sich nicht mit dem 3D-orientierten three.js und ist eine starke Wahl für Spiele, Werbung und interaktive Grafik."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2013-01-21",
+      "archived": false,
+      "openIssuesCount": 490,
+      "stargazersCount": 49048,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used 2D renderer on the web; does not overlap with 3D-focused three.js and is a strong pick for games, ads and interactive graphics."
+    },
+    "flag": "ok"
+  }
+}

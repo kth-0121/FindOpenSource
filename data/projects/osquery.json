@@ -1,0 +1,112 @@
+{
+  "name": "osquery",
+  "slug": "osquery",
+  "description": "Operating system instrumentation framework that exposes processes, users, network connections, installed software and hundreds of other OS details as SQL tables. For security, IT and infrastructure teams querying and monitoring fleets of Linux, macOS and Windows hosts.",
+  "repository": "https://github.com/osquery/osquery",
+  "website": "https://osquery.io",
+  "documentation": "https://osquery.readthedocs.io/en/stable/",
+  "categories": [
+    "authentication",
+    "monitoring"
+  ],
+  "keywords": [
+    "endpoint visibility",
+    "sql",
+    "host monitoring",
+    "threat hunting",
+    "compliance",
+    "fleet management"
+  ],
+  "longDescription": "osquery treats an operating system like a relational database. Running processes, logged-in users, open sockets, kernel modules, browser extensions, startup items, installed packages and many other facts are available as virtual SQL tables, so a question such as which processes are listening on a network port without a binary on disk becomes a SELECT query with joins instead of a collection of platform-specific scripts. It was created at Facebook and is now developed under the Linux Foundation by a community of companies.\n\nThe osqueryi shell is useful for interactive investigation, while the osqueryd daemon runs scheduled queries, logs only the differences between runs, and can monitor file integrity and process or socket events. Results go to files, syslog or remote endpoints, and the TLS API lets fleet managers such as Fleet push configuration and run live queries across thousands of machines. osquery supplies the data layer; dashboards, alerting and detection content come from whatever system collects its output. It is dual licensed under Apache-2.0 or GPL-2.0, at the user's choice.",
+  "languages": [
+    "C++"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "프로세스, 사용자, 네트워크 연결, 설치된 소프트웨어 등 수백 가지 운영체제 정보를 SQL 테이블로 제공하는 OS 계측 프레임워크입니다. Linux, macOS, Windows 호스트 집단을 조회하고 모니터링하는 보안, IT, 인프라 팀을 위한 도구입니다.",
+      "longDescription": "osquery는 운영체제를 관계형 데이터베이스처럼 다룹니다. 실행 중인 프로세스, 로그인한 사용자, 열린 소켓, 커널 모듈, 브라우저 확장, 시작 프로그램, 설치된 패키지 등 수많은 정보를 가상 SQL 테이블로 제공하므로, '디스크에 실행 파일이 없는데 네트워크 포트를 열고 있는 프로세스는 무엇인가' 같은 질문을 플랫폼별 스크립트 모음 대신 조인을 포함한 SELECT 쿼리 하나로 표현할 수 있습니다. Facebook에서 만들어졌고 지금은 여러 기업이 참여하는 커뮤니티가 Linux Foundation 아래에서 개발하고 있습니다.\n\nosqueryi 셸은 대화형 조사에 유용하고, osqueryd 데몬은 예약된 쿼리를 실행해 실행 간 차이만 기록하며 파일 무결성과 프로세스·소켓 이벤트도 모니터링할 수 있습니다. 결과는 파일, syslog, 원격 엔드포인트로 보낼 수 있고, TLS API를 통해 Fleet 같은 플릿 관리 도구가 설정을 배포하고 수천 대의 기기에 실시간 쿼리를 실행할 수 있습니다. osquery는 데이터 계층만 담당하므로 대시보드, 경보, 탐지 규칙은 출력을 수집하는 시스템 쪽에서 마련해야 합니다. 라이선스는 Apache-2.0과 GPL-2.0 중 사용자가 선택하는 이중 라이선스입니다.",
+      "keywords": [
+        "엔드포인트 가시성",
+        "sql",
+        "호스트 모니터링",
+        "위협 헌팅",
+        "컴플라이언스",
+        "플릿 관리"
+      ],
+      "rationale": "SQL로 엔드포인트를 가시화하는 사실상의 표준으로 많은 보안 제품의 기반이 되며, 카탈로그에 이와 비슷한 도구는 없습니다."
+    },
+    "ja": {
+      "description": "プロセス、ユーザー、ネットワーク接続、インストール済みソフトウェアなど、数百種類の OS の情報を SQL のテーブルとして公開する OS 計測フレームワークです。Linux、macOS、Windows のホスト群を照会・監視するセキュリティ、IT、インフラのチーム向けです。",
+      "longDescription": "osquery は、オペレーティングシステムをリレーショナルデータベースのように扱います。実行中のプロセス、ログイン中のユーザー、開いているソケット、カーネルモジュール、ブラウザー拡張、スタートアップ項目、インストール済みパッケージなど多くの情報が仮想的な SQL テーブルとして提供されるため、「ディスク上に実行ファイルがないのにネットワークポートで待ち受けているプロセスはどれか」といった問いを、プラットフォームごとのスクリプトの寄せ集めではなく、結合を使った SELECT 文で表せます。Facebook で生まれ、現在は複数の企業からなるコミュニティが Linux Foundation のもとで開発しています。\n\nosqueryi シェルは対話的な調査に便利で、osqueryd デーモンはスケジュールしたクエリを実行して前回との差分だけを記録し、ファイル整合性やプロセス・ソケットのイベントも監視できます。結果はファイル、syslog、リモートのエンドポイントに送れ、TLS API を通じて Fleet などのフリート管理ツールが設定を配布したり、数千台のマシンにライブクエリを実行したりできます。osquery が担うのはデータ層だけなので、ダッシュボード、アラート、検知ルールは出力を集めるシステムの側で用意します。ライセンスは Apache-2.0 と GPL-2.0 から利用者が選べるデュアルライセンスです。",
+      "keywords": [
+        "エンドポイント可視化",
+        "sql",
+        "ホスト監視",
+        "脅威ハンティング",
+        "コンプライアンス",
+        "フリート管理"
+      ],
+      "rationale": "SQL によるエンドポイント可視化の事実上の標準で、多くのセキュリティ製品の土台になっています。カタログに似たツールはありません。"
+    },
+    "zh-CN": {
+      "description": "操作系统检测框架，把进程、用户、网络连接、已安装软件等数百类系统信息以 SQL 表的形式暴露出来。适合需要查询和监控大批 Linux、macOS、Windows 主机的安全、IT 和基础设施团队。",
+      "longDescription": "osquery 把操作系统当作一个关系型数据库来对待。正在运行的进程、已登录用户、打开的套接字、内核模块、浏览器扩展、启动项、已安装的软件包以及许多其他信息，都以虚拟 SQL 表的形式提供；因此像“哪些进程在监听网络端口、但磁盘上却找不到对应的可执行文件”这样的问题，只需一条带连接的 SELECT 查询即可表达，而不必为各个平台分别编写脚本。它诞生于 Facebook，如今由多家公司组成的社区在 Linux Foundation 旗下共同开发。\n\nosqueryi 交互式外壳适合手动排查，osqueryd 守护进程则会运行定时查询、只记录两次运行之间的差异，还能监控文件完整性以及进程和套接字事件。结果可以写入文件、syslog 或发送到远程端点；通过 TLS API，Fleet 等终端集群管理工具可以下发配置，并在成千上万台机器上执行实时查询。osquery 只提供数据层，仪表盘、告警和检测规则需要由收集其输出的系统来实现。它采用双重许可，用户可在 Apache-2.0 和 GPL-2.0 之间任选其一。",
+      "keywords": [
+        "终端可见性",
+        "sql",
+        "主机监控",
+        "威胁狩猎",
+        "合规",
+        "终端集群管理"
+      ],
+      "rationale": "基于 SQL 的终端可见性事实标准，是许多安全产品的底层基础，目录中没有类似的工具。"
+    },
+    "es": {
+      "description": "Marco de instrumentación del sistema operativo que expone procesos, usuarios, conexiones de red, software instalado y cientos de datos más como tablas SQL. Para equipos de seguridad, TI e infraestructura que consultan y vigilan flotas de equipos Linux, macOS y Windows.",
+      "longDescription": "osquery trata el sistema operativo como si fuera una base de datos relacional. Los procesos en ejecución, los usuarios conectados, los sockets abiertos, los módulos del kernel, las extensiones del navegador, los elementos de inicio, los paquetes instalados y muchos otros datos están disponibles como tablas SQL virtuales, de modo que una pregunta como qué procesos escuchan en un puerto de red sin tener un binario en disco se convierte en una consulta SELECT con joins en lugar de una colección de scripts para cada plataforma. Nació en Facebook y hoy lo desarrolla, bajo la Linux Foundation, una comunidad de varias empresas.\n\nLa consola osqueryi sirve para investigar de forma interactiva, mientras que el demonio osqueryd ejecuta consultas programadas, registra solo las diferencias entre ejecuciones y puede vigilar la integridad de archivos y eventos de procesos o sockets. Los resultados se envían a archivos, a syslog o a endpoints remotos, y su API TLS permite que gestores de flotas como Fleet distribuyan la configuración y lancen consultas en vivo sobre miles de máquinas. osquery aporta la capa de datos; los paneles, las alertas y las reglas de detección corren a cargo del sistema que recoja su salida. Tiene licencia dual Apache-2.0 o GPL-2.0, a elección del usuario.",
+      "keywords": [
+        "visibilidad de endpoints",
+        "sql",
+        "monitorización de hosts",
+        "búsqueda de amenazas",
+        "cumplimiento normativo",
+        "gestión de flotas"
+      ],
+      "rationale": "El estándar de facto para la visibilidad de endpoints mediante SQL y la base de muchos productos de seguridad; no hay nada parecido en el catálogo."
+    },
+    "de": {
+      "description": "Framework zur Betriebssystem-Instrumentierung, das Prozesse, Benutzer, Netzwerkverbindungen, installierte Software und Hunderte weitere Details als SQL-Tabellen bereitstellt. Für Security-, IT- und Infrastrukturteams, die Linux-, macOS- und Windows-Hosts überwachen.",
+      "longDescription": "osquery behandelt ein Betriebssystem wie eine relationale Datenbank. Laufende Prozesse, angemeldete Benutzer, offene Sockets, Kernelmodule, Browser-Erweiterungen, Autostart-Einträge, installierte Pakete und viele weitere Fakten stehen als virtuelle SQL-Tabellen bereit. Eine Frage wie Welche Prozesse lauschen auf einem Netzwerkport, ohne dass ihr Binary auf der Platte liegt? wird so zu einer SELECT-Abfrage mit Joins statt zu einer Sammlung plattformspezifischer Skripte. Entstanden ist osquery bei Facebook, heute entwickelt es eine Community mehrerer Unternehmen unter dem Dach der Linux Foundation.\n\nDie Shell osqueryi eignet sich für interaktive Untersuchungen, der Daemon osqueryd führt geplante Abfragen aus, protokolliert nur die Unterschiede zwischen den Läufen und kann Dateiintegrität sowie Prozess- und Socket-Ereignisse überwachen. Ergebnisse gehen in Dateien, an syslog oder an entfernte Endpunkte; über die TLS-API können Flottenverwaltungen wie Fleet Konfigurationen verteilen und Live-Abfragen auf Tausenden Rechnern ausführen. osquery liefert die Datenschicht; Dashboards, Alarme und Erkennungsregeln kommen von dem System, das die Ausgabe einsammelt. Es ist wahlweise unter Apache-2.0 oder GPL-2.0 lizenziert.",
+      "keywords": [
+        "Endpoint-Transparenz",
+        "sql",
+        "Host-Monitoring",
+        "Threat Hunting",
+        "Compliance",
+        "Flottenverwaltung"
+      ],
+      "rationale": "Der De-facto-Standard für Endpoint-Transparenz per SQL und Grundlage vieler Sicherheitsprodukte; im Katalog gibt es nichts Vergleichbares."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2014-07-29",
+      "archived": false,
+      "openIssuesCount": 486,
+      "stargazersCount": 23833,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto standard for SQL-based endpoint visibility and a building block of many security products; nothing similar exists in the catalog."
+    },
+    "flag": "ok"
+  }
+}

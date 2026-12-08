@@ -1,0 +1,116 @@
+{
+  "name": "Sanity Studio",
+  "slug": "sanity",
+  "description": "Open source, real-time editing environment for structured content, built with React and configured in JavaScript or TypeScript. For teams building headless content workflows on top of Sanity's hosted Content Lake.",
+  "repository": "https://github.com/sanity-io/sanity",
+  "website": "https://www.sanity.io",
+  "documentation": "https://www.sanity.io/docs",
+  "categories": [
+    "cms"
+  ],
+  "keywords": [
+    "headless cms",
+    "structured content",
+    "react",
+    "content studio",
+    "groq",
+    "real-time collaboration"
+  ],
+  "longDescription": "Sanity Studio is the editing application of the Sanity content platform. Developers define document types and fields as code, and the Studio turns that schema into a customizable editing interface with real-time collaboration, revision history and a rich text editor based on the Portable Text format. Because it is a React single-page application, teams can host it themselves, embed it inside another app or deploy it to Sanity's hosting.\n\nIt can be extended with plugins, custom input components, document actions and a structure builder that shapes navigation, and content is queried with GROQ or GraphQL from any frontend framework. The Studio itself is MIT licensed, but content is stored in Sanity's proprietary hosted Content Lake, a commercial service with a free tier, so it is not a fully self-hosted CMS. Teams that need everything on their own servers should look at self-hosted headless CMS options instead.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "sanity"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "React로 만들어지고 JavaScript나 TypeScript로 설정하는 오픈소스 실시간 구조화 콘텐츠 편집 환경입니다. Sanity가 호스팅하는 Content Lake를 기반으로 헤드리스 콘텐츠 워크플로를 구축하는 팀을 위한 도구입니다.",
+      "longDescription": "Sanity Studio는 Sanity 콘텐츠 플랫폼의 편집 애플리케이션입니다. 개발자가 문서 유형과 필드를 코드로 정의하면 Studio가 그 스키마를 실시간 협업, 수정 이력, Portable Text 형식 기반의 리치 텍스트 편집기를 갖춘 맞춤형 편집 화면으로 바꿔 줍니다. React 싱글 페이지 애플리케이션이므로 직접 호스팅하거나, 다른 앱 안에 내장하거나, Sanity의 호스팅에 배포할 수 있습니다.\n\n플러그인, 사용자 정의 입력 컴포넌트, 문서 액션, 탐색 구조를 구성하는 structure builder로 확장할 수 있으며, 콘텐츠는 어떤 프런트엔드 프레임워크에서든 GROQ나 GraphQL로 조회합니다. Studio 자체는 MIT 라이선스지만 콘텐츠는 무료 요금제가 있는 상용 서비스인 Sanity의 독점 호스팅 Content Lake에 저장되므로, 완전한 자체 호스팅 CMS는 아닙니다. 모든 것을 자체 서버에 두어야 하는 팀이라면 자체 호스팅형 헤드리스 CMS를 검토하는 편이 좋습니다.",
+      "keywords": [
+        "헤드리스 cms",
+        "구조화 콘텐츠",
+        "react",
+        "콘텐츠 스튜디오",
+        "groq",
+        "실시간 협업"
+      ],
+      "rationale": "스키마를 코드로 정의하는 인기 헤드리스 편집 스튜디오입니다. Strapi, Payload와 겹치고, 독점 호스팅 백엔드에 의존하기 때문에 자체 호스팅 선택지로는 한계가 있습니다."
+    },
+    "ja": {
+      "description": "React で作られ、JavaScript や TypeScript で設定するオープンソースのリアルタイム構造化コンテンツ編集環境です。Sanity がホストする Content Lake の上にヘッドレスなコンテンツワークフローを構築するチーム向けです。",
+      "longDescription": "Sanity Studio は Sanity コンテンツプラットフォームの編集アプリケーションです。開発者がドキュメントタイプとフィールドをコードで定義すると、Studio がそのスキーマをもとに、リアルタイム共同編集、変更履歴、Portable Text 形式ベースのリッチテキストエディターを備えたカスタマイズ可能な編集画面を作ります。React のシングルページアプリケーションなので、自前でホストしたり、別のアプリに組み込んだり、Sanity のホスティングにデプロイしたりできます。\n\nプラグイン、カスタム入力コンポーネント、ドキュメントアクション、ナビゲーションを組み立てる structure builder で拡張でき、コンテンツはどのフロントエンドフレームワークからでも GROQ または GraphQL で取得できます。Studio 自体は MIT ライセンスですが、コンテンツは無料枠のある商用サービスである Sanity 独自のホスト型 Content Lake に保存されるため、完全にセルフホストできる CMS ではありません。すべてを自社サーバーに置く必要があるチームは、セルフホスト型のヘッドレス CMS を検討すべきです。",
+      "keywords": [
+        "ヘッドレス cms",
+        "構造化コンテンツ",
+        "react",
+        "コンテンツスタジオ",
+        "groq",
+        "リアルタイム共同編集"
+      ],
+      "rationale": "スキーマをコードで定義する人気のヘッドレス編集スタジオです。Strapi や Payload と重なり、独自のホスト型バックエンドに依存するため、セルフホストの選択肢としては制約があります。"
+    },
+    "zh-CN": {
+      "description": "一个开源的实时结构化内容编辑环境，基于 React 构建，用 JavaScript 或 TypeScript 进行配置。适合基于 Sanity 托管的 Content Lake 构建无头内容工作流的团队。",
+      "longDescription": "Sanity Studio 是 Sanity 内容平台的编辑应用。开发者用代码定义文档类型和字段，Studio 会把这套 schema 变成可定制的编辑界面，提供实时协作、修订历史以及基于 Portable Text 格式的富文本编辑器。由于它是一个 React 单页应用，团队可以自行托管、嵌入到其他应用中，或部署到 Sanity 的托管服务上。\n\n它可以通过插件、自定义输入组件、文档操作以及用于组织导航的 structure builder 进行扩展，内容则可以在任何前端框架中用 GROQ 或 GraphQL 查询。Studio 本身采用 MIT 许可证，但内容存储在 Sanity 专有的托管服务 Content Lake 中，这是一项带免费额度的商业服务，因此它并不是完全可自托管的 CMS。需要把一切都放在自有服务器上的团队，应考虑可自托管的无头 CMS。",
+      "keywords": [
+        "无头 cms",
+        "结构化内容",
+        "react",
+        "内容工作室",
+        "groq",
+        "实时协作"
+      ],
+      "rationale": "流行的以代码定义 schema 的无头编辑工作室；它与 Strapi 和 Payload 有重叠，并且依赖专有托管后端，作为自托管方案有一定局限。"
+    },
+    "es": {
+      "description": "Entorno de edición en tiempo real y de código abierto para contenido estructurado, creado con React y configurado en JavaScript o TypeScript. Para equipos que montan flujos de contenido headless sobre el Content Lake alojado de Sanity.",
+      "longDescription": "Sanity Studio es la aplicación de edición de la plataforma de contenidos Sanity. Los desarrolladores definen tipos de documento y campos como código, y Studio convierte ese esquema en una interfaz de edición personalizable con colaboración en tiempo real, historial de revisiones y un editor de texto enriquecido basado en el formato Portable Text. Al ser una aplicación React de una sola página, los equipos pueden alojarla ellos mismos, integrarla en otra aplicación o desplegarla en el hosting de Sanity.\n\nSe amplía con plugins, componentes de entrada personalizados, acciones de documento y un structure builder que define la navegación, y el contenido se consulta con GROQ o GraphQL desde cualquier framework frontend. Studio tiene licencia MIT, pero el contenido se guarda en el Content Lake, un servicio alojado y propietario de Sanity con plan gratuito, por lo que no es un CMS totalmente autoalojado. Los equipos que necesiten tenerlo todo en sus propios servidores deberían mirar opciones de CMS headless autoalojadas.",
+      "keywords": [
+        "cms headless",
+        "contenido estructurado",
+        "react",
+        "estudio de contenido",
+        "groq",
+        "colaboración en tiempo real"
+      ],
+      "rationale": "Un popular estudio de edición headless con esquemas como código; se solapa con Strapi y Payload, y su dependencia de un backend alojado propietario lo limita como opción autoalojada."
+    },
+    "de": {
+      "description": "Quelloffene Echtzeit-Bearbeitungsumgebung für strukturierte Inhalte, gebaut mit React und konfiguriert in JavaScript oder TypeScript. Für Teams, die Headless-Content-Workflows auf Basis des gehosteten Content Lake von Sanity aufbauen.",
+      "longDescription": "Sanity Studio ist die Redaktionsanwendung der Content-Plattform Sanity. Entwickler definieren Dokumenttypen und Felder als Code, und Studio macht aus diesem Schema eine anpassbare Bearbeitungsoberfläche mit Echtzeit-Zusammenarbeit, Versionsverlauf und einem Rich-Text-Editor auf Basis des Formats Portable Text. Da es eine React-Single-Page-Anwendung ist, können Teams es selbst hosten, in eine andere Anwendung einbetten oder bei Sanity hosten lassen.\n\nErweitern lässt es sich mit Plugins, eigenen Eingabekomponenten, Dokumentaktionen und einem Structure Builder für die Navigation; Inhalte werden aus jedem Frontend-Framework per GROQ oder GraphQL abgefragt. Studio selbst steht unter MIT-Lizenz, die Inhalte liegen jedoch im proprietären, gehosteten Content Lake von Sanity, einem kommerziellen Dienst mit kostenlosem Tarif – ein vollständig selbst gehostetes CMS ist es also nicht. Teams, die alles auf eigenen Servern betreiben müssen, sollten sich selbst gehostete Headless-CMS ansehen.",
+      "keywords": [
+        "Headless CMS",
+        "strukturierte Inhalte",
+        "React",
+        "Content Studio",
+        "GROQ",
+        "Echtzeit-Zusammenarbeit"
+      ],
+      "rationale": "Beliebtes Headless-Redaktionsstudio mit Schema als Code; überschneidet sich mit Strapi und Payload, und die Abhängigkeit von einem proprietären gehosteten Backend schränkt es als selbst gehostete Option ein."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2017-01-18",
+      "archived": false,
+      "openIssuesCount": 359,
+      "stargazersCount": 6413,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A popular schema-as-code headless editing studio; it overlaps with Strapi and Payload, and its reliance on a hosted proprietary backend limits it as a self-hosted option."
+    },
+    "flag": "ok"
+  }
+}

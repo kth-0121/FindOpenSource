@@ -1,0 +1,111 @@
+{
+  "name": "Resend Skills",
+  "slug": "resend-skills",
+  "description": "Official Resend Agent Skills for sending and receiving email with the Resend API and CLI, building templates with React Email, and email deliverability.",
+  "longDescription": "Resend's official pack has five skills. resend covers the email API: sending single and batch transactional email, receiving inbound mail through webhooks, templates, domains and delivery events. resend-cli operates the platform from a terminal or CI, react-email builds HTML templates from React components, and email-best-practices covers deliverability, SPF, DKIM and DMARC setup, and compliance with rules such as CAN-SPAM and GDPR. agent-email-inbox is the most distinctive: it guides systems where incoming email triggers actions, such as AI agent inboxes, with sender allowlists and content filtering so untrusted mail can't take control.\n\nIt suits developers adding email to an app on Resend, and email-best-practices is useful even without it. You need a Resend account with a verified domain and an API key. Three of the skills are synced from other Resend repositories, and the plugin also registers Resend's hosted MCP server, which signs in through OAuth.",
+  "repository": "https://github.com/resend/resend-skills",
+  "website": "https://skills.sh/resend/resend-skills",
+  "categories": [
+    "api",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "email",
+    "resend",
+    "react-email",
+    "email-deliverability"
+  ],
+  "languages": [
+    "JavaScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Resend API와 CLI로 이메일을 보내고 받고, React Email로 템플릿을 만들고, 이메일 전달률을 챙기기 위한 공식 Resend Agent Skills.",
+      "longDescription": "Resend의 공식 팩에는 다섯 개의 스킬이 있습니다. resend는 이메일 API를 다룹니다. 단건 및 대량 트랜잭션 메일 발송, 웹훅을 통한 수신 메일 처리, 템플릿, 도메인, 전송 이벤트가 포함됩니다. resend-cli는 터미널이나 CI에서 플랫폼을 조작하고, react-email은 React 컴포넌트로 HTML 템플릿을 만들며, email-best-practices는 전달률, SPF·DKIM·DMARC 설정, CAN-SPAM과 GDPR 같은 규정 준수를 다룹니다. 가장 독특한 것은 agent-email-inbox입니다. AI 에이전트 받은편지함처럼 들어온 메일이 동작을 일으키는 시스템을 안내하며, 발신자 허용 목록과 콘텐츠 필터링으로 신뢰할 수 없는 메일이 시스템을 조종하지 못하게 합니다.\n\nResend로 앱에 이메일 기능을 넣는 개발자에게 맞고, email-best-practices는 Resend를 쓰지 않아도 유용합니다. 인증된 도메인이 있는 Resend 계정과 API 키가 필요합니다. 스킬 중 세 개는 다른 Resend 저장소에서 동기화되며, 플러그인은 OAuth로 로그인하는 Resend의 호스팅 MCP 서버도 등록합니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "이메일",
+        "Resend",
+        "React Email",
+        "이메일 전달률"
+      ],
+      "rationale": "Resend 공식 스킬로 규모는 작지만 실용적입니다. 신뢰할 수 없는 수신 메일을 안전하게 처리하는 agent-email-inbox가 돋보이며, 대부분은 Resend 사용자에게만 의미가 있습니다."
+    },
+    "ja": {
+      "description": "Resend の API と CLI によるメールの送受信、React Email でのテンプレート作成、メール到達率のための公式 Resend Agent Skills。",
+      "longDescription": "Resend の公式パックには五つのスキルがあります。resend はメール API を扱い、単発や一括のトランザクションメール送信、Webhook による受信メールの処理、テンプレート、ドメイン、配信イベントをカバーします。resend-cli はターミナルや CI からプラットフォームを操作し、react-email は React コンポーネントで HTML テンプレートを作り、email-best-practices は到達率、SPF・DKIM・DMARC の設定、CAN-SPAM や GDPR などの規制対応を扱います。最も特徴的なのは agent-email-inbox で、AI エージェントの受信箱のように届いたメールが処理を起動するシステムを、送信者の許可リストやコンテンツのフィルタリングで信頼できないメールに乗っ取られないよう組み立てる方法を示します。\n\nResend でアプリにメール機能を加える開発者に向いており、email-best-practices は Resend を使わなくても役立ちます。認証済みドメインを持つ Resend アカウントと API キーが必要です。スキルのうち三つは別の Resend リポジトリから同期されており、プラグインは OAuth でサインインする Resend のホスト型 MCP サーバーも登録します。",
+      "keywords": [
+        "エージェントスキル",
+        "メール",
+        "Resend",
+        "React Email",
+        "メール到達率"
+      ],
+      "rationale": "小規模ながら実用的な Resend の公式スキルです。信頼できない受信メールを安全に扱う agent-email-inbox が目立ち、それ以外は主に Resend ユーザー向けです。"
+    },
+    "zh-CN": {
+      "description": "官方 Resend Agent Skills：用 Resend API 和 CLI 收发邮件，用 React Email 构建模板，并保障邮件送达率。",
+      "longDescription": "Resend 的官方技能包共有五个技能。resend 覆盖邮件 API：发送单封和批量事务邮件、通过 webhook 接收来信、模板、域名以及投递事件。resend-cli 用于在终端或 CI 中操作平台，react-email 用 React 组件构建 HTML 模板，email-best-practices 讲解送达率、SPF/DKIM/DMARC 配置，以及 CAN-SPAM、GDPR 等法规合规。最有特色的是 agent-email-inbox：它指导如何构建由来信触发操作的系统，比如 AI 智能体收件箱，并通过发件人白名单和内容过滤防止不可信邮件控制系统。\n\n它适合在 Resend 上为应用加入邮件功能的开发者，而 email-best-practices 即使不用 Resend 也有参考价值。你需要一个已验证域名的 Resend 账号和一个 API 密钥。其中三个技能是从 Resend 的其他仓库同步过来的，插件还会注册 Resend 托管的 MCP 服务器，通过 OAuth 登录。",
+      "keywords": [
+        "智能体技能",
+        "邮件",
+        "Resend",
+        "React Email",
+        "邮件送达率"
+      ],
+      "rationale": "小而实用的 Resend 官方技能；能安全处理不可信来信的 agent-email-inbox 最为突出，其余主要对 Resend 用户有用。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de Resend para enviar y recibir correo con la API y el CLI de Resend, crear plantillas con React Email y cuidar la entregabilidad.",
+      "longDescription": "El paquete oficial de Resend tiene cinco skills. resend cubre la API de correo: envío de emails transaccionales individuales o en lote, recepción de correo entrante mediante webhooks, plantillas, dominios y eventos de entrega. resend-cli maneja la plataforma desde la terminal o el CI, react-email crea plantillas HTML con componentes de React y email-best-practices trata la entregabilidad, la configuración de SPF, DKIM y DMARC y el cumplimiento de normas como CAN-SPAM y el RGPD. La más original es agent-email-inbox: guía sistemas en los que el correo entrante dispara acciones, como la bandeja de entrada de un agente de IA, con listas de remitentes permitidos y filtrado de contenido para que el correo no fiable no tome el control.\n\nEncaja con desarrolladores que añaden correo a una app con Resend, y email-best-practices resulta útil incluso sin Resend. Necesitas una cuenta de Resend con un dominio verificado y una API key. Tres de las skills se sincronizan desde otros repositorios de Resend, y el plugin registra además el servidor MCP alojado de Resend, que inicia sesión mediante OAuth.",
+      "keywords": [
+        "skills de agentes",
+        "correo electrónico",
+        "Resend",
+        "React Email",
+        "entregabilidad"
+      ],
+      "rationale": "Skills oficiales de Resend, pocas pero prácticas; destaca agent-email-inbox para procesar con seguridad correo entrante no fiable, y el resto interesa sobre todo a usuarios de Resend."
+    },
+    "de": {
+      "description": "Offizielle Resend Agent Skills zum Senden und Empfangen von E-Mails mit API und CLI von Resend, zum Bauen von Templates mit React Email und für gute Zustellbarkeit.",
+      "longDescription": "Resends offizielles Paket umfasst fünf Skills. resend deckt die E-Mail-API ab: Versand einzelner und gebündelter Transaktionsmails, Empfang eingehender Mails über Webhooks, Templates, Domains und Zustellereignisse. resend-cli bedient die Plattform aus dem Terminal oder der CI, react-email baut HTML-Templates aus React-Komponenten, und email-best-practices behandelt Zustellbarkeit, die Einrichtung von SPF, DKIM und DMARC sowie die Einhaltung von Regeln wie CAN-SPAM und DSGVO. Am eigenständigsten ist agent-email-inbox: Der Skill leitet Systeme an, in denen eingehende Mails Aktionen auslösen, etwa das Postfach eines KI-Agenten, und sorgt mit Absender-Allowlists und Inhaltsfilterung dafür, dass nicht vertrauenswürdige Mails nicht die Kontrolle übernehmen.\n\nDas passt zu Entwicklern, die ihrer App mit Resend E-Mail-Funktionen geben, und email-best-practices ist auch ohne Resend nützlich. Du brauchst ein Resend-Konto mit verifizierter Domain und einen API-Key. Drei der Skills werden aus anderen Resend-Repositories synchronisiert, und das Plugin registriert außerdem Resends gehosteten MCP-Server mit OAuth-Anmeldung.",
+      "keywords": [
+        "Agenten-Skills",
+        "E-Mail",
+        "Resend",
+        "React Email",
+        "Zustellbarkeit"
+      ],
+      "rationale": "Kleine, praxisnahe offizielle Skills von Resend; heraus sticht agent-email-inbox für den sicheren Umgang mit nicht vertrauenswürdigen eingehenden Mails, der Rest ist vor allem für Resend-Nutzer relevant."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2026-01-20",
+      "archived": false,
+      "openIssuesCount": 9,
+      "stargazersCount": 220,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 70,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A small, practical set of official Resend skills; agent-email-inbox stands out for handling untrusted inbound mail safely, while the rest matter mainly to Resend users."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

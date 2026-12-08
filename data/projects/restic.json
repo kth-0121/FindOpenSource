@@ -1,0 +1,116 @@
+{
+  "name": "restic",
+  "slug": "restic",
+  "description": "Fast, secure and efficient command-line backup program that stores encrypted, deduplicated snapshots on local disks, SFTP servers, S3-compatible storage, Backblaze B2, Azure, Google Cloud and more. For sysadmins and individuals who want reliable scripted backups.",
+  "repository": "https://github.com/restic/restic",
+  "website": "https://restic.net",
+  "documentation": "https://restic.readthedocs.io/en/latest/",
+  "categories": [
+    "storage"
+  ],
+  "keywords": [
+    "backup",
+    "deduplication",
+    "encryption",
+    "snapshots",
+    "cli",
+    "s3"
+  ],
+  "longDescription": "restic is a backup tool distributed as a single Go binary for Linux, macOS, Windows and the BSDs. You initialise a repository on a target such as a local directory, an SFTP host, restic's own REST server, Amazon S3 or any S3-compatible service, OpenStack Swift, Backblaze B2, Azure Blob Storage or Google Cloud Storage, and other services are reachable through rclone. Every backup becomes a snapshot, and data is split into content-defined chunks so unchanged parts are never stored twice, even across machines that share a repository.\n\nAll data is encrypted and authenticated before it leaves the machine, because the design assumes the storage location cannot be trusted, and compression is applied as well. Snapshots can be listed, compared, restored in full or in part, or browsed through a FUSE mount, while forget and prune commands apply retention policies and a check command verifies repository integrity. restic is deliberately a command-line tool: scheduling, notifications and a graphical interface come from cron, systemd timers or third-party wrappers, and losing the repository password means the data cannot be recovered.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/restic/restic"
+    ]
+  },
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "암호화되고 중복 제거된 스냅샷을 로컬 디스크, SFTP 서버, S3 호환 스토리지, Backblaze B2, Azure, Google Cloud 등에 저장하는 빠르고 안전하며 효율적인 명령줄 백업 프로그램입니다. 스크립트로 믿을 만한 백업을 운영하고 싶은 시스템 관리자와 개인에게 적합합니다.",
+      "longDescription": "restic은 Linux, macOS, Windows, BSD 계열용 Go 단일 바이너리로 배포되는 백업 도구입니다. 로컬 디렉터리, SFTP 호스트, restic 전용 REST 서버, Amazon S3나 S3 호환 서비스, OpenStack Swift, Backblaze B2, Azure Blob Storage, Google Cloud Storage 같은 대상에 저장소를 만들고, 그 밖의 서비스는 rclone을 통해 사용할 수 있습니다. 백업할 때마다 스냅샷이 만들어지며, 데이터는 내용 기반 청크로 나뉘어 저장되므로 바뀌지 않은 부분은 저장소를 공유하는 여러 기기 사이에서도 두 번 저장되지 않습니다.\n\n저장 위치를 신뢰할 수 없다는 전제로 설계되어 모든 데이터는 기기를 떠나기 전에 암호화되고 인증되며, 압축도 적용됩니다. 스냅샷은 목록 보기, 비교, 전체 또는 일부 복원이 가능하고 FUSE 마운트로 탐색할 수도 있으며, forget과 prune 명령으로 보존 정책을 적용하고 check 명령으로 저장소 무결성을 검증합니다. restic은 의도적으로 명령줄 도구이므로 예약 실행, 알림, 그래픽 인터페이스는 cron, systemd 타이머, 서드파티 래퍼가 맡으며, 저장소 비밀번호를 잃으면 데이터를 복구할 수 없습니다.",
+      "keywords": [
+        "백업",
+        "중복 제거",
+        "암호화",
+        "스냅샷",
+        "cli",
+        "s3"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 백업 도구 중 하나입니다. 카탈로그의 스토리지 프로젝트는 데이터를 저장하거나 옮기는 것이 대부분이라, 암호화된 버전 관리 백업을 하는 도구로서 빈자리를 채웁니다."
+    },
+    "ja": {
+      "description": "暗号化・重複排除されたスナップショットをローカルディスク、SFTP サーバー、S3 互換ストレージ、Backblaze B2、Azure、Google Cloud などに保存する、高速で安全かつ効率的なコマンドラインのバックアップツールです。スクリプトで信頼できるバックアップを運用したい管理者や個人向けです。",
+      "longDescription": "restic は、Linux、macOS、Windows、BSD 系向けの Go 製シングルバイナリとして配布されるバックアップツールです。ローカルディレクトリー、SFTP ホスト、restic 専用の REST サーバー、Amazon S3 や S3 互換サービス、OpenStack Swift、Backblaze B2、Azure Blob Storage、Google Cloud Storage といった保存先にリポジトリーを作成でき、その他のサービスは rclone 経由で利用できます。バックアップのたびにスナップショットが作られ、データはコンテンツに基づくチャンクに分割されるため、変更のない部分はリポジトリーを共有する複数のマシン間でも二重に保存されません。\n\n保存先は信頼できないという前提で設計されており、すべてのデータはマシンを出る前に暗号化・認証され、圧縮も行われます。スナップショットは一覧、比較、全体または一部の復元ができ、FUSE マウントで中身を閲覧することもできます。forget と prune コマンドで保持ポリシーを適用し、check コマンドでリポジトリーの整合性を検証します。restic はあえてコマンドラインツールに徹しているため、スケジュール実行、通知、GUI は cron、systemd タイマー、サードパーティのラッパーに任せることになり、リポジトリーのパスワードを失うとデータは復旧できません。",
+      "keywords": [
+        "バックアップ",
+        "重複排除",
+        "暗号化",
+        "スナップショット",
+        "cli",
+        "s3"
+      ],
+      "rationale": "最も広く使われているオープンソースのバックアップツールのひとつです。カタログのストレージ系プロジェクトはデータの保存や転送が中心で、暗号化されたバージョン管理型バックアップを担うツールとして空白を埋めます。"
+    },
+    "zh-CN": {
+      "description": "一款快速、安全、高效的命令行备份程序，可将加密且去重的快照保存到本地磁盘、SFTP 服务器、S3 兼容存储、Backblaze B2、Azure、Google Cloud 等位置。适合希望用脚本实现可靠备份的系统管理员和个人用户。",
+      "longDescription": "restic 是一款以 Go 单文件程序形式发布的备份工具，支持 Linux、macOS、Windows 和各类 BSD。你可以在本地目录、SFTP 主机、restic 自带的 REST 服务器、Amazon S3 或任何 S3 兼容服务、OpenStack Swift、Backblaze B2、Azure Blob Storage、Google Cloud Storage 等目标上初始化仓库，其他服务也可以通过 rclone 接入。每次备份都会生成一个快照，数据按内容定义的分块切分，因此未改变的部分绝不会重复存储，即使是共享同一仓库的多台机器之间也是如此。\n\n由于设计上假定存储位置不可信，所有数据在离开本机前都会被加密和认证，同时也会进行压缩。快照可以列出、比较、整体或部分恢复，也可以通过 FUSE 挂载来浏览；forget 和 prune 命令用于执行保留策略，check 命令用于校验仓库完整性。restic 刻意保持为命令行工具，定时执行、通知和图形界面需要借助 cron、systemd 定时器或第三方封装工具；一旦丢失仓库密码，数据将无法恢复。",
+      "keywords": [
+        "备份",
+        "去重",
+        "加密",
+        "快照",
+        "cli",
+        "s3"
+      ],
+      "rationale": "最常用的开源备份工具之一。目录中的存储类项目大多负责存放或搬运数据，restic 作为加密、带版本的备份工具填补了这一空缺。"
+    },
+    "es": {
+      "description": "Programa de copias de seguridad por línea de comandos, rápido, seguro y eficiente, que guarda instantáneas cifradas y deduplicadas en discos locales, SFTP, almacenamiento compatible con S3, Backblaze B2, Azure, Google Cloud y más. Para quien quiere copias fiables con scripts.",
+      "longDescription": "restic es una herramienta de copias de seguridad que se distribuye como un único binario de Go para Linux, macOS, Windows y los BSD. Se inicializa un repositorio en un destino como un directorio local, un servidor SFTP, el servidor REST propio de restic, Amazon S3 o cualquier servicio compatible con S3, OpenStack Swift, Backblaze B2, Azure Blob Storage o Google Cloud Storage, y otros servicios son accesibles a través de rclone. Cada copia se convierte en una instantánea, y los datos se dividen en fragmentos definidos por su contenido, de modo que las partes sin cambios nunca se guardan dos veces, ni siquiera entre máquinas que comparten repositorio.\n\nTodos los datos se cifran y autentican antes de salir del equipo, porque el diseño parte de que el almacenamiento no es de confianza, y además se comprimen. Las instantáneas pueden listarse, compararse, restaurarse total o parcialmente o explorarse mediante un montaje FUSE, mientras que los comandos forget y prune aplican políticas de retención y check verifica la integridad del repositorio. restic es deliberadamente una herramienta de línea de comandos: la programación, las notificaciones y la interfaz gráfica corren a cargo de cron, temporizadores de systemd o envoltorios de terceros, y perder la contraseña del repositorio significa no poder recuperar los datos.",
+      "keywords": [
+        "copias de seguridad",
+        "deduplicación",
+        "cifrado",
+        "instantáneas",
+        "cli",
+        "s3"
+      ],
+      "rationale": "Una de las herramientas de copias de seguridad de código abierto más usadas; los proyectos de almacenamiento del catálogo sobre todo guardan o mueven datos, y restic cubre el hueco de las copias cifradas y versionadas."
+    },
+    "de": {
+      "description": "Schnelles, sicheres und effizientes Backup-Programm für die Kommandozeile, das verschlüsselte, deduplizierte Snapshots auf lokalen Platten, SFTP-Servern, S3-kompatiblem Speicher, Backblaze B2, Azure, Google Cloud und mehr ablegt. Für Admins und Privatleute mit Skript-Backups.",
+      "longDescription": "restic ist ein Backup-Werkzeug, das als einzelnes Go-Binary für Linux, macOS, Windows und die BSDs ausgeliefert wird. Man initialisiert ein Repository auf einem Ziel wie einem lokalen Verzeichnis, einem SFTP-Host, dem eigenen REST-Server von restic, Amazon S3 oder einem S3-kompatiblen Dienst, OpenStack Swift, Backblaze B2, Azure Blob Storage oder Google Cloud Storage; weitere Dienste sind über rclone erreichbar. Jedes Backup wird zu einem Snapshot, und die Daten werden in inhaltsdefinierte Blöcke zerlegt, sodass unveränderte Teile nie doppelt gespeichert werden, selbst zwischen Rechnern, die sich ein Repository teilen.\n\nAlle Daten werden verschlüsselt und authentifiziert, bevor sie den Rechner verlassen, weil das Design den Speicherort als nicht vertrauenswürdig annimmt; zusätzlich wird komprimiert. Snapshots lassen sich auflisten, vergleichen, ganz oder teilweise wiederherstellen oder über einen FUSE-Mount durchsuchen, während die Befehle forget und prune Aufbewahrungsregeln umsetzen und check die Integrität des Repositorys prüft. restic ist bewusst ein Kommandozeilenwerkzeug: Zeitsteuerung, Benachrichtigungen und eine grafische Oberfläche kommen von cron, systemd-Timern oder Wrappern von Drittanbietern, und wer das Repository-Passwort verliert, kann die Daten nicht wiederherstellen.",
+      "keywords": [
+        "Backup",
+        "Deduplizierung",
+        "Verschlüsselung",
+        "Snapshots",
+        "cli",
+        "s3"
+      ],
+      "rationale": "Eines der meistgenutzten Open-Source-Backup-Werkzeuge; die Speicherprojekte im Katalog speichern oder verschieben Daten vor allem, restic füllt die Lücke für verschlüsselte, versionierte Backups."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-02",
+      "repoCreatedAt": "2014-04-27",
+      "archived": false,
+      "openIssuesCount": 650,
+      "stargazersCount": 37761,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most widely used open source backup tools; the catalog's storage projects mostly store or move data, and restic fills the gap for encrypted, versioned backups."
+    },
+    "flag": "ok"
+  }
+}

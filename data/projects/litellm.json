@@ -1,0 +1,118 @@
+{
+  "name": "LiteLLM",
+  "slug": "litellm",
+  "description": "Python SDK and self-hosted AI gateway that calls 100+ LLM providers through one OpenAI-compatible interface, with virtual keys, spend tracking, load balancing and guardrails. For teams that want to standardize and govern model access across apps.",
+  "repository": "https://github.com/BerriAI/litellm",
+  "website": "https://www.litellm.ai",
+  "documentation": "https://docs.litellm.ai/docs/",
+  "categories": [
+    "ai",
+    "api"
+  ],
+  "keywords": [
+    "llm gateway",
+    "openai compatible",
+    "llm proxy",
+    "python",
+    "cost tracking",
+    "load balancing"
+  ],
+  "longDescription": "LiteLLM hides the differences between model providers such as OpenAI, Anthropic, Gemini, Bedrock, Azure and self-hosted inference servers behind a single API that follows the OpenAI request and response format. It comes in two forms: a Python library whose completion functions and Router can be dropped into application code, and a proxy server, the AI gateway, that a platform team runs centrally so every service talks to one endpoint and provider keys stay in one place.\n\nThe gateway adds the operational pieces organizations need once many teams use LLMs: virtual API keys, budgets and spend tracking per key or team, load balancing and routing across deployments, guardrails, logging integrations and an admin dashboard. It covers chat, responses, embeddings, images, audio, batches and reranking endpoints. Running the gateway with keys and spend tracking means operating a database alongside it. The core is MIT-licensed, while code under the enterprise directory is under a separate commercial license and unlocks some enterprise features.",
+  "languages": [
+    "Python",
+    "Rust"
+  ],
+  "packages": {
+    "pypi": [
+      "litellm"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "100개 이상의 LLM 제공자를 하나의 OpenAI 호환 인터페이스로 호출하는 Python SDK이자 셀프 호스팅 AI 게이트웨이로, 가상 키, 비용 추적, 로드 밸런싱, 가드레일을 제공합니다. 여러 앱의 모델 접근을 표준화하고 관리하려는 팀을 위한 도구입니다.",
+      "longDescription": "LiteLLM은 OpenAI, Anthropic, Gemini, Bedrock, Azure, 셀프 호스팅 추론 서버 등 모델 제공자마다 다른 방식을 OpenAI 요청·응답 형식을 따르는 하나의 API 뒤로 감춥니다. 두 가지 형태로 제공되는데, 하나는 completion 함수와 Router를 애플리케이션 코드에 바로 넣어 쓰는 Python 라이브러리이고, 다른 하나는 플랫폼 팀이 중앙에서 운영하는 프록시 서버, 즉 AI 게이트웨이입니다. 게이트웨이를 쓰면 모든 서비스가 하나의 엔드포인트와 통신하고 제공자 키도 한곳에서 관리됩니다.\n\n게이트웨이에는 여러 팀이 LLM을 쓰기 시작하면 필요해지는 운영 기능이 들어 있습니다. 가상 API 키, 키·팀별 예산과 비용 추적, 배포 간 로드 밸런싱과 라우팅, 가드레일, 로깅 연동, 관리자 대시보드가 그것입니다. chat, responses, 임베딩, 이미지, 오디오, 배치, 리랭킹 엔드포인트를 지원합니다. 키와 비용 추적을 쓰려면 게이트웨이와 함께 데이터베이스를 운영해야 합니다. 핵심 코드는 MIT 라이선스이지만, enterprise 디렉터리의 코드는 별도의 상용 라이선스를 따르며 일부 엔터프라이즈 기능을 제공합니다.",
+      "keywords": [
+        "llm 게이트웨이",
+        "openai 호환",
+        "llm 프록시",
+        "python",
+        "비용 추적",
+        "로드 밸런싱"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 LLM 게이트웨이이자 제공자 추상화 계층으로, 카탈로그의 범용 API 게이트웨이가 다루지 못하는 빈자리를 채웁니다."
+    },
+    "ja": {
+      "description": "100 以上の LLM プロバイダーを 1 つの OpenAI 互換インターフェースで呼び出せる Python SDK 兼セルフホスト型 AI ゲートウェイで、仮想キー、コスト追跡、負荷分散、ガードレールを備えます。複数アプリのモデル利用を標準化・統制したいチーム向けです。",
+      "longDescription": "LiteLLM は、OpenAI、Anthropic、Gemini、Bedrock、Azure、セルフホストの推論サーバーなど、モデルプロバイダーごとの違いを OpenAI のリクエスト・レスポンス形式に沿った単一の API の裏に隠します。提供形態は 2 つあり、completion 関数や Router をアプリケーションコードにそのまま組み込める Python ライブラリと、プラットフォームチームが一元的に運用するプロキシサーバー、つまり AI ゲートウェイです。ゲートウェイを使えば、すべてのサービスが 1 つのエンドポイントとやり取りし、プロバイダーのキーも 1 か所で管理できます。\n\nゲートウェイには、多くのチームが LLM を使い始めたときに必要になる運用機能がそろっています。仮想 API キー、キーやチーム単位の予算とコスト追跡、デプロイ間の負荷分散とルーティング、ガードレール、ログ連携、管理ダッシュボードです。chat、responses、埋め込み、画像、音声、バッチ、リランキングのエンドポイントに対応します。キーやコスト追跡を使うには、ゲートウェイと並行してデータベースを運用する必要があります。コアは MIT ライセンスですが、enterprise ディレクトリ内のコードは別の商用ライセンスで提供され、一部のエンタープライズ機能を有効にします。",
+      "keywords": [
+        "llm ゲートウェイ",
+        "openai 互換",
+        "llm プロキシ",
+        "python",
+        "コスト追跡",
+        "負荷分散"
+      ],
+      "rationale": "最も広く使われているオープンソースの LLM ゲートウェイ兼プロバイダー抽象化レイヤーで、カタログ内の汎用 API ゲートウェイではカバーできない領域を埋めます。"
+    },
+    "zh-CN": {
+      "description": "Python SDK 兼可自托管的 AI 网关，通过统一的 OpenAI 兼容接口调用 100 多家 LLM 提供商，提供虚拟密钥、费用追踪、负载均衡和护栏，适合希望在多个应用间统一并管控模型访问的团队。",
+      "longDescription": "LiteLLM 把 OpenAI、Anthropic、Gemini、Bedrock、Azure 以及自托管推理服务等不同模型提供商之间的差异，隐藏在一个遵循 OpenAI 请求与响应格式的统一 API 之后。它有两种形态：一种是 Python 库，可以把 completion 函数和 Router 直接放进应用代码；另一种是由平台团队集中运行的代理服务器，即 AI 网关，让所有服务都只与一个端点通信，提供商密钥也集中保管。\n\n网关提供了多个团队开始使用 LLM 后所需的运维能力：虚拟 API 密钥、按密钥或团队设置的预算与费用追踪、跨部署的负载均衡和路由、护栏、日志集成以及管理后台。它支持 chat、responses、嵌入、图像、音频、批处理和重排序等端点。若要使用密钥和费用追踪，需要在网关旁边运行一个数据库。核心代码采用 MIT 许可，而 enterprise 目录下的代码采用单独的商业许可，用于启用部分企业功能。",
+      "keywords": [
+        "llm 网关",
+        "openai 兼容",
+        "llm 代理",
+        "python",
+        "费用追踪",
+        "负载均衡"
+      ],
+      "rationale": "使用最广泛的开源 LLM 网关和提供商抽象层，填补了目录中通用 API 网关无法覆盖的空白。"
+    },
+    "es": {
+      "description": "SDK de Python y gateway de IA autoalojado que llama a más de 100 proveedores de LLM mediante una única interfaz compatible con OpenAI, con claves virtuales, seguimiento de gasto, balanceo de carga y guardrails. Para equipos que quieren unificar y controlar el acceso a modelos.",
+      "longDescription": "LiteLLM oculta las diferencias entre proveedores de modelos como OpenAI, Anthropic, Gemini, Bedrock, Azure y servidores de inferencia autoalojados tras una única API que sigue el formato de petición y respuesta de OpenAI. Se ofrece de dos formas: una biblioteca de Python cuyas funciones completion y cuyo Router se integran directamente en el código de la aplicación, y un servidor proxy, el gateway de IA, que un equipo de plataforma opera de forma centralizada para que todos los servicios hablen con un único endpoint y las claves de los proveedores estén en un solo lugar.\n\nEl gateway añade las piezas operativas que una organización necesita cuando muchos equipos usan LLM: claves de API virtuales, presupuestos y seguimiento de gasto por clave o equipo, balanceo de carga y enrutamiento entre despliegues, guardrails, integraciones de registro y un panel de administración. Cubre endpoints de chat, responses, embeddings, imágenes, audio, lotes y reranking. Usar claves y seguimiento de gasto implica operar una base de datos junto al gateway. El núcleo tiene licencia MIT, mientras que el código del directorio enterprise está bajo una licencia comercial aparte y habilita algunas funciones empresariales.",
+      "keywords": [
+        "gateway de llm",
+        "compatible con openai",
+        "proxy de llm",
+        "python",
+        "seguimiento de costes",
+        "balanceo de carga"
+      ],
+      "rationale": "El gateway de LLM y capa de abstracción de proveedores de código abierto más usado; cubre un hueco que los gateways de API generales del catálogo no resuelven."
+    },
+    "de": {
+      "description": "Python-SDK und selbst gehostetes KI-Gateway, das über eine einzige OpenAI-kompatible Schnittstelle mehr als 100 LLM-Anbieter anspricht, mit virtuellen Schlüsseln, Kostenverfolgung, Lastverteilung und Guardrails. Für Teams, die den Modellzugriff ihrer Apps vereinheitlichen wollen.",
+      "longDescription": "LiteLLM verbirgt die Unterschiede zwischen Modellanbietern wie OpenAI, Anthropic, Gemini, Bedrock, Azure und selbst gehosteten Inferenzservern hinter einer einzigen API, die dem Request- und Response-Format von OpenAI folgt. Es gibt zwei Formen: eine Python-Bibliothek, deren completion-Funktionen und Router sich direkt in Anwendungscode einbauen lassen, und einen Proxy-Server, das KI-Gateway, das ein Plattformteam zentral betreibt, sodass alle Dienste mit einem Endpunkt sprechen und Anbieter-Schlüssel an einer Stelle liegen.\n\nDas Gateway liefert die Betriebsbausteine, die Organisationen brauchen, sobald viele Teams LLMs nutzen: virtuelle API-Schlüssel, Budgets und Kostenverfolgung pro Schlüssel oder Team, Lastverteilung und Routing über Deployments hinweg, Guardrails, Logging-Integrationen und ein Admin-Dashboard. Unterstützt werden Endpunkte für Chat, Responses, Embeddings, Bilder, Audio, Batches und Reranking. Wer Schlüssel und Kostenverfolgung nutzt, betreibt neben dem Gateway eine Datenbank. Der Kern steht unter MIT-Lizenz, Code im enterprise-Verzeichnis dagegen unter einer separaten kommerziellen Lizenz, die einige Enterprise-Funktionen freischaltet.",
+      "keywords": [
+        "LLM-Gateway",
+        "openai-kompatibel",
+        "LLM-Proxy",
+        "python",
+        "Kostenverfolgung",
+        "Lastverteilung"
+      ],
+      "rationale": "Das meistgenutzte Open-Source-LLM-Gateway und Abstraktionsschicht für Modellanbieter; schließt eine Lücke, die die allgemeinen API-Gateways im Katalog nicht abdecken."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-07-27",
+      "archived": false,
+      "openIssuesCount": 5988,
+      "stargazersCount": 64634,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used open source LLM gateway and provider-abstraction layer; fills a gap the general API gateways in the catalog do not cover."
+    },
+    "flag": "ok"
+  }
+}

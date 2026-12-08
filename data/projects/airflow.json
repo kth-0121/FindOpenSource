@@ -1,0 +1,116 @@
+{
+  "name": "Apache Airflow",
+  "slug": "airflow",
+  "description": "Platform for authoring, scheduling and monitoring workflows as Python code, where pipelines are DAGs of tasks run by a scheduler and tracked in a web UI. Widely used by data engineering teams to orchestrate ETL, ML and other batch jobs.",
+  "repository": "https://github.com/apache/airflow",
+  "website": "https://airflow.apache.org",
+  "documentation": "https://airflow.apache.org/docs/apache-airflow/stable/",
+  "categories": [
+    "automation"
+  ],
+  "keywords": [
+    "workflow orchestration",
+    "python",
+    "data pipelines",
+    "scheduler",
+    "etl",
+    "dag"
+  ],
+  "longDescription": "Apache Airflow lets teams define workflows as directed acyclic graphs (DAGs) written in Python, so pipeline logic, dependencies and schedules live in version-controlled code instead of cron entries or GUI tools. A scheduler triggers runs on time-based or data-aware schedules, executors hand tasks to workers, and a web interface shows run history, logs and task state for retrying or backfilling failed work.\n\nA large ecosystem of provider packages supplies operators and hooks for cloud services, databases, Spark, Kubernetes and SaaS APIs, and the TaskFlow API turns plain Python functions into tasks. Airflow 3 added DAG versioning, a rebuilt React UI and a task execution interface that lets tasks run in remote environments. It is a common backbone for ETL and ELT jobs, machine learning pipelines and report generation. Airflow is built for batch workloads and adds scheduling latency, so it does not fit streaming or sub-second event processing, and production use means operating a metadata database, scheduler and workers.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "apache-airflow"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "워크플로를 Python 코드로 작성하고 예약하고 모니터링하는 플랫폼으로, 파이프라인을 태스크로 이루어진 DAG로 정의하면 스케줄러가 실행하고 웹 UI에서 추적합니다. 데이터 엔지니어링 팀이 ETL, ML 등 배치 작업을 오케스트레이션할 때 널리 사용합니다.",
+      "longDescription": "Apache Airflow를 사용하면 워크플로를 Python으로 작성한 방향성 비순환 그래프(DAG)로 정의할 수 있어, 파이프라인 로직과 의존 관계, 실행 일정이 cron 항목이나 GUI 도구가 아닌 버전 관리되는 코드에 담깁니다. 스케줄러는 시간 기반 또는 데이터 기반 일정에 따라 실행을 시작하고, 익스큐터는 태스크를 워커에 배분하며, 웹 인터페이스에서 실행 이력과 로그, 태스크 상태를 확인하고 실패한 작업을 재시도하거나 백필할 수 있습니다.\n\n방대한 프로바이더 패키지 생태계가 클라우드 서비스, 데이터베이스, Spark, Kubernetes, SaaS API용 오퍼레이터와 훅을 제공하며, TaskFlow API를 쓰면 일반 Python 함수를 그대로 태스크로 만들 수 있습니다. Airflow 3에서는 DAG 버전 관리, 새로 만든 React UI, 원격 환경에서 태스크를 실행할 수 있는 태스크 실행 인터페이스가 추가되었습니다. ETL·ELT 작업, 머신러닝 파이프라인, 리포트 생성의 기반으로 흔히 쓰입니다. 배치 작업용으로 설계되어 스케줄링 지연이 있으므로 스트리밍이나 1초 미만의 이벤트 처리에는 맞지 않으며, 운영 환경에서는 메타데이터 데이터베이스, 스케줄러, 워커를 직접 운영해야 합니다.",
+      "keywords": [
+        "워크플로 오케스트레이션",
+        "python",
+        "데이터 파이프라인",
+        "스케줄러",
+        "etl",
+        "dag"
+      ],
+      "rationale": "ASF가 관리하는, 데이터 파이프라인용으로 가장 널리 채택된 오픈소스 오케스트레이터로, 카탈로그에서 워크플로 오케스트레이션을 대표하는 프로젝트입니다."
+    },
+    "ja": {
+      "description": "ワークフローを Python コードで記述・スケジュール・監視するプラットフォームで、パイプラインをタスクの DAG として定義すると、スケジューラーが実行し Web UI で追跡できます。データエンジニアリングチームが ETL や ML などのバッチ処理をオーケストレーションする際に広く使われています。",
+      "longDescription": "Apache Airflow では、ワークフローを Python で書いた有向非巡回グラフ(DAG)として定義するため、パイプラインのロジック、依存関係、スケジュールを cron の設定や GUI ツールではなく、バージョン管理されたコードとして管理できます。スケジューラーが時間ベースまたはデータ駆動のスケジュールで実行を開始し、エグゼキューターがタスクをワーカーに割り当て、Web インターフェースで実行履歴やログ、タスクの状態を確認しながら、失敗した処理の再実行やバックフィルを行えます。\n\n豊富なプロバイダーパッケージが、クラウドサービス、データベース、Spark、Kubernetes、SaaS API 向けのオペレーターとフックを提供し、TaskFlow API を使えば普通の Python 関数をそのままタスクにできます。Airflow 3 では DAG のバージョン管理、作り直された React UI、タスクをリモート環境で実行できるタスク実行インターフェースが加わりました。ETL や ELT ジョブ、機械学習パイプライン、レポート生成の基盤として広く使われています。バッチ処理向けでスケジューリングの遅延があるため、ストリーミングや 1 秒未満のイベント処理には向かず、本番運用ではメタデータデータベース、スケジューラー、ワーカーを運用する必要があります。",
+      "keywords": [
+        "ワークフローオーケストレーション",
+        "python",
+        "データパイプライン",
+        "スケジューラー",
+        "etl",
+        "dag"
+      ],
+      "rationale": "ASF が運営する、データパイプライン向けで最も広く採用されているオープンソースのオーケストレーターで、カタログにおけるワークフロー管理の代表格です。"
+    },
+    "zh-CN": {
+      "description": "以 Python 代码编写、调度和监控工作流的平台：流水线被定义为由任务组成的 DAG，由调度器执行并在 Web 界面中跟踪。被数据工程团队广泛用于编排 ETL、机器学习等批处理作业。",
+      "longDescription": "Apache Airflow 让团队用 Python 编写的有向无环图（DAG）来定义工作流，使流水线逻辑、依赖关系和调度计划都保存在受版本控制的代码中，而不是 cron 配置或图形化工具里。调度器按时间或数据驱动的计划触发运行，执行器把任务分发给工作节点，Web 界面则展示运行历史、日志和任务状态，便于重试或回填失败的任务。\n\n庞大的 provider 包生态为云服务、数据库、Spark、Kubernetes 和各类 SaaS API 提供了 operator 和 hook，TaskFlow API 还能把普通 Python 函数直接变成任务。Airflow 3 引入了 DAG 版本管理、重写的 React 界面，以及允许任务在远程环境中运行的任务执行接口。它常被用作 ETL/ELT 作业、机器学习流水线和报表生成的主干。Airflow 面向批处理负载，存在调度延迟，不适合流式或亚秒级事件处理；在生产环境中还需要自行运维元数据库、调度器和工作节点。",
+      "keywords": [
+        "工作流编排",
+        "python",
+        "数据流水线",
+        "调度器",
+        "etl",
+        "dag"
+      ],
+      "rationale": "由 ASF 治理、在数据流水线领域采用最广泛的开源编排器，是目录中工作流编排的核心代表。"
+    },
+    "es": {
+      "description": "Plataforma para crear, programar y supervisar flujos de trabajo como código Python, donde los pipelines son DAGs de tareas ejecutadas por un planificador y seguidas en una interfaz web. Muy usada por equipos de ingeniería de datos para orquestar ETL, ML y otros procesos batch.",
+      "longDescription": "Apache Airflow permite definir flujos de trabajo como grafos acíclicos dirigidos (DAGs) escritos en Python, de modo que la lógica, las dependencias y los horarios de los pipelines viven en código versionado y no en entradas de cron ni en herramientas gráficas. Un planificador lanza ejecuciones según horarios temporales o basados en datos, los ejecutores reparten las tareas entre workers y una interfaz web muestra el historial, los logs y el estado de cada tarea para reintentar o rellenar trabajos fallidos.\n\nUn amplio ecosistema de paquetes de proveedores aporta operadores y hooks para servicios en la nube, bases de datos, Spark, Kubernetes y APIs SaaS, y la API TaskFlow convierte funciones Python normales en tareas. Airflow 3 incorporó versionado de DAGs, una interfaz React reconstruida y una interfaz de ejecución de tareas que permite ejecutarlas en entornos remotos. Es una columna vertebral habitual para trabajos ETL y ELT, pipelines de machine learning y generación de informes. Está pensado para cargas batch y añade latencia de planificación, así que no encaja con streaming ni con procesamiento de eventos por debajo del segundo, y en producción exige operar una base de datos de metadatos, el planificador y los workers.",
+      "keywords": [
+        "orquestación de flujos",
+        "python",
+        "pipelines de datos",
+        "planificador",
+        "etl",
+        "dag"
+      ],
+      "rationale": "El orquestador de código abierto más adoptado para pipelines de datos, gobernado por la ASF; el representante clave de la orquestación de flujos en el catálogo."
+    },
+    "de": {
+      "description": "Plattform zum Erstellen, Planen und Überwachen von Workflows als Python-Code: Pipelines sind DAGs aus Tasks, die ein Scheduler ausführt und eine Weboberfläche nachverfolgt. Weit verbreitet in Data-Engineering-Teams zur Orchestrierung von ETL-, ML- und anderen Batch-Jobs.",
+      "longDescription": "Mit Apache Airflow werden Workflows als gerichtete azyklische Graphen (DAGs) in Python definiert. Pipeline-Logik, Abhängigkeiten und Zeitpläne liegen damit in versioniertem Code statt in Cron-Einträgen oder GUI-Werkzeugen. Ein Scheduler startet Läufe nach zeit- oder datengesteuerten Plänen, Executors verteilen Tasks an Worker, und eine Weboberfläche zeigt Laufhistorie, Logs und Task-Status, um fehlgeschlagene Arbeit erneut auszuführen oder nachzuholen.\n\nEin großes Ökosystem an Provider-Paketen liefert Operatoren und Hooks für Cloud-Dienste, Datenbanken, Spark, Kubernetes und SaaS-APIs, und die TaskFlow-API macht aus gewöhnlichen Python-Funktionen Tasks. Airflow 3 brachte DAG-Versionierung, eine neu gebaute React-Oberfläche und eine Task-Execution-Schnittstelle, mit der Tasks in entfernten Umgebungen laufen können. Airflow ist ein verbreitetes Rückgrat für ETL- und ELT-Jobs, ML-Pipelines und Berichtserstellung. Es ist auf Batch-Workloads ausgelegt und bringt Scheduling-Latenz mit, eignet sich also nicht für Streaming oder Ereignisverarbeitung im Subsekundenbereich, und im Produktivbetrieb müssen Metadatenbank, Scheduler und Worker betrieben werden.",
+      "keywords": [
+        "Workflow-Orchestrierung",
+        "python",
+        "Datenpipelines",
+        "Scheduler",
+        "etl",
+        "dag"
+      ],
+      "rationale": "Der am weitesten verbreitete Open-Source-Orchestrator für Datenpipelines unter dem Dach der ASF; der wichtigste Vertreter der Workflow-Orchestrierung im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2015-04-13",
+      "archived": false,
+      "openIssuesCount": 2071,
+      "stargazersCount": 47858,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The most widely adopted open-source orchestrator for data pipelines, governed by the ASF; the key representative of workflow orchestration in the catalog."
+    },
+    "flag": "ok"
+  }
+}

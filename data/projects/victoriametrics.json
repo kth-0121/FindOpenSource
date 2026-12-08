@@ -1,0 +1,112 @@
+{
+  "name": "VictoriaMetrics",
+  "slug": "victoriametrics",
+  "description": "Fast, resource-efficient time series database and monitoring stack that works as a drop-in long-term store for Prometheus, with its own MetricsQL query language. For teams running metrics at scale who want lower storage and memory costs.",
+  "repository": "https://github.com/VictoriaMetrics/VictoriaMetrics",
+  "website": "https://victoriametrics.com/",
+  "documentation": "https://docs.victoriametrics.com/",
+  "categories": [
+    "monitoring",
+    "database"
+  ],
+  "keywords": [
+    "time series database",
+    "prometheus",
+    "metrics",
+    "promql",
+    "long-term storage",
+    "observability"
+  ],
+  "longDescription": "VictoriaMetrics is a time series database written in Go, built to store and query large volumes of metrics on modest hardware. It accepts the Prometheus remote write protocol and answers PromQL queries, so it is commonly placed behind existing Prometheus servers as long-term storage or used to replace them outright, while Grafana keeps working through its Prometheus data source. It also ingests InfluxDB line protocol, Graphite, OpenTSDB and other formats, which helps consolidate several older metrics systems into one.\n\nThe repository contains a single-node server, a horizontally scalable cluster version and companion tools such as vmagent for scraping and forwarding, vmalert for alerting and recording rules, and utilities for backups and data migration. MetricsQL extends PromQL with extra functions, and high-cardinality workloads with constant series churn are an explicit design target. Both the single-node and cluster editions are Apache-2.0, but some capabilities, such as downsampling, are only available in the commercial Enterprise edition.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Prometheus의 장기 저장소로 그대로 끼워 쓸 수 있고 자체 쿼리 언어 MetricsQL을 갖춘, 빠르고 자원 효율적인 시계열 데이터베이스이자 모니터링 스택입니다. 대규모 메트릭을 운영하면서 저장 공간과 메모리 비용을 줄이고 싶은 팀을 위한 도구입니다.",
+      "longDescription": "VictoriaMetrics는 Go로 작성된 시계열 데이터베이스로, 많지 않은 하드웨어로도 대량의 메트릭을 저장하고 조회하도록 만들어졌습니다. Prometheus remote write 프로토콜을 받고 PromQL 쿼리에 응답하기 때문에 기존 Prometheus 서버 뒤에 장기 저장소로 두거나 아예 Prometheus를 대체하는 용도로 많이 쓰이며, Grafana는 Prometheus 데이터 소스를 통해 그대로 연결됩니다. InfluxDB line protocol, Graphite, OpenTSDB 등 다른 형식도 수집할 수 있어 여러 구형 메트릭 시스템을 하나로 통합하는 데에도 도움이 됩니다.\n\n저장소에는 단일 노드 서버, 수평 확장이 가능한 클러스터 버전, 그리고 스크래핑과 전달을 맡는 vmagent, 알림과 recording rule을 처리하는 vmalert, 백업과 데이터 마이그레이션 유틸리티 같은 보조 도구가 함께 들어 있습니다. MetricsQL은 PromQL에 추가 함수를 더한 언어이며, 시리즈가 계속 바뀌는 고카디널리티 워크로드를 명시적인 설계 목표로 삼고 있습니다. 단일 노드판과 클러스터판 모두 Apache-2.0이지만, 다운샘플링 같은 일부 기능은 상용 Enterprise 에디션에서만 제공됩니다.",
+      "keywords": [
+        "시계열 데이터베이스",
+        "prometheus",
+        "메트릭",
+        "promql",
+        "장기 저장소",
+        "관측성"
+      ],
+      "rationale": "효율성으로 잘 알려진, 널리 쓰이는 Prometheus 호환 시계열 데이터베이스입니다. 모니터링 분야에서 Thanos, M3DB, InfluxDB와 겹치지만 장기 저장소로 흔히 선택됩니다."
+    },
+    "ja": {
+      "description": "Prometheus の長期ストレージとしてそのまま差し替えられ、独自のクエリ言語 MetricsQL を備えた、高速で省リソースな時系列データベース兼モニタリングスタックです。大規模なメトリクスを運用し、ストレージやメモリのコストを抑えたいチーム向けです。",
+      "longDescription": "VictoriaMetrics は Go で書かれた時系列データベースで、控えめなハードウェアでも大量のメトリクスを保存・検索できるように作られています。Prometheus の remote write プロトコルを受け付け、PromQL のクエリにも応答するため、既存の Prometheus サーバーの背後に長期ストレージとして置いたり、Prometheus そのものを置き換えたりする使い方が一般的です。Grafana は Prometheus データソース経由でそのまま利用できます。InfluxDB line protocol、Graphite、OpenTSDB などの形式も取り込めるので、複数の古いメトリクス基盤をひとつにまとめる用途にも向いています。\n\nリポジトリには、シングルノードのサーバー、水平スケールできるクラスター版に加え、スクレイピングと転送を担う vmagent、アラートと recording rule を扱う vmalert、バックアップやデータ移行のユーティリティといった周辺ツールが含まれます。MetricsQL は PromQL に関数を追加した言語で、系列が絶えず入れ替わる高カーディナリティなワークロードを明確な設計目標にしています。シングルノード版とクラスター版はどちらも Apache-2.0 ですが、ダウンサンプリングなど一部の機能は商用の Enterprise 版でのみ提供されます。",
+      "keywords": [
+        "時系列データベース",
+        "prometheus",
+        "メトリクス",
+        "promql",
+        "長期ストレージ",
+        "オブザーバビリティ"
+      ],
+      "rationale": "効率の良さで知られる、広く使われている Prometheus 互換の時系列データベースです。モニタリング分野では Thanos、M3DB、InfluxDB と重なりますが、長期ストレージとしてよく選ばれています。"
+    },
+    "zh-CN": {
+      "description": "快速且节省资源的时序数据库与监控套件，可直接作为 Prometheus 的长期存储替换使用，并提供自有查询语言 MetricsQL。适合需要大规模运行指标、希望降低存储和内存成本的团队。",
+      "longDescription": "VictoriaMetrics 是一个用 Go 编写的时序数据库，旨在用不多的硬件存储和查询海量指标。它支持 Prometheus remote write 协议并能响应 PromQL 查询，因此常被放在现有 Prometheus 服务器之后作为长期存储，或直接替代 Prometheus，而 Grafana 仍可通过 Prometheus 数据源照常使用。它还能接收 InfluxDB line protocol、Graphite、OpenTSDB 等格式的数据，便于把多套老旧的指标系统合并为一套。\n\n仓库中包含单节点服务器、可水平扩展的集群版本，以及一系列配套工具，例如负责抓取和转发的 vmagent、处理告警与 recording rule 的 vmalert，以及备份和数据迁移工具。MetricsQL 在 PromQL 的基础上增加了更多函数，而序列持续变化的高基数负载是它明确的设计目标。单节点版和集群版都采用 Apache-2.0 许可，但降采样等部分功能只在商业 Enterprise 版中提供。",
+      "keywords": [
+        "时序数据库",
+        "prometheus",
+        "指标",
+        "promql",
+        "长期存储",
+        "可观测性"
+      ],
+      "rationale": "以高效著称、应用广泛的 Prometheus 兼容时序数据库；在监控类别中与 Thanos、M3DB、InfluxDB 有所重叠，但常被选作长期存储方案。"
+    },
+    "es": {
+      "description": "Base de datos de series temporales y stack de monitorización rápido y eficiente en recursos, que sirve como almacenamiento a largo plazo intercambiable para Prometheus y ofrece su propio lenguaje MetricsQL. Para equipos con métricas a gran escala que quieren reducir costes.",
+      "longDescription": "VictoriaMetrics es una base de datos de series temporales escrita en Go, pensada para almacenar y consultar grandes volúmenes de métricas con hardware modesto. Acepta el protocolo remote write de Prometheus y responde a consultas PromQL, por lo que suele colocarse detrás de servidores Prometheus existentes como almacenamiento a largo plazo o sustituirlos por completo, mientras Grafana sigue funcionando con su fuente de datos de Prometheus. También ingiere InfluxDB line protocol, Graphite, OpenTSDB y otros formatos, lo que ayuda a unificar varios sistemas de métricas antiguos en uno solo.\n\nEl repositorio incluye un servidor de un solo nodo, una versión en clúster que escala horizontalmente y herramientas complementarias como vmagent para recopilar y reenviar datos, vmalert para alertas y reglas de grabación, y utilidades de copia de seguridad y migración. MetricsQL amplía PromQL con funciones adicionales, y las cargas de alta cardinalidad con series que cambian constantemente son un objetivo de diseño explícito. Las ediciones de un nodo y de clúster son Apache-2.0, pero algunas capacidades, como el downsampling, solo están en la edición comercial Enterprise.",
+      "keywords": [
+        "base de datos de series temporales",
+        "prometheus",
+        "métricas",
+        "promql",
+        "almacenamiento a largo plazo",
+        "observabilidad"
+      ],
+      "rationale": "Base de datos de series temporales compatible con Prometheus, muy usada y conocida por su eficiencia; se solapa con Thanos, M3DB e InfluxDB en monitorización, pero es una opción habitual de almacenamiento a largo plazo."
+    },
+    "de": {
+      "description": "Schnelle, ressourcenschonende Zeitreihendatenbank und Monitoring-Stack, der sich als Langzeitspeicher direkt hinter Prometheus einsetzen lässt und eine eigene Abfragesprache namens MetricsQL bietet. Für Teams mit großen Metrikmengen, die Speicher- und RAM-Kosten senken wollen.",
+      "longDescription": "VictoriaMetrics ist eine in Go geschriebene Zeitreihendatenbank, die große Mengen an Metriken auf bescheidener Hardware speichern und abfragen soll. Sie versteht das Prometheus-Remote-Write-Protokoll und beantwortet PromQL-Abfragen, daher wird sie häufig als Langzeitspeicher hinter bestehende Prometheus-Server gestellt oder ersetzt diese ganz, während Grafana über die Prometheus-Datenquelle unverändert weiterarbeitet. Außerdem nimmt sie InfluxDB Line Protocol, Graphite, OpenTSDB und weitere Formate an, was die Zusammenführung mehrerer älterer Metriksysteme erleichtert.\n\nDas Repository enthält einen Single-Node-Server, eine horizontal skalierbare Cluster-Version und Begleitwerkzeuge wie vmagent zum Scrapen und Weiterleiten, vmalert für Alerting- und Recording-Regeln sowie Hilfsprogramme für Backups und Datenmigration. MetricsQL erweitert PromQL um zusätzliche Funktionen, und Workloads mit hoher Kardinalität und ständig wechselnden Serien sind ein ausdrückliches Designziel. Single-Node- und Cluster-Edition stehen unter Apache-2.0, einige Funktionen wie Downsampling gibt es jedoch nur in der kommerziellen Enterprise-Edition.",
+      "keywords": [
+        "Zeitreihendatenbank",
+        "prometheus",
+        "Metriken",
+        "promql",
+        "Langzeitspeicher",
+        "Observability"
+      ],
+      "rationale": "Weit verbreitete, Prometheus-kompatible Zeitreihendatenbank, die für ihre Effizienz bekannt ist; überschneidet sich im Monitoring mit Thanos, M3DB und InfluxDB, ist aber eine gängige Wahl als Langzeitspeicher."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2018-09-30",
+      "archived": false,
+      "openIssuesCount": 824,
+      "stargazersCount": 18356,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Widely used Prometheus-compatible time series database known for its efficiency; overlaps with Thanos, M3DB and InfluxDB in monitoring but is a common long-term storage choice."
+    },
+    "flag": "ok"
+  }
+}

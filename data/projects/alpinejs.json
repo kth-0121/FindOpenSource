@@ -1,0 +1,116 @@
+{
+  "name": "Alpine.js",
+  "slug": "alpinejs",
+  "description": "Lightweight JavaScript framework for adding reactive behaviour directly in HTML markup through attributes such as x-data, x-show and x-on. For developers of server-rendered or static sites who need dropdowns, modals and toggles without a build step or a full framework.",
+  "repository": "https://github.com/alpinejs/alpine",
+  "website": "https://alpinejs.dev",
+  "documentation": "https://alpinejs.dev/start-here",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "javascript framework",
+    "reactivity",
+    "html attributes",
+    "lightweight",
+    "no build step",
+    "progressive enhancement"
+  ],
+  "longDescription": "Alpine.js describes itself as a rugged, minimal framework for composing JavaScript behaviour in markup. Components are declared inline: an x-data attribute holds a small reactive state object, and directives such as x-bind, x-on, x-model, x-show, x-for and x-text keep the DOM in sync with it. It can be added to a page with a single script tag from a CDN, needs no compiler or bundler, and pairs naturally with HTML rendered by Laravel, Rails, Django or static site generators.\n\nBeyond the core directives it offers a global store, magic helpers such as $refs, $watch and $dispatch, and official plugins for focus trapping, intersection observation, input masking, collapsing and persisting state. It is a staple of the Laravel TALL stack alongside Livewire and is often combined with htmx. Because logic lives in attributes, it works best for sprinkling interactivity onto pages; large client-side applications with complex state and routing are better served by a component framework.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "alpinejs"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "x-data, x-show, x-on 같은 속성으로 HTML 마크업 안에서 바로 반응형 동작을 더하는 가벼운 JavaScript 프레임워크입니다. 빌드 단계나 대형 프레임워크 없이 드롭다운, 모달, 토글이 필요한 서버 렌더링 사이트나 정적 사이트 개발자를 위한 도구입니다.",
+      "longDescription": "Alpine.js는 스스로를 마크업 안에서 JavaScript 동작을 조합하는 견고하고 최소한의 프레임워크라고 소개합니다. 컴포넌트는 인라인으로 선언합니다. x-data 속성이 작은 반응형 상태 객체를 담고, x-bind, x-on, x-model, x-show, x-for, x-text 같은 디렉티브가 DOM을 그 상태와 동기화합니다. CDN에서 script 태그 하나로 페이지에 추가할 수 있고, 컴파일러나 번들러가 필요 없으며, Laravel, Rails, Django나 정적 사이트 생성기가 렌더링한 HTML과 자연스럽게 어울립니다.\n\n핵심 디렉티브 외에도 전역 스토어, $refs, $watch, $dispatch 같은 매직 헬퍼, 그리고 포커스 트랩, 교차 관찰, 입력 마스킹, 접기, 상태 유지를 위한 공식 플러그인을 제공합니다. Livewire와 함께 Laravel의 TALL 스택을 이루는 핵심 요소이며 htmx와도 자주 함께 쓰입니다. 로직이 속성 안에 있기 때문에 페이지에 상호작용을 조금씩 더하는 데 가장 잘 맞고, 상태와 라우팅이 복잡한 대규모 클라이언트 애플리케이션에는 컴포넌트 프레임워크가 더 적합합니다.",
+      "keywords": [
+        "javascript 프레임워크",
+        "반응성",
+        "html 속성",
+        "경량",
+        "빌드 불필요",
+        "점진적 향상"
+      ],
+      "rationale": "서버 렌더링 페이지에 상호작용을 가볍게 더하는 인기 있는 최소한의 프레임워크로, htmx를 보완하며 카탈로그의 무거운 UI 프레임워크들이 채우지 못하는 틈새를 메웁니다."
+    },
+    "ja": {
+      "description": "x-data、x-show、x-on などの属性で HTML マークアップに直接リアクティブな振る舞いを加えられる軽量 JavaScript フレームワークです。ビルド工程や大きなフレームワークなしでドロップダウンやモーダル、トグルを実装したいサーバーレンダリングサイトや静的サイトの開発者向けです。",
+      "longDescription": "Alpine.js は、マークアップの中で JavaScript の振る舞いを組み立てるための、頑丈でミニマルなフレームワークを自称しています。コンポーネントはインラインで宣言し、x-data 属性が小さなリアクティブな状態オブジェクトを持ち、x-bind、x-on、x-model、x-show、x-for、x-text などのディレクティブが DOM をその状態と同期させます。CDN から script タグ 1 つで導入でき、コンパイラやバンドラーは不要で、Laravel、Rails、Django や静的サイトジェネレーターが出力する HTML と自然に組み合わせられます。\n\nコアのディレクティブに加え、グローバルストア、$refs、$watch、$dispatch などのマジックヘルパー、フォーカストラップ、交差監視、入力マスク、折りたたみ、状態の永続化のための公式プラグインを備えています。Livewire と並ぶ Laravel の TALL スタックの定番で、htmx と組み合わせて使われることもよくあります。ロジックが属性の中にあるため、ページに少しずつインタラクションを加える用途に最適で、複雑な状態やルーティングを持つ大規模なクライアントアプリにはコンポーネントフレームワークのほうが向いています。",
+      "keywords": [
+        "javascript フレームワーク",
+        "リアクティビティ",
+        "html 属性",
+        "軽量",
+        "ビルド不要",
+        "プログレッシブエンハンスメント"
+      ],
+      "rationale": "サーバーレンダリングのページに手軽にインタラクションを加えられる人気のミニマルフレームワークで、htmx を補完し、カタログ内の重厚な UI フレームワークが埋めないニッチを担います。"
+    },
+    "zh-CN": {
+      "description": "一个轻量级 JavaScript 框架，通过 x-data、x-show、x-on 等属性直接在 HTML 标记中添加响应式行为。适合需要下拉菜单、弹窗和开关等交互、却不想引入构建步骤或完整框架的服务端渲染站点与静态站点开发者。",
+      "longDescription": "Alpine.js 自称是一个坚固而精简、用于在标记中组合 JavaScript 行为的框架。组件以内联方式声明：x-data 属性保存一个小型响应式状态对象，x-bind、x-on、x-model、x-show、x-for、x-text 等指令让 DOM 与之保持同步。只需从 CDN 引入一个 script 标签即可使用，不需要编译器或打包工具，与 Laravel、Rails、Django 或静态站点生成器输出的 HTML 天然契合。\n\n除核心指令外，它还提供全局 store、$refs、$watch、$dispatch 等魔法辅助方法，以及用于焦点锁定、交叉观察、输入掩码、折叠展开和状态持久化的官方插件。它是 Laravel TALL 技术栈中与 Livewire 搭配的常用组件，也经常与 htmx 一起使用。由于逻辑写在属性里，它最适合为页面点缀交互；状态和路由复杂的大型客户端应用更适合使用组件化框架。",
+      "keywords": [
+        "javascript 框架",
+        "响应式",
+        "html 属性",
+        "轻量级",
+        "无需构建",
+        "渐进增强"
+      ],
+      "rationale": "为服务端渲染页面点缀交互的流行极简框架，可与 htmx 互补，填补了目录中重量级 UI 框架覆盖不到的空白。"
+    },
+    "es": {
+      "description": "Framework JavaScript ligero para añadir comportamiento reactivo directamente en el HTML mediante atributos como x-data, x-show y x-on. Para sitios renderizados en servidor o estáticos que necesitan menús desplegables, modales y toggles sin paso de build ni un framework completo.",
+      "longDescription": "Alpine.js se presenta como un framework robusto y minimalista para componer comportamiento JavaScript en el propio marcado. Los componentes se declaran en línea: un atributo x-data contiene un pequeño objeto de estado reactivo, y directivas como x-bind, x-on, x-model, x-show, x-for y x-text mantienen el DOM sincronizado con él. Se puede añadir a una página con una sola etiqueta script desde un CDN, no necesita compilador ni bundler y encaja de forma natural con el HTML generado por Laravel, Rails, Django o generadores de sitios estáticos.\n\nAdemás de las directivas básicas, ofrece un store global, helpers mágicos como $refs, $watch y $dispatch, y plugins oficiales para atrapar el foco, observar intersecciones, enmascarar campos, plegar contenido y persistir estado. Es una pieza habitual del stack TALL de Laravel junto a Livewire y se combina a menudo con htmx. Como la lógica vive en atributos, funciona mejor para salpicar de interactividad las páginas; las aplicaciones de cliente grandes, con estado y enrutamiento complejos, se resuelven mejor con un framework de componentes.",
+      "keywords": [
+        "framework javascript",
+        "reactividad",
+        "atributos html",
+        "ligero",
+        "sin build",
+        "mejora progresiva"
+      ],
+      "rationale": "Framework minimalista y popular para añadir interactividad a páginas renderizadas en servidor; complementa a htmx y cubre un nicho que los frameworks de UI más pesados del catálogo no ocupan."
+    },
+    "de": {
+      "description": "Leichtgewichtiges JavaScript-Framework, das reaktives Verhalten per Attribut wie x-data, x-show und x-on direkt ins HTML bringt. Für serverseitig gerenderte oder statische Websites, die Dropdowns, Modals und Toggles ohne Build-Schritt oder großes Framework brauchen.",
+      "longDescription": "Alpine.js versteht sich als robustes, minimales Framework, um JavaScript-Verhalten direkt im Markup zusammenzusetzen. Komponenten werden inline deklariert: Ein x-data-Attribut enthält ein kleines reaktives Zustandsobjekt, und Direktiven wie x-bind, x-on, x-model, x-show, x-for und x-text halten das DOM damit synchron. Es lässt sich mit einem einzigen Script-Tag von einem CDN einbinden, braucht weder Compiler noch Bundler und passt gut zu HTML aus Laravel, Rails, Django oder statischen Site-Generatoren.\n\nNeben den Kern-Direktiven bietet es einen globalen Store, Magic-Helper wie $refs, $watch und $dispatch sowie offizielle Plugins für Fokus-Trapping, Intersection Observer, Eingabemasken, Ein- und Ausklappen und das Persistieren von Zustand. Im TALL-Stack von Laravel ist es neben Livewire gesetzt und wird oft mit htmx kombiniert. Da die Logik in Attributen steckt, eignet es sich am besten, um Seiten punktuell interaktiv zu machen; große Client-Anwendungen mit komplexem Zustand und Routing sind mit einem Komponenten-Framework besser bedient.",
+      "keywords": [
+        "JavaScript-Framework",
+        "Reaktivität",
+        "HTML-Attribute",
+        "leichtgewichtig",
+        "ohne Build-Schritt",
+        "Progressive Enhancement"
+      ],
+      "rationale": "Beliebtes Minimal-Framework, um serverseitig gerenderte Seiten punktuell interaktiv zu machen; ergänzt htmx und besetzt eine Nische, die die schwereren UI-Frameworks im Katalog nicht abdecken."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2019-11-28",
+      "archived": false,
+      "openIssuesCount": 43,
+      "stargazersCount": 32062,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular minimal framework for sprinkling interactivity onto server-rendered pages; complements htmx and fills a niche the heavier UI frameworks in the catalog do not."
+    },
+    "flag": "ok"
+  }
+}

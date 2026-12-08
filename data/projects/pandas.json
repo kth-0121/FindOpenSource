@@ -1,0 +1,117 @@
+{
+  "name": "pandas",
+  "slug": "pandas",
+  "description": "Python library for working with labeled, tabular data through its DataFrame and Series structures, covering loading, cleaning, reshaping, joining, grouping and time-series analysis. The default data-wrangling tool for analysts and data scientists.",
+  "repository": "https://github.com/pandas-dev/pandas",
+  "website": "https://pandas.pydata.org",
+  "documentation": "https://pandas.pydata.org/docs/",
+  "categories": [
+    "ai",
+    "analytics"
+  ],
+  "keywords": [
+    "python",
+    "dataframe",
+    "data analysis",
+    "data wrangling",
+    "time series",
+    "tabular data"
+  ],
+  "longDescription": "pandas gives Python a labeled, column-oriented data model built around the DataFrame and Series types, so tabular data from CSV files, spreadsheets, SQL queries, Parquet or JSON can be loaded and manipulated with concise code. It is built on NumPy and serves as the common interchange format across much of the Python data ecosystem, from plotting libraries to scikit-learn and statsmodels.\n\nCore capabilities include selection by label or position, handling of missing values, merges and joins, group-by aggregation, pivoting and reshaping, and rich date and time-series tools such as resampling and rolling windows. It is used for exploratory analysis in notebooks, data cleaning and feature preparation, and lightweight ETL scripts. pandas works in memory on a single machine and most operations run on one core, so very large datasets usually call for chunked processing or tools such as Polars, DuckDB or Spark.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "pandas"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "DataFrame과 Series 구조로 레이블이 붙은 표 형식 데이터를 다루는 Python 라이브러리로, 데이터 로드, 정제, 재구성, 조인, 그룹 집계, 시계열 분석을 지원합니다. 분석가와 데이터 과학자가 가장 먼저 찾는 데이터 처리 도구입니다.",
+      "longDescription": "pandas는 DataFrame과 Series 타입을 중심으로 레이블이 붙은 열 지향 데이터 모델을 Python에 제공합니다. 덕분에 CSV 파일, 스프레드시트, SQL 쿼리 결과, Parquet, JSON 같은 표 형식 데이터를 간결한 코드로 불러오고 가공할 수 있습니다. NumPy 위에 만들어졌으며, 시각화 라이브러리부터 scikit-learn, statsmodels에 이르기까지 Python 데이터 생태계 전반에서 공통 데이터 교환 형식으로 쓰입니다.\n\n레이블이나 위치 기반 선택, 결측값 처리, 병합과 조인, group-by 집계, 피벗과 재구성, 그리고 리샘플링과 이동 윈도 같은 풍부한 날짜·시계열 기능을 제공합니다. 노트북에서의 탐색적 분석, 데이터 정제와 피처 준비, 가벼운 ETL 스크립트에 주로 사용됩니다. pandas는 단일 머신의 메모리 안에서 동작하고 대부분의 연산이 한 코어에서 실행되므로, 매우 큰 데이터셋에는 청크 단위 처리나 Polars, DuckDB, Spark 같은 도구가 필요한 경우가 많습니다.",
+      "keywords": [
+        "python",
+        "데이터프레임",
+        "데이터 분석",
+        "데이터 전처리",
+        "시계열",
+        "표 형식 데이터"
+      ],
+      "rationale": "Python의 표준 DataFrame 라이브러리이자 데이터 과학 작업의 핵심 기반으로, 카탈로그의 데이터·분석 영역에 꼭 필요한 프로젝트입니다."
+    },
+    "ja": {
+      "description": "DataFrame と Series によってラベル付きの表形式データを扱う Python ライブラリで、読み込み、クレンジング、変形、結合、グループ集計、時系列分析までをカバーします。アナリストやデータサイエンティストにとって定番のデータ処理ツールです。",
+      "longDescription": "pandas は、DataFrame と Series 型を中心としたラベル付きの列指向データモデルを Python にもたらします。CSV ファイル、スプレッドシート、SQL クエリの結果、Parquet、JSON などの表形式データを、簡潔なコードで読み込んで加工できます。NumPy の上に構築されており、可視化ライブラリから scikit-learn や statsmodels まで、Python のデータエコシステム全体で共通のデータ受け渡し形式として使われています。\n\nラベルや位置による選択、欠損値の処理、マージと結合、group-by 集計、ピボットや形状変換に加え、リサンプリングや移動ウィンドウといった充実した日付・時系列機能を備えています。ノートブックでの探索的分析、データクレンジングや特徴量の準備、軽量な ETL スクリプトなどで広く使われています。pandas は単一マシンのメモリ上で動作し、多くの処理は 1 コアで実行されるため、非常に大きなデータセットではチャンク処理や Polars、DuckDB、Spark などのツールが必要になることが多いでしょう。",
+      "keywords": [
+        "python",
+        "データフレーム",
+        "データ分析",
+        "データ前処理",
+        "時系列",
+        "表形式データ"
+      ],
+      "rationale": "Python の標準的な DataFrame ライブラリであり、データサイエンスの土台となる存在です。カタログのデータ・分析分野に欠かせません。"
+    },
+    "zh-CN": {
+      "description": "基于 DataFrame 和 Series 结构处理带标签表格数据的 Python 库，涵盖数据加载、清洗、重塑、连接、分组聚合和时间序列分析，是分析师和数据科学家首选的数据处理工具。",
+      "longDescription": "pandas 为 Python 带来了以 DataFrame 和 Series 类型为核心、带标签的列式数据模型，使来自 CSV 文件、电子表格、SQL 查询、Parquet 或 JSON 的表格数据都能用简洁的代码加载和处理。它构建在 NumPy 之上，是 Python 数据生态中通用的数据交换格式，从绘图库到 scikit-learn 和 statsmodels 都与之配合。\n\n其核心功能包括按标签或位置选取、缺失值处理、合并与连接、group-by 聚合、透视与重塑，以及重采样、滚动窗口等丰富的日期和时间序列工具。它常用于笔记本中的探索性分析、数据清洗与特征准备，以及轻量级 ETL 脚本。pandas 在单机内存中运行，大多数操作只使用一个 CPU 核心，因此处理超大数据集时通常需要分块处理，或改用 Polars、DuckDB、Spark 等工具。",
+      "keywords": [
+        "python",
+        "数据框",
+        "数据分析",
+        "数据整理",
+        "时间序列",
+        "表格数据"
+      ],
+      "rationale": "Python 的标准 DataFrame 库，也是数据科学工作的基石；对目录的数据与分析覆盖不可或缺。"
+    },
+    "es": {
+      "description": "Biblioteca de Python para trabajar con datos tabulares etiquetados mediante sus estructuras DataFrame y Series: carga, limpieza, remodelado, uniones, agrupaciones y series temporales. La herramienta de manipulación de datos por defecto para analistas y científicos de datos.",
+      "longDescription": "pandas ofrece a Python un modelo de datos etiquetado y orientado a columnas, construido en torno a los tipos DataFrame y Series, de modo que datos tabulares procedentes de CSV, hojas de cálculo, consultas SQL, Parquet o JSON se pueden cargar y transformar con poco código. Se apoya en NumPy y funciona como formato de intercambio común en buena parte del ecosistema de datos de Python, desde las bibliotecas de gráficos hasta scikit-learn y statsmodels.\n\nSus capacidades principales incluyen selección por etiqueta o posición, tratamiento de valores ausentes, fusiones y uniones, agregaciones group-by, tablas dinámicas y remodelado, además de amplias herramientas de fechas y series temporales como el remuestreo y las ventanas móviles. Se usa para análisis exploratorio en notebooks, limpieza de datos y preparación de variables, y scripts ETL ligeros. pandas trabaja en memoria en una sola máquina y la mayoría de operaciones usan un único núcleo, por lo que los conjuntos de datos muy grandes suelen requerir procesamiento por bloques o herramientas como Polars, DuckDB o Spark.",
+      "keywords": [
+        "python",
+        "dataframe",
+        "análisis de datos",
+        "manipulación de datos",
+        "series temporales",
+        "datos tabulares"
+      ],
+      "rationale": "La biblioteca DataFrame estándar de Python y un pilar del trabajo en ciencia de datos; imprescindible para la cobertura de datos y analítica del catálogo."
+    },
+    "de": {
+      "description": "Python-Bibliothek für beschriftete Tabellendaten mit den Strukturen DataFrame und Series – zum Laden, Bereinigen, Umformen, Verknüpfen, Gruppieren und für Zeitreihenanalysen. Das Standardwerkzeug zur Datenaufbereitung für Analysten und Data Scientists.",
+      "longDescription": "pandas bringt Python ein beschriftetes, spaltenorientiertes Datenmodell rund um die Typen DataFrame und Series. Tabellendaten aus CSV-Dateien, Tabellenkalkulationen, SQL-Abfragen, Parquet oder JSON lassen sich damit mit wenig Code laden und bearbeiten. Die Bibliothek baut auf NumPy auf und dient im Python-Datenökosystem als gemeinsames Austauschformat, von Plot-Bibliotheken bis zu scikit-learn und statsmodels.\n\nZu den Kernfunktionen gehören Auswahl nach Label oder Position, Umgang mit fehlenden Werten, Merges und Joins, Group-by-Aggregationen, Pivotieren und Umformen sowie umfangreiche Datums- und Zeitreihenwerkzeuge wie Resampling und gleitende Fenster. Eingesetzt wird pandas für explorative Analysen in Notebooks, Datenbereinigung und Feature-Aufbereitung sowie schlanke ETL-Skripte. Es arbeitet im Arbeitsspeicher eines einzelnen Rechners, und die meisten Operationen laufen auf einem Kern; sehr große Datensätze erfordern daher meist stückweise Verarbeitung oder Werkzeuge wie Polars, DuckDB oder Spark.",
+      "keywords": [
+        "python",
+        "DataFrame",
+        "Datenanalyse",
+        "Datenaufbereitung",
+        "Zeitreihen",
+        "Tabellendaten"
+      ],
+      "rationale": "Die Standard-DataFrame-Bibliothek für Python und ein Grundpfeiler der Data-Science-Arbeit; unverzichtbar für die Daten- und Analytics-Abdeckung des Katalogs."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2010-08-24",
+      "archived": false,
+      "openIssuesCount": 1782,
+      "stargazersCount": 50778,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The standard Python DataFrame library and a cornerstone of data science work; essential for the catalog's data and analytics coverage."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Socket.IO",
+  "slug": "socket-io",
+  "description": "Library for real-time, bidirectional, event-based communication between browsers or apps and a Node.js server, with automatic reconnection and transport fallback. For developers building chat, live dashboards, multiplayer and collaboration features.",
+  "repository": "https://github.com/socketio/socket.io",
+  "website": "https://socket.io",
+  "documentation": "https://socket.io/docs/v4/",
+  "categories": [
+    "chat",
+    "backend"
+  ],
+  "keywords": [
+    "websocket",
+    "real-time",
+    "node.js",
+    "event-driven",
+    "pub/sub",
+    "messaging"
+  ],
+  "longDescription": "Socket.IO is a JavaScript and TypeScript library that keeps a persistent, low-latency connection open between a client and a Node.js server so both sides can push named events to each other at any time. It runs over WebSocket where possible and falls back to HTTP long-polling when a proxy or network blocks it, handling heartbeats, reconnection and buffering of missed messages so application code does not have to.\n\nOn top of the raw connection it adds rooms and namespaces for grouping clients, broadcasting, acknowledgement callbacks and middleware for authentication. Adapters for Redis, Postgres, MongoDB and other backends let several server processes share broadcasts, which is how deployments scale horizontally. Official and community clients exist for browsers, mobile platforms and several server-side languages. It uses its own protocol on top of WebSocket, so a plain WebSocket client cannot talk to a Socket.IO server, and teams that only need raw sockets may prefer a lighter library.",
+  "languages": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "socket.io",
+      "socket.io-client"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "브라우저나 앱과 Node.js 서버 사이에서 이벤트 기반의 실시간 양방향 통신을 제공하는 라이브러리로, 자동 재연결과 전송 방식 폴백을 지원합니다. 채팅, 실시간 대시보드, 멀티플레이어, 협업 기능을 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "Socket.IO는 클라이언트와 Node.js 서버 사이에 지연이 적은 지속 연결을 유지해, 양쪽 모두 언제든 이름이 붙은 이벤트를 서로에게 보낼 수 있게 해 주는 JavaScript·TypeScript 라이브러리입니다. 가능하면 WebSocket을 사용하고, 프록시나 네트워크가 이를 막으면 HTTP 롱 폴링으로 전환합니다. 하트비트, 재연결, 놓친 메시지 버퍼링을 라이브러리가 처리하므로 애플리케이션 코드가 신경 쓸 필요가 없습니다.\n\n기본 연결 위에 클라이언트를 묶는 룸과 네임스페이스, 브로드캐스트, 응답 확인(acknowledgement) 콜백, 인증용 미들웨어를 더합니다. Redis, Postgres, MongoDB 등의 어댑터를 쓰면 여러 서버 프로세스가 브로드캐스트를 공유할 수 있어 수평 확장이 가능합니다. 브라우저, 모바일 플랫폼, 여러 서버 언어용 공식·커뮤니티 클라이언트가 있습니다. 다만 WebSocket 위에 자체 프로토콜을 쓰기 때문에 일반 WebSocket 클라이언트로는 Socket.IO 서버에 접속할 수 없고, 순수 소켓만 필요하다면 더 가벼운 라이브러리가 나을 수 있습니다.",
+      "keywords": [
+        "websocket",
+        "실시간",
+        "node.js",
+        "이벤트 기반",
+        "pub/sub",
+        "메시징"
+      ],
+      "rationale": "웹에서 실시간 기능을 만들 때 사실상 표준으로 쓰이는 라이브러리로, 완성형 채팅 앱 위주인 채팅 카테고리에 개발자용 빌딩 블록을 더해 줍니다."
+    },
+    "ja": {
+      "description": "ブラウザやアプリと Node.js サーバーの間でイベントベースのリアルタイム双方向通信を行うライブラリで、自動再接続とトランスポートのフォールバックを備えています。チャット、ライブダッシュボード、マルチプレイヤー、共同編集機能を作る開発者向けです。",
+      "longDescription": "Socket.IO は、クライアントと Node.js サーバーの間に低遅延の永続接続を張り、双方がいつでも名前付きイベントを送り合えるようにする JavaScript / TypeScript ライブラリです。可能な場合は WebSocket を使い、プロキシやネットワークに遮断されると HTTP ロングポーリングにフォールバックします。ハートビート、再接続、取りこぼしたメッセージのバッファリングをライブラリ側が引き受けるため、アプリケーションのコードで扱う必要はありません。\n\n素の接続に加えて、クライアントをまとめるルームと名前空間、ブロードキャスト、確認応答（acknowledgement）コールバック、認証用ミドルウェアを提供します。Redis、Postgres、MongoDB などのアダプターを使えば複数のサーバープロセスでブロードキャストを共有でき、水平スケールが可能です。ブラウザ、モバイル、複数のサーバー言語向けに公式・コミュニティのクライアントがあります。ただし WebSocket の上に独自プロトコルを載せているため、素の WebSocket クライアントでは Socket.IO サーバーに接続できず、生のソケットだけが必要なら軽量なライブラリの方が向いている場合があります。",
+      "keywords": [
+        "websocket",
+        "リアルタイム",
+        "node.js",
+        "イベント駆動",
+        "pub/sub",
+        "メッセージング"
+      ],
+      "rationale": "Web でリアルタイム機能を作る際の事実上の定番ライブラリで、完成品のチャットアプリが中心のチャットカテゴリに開発者向けの構成要素を加えます。"
+    },
+    "zh-CN": {
+      "description": "在浏览器或应用与 Node.js 服务器之间实现基于事件的实时双向通信的库，支持自动重连和传输方式回退。适合构建聊天、实时仪表盘、多人游戏和协作功能的开发者。",
+      "longDescription": "Socket.IO 是一个 JavaScript / TypeScript 库，它在客户端和 Node.js 服务器之间维持一条低延迟的持久连接，让双方都能随时向对方推送具名事件。它会尽量使用 WebSocket，在代理或网络阻断时回退到 HTTP 长轮询，并负责心跳、重连和缓冲错过的消息，应用代码无需自己处理这些细节。\n\n在基础连接之上，它提供用于分组客户端的房间和命名空间、广播、确认回调以及用于认证的中间件。借助 Redis、Postgres、MongoDB 等适配器，多个服务器进程可以共享广播，从而实现水平扩展。浏览器、移动平台和多种服务端语言都有官方或社区维护的客户端。需要注意的是，它在 WebSocket 之上使用自有协议，普通 WebSocket 客户端无法直接连接 Socket.IO 服务器；如果只需要原始套接字，更轻量的库可能更合适。",
+      "keywords": [
+        "websocket",
+        "实时通信",
+        "node.js",
+        "事件驱动",
+        "发布订阅",
+        "消息传递"
+      ],
+      "rationale": "构建 Web 实时功能的事实标准库；目录中的聊天类多为成品应用，它补充了面向开发者的基础组件。"
+    },
+    "es": {
+      "description": "Biblioteca de comunicación en tiempo real, bidireccional y basada en eventos entre navegadores o apps y un servidor Node.js, con reconexión automática y transporte de respaldo. Para quienes crean chats, paneles en vivo, juegos multijugador y funciones colaborativas.",
+      "longDescription": "Socket.IO es una biblioteca de JavaScript y TypeScript que mantiene abierta una conexión persistente y de baja latencia entre un cliente y un servidor Node.js, de modo que ambos lados pueden enviarse eventos con nombre en cualquier momento. Usa WebSocket siempre que puede y recurre a long-polling HTTP cuando un proxy o la red lo bloquean; además gestiona los latidos, la reconexión y el almacenamiento de mensajes perdidos para que el código de la aplicación no tenga que hacerlo.\n\nSobre la conexión básica añade salas y espacios de nombres para agrupar clientes, difusión de mensajes, callbacks de confirmación y middleware para autenticación. Los adaptadores para Redis, Postgres, MongoDB y otros permiten que varios procesos de servidor compartan las difusiones, que es como se escala horizontalmente. Hay clientes oficiales y de la comunidad para navegadores, plataformas móviles y varios lenguajes de servidor. Usa su propio protocolo sobre WebSocket, así que un cliente WebSocket normal no puede hablar con un servidor Socket.IO, y si solo se necesitan sockets puros puede convenir una biblioteca más ligera.",
+      "keywords": [
+        "websocket",
+        "tiempo real",
+        "node.js",
+        "basado en eventos",
+        "pub/sub",
+        "mensajería"
+      ],
+      "rationale": "La biblioteca de referencia para funciones en tiempo real en la web; aporta un bloque de construcción para desarrolladores a una categoría de chat formada sobre todo por aplicaciones terminadas."
+    },
+    "de": {
+      "description": "Bibliothek für ereignisbasierte Echtzeitkommunikation in beide Richtungen zwischen Browsern oder Apps und einem Node.js-Server, mit automatischem Reconnect und Transport-Fallback. Für Entwickler von Chats, Live-Dashboards, Multiplayer- und Kollaborationsfunktionen.",
+      "longDescription": "Socket.IO ist eine JavaScript- und TypeScript-Bibliothek, die zwischen Client und Node.js-Server eine dauerhafte Verbindung mit geringer Latenz offen hält, sodass beide Seiten jederzeit benannte Events an die andere senden können. Wo möglich läuft sie über WebSocket und weicht auf HTTP-Long-Polling aus, wenn ein Proxy oder das Netzwerk das blockiert. Heartbeats, Wiederverbindung und das Puffern verpasster Nachrichten übernimmt die Bibliothek, nicht der Anwendungscode.\n\nAuf der reinen Verbindung setzt sie Räume und Namespaces zum Gruppieren von Clients, Broadcasts, Bestätigungs-Callbacks und Middleware für die Authentifizierung auf. Adapter für Redis, Postgres, MongoDB und weitere Backends lassen mehrere Serverprozesse Broadcasts teilen, womit sich Deployments horizontal skalieren lassen. Offizielle und Community-Clients gibt es für Browser, mobile Plattformen und mehrere serverseitige Sprachen. Da Socket.IO ein eigenes Protokoll über WebSocket nutzt, kann ein gewöhnlicher WebSocket-Client nicht mit einem Socket.IO-Server sprechen; wer nur rohe Sockets braucht, ist mit einer schlankeren Bibliothek oft besser bedient.",
+      "keywords": [
+        "websocket",
+        "Echtzeit",
+        "node.js",
+        "ereignisgesteuert",
+        "Pub/Sub",
+        "Messaging"
+      ],
+      "rationale": "Die Standardbibliothek für Echtzeitfunktionen im Web; sie ergänzt die Chat-Kategorie, die vor allem fertige Anwendungen enthält, um einen Baustein für Entwickler."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2010-03-11",
+      "archived": false,
+      "openIssuesCount": 219,
+      "stargazersCount": 63283,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto library for real-time features on the web; adds a developer building block to a chat category made up mostly of finished chat applications."
+    },
+    "flag": "ok"
+  }
+}

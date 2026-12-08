@@ -1,0 +1,111 @@
+{
+  "name": "Go",
+  "slug": "go",
+  "description": "Statically typed, compiled programming language created at Google, known for simple syntax, fast builds, goroutines for concurrency and single-binary deployment. For developers building network services, cloud infrastructure and command-line tools.",
+  "repository": "https://github.com/golang/go",
+  "website": "https://go.dev",
+  "documentation": "https://go.dev/doc/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "programming language",
+    "compiler",
+    "concurrency",
+    "goroutines",
+    "standard library",
+    "cloud native"
+  ],
+  "longDescription": "Go is a compiled, garbage-collected programming language designed at Google and released as open source in 2009. It deliberately keeps the language small: a short specification, few ways to express the same idea, and conventions enforced by tooling such as gofmt. Lightweight goroutines and channels make concurrent programs straightforward to write, and the compiler produces statically linked binaries that are easy to ship and cross-compile for other operating systems and architectures.\n\nThis repository contains the compiler, runtime, standard library and the go command, which handles building, testing, benchmarking, module-based dependency management, vetting and documentation in a single tool. The standard library covers HTTP servers and clients, cryptography, JSON and more, so many services need few external dependencies. Go underpins much of the cloud-native ecosystem, including Kubernetes, Docker and Prometheus, and is popular for APIs and CLIs. The minimal design means explicit, sometimes repetitive error handling, generics arrived only in Go 1.18 and remain intentionally limited, and the garbage collector makes it less suited to hard real-time work.",
+  "languages": [
+    "Go"
+  ],
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Google에서 만든 정적 타입 컴파일 언어로, 간결한 문법, 빠른 빌드, 동시성을 위한 고루틴, 단일 바이너리 배포로 잘 알려져 있습니다. 네트워크 서비스, 클라우드 인프라, 명령줄 도구를 만드는 개발자를 위한 언어입니다.",
+      "longDescription": "Go는 Google에서 설계해 2009년 오픈소스로 공개한 컴파일형, 가비지 컬렉션 기반 프로그래밍 언어입니다. 짧은 명세, 같은 생각을 표현하는 방법이 몇 가지뿐인 문법, gofmt 같은 도구가 강제하는 관례 등 언어를 일부러 작게 유지합니다. 가벼운 고루틴과 채널 덕분에 동시성 프로그램을 쉽게 작성할 수 있고, 컴파일러는 배포하기 쉬운 정적 링크 바이너리를 만들며 다른 운영체제와 아키텍처용으로 교차 컴파일도 간단합니다.\n\n이 저장소에는 컴파일러, 런타임, 표준 라이브러리, 그리고 빌드, 테스트, 벤치마크, 모듈 기반 의존성 관리, 정적 검사, 문서화를 하나로 처리하는 go 명령이 들어 있습니다. 표준 라이브러리가 HTTP 서버와 클라이언트, 암호화, JSON 등을 폭넓게 다루기 때문에 외부 의존성이 적은 서비스도 많습니다. Kubernetes, Docker, Prometheus를 비롯한 클라우드 네이티브 생태계의 상당 부분이 Go로 만들어졌고, API와 CLI 개발에도 인기가 높습니다. 최소주의 설계 탓에 오류 처리가 명시적이고 때로 반복적이며, 제네릭은 Go 1.18에서야 도입되어 의도적으로 제한적이고, 가비지 컬렉터 때문에 엄격한 실시간 작업에는 덜 적합합니다.",
+      "keywords": [
+        "프로그래밍 언어",
+        "컴파일러",
+        "동시성",
+        "고루틴",
+        "표준 라이브러리",
+        "클라우드 네이티브"
+      ],
+      "rationale": "클라우드 네이티브 생태계의 중심 언어로, 카탈로그의 많은 인프라 프로젝트가 Go로 작성되었습니다. 개발자 도구 카테고리의 핵심 항목입니다."
+    },
+    "ja": {
+      "description": "Google で生まれた静的型付けのコンパイル言語で、シンプルな文法、高速なビルド、並行処理のための goroutine、単一バイナリでのデプロイで知られています。ネットワークサービス、クラウドインフラ、コマンドラインツールを作る開発者向けです。",
+      "longDescription": "Go は、Google で設計され 2009 年にオープンソースとして公開された、ガベージコレクション付きのコンパイル型プログラミング言語です。短い仕様、同じ考えを表現する方法がほとんどひとつに絞られた文法、gofmt などのツールが強制する規約によって、言語を意図的に小さく保っています。軽量な goroutine とチャネルにより並行プログラムを素直に書けるうえ、コンパイラは配布しやすい静的リンクのバイナリを生成し、他の OS やアーキテクチャ向けのクロスコンパイルも容易です。\n\nこのリポジトリには、コンパイラ、ランタイム、標準ライブラリ、そしてビルド、テスト、ベンチマーク、モジュールによる依存関係管理、静的チェック、ドキュメント生成をひとつにまとめた go コマンドが含まれています。標準ライブラリは HTTP サーバーとクライアント、暗号、JSON などを幅広くカバーしているため、外部依存の少ないサービスも珍しくありません。Kubernetes、Docker、Prometheus をはじめクラウドネイティブのエコシステムの多くが Go で作られており、API や CLI の開発でも人気です。ミニマルな設計ゆえにエラー処理は明示的で冗長になりがちで、ジェネリクスは Go 1.18 でようやく導入され意図的に限定的なままです。またガベージコレクターがあるため、厳密なリアルタイム処理にはあまり向きません。",
+      "keywords": [
+        "プログラミング言語",
+        "コンパイラ",
+        "並行処理",
+        "goroutine",
+        "標準ライブラリ",
+        "クラウドネイティブ"
+      ],
+      "rationale": "クラウドネイティブのエコシステムの中心となる言語で、カタログ内の多くのインフラ系プロジェクトが Go で書かれています。開発者ツールカテゴリの中核となる項目です。"
+    },
+    "zh-CN": {
+      "description": "诞生于 Google 的静态类型编译型语言，以简洁的语法、快速的构建、用于并发的 goroutine 以及单一二进制部署而著称。适合构建网络服务、云基础设施和命令行工具的开发者。",
+      "longDescription": "Go 是一门由 Google 设计、于 2009 年开源的编译型、带垃圾回收的编程语言。它刻意保持语言的精简：规范简短，表达同一想法的方式很少，并通过 gofmt 等工具强制统一风格。轻量级的 goroutine 和 channel 让并发程序写起来非常直观，编译器生成的静态链接二进制文件便于分发，也可以轻松交叉编译到其他操作系统和架构。\n\n本仓库包含编译器、运行时、标准库，以及集构建、测试、基准测试、基于模块的依赖管理、静态检查和文档于一体的 go 命令。标准库覆盖 HTTP 服务器与客户端、加密、JSON 等常用功能，因此许多服务只需很少的外部依赖。Kubernetes、Docker、Prometheus 等大量云原生项目都由 Go 编写，它在 API 和命令行工具开发中也很受欢迎。极简的设计意味着错误处理显式且有时较为重复；泛型直到 Go 1.18 才加入，并且有意保持有限；垃圾回收器也使它不太适合硬实时场景。",
+      "keywords": [
+        "编程语言",
+        "编译器",
+        "并发",
+        "goroutine",
+        "标准库",
+        "云原生"
+      ],
+      "rationale": "云原生生态的核心语言，目录中许多基础设施项目都用 Go 编写，是开发者工具分类的核心条目。"
+    },
+    "es": {
+      "description": "Lenguaje compilado y de tipado estático creado en Google, conocido por su sintaxis sencilla, compilaciones rápidas, goroutines para la concurrencia y despliegue en un único binario. Para quien crea servicios de red, infraestructura cloud y herramientas CLI.",
+      "longDescription": "Go es un lenguaje de programación compilado y con recolección de basura, diseñado en Google y publicado como código abierto en 2009. Mantiene el lenguaje pequeño a propósito: una especificación breve, pocas formas de expresar la misma idea y convenciones impuestas por herramientas como gofmt. Las goroutines ligeras y los canales hacen que escribir programas concurrentes sea sencillo, y el compilador genera binarios enlazados estáticamente, fáciles de distribuir y de compilar de forma cruzada para otros sistemas operativos y arquitecturas.\n\nEste repositorio contiene el compilador, el runtime, la biblioteca estándar y el comando go, que reúne en una sola herramienta la compilación, las pruebas, los benchmarks, la gestión de dependencias basada en módulos, el análisis estático y la documentación. La biblioteca estándar cubre servidores y clientes HTTP, criptografía, JSON y más, así que muchos servicios necesitan pocas dependencias externas. Go sostiene buena parte del ecosistema cloud native, incluidos Kubernetes, Docker y Prometheus, y es muy popular para APIs y CLIs. Su diseño minimalista implica un manejo de errores explícito y a veces repetitivo, los genéricos llegaron apenas en Go 1.18 y siguen siendo limitados a propósito, y el recolector de basura lo hace menos adecuado para el tiempo real estricto.",
+      "keywords": [
+        "lenguaje de programación",
+        "compilador",
+        "concurrencia",
+        "goroutines",
+        "biblioteca estándar",
+        "cloud native"
+      ],
+      "rationale": "El lenguaje central del ecosistema cloud native, en el que están escritos muchos proyectos de infraestructura del catálogo; una entrada central de herramientas para desarrolladores."
+    },
+    "de": {
+      "description": "Statisch typisierte, kompilierte Programmiersprache aus dem Hause Google, bekannt für schlichte Syntax, schnelle Builds, Goroutines für Nebenläufigkeit und Auslieferung als einzelnes Binary. Für Entwickler von Netzwerkdiensten, Cloud-Infrastruktur und Kommandozeilentools.",
+      "longDescription": "Go ist eine kompilierte Programmiersprache mit Garbage Collection, die bei Google entworfen und 2009 als Open Source veröffentlicht wurde. Die Sprache ist bewusst klein gehalten: eine kurze Spezifikation, wenige Wege, dieselbe Idee auszudrücken, und Konventionen, die Werkzeuge wie gofmt durchsetzen. Leichtgewichtige Goroutines und Channels machen nebenläufige Programme einfach, und der Compiler erzeugt statisch gelinkte Binaries, die sich leicht ausliefern und für andere Betriebssysteme und Architekturen cross-kompilieren lassen.\n\nDieses Repository enthält Compiler, Runtime, Standardbibliothek und den go-Befehl, der Bauen, Testen, Benchmarks, modulbasiertes Abhängigkeitsmanagement, statische Prüfungen und Dokumentation in einem Werkzeug bündelt. Die Standardbibliothek deckt HTTP-Server und -Clients, Kryptografie, JSON und mehr ab, sodass viele Dienste mit wenigen externen Abhängigkeiten auskommen. Go trägt einen Großteil des Cloud-native-Ökosystems, darunter Kubernetes, Docker und Prometheus, und ist für APIs und CLIs beliebt. Das minimalistische Design bedeutet explizite, mitunter repetitive Fehlerbehandlung; Generics kamen erst mit Go 1.18 und bleiben bewusst begrenzt, und der Garbage Collector macht Go weniger geeignet für harte Echtzeitanforderungen.",
+      "keywords": [
+        "Programmiersprache",
+        "Compiler",
+        "Nebenläufigkeit",
+        "Goroutines",
+        "Standardbibliothek",
+        "Cloud Native"
+      ],
+      "rationale": "Die zentrale Sprache des Cloud-native-Ökosystems, in der viele Infrastrukturprojekte des Katalogs geschrieben sind; ein Kerneintrag der Entwicklerwerkzeuge."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2014-08-19",
+      "archived": false,
+      "openIssuesCount": 10051,
+      "stargazersCount": 139549,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The core language of the cloud-native ecosystem, used to write many of the infrastructure projects in this catalog; a core developer-tools entry."
+    },
+    "flag": "ok"
+  }
+}

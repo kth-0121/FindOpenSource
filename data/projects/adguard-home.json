@@ -1,0 +1,112 @@
+{
+  "name": "AdGuard Home",
+  "slug": "adguard-home",
+  "description": "Network-wide DNS server that blocks ads, trackers and malicious domains for every device on a home or office network without client software. Supports encrypted DNS and per-client rules, for homelab users and admins who want a self-hosted alternative to Pi-hole.",
+  "repository": "https://github.com/AdguardTeam/AdGuardHome",
+  "website": "https://adguard.com/en/adguard-home/overview.html",
+  "documentation": "https://github.com/AdguardTeam/AdGuardHome/wiki",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "dns server",
+    "ad blocking",
+    "tracker blocking",
+    "dns over https",
+    "self-hosted",
+    "parental control"
+  ],
+  "longDescription": "AdGuard Home is a DNS server that filters requests for an entire network. Once routers or devices are pointed at it, lookups for advertising, tracking and known malicious domains are answered with a blocked response, so phones, smart TVs and other gadgets that cannot run an ad blocker are covered too. It is developed by AdGuard, shares much of its code with the company's public AdGuard DNS service, and ships as a single Go binary for Linux, macOS, Windows, FreeBSD and common router and single-board hardware.\n\nA web interface handles setup, blocklists in AdBlock-style syntax, custom rules, a query log and statistics. It can resolve through encrypted upstreams and also serve DNS-over-HTTPS, DNS-over-TLS and DNS-over-QUIC to clients, and it adds per-client settings, parental control, safe search enforcement and an optional built-in DHCP server. Because it works at the DNS level, it cannot remove ads that are served from the same domain as the content, such as video ads on major streaming sites, and it does no cosmetic filtering of pages.",
+  "languages": [
+    "Go",
+    "TypeScript"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "클라이언트 소프트웨어 없이 가정이나 사무실 네트워크의 모든 기기에서 광고, 추적기, 악성 도메인을 차단하는 네트워크 전체용 DNS 서버입니다. 암호화 DNS와 클라이언트별 규칙을 지원하며, Pi-hole 대신 쓸 셀프 호스팅 도구를 찾는 홈랩 사용자와 관리자에게 적합합니다.",
+      "longDescription": "AdGuard Home은 네트워크 전체의 요청을 걸러 주는 DNS 서버입니다. 공유기나 기기가 이 서버를 바라보도록 설정하면 광고, 추적, 알려진 악성 도메인에 대한 조회가 차단 응답으로 처리되므로, 광고 차단기를 설치할 수 없는 휴대폰, 스마트 TV, 각종 기기까지 보호됩니다. AdGuard가 개발하며 회사의 공개 서비스인 AdGuard DNS와 많은 코드를 공유하고, Linux, macOS, Windows, FreeBSD와 흔히 쓰이는 공유기 및 싱글보드 컴퓨터용 Go 단일 바이너리로 배포됩니다.\n\n웹 인터페이스에서 초기 설정, AdBlock 문법의 차단 목록, 사용자 규칙, 쿼리 로그, 통계를 다룹니다. 암호화된 상위 DNS로 조회할 수 있고 클라이언트에게도 DNS-over-HTTPS, DNS-over-TLS, DNS-over-QUIC을 제공하며, 클라이언트별 설정, 자녀 보호, 세이프서치 강제, 선택적인 내장 DHCP 서버도 갖추고 있습니다. DNS 수준에서 동작하기 때문에 주요 스트리밍 사이트의 동영상 광고처럼 콘텐츠와 같은 도메인에서 제공되는 광고는 막을 수 없고, 페이지의 요소를 숨기는 화면 필터링도 하지 않습니다.",
+      "keywords": [
+        "dns 서버",
+        "광고 차단",
+        "추적기 차단",
+        "dns over https",
+        "셀프 호스팅",
+        "자녀 보호"
+      ],
+      "rationale": "가장 인기 있는 네트워크 전체 광고 차단 DNS 서버 중 하나로 홈랩의 필수 도구이며, 카탈로그에서 DNS 필터링 역할을 하는 유일한 프로젝트입니다."
+    },
+    "ja": {
+      "description": "クライアント側のソフトなしで、家庭やオフィスのネットワーク上のすべての機器に対して広告、トラッカー、悪意あるドメインをブロックするネットワーク全体向け DNS サーバーです。暗号化 DNS とクライアントごとのルールに対応し、Pi-hole に代わるセルフホストを求めるホームラボ利用者や管理者向けです。",
+      "longDescription": "AdGuard Home は、ネットワーク全体のリクエストをフィルタリングする DNS サーバーです。ルーターや各機器の参照先をこのサーバーに向けると、広告、トラッキング、既知の悪性ドメインへの名前解決がブロック応答で返されるため、広告ブロッカーを入れられないスマートフォンやスマート TV などの機器もまとめて守れます。開発元は AdGuard で、同社の公開サービス AdGuard DNS と多くのコードを共有しており、Linux、macOS、Windows、FreeBSD、一般的なルーターやシングルボードコンピューター向けの Go 製シングルバイナリとして提供されています。\n\nWeb 画面から初期設定、AdBlock 形式のブロックリスト、独自ルール、クエリログ、統計を扱えます。暗号化されたアップストリーム経由で名前解決でき、クライアントに対しても DNS-over-HTTPS、DNS-over-TLS、DNS-over-QUIC を提供します。クライアントごとの設定、ペアレンタルコントロール、セーフサーチの強制、オプションの内蔵 DHCP サーバーも備えています。DNS レベルで動作するため、大手動画サイトの動画広告のようにコンテンツと同じドメインから配信される広告は消せず、ページ上の要素を隠すフィルタリングも行いません。",
+      "keywords": [
+        "dns サーバー",
+        "広告ブロック",
+        "トラッカーブロック",
+        "dns over https",
+        "セルフホスト",
+        "ペアレンタルコントロール"
+      ],
+      "rationale": "最も人気のあるネットワーク全体の広告ブロック DNS サーバーのひとつで、ホームラボの定番です。カタログ内で DNS フィルタリングを担う唯一のプロジェクトです。"
+    },
+    "zh-CN": {
+      "description": "一个面向整个网络的 DNS 服务器，无需安装客户端软件，即可为家庭或办公网络中的所有设备拦截广告、跟踪器和恶意域名。支持加密 DNS 和按客户端设置规则，适合想要自托管 Pi-hole 替代品的家庭实验室用户和管理员。",
+      "longDescription": "AdGuard Home 是一个为整个网络过滤请求的 DNS 服务器。只要把路由器或设备的 DNS 指向它，针对广告、跟踪和已知恶意域名的解析就会返回拦截结果，因此无法安装广告拦截器的手机、智能电视等设备也能得到保护。它由 AdGuard 开发，与该公司的公共服务 AdGuard DNS 共享大量代码，以 Go 单文件程序的形式提供，支持 Linux、macOS、Windows、FreeBSD 以及常见的路由器和单板计算机。\n\n通过 Web 界面可以完成初始设置，管理 AdBlock 语法的拦截列表、自定义规则、查询日志和统计数据。它可以通过加密的上游服务器解析，也能向客户端提供 DNS-over-HTTPS、DNS-over-TLS 和 DNS-over-QUIC，并支持按客户端配置、家长控制、强制安全搜索以及可选的内置 DHCP 服务器。由于工作在 DNS 层面，它无法拦截与内容同域名下发的广告（例如大型视频网站的视频广告），也不会对页面元素做外观过滤。",
+      "keywords": [
+        "dns 服务器",
+        "广告拦截",
+        "跟踪器拦截",
+        "dns over https",
+        "自托管",
+        "家长控制"
+      ],
+      "rationale": "最受欢迎的全网广告拦截 DNS 服务器之一，是家庭实验室的常备工具，也是目录中唯一承担 DNS 过滤功能的项目。"
+    },
+    "es": {
+      "description": "Servidor DNS para toda la red que bloquea anuncios, rastreadores y dominios maliciosos en todos los dispositivos de casa u oficina sin software cliente. Admite DNS cifrado y reglas por cliente; para usuarios de homelab que buscan una alternativa autoalojada a Pi-hole.",
+      "longDescription": "AdGuard Home es un servidor DNS que filtra las peticiones de toda una red. Basta con que el router o los dispositivos lo usen como DNS para que las consultas a dominios de publicidad, rastreo o malware conocido reciban una respuesta de bloqueo, de modo que también quedan protegidos móviles, televisores inteligentes y otros aparatos donde no se puede instalar un bloqueador. Lo desarrolla AdGuard, comparte buena parte del código con su servicio público AdGuard DNS y se distribuye como un único binario de Go para Linux, macOS, Windows, FreeBSD y routers y placas habituales.\n\nUna interfaz web gestiona la configuración, las listas de bloqueo en sintaxis AdBlock, las reglas propias, el registro de consultas y las estadísticas. Puede resolver mediante servidores superiores cifrados y ofrecer a los clientes DNS-over-HTTPS, DNS-over-TLS y DNS-over-QUIC, y añade ajustes por cliente, control parental, búsqueda segura forzada y un servidor DHCP integrado opcional. Al trabajar a nivel de DNS, no puede eliminar anuncios servidos desde el mismo dominio que el contenido, como los de vídeo en las grandes plataformas, ni oculta elementos de las páginas.",
+      "keywords": [
+        "servidor dns",
+        "bloqueo de anuncios",
+        "bloqueo de rastreadores",
+        "dns over https",
+        "autoalojado",
+        "control parental"
+      ],
+      "rationale": "Uno de los servidores DNS de bloqueo de anuncios para toda la red más populares y un clásico del homelab; es el único proyecto del catálogo dedicado al filtrado DNS."
+    },
+    "de": {
+      "description": "Netzwerkweiter DNS-Server, der Werbung, Tracker und schädliche Domains für alle Geräte im Heim- oder Büronetz blockiert, ganz ohne Client-Software. Mit verschlüsseltem DNS und Regeln pro Client – für Homelab-Nutzer, die eine selbst gehostete Pi-hole-Alternative suchen.",
+      "longDescription": "AdGuard Home ist ein DNS-Server, der Anfragen für ein ganzes Netzwerk filtert. Sobald Router oder Geräte ihn als DNS-Server nutzen, werden Abfragen nach Werbe-, Tracking- und bekannten Schad-Domains mit einer Sperrantwort beantwortet. So sind auch Smartphones, Smart-TVs und andere Geräte geschützt, auf denen sich kein Werbeblocker installieren lässt. Entwickelt wird es von AdGuard, es teilt viel Code mit dem öffentlichen Dienst AdGuard DNS und erscheint als einzelnes Go-Binary für Linux, macOS, Windows, FreeBSD sowie gängige Router und Einplatinenrechner.\n\nÜber eine Weboberfläche werden Einrichtung, Sperrlisten in AdBlock-Syntax, eigene Regeln, Abfrageprotokoll und Statistiken verwaltet. Es kann über verschlüsselte Upstream-Server auflösen und Clients selbst DNS-over-HTTPS, DNS-over-TLS und DNS-over-QUIC anbieten; dazu kommen Einstellungen pro Client, Jugendschutz, erzwungene SafeSearch und ein optionaler integrierter DHCP-Server. Da es auf DNS-Ebene arbeitet, kann es Werbung nicht entfernen, die von derselben Domain wie der Inhalt ausgeliefert wird, etwa Videowerbung großer Streamingplattformen, und es blendet keine Seitenelemente aus.",
+      "keywords": [
+        "DNS-Server",
+        "Werbeblocker",
+        "Tracker-Blocker",
+        "dns over https",
+        "Self-Hosting",
+        "Jugendschutz"
+      ],
+      "rationale": "Einer der beliebtesten netzwerkweiten Werbeblocker auf DNS-Basis und fester Bestandteil vieler Homelabs; das einzige Projekt im Katalog, das DNS-Filterung übernimmt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2016-07-06",
+      "archived": false,
+      "openIssuesCount": 1258,
+      "stargazersCount": 39117,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most popular network-wide ad-blocking DNS servers and a homelab staple; it is the only project in the catalog that handles DNS filtering."
+    },
+    "flag": "ok"
+  }
+}

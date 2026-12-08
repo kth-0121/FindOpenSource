@@ -1,0 +1,111 @@
+{
+  "name": "Healthchecks",
+  "slug": "healthchecks",
+  "description": "Cron job and background task monitoring service that waits for HTTP or email pings from your scheduled jobs and alerts you when one is late or fails. Self-host it with Django or use the hosted healthchecks.io, for anyone who must know when backups and batch jobs silently stop.",
+  "repository": "https://github.com/healthchecks/healthchecks",
+  "website": "https://healthchecks.io",
+  "documentation": "https://healthchecks.io/docs/",
+  "categories": [
+    "monitoring"
+  ],
+  "keywords": [
+    "cron monitoring",
+    "heartbeat monitoring",
+    "scheduled tasks",
+    "dead man's switch",
+    "alerting",
+    "django"
+  ],
+  "longDescription": "Healthchecks monitors things that are supposed to happen on a schedule, such as cron jobs, backups, report generators and queue workers. Each job gets a unique URL or email address and pings it when it runs; if a ping does not arrive within the expected period plus a grace time, or a job reports failure explicitly, Healthchecks sends an alert. This dead man's switch approach catches the failures that ordinary monitoring misses, like a job that never started because the server was rebooted or the crontab was edited.\n\nSchedules can be defined as simple intervals or as cron expressions with time zones, and jobs can send start signals to measure run time and attach a short log excerpt to each ping. A live-updating dashboard, a REST API, status badges, monthly email reports and more than 25 notification integrations cover everyday use, while projects, team members, read-only access and WebAuthn two-factor login support shared setups. It is a Python and Django application backed by PostgreSQL, MySQL or MariaDB, and the same open source code powers the hosted healthchecks.io service. It only watches for signals and does not run, retry or schedule the jobs itself.",
+  "languages": [
+    "Python"
+  ],
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "예약된 작업이 보내는 HTTP나 이메일 핑을 기다리다가 작업이 늦거나 실패하면 알려 주는 cron 작업 및 백그라운드 작업 모니터링 서비스입니다. Django로 직접 호스팅하거나 호스팅 서비스 healthchecks.io를 쓸 수 있어, 백업과 배치 작업이 조용히 멈추는 것을 알아야 하는 사람에게 적합합니다.",
+      "longDescription": "Healthchecks는 cron 작업, 백업, 보고서 생성기, 큐 워커처럼 정해진 일정에 실행되어야 하는 것들을 감시합니다. 각 작업에는 고유한 URL이나 이메일 주소가 주어지고 작업이 실행될 때 이를 호출합니다. 예상 주기에 유예 시간을 더한 시간 안에 핑이 오지 않거나 작업이 명시적으로 실패를 보고하면 Healthchecks가 알림을 보냅니다. 이런 데드맨 스위치 방식은 서버 재부팅이나 crontab 수정 때문에 아예 시작되지 않은 작업처럼 일반 모니터링이 놓치는 장애를 잡아냅니다.\n\n일정은 단순한 간격이나 시간대를 포함한 cron 표현식으로 정의할 수 있고, 작업은 시작 신호를 보내 실행 시간을 측정하거나 핑마다 짧은 로그 일부를 첨부할 수 있습니다. 실시간으로 갱신되는 대시보드, REST API, 상태 배지, 월간 이메일 보고서, 25개가 넘는 알림 연동이 일상적인 사용을 지원하고, 프로젝트, 팀원, 읽기 전용 접근, WebAuthn 2단계 로그인으로 여럿이 함께 쓰는 환경도 지원합니다. PostgreSQL, MySQL, MariaDB를 사용하는 Python·Django 애플리케이션이며, 같은 오픈소스 코드가 호스팅 서비스 healthchecks.io를 구동합니다. 신호를 감시할 뿐 작업을 직접 실행하거나 재시도하거나 예약하지는 않습니다.",
+      "keywords": [
+        "cron 모니터링",
+        "하트비트 모니터링",
+        "예약 작업",
+        "데드맨 스위치",
+        "알림",
+        "django"
+      ],
+      "rationale": "가장 잘 알려진 오픈소스 cron 및 하트비트 모니터로, 카탈로그의 다른 모니터링 도구들이 다루지 않는 '조용히 멈춘 작업'이라는 틈새를 채웁니다."
+    },
+    "ja": {
+      "description": "定期実行ジョブからの HTTP やメールの ping を待ち受け、遅延や失敗があればアラートを送る cron ジョブ・バックグラウンドタスク監視サービスです。Django でセルフホストすることも、ホスティング版の healthchecks.io を使うこともでき、バックアップやバッチ処理が黙って止まるのを防ぎたい人向けです。",
+      "longDescription": "Healthchecks は、cron ジョブ、バックアップ、レポート生成、キューワーカーなど、決まったスケジュールで動くはずのものを監視します。各ジョブには固有の URL またはメールアドレスが割り当てられ、ジョブは実行時にそこへ ping を送ります。想定された間隔に猶予時間を加えた時間内に ping が届かない場合や、ジョブが明示的に失敗を報告した場合に、Healthchecks がアラートを送ります。このデッドマンスイッチ方式により、サーバーの再起動や crontab の編集でそもそも起動しなかったジョブのように、通常の監視では見逃される障害を捉えられます。\n\nスケジュールは単純な間隔か、タイムゾーン付きの cron 式で定義でき、ジョブは開始シグナルを送って実行時間を計測したり、各 ping に短いログを添付したりできます。リアルタイムに更新されるダッシュボード、REST API、ステータスバッジ、月次のメールレポート、25 以上の通知連携が日常の利用を支え、プロジェクト、チームメンバー、読み取り専用アクセス、WebAuthn による二要素ログインで共同運用にも対応します。PostgreSQL、MySQL、MariaDB を使う Python・Django アプリケーションで、同じオープンソースのコードがホスティング版 healthchecks.io を動かしています。シグナルを見張るだけで、ジョブの実行、再試行、スケジューリングそのものは行いません。",
+      "keywords": [
+        "cron 監視",
+        "ハートビート監視",
+        "定期タスク",
+        "デッドマンスイッチ",
+        "アラート",
+        "django"
+      ],
+      "rationale": "最もよく知られたオープンソースの cron・ハートビート監視ツールで、カタログ内の他の監視ツールが扱わない「黙って止まったジョブ」という隙間を埋めます。"
+    },
+    "zh-CN": {
+      "description": "一个 cron 任务和后台任务监控服务，等待定时任务发来的 HTTP 或邮件 ping，在任务延迟或失败时发出告警。可以用 Django 自行托管，也可以使用托管版 healthchecks.io，适合需要及时发现备份和批处理任务悄然停止的人。",
+      "longDescription": "Healthchecks 用于监控那些本应按计划发生的事情，比如 cron 任务、备份、报表生成和队列消费者。每个任务都有一个唯一的 URL 或邮箱地址，任务运行时向它发送 ping；如果在预期周期加宽限时间内没有收到 ping，或任务明确上报失败，Healthchecks 就会发出告警。这种“死人开关”方式能捕捉到普通监控发现不了的故障，例如因为服务器重启或 crontab 被修改而根本没有启动的任务。\n\n计划可以设为简单的时间间隔，也可以用带时区的 cron 表达式定义；任务可以发送开始信号以测量运行时长，并在每次 ping 时附上一小段日志。实时更新的仪表盘、REST API、状态徽章、每月邮件报告以及 25 种以上的通知集成满足日常使用，项目、团队成员、只读访问和 WebAuthn 双因素登录则支持多人协作。它是一个使用 PostgreSQL、MySQL 或 MariaDB 的 Python/Django 应用，托管服务 healthchecks.io 运行的也是同一套开源代码。它只负责监听信号，并不会自己运行、重试或调度任务。",
+      "keywords": [
+        "cron 监控",
+        "心跳监控",
+        "定时任务",
+        "死人开关",
+        "告警",
+        "django"
+      ],
+      "rationale": "最知名的开源 cron 与心跳监控工具，填补了目录中其他监控工具未覆盖的“任务悄然停止”这一空白。"
+    },
+    "es": {
+      "description": "Servicio de monitorización de tareas cron y procesos en segundo plano que espera pings HTTP o por correo de tus trabajos programados y avisa cuando uno se retrasa o falla. Autoalójalo con Django o usa healthchecks.io, para saber cuándo se detienen copias y procesos por lotes.",
+      "longDescription": "Healthchecks vigila todo lo que debería ocurrir según un calendario, como tareas cron, copias de seguridad, generadores de informes o workers de colas. Cada trabajo recibe una URL o dirección de correo única y la llama al ejecutarse; si el ping no llega dentro del periodo esperado más un margen de gracia, o el trabajo informa explícitamente de un fallo, Healthchecks envía una alerta. Este enfoque de \"interruptor de hombre muerto\" detecta fallos que la monitorización habitual pasa por alto, como un trabajo que nunca arrancó porque se reinició el servidor o se editó el crontab.\n\nLos calendarios pueden definirse como intervalos simples o como expresiones cron con zona horaria, y los trabajos pueden enviar señales de inicio para medir su duración y adjuntar un breve extracto del log en cada ping. Un panel que se actualiza en vivo, una API REST, insignias de estado, informes mensuales por correo y más de 25 integraciones de notificación cubren el uso diario, mientras que proyectos, miembros de equipo, acceso de solo lectura y doble factor con WebAuthn facilitan el uso compartido. Es una aplicación Python y Django sobre PostgreSQL, MySQL o MariaDB, y el mismo código abierto impulsa el servicio alojado healthchecks.io. Solo vigila señales: no ejecuta, reintenta ni programa los trabajos.",
+      "keywords": [
+        "monitorización cron",
+        "monitorización de latidos",
+        "tareas programadas",
+        "interruptor de hombre muerto",
+        "alertas",
+        "django"
+      ],
+      "rationale": "El monitor de tareas cron y latidos de código abierto más conocido; cubre un hueco que no atiende ninguna otra herramienta de monitorización del catálogo: los trabajos que se detienen en silencio."
+    },
+    "de": {
+      "description": "Monitoring-Dienst für Cronjobs und Hintergrundaufgaben, der auf HTTP- oder E-Mail-Pings deiner geplanten Jobs wartet und alarmiert, wenn einer zu spät kommt oder fehlschlägt. Selbst gehostet mit Django oder als healthchecks.io – damit Backups und Batch-Jobs nicht still ausfallen.",
+      "longDescription": "Healthchecks überwacht alles, was nach Zeitplan passieren soll, etwa Cronjobs, Backups, Berichtsgeneratoren und Queue-Worker. Jeder Job erhält eine eigene URL oder E-Mail-Adresse und pingt sie bei jedem Lauf an; trifft ein Ping nicht innerhalb der erwarteten Periode plus einer Kulanzzeit ein oder meldet ein Job ausdrücklich einen Fehler, schickt Healthchecks einen Alarm. Dieses Totmannschalter-Prinzip fängt Ausfälle ab, die gewöhnliches Monitoring übersieht, etwa einen Job, der nie gestartet ist, weil der Server neu gebootet oder die Crontab geändert wurde.\n\nZeitpläne lassen sich als einfache Intervalle oder als Cron-Ausdrücke mit Zeitzone festlegen, und Jobs können Startsignale senden, um ihre Laufzeit zu messen, sowie jedem Ping einen kurzen Logauszug anhängen. Ein live aktualisiertes Dashboard, eine REST-API, Status-Badges, monatliche E-Mail-Berichte und über 25 Benachrichtigungsintegrationen decken den Alltag ab; Projekte, Teammitglieder, Lesezugriff und Zwei-Faktor-Anmeldung per WebAuthn unterstützen gemeinsame Setups. Es ist eine Python- und Django-Anwendung auf PostgreSQL, MySQL oder MariaDB, und derselbe Open-Source-Code betreibt den gehosteten Dienst healthchecks.io. Es überwacht nur Signale und führt Jobs weder selbst aus noch wiederholt oder plant es sie.",
+      "keywords": [
+        "Cron-Monitoring",
+        "Heartbeat-Monitoring",
+        "geplante Aufgaben",
+        "Totmannschalter",
+        "Alarmierung",
+        "django"
+      ],
+      "rationale": "Der bekannteste quelloffene Cron- und Heartbeat-Monitor; er füllt eine Lücke, die keines der anderen Monitoring-Werkzeuge im Katalog abdeckt: still ausfallende Jobs."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2015-06-25",
+      "archived": false,
+      "openIssuesCount": 59,
+      "stargazersCount": 10590,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The best-known open source cron and heartbeat monitor; it covers the silently-stopped-job gap that none of the catalog's other monitoring tools address."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": "Motion",
+  "slug": "motion",
+  "description": "Animation library for React, JavaScript and Vue, formerly known as Framer Motion, offering springs, gestures, layout transitions and scroll-linked effects on a hybrid engine. For front-end developers adding smooth, production-quality motion to web interfaces.",
+  "repository": "https://github.com/motiondivision/motion",
+  "website": "https://motion.dev",
+  "documentation": "https://motion.dev/docs",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "animation",
+    "react",
+    "gestures",
+    "web animations api",
+    "transitions",
+    "javascript"
+  ],
+  "longDescription": "Motion is the open source animation library previously published as Framer Motion, now independent and extended beyond React to plain JavaScript and Vue. In React, any element can become a motion component and be animated declaratively through props such as animate, initial and exit; in vanilla JavaScript, the animate function drives DOM elements, SVG or plain values. Its hybrid engine uses native browser APIs such as the Web Animations API where possible for hardware-accelerated animations and falls back to JavaScript for effects those APIs cannot express.\n\nIt includes spring physics, gesture handlers for hover, tap, drag and pan, shared layout and exit animations, scroll-linked and scroll-triggered effects, timelines and stagger helpers, and it is tree-shakable to keep bundles small. Teams use it for page transitions, micro-interactions, interactive components and marketing pages. The core library is MIT licensed, while some extras, such as premium examples and tooling, are sold separately as Motion+.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "motion",
+      "framer-motion"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "예전 이름이 Framer Motion인 React, JavaScript, Vue용 애니메이션 라이브러리로, 하이브리드 엔진 위에서 스프링, 제스처, 레이아웃 전환, 스크롤 연동 효과를 제공합니다. 웹 인터페이스에 매끄럽고 완성도 높은 모션을 더하려는 프런트엔드 개발자를 위한 도구입니다.",
+      "longDescription": "Motion은 예전에 Framer Motion으로 배포되던 오픈소스 애니메이션 라이브러리로, 지금은 독립 프로젝트가 되어 React를 넘어 순수 JavaScript와 Vue까지 지원합니다. React에서는 어떤 요소든 motion 컴포넌트로 바꿔 animate, initial, exit 같은 프롭으로 선언적으로 애니메이션할 수 있고, 순수 JavaScript에서는 animate 함수로 DOM 요소, SVG, 일반 값을 움직일 수 있습니다. 하이브리드 엔진은 가능한 경우 Web Animations API 같은 브라우저 기본 API를 사용해 하드웨어 가속 애니메이션을 구현하고, 그 API로 표현할 수 없는 효과는 JavaScript로 처리합니다.\n\n스프링 물리, 호버·탭·드래그·팬 제스처 핸들러, 공유 레이아웃 및 퇴장 애니메이션, 스크롤 연동·스크롤 트리거 효과, 타임라인과 스태거 헬퍼를 포함하며, 트리 셰이킹이 가능해 번들을 작게 유지할 수 있습니다. 페이지 전환, 마이크로 인터랙션, 인터랙티브 컴포넌트, 마케팅 페이지에 널리 쓰입니다. 핵심 라이브러리는 MIT 라이선스이며, 프리미엄 예제와 도구 같은 일부 부가 기능은 Motion+라는 이름으로 별도 판매됩니다.",
+      "keywords": [
+        "애니메이션",
+        "react",
+        "제스처",
+        "web animations api",
+        "전환 효과",
+        "javascript"
+      ],
+      "rationale": "React에서 가장 널리 쓰이는 애니메이션 라이브러리로 이제 JavaScript와 Vue도 지원하며, 카탈로그의 어떤 항목도 다루지 않는 애니메이션 영역을 채웁니다."
+    },
+    "ja": {
+      "description": "旧称 Framer Motion の React・JavaScript・Vue 向けアニメーションライブラリで、ハイブリッドエンジン上でスプリング、ジェスチャー、レイアウトトランジション、スクロール連動エフェクトを提供します。Web UI に滑らかで本番品質のモーションを加えたいフロントエンド開発者向けです。",
+      "longDescription": "Motion は、以前は Framer Motion として公開されていたオープンソースのアニメーションライブラリで、現在は独立したプロジェクトとして React だけでなく素の JavaScript や Vue にも対応しています。React では任意の要素を motion コンポーネントにして、animate、initial、exit などのプロップで宣言的にアニメーションでき、素の JavaScript では animate 関数で DOM 要素、SVG、任意の値を動かせます。ハイブリッドエンジンは可能な限り Web Animations API などブラウザネイティブの API を使ってハードウェアアクセラレーションの効いたアニメーションを実現し、それらの API で表現できない効果は JavaScript で補います。\n\nスプリング物理、ホバー・タップ・ドラッグ・パンのジェスチャーハンドラー、共有レイアウトや退場アニメーション、スクロール連動・スクロールトリガーのエフェクト、タイムラインやスタッガーのヘルパーを備え、ツリーシェイキングでバンドルを小さく保てます。ページ遷移、マイクロインタラクション、インタラクティブなコンポーネント、マーケティングページなどに使われています。コアライブラリは MIT ライセンスで、プレミアムなサンプルやツールなど一部の追加要素は Motion+ として別途販売されています。",
+      "keywords": [
+        "アニメーション",
+        "react",
+        "ジェスチャー",
+        "web animations api",
+        "トランジション",
+        "javascript"
+      ],
+      "rationale": "React で最も広く使われているアニメーションライブラリで、現在は JavaScript や Vue にも対応しています。カタログ内の他のどのエントリーも扱っていないアニメーションの役割を担います。"
+    },
+    "zh-CN": {
+      "description": "面向 React、JavaScript 和 Vue 的动画库，前身为 Framer Motion，基于混合引擎提供弹簧动画、手势、布局过渡和滚动联动效果。适合希望为 Web 界面加入流畅、生产级动效的前端开发者。",
+      "longDescription": "Motion 是此前以 Framer Motion 名义发布的开源动画库，如今已独立运营，并从 React 扩展到了原生 JavaScript 和 Vue。在 React 中，任何元素都可以变成 motion 组件，通过 animate、initial、exit 等属性声明式地实现动画；在原生 JavaScript 中，animate 函数可以驱动 DOM 元素、SVG 或普通数值。它的混合引擎在可能的情况下使用 Web Animations API 等浏览器原生 API 来实现硬件加速动画，对这些 API 无法表达的效果则回退到 JavaScript 实现。\n\n它包含弹簧物理、悬停/点击/拖拽/平移等手势处理、共享布局与退出动画、滚动联动和滚动触发效果、时间线以及交错动画工具，并支持 tree-shaking 以保持包体积精简。团队常用它来实现页面过渡、微交互、交互式组件和营销页面。核心库采用 MIT 许可，而高级示例和工具等部分附加内容以 Motion+ 的名义单独销售。",
+      "keywords": [
+        "动画",
+        "react",
+        "手势",
+        "web animations api",
+        "过渡效果",
+        "javascript"
+      ],
+      "rationale": "React 生态中使用最广的动画库，如今也支持 JavaScript 和 Vue；填补了目录中尚无项目覆盖的动画领域。"
+    },
+    "es": {
+      "description": "Librería de animación para React, JavaScript y Vue, antes conocida como Framer Motion, con muelles, gestos, transiciones de layout y efectos ligados al scroll sobre un motor híbrido. Para desarrolladores front-end que quieren añadir movimiento fluido a sus interfaces web.",
+      "longDescription": "Motion es la librería de animación de código abierto que antes se publicaba como Framer Motion; ahora es independiente y va más allá de React, con soporte para JavaScript puro y Vue. En React, cualquier elemento puede convertirse en un componente motion y animarse de forma declarativa con props como animate, initial y exit; en JavaScript puro, la función animate mueve elementos del DOM, SVG o valores simples. Su motor híbrido usa APIs nativas del navegador como la Web Animations API siempre que puede para lograr animaciones aceleradas por hardware, y recurre a JavaScript para los efectos que esas APIs no pueden expresar.\n\nIncluye física de muelles, gestores de gestos para hover, toque, arrastre y desplazamiento, animaciones de layout compartido y de salida, efectos ligados al scroll o activados por él, líneas de tiempo y utilidades de escalonado, y admite tree-shaking para mantener los bundles pequeños. Se usa para transiciones de página, microinteracciones, componentes interactivos y páginas de marketing. La librería principal tiene licencia MIT, mientras que algunos extras, como ejemplos premium y herramientas, se venden por separado como Motion+.",
+      "keywords": [
+        "animación",
+        "react",
+        "gestos",
+        "web animations api",
+        "transiciones",
+        "javascript"
+      ],
+      "rationale": "La librería de animación más usada en React, que ahora también cubre JavaScript y Vue; ocupa un papel de animación que ninguna otra entrada del catálogo cubre."
+    },
+    "de": {
+      "description": "Animationsbibliothek für React, JavaScript und Vue, früher als Framer Motion bekannt, mit Federphysik, Gesten, Layout-Übergängen und scrollgebundenen Effekten auf einer hybriden Engine. Für Frontend-Entwickler, die Weboberflächen mit flüssiger Bewegung ausstatten wollen.",
+      "longDescription": "Motion ist die Open-Source-Animationsbibliothek, die früher als Framer Motion veröffentlicht wurde. Inzwischen ist sie eigenständig und reicht über React hinaus bis zu reinem JavaScript und Vue. In React kann jedes Element zur motion-Komponente werden und deklarativ über Props wie animate, initial und exit animiert werden; in reinem JavaScript steuert die animate-Funktion DOM-Elemente, SVG oder einfache Werte. Die hybride Engine nutzt nach Möglichkeit native Browser-APIs wie die Web Animations API für hardwarebeschleunigte Animationen und greift für Effekte, die diese APIs nicht abbilden können, auf JavaScript zurück.\n\nEnthalten sind Federphysik, Gesten-Handler für Hover, Tap, Drag und Pan, gemeinsame Layout- und Exit-Animationen, scrollgebundene und scrollausgelöste Effekte, Timelines und Stagger-Helfer; dank Tree-Shaking bleiben Bundles klein. Eingesetzt wird es für Seitenübergänge, Mikrointeraktionen, interaktive Komponenten und Marketingseiten. Die Kernbibliothek steht unter MIT-Lizenz, während einige Extras wie Premium-Beispiele und Tools separat als Motion+ verkauft werden.",
+      "keywords": [
+        "Animation",
+        "react",
+        "Gesten",
+        "web animations api",
+        "Übergänge",
+        "javascript"
+      ],
+      "rationale": "Die meistgenutzte Animationsbibliothek für React, die inzwischen auch JavaScript und Vue abdeckt; füllt eine Animationsrolle, die kein anderer Eintrag im Katalog übernimmt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2018-11-16",
+      "archived": false,
+      "openIssuesCount": 10,
+      "stargazersCount": 36153,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used animation library for React, now covering JavaScript and Vue too; fills an animation role that no other catalog entry covers."
+    },
+    "flag": "ok"
+  }
+}

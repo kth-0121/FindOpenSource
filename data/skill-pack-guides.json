@@ -983,7 +983,7 @@
   },
   "huggingface-skills": {
     "en": {
-      "intro": "Hugging Face's skills teach an agent the Hub and the libraries around it. hf-cli is the base: it covers the hf command for downloading, uploading and managing models, datasets and Spaces. Around it are task skills for training (trl-training, huggingface-vision-trainer, train-sentence-transformers), datasets, Gradio apps and Spaces, and papers. A separate hf-cloud group handles deploying models to Amazon SageMaker.\n\nInstall hf-cli first, then add the skills for the work you actually do. Most people need three or four of the 20.",
+      "intro": "Hugging Face's skills teach an agent the Hub and the libraries around it. hf-cli is the base: it covers the hf command for downloading, uploading and managing models, datasets and Spaces. Around it are task skills for training (trl-training, huggingface-vision-trainer, train-sentence-transformers), datasets, Gradio apps and Spaces, and papers. A separate hf-cloud group handles deploying models to Amazon SageMaker.\n\nInstall hf-cli first, then add the skills for the work you actually do. Most people need three or four of the 19.",
       "bestFor": [
         "ML engineers who want the agent to handle Hub chores: uploads, downloads, repo setup",
         "Fine-tuning language or vision models with TRL or Unsloth on Hugging Face Jobs",
@@ -1007,8 +1007,8 @@
           "why": "Builds Gradio interfaces and demos in Python."
         },
         {
-          "skill": "huggingface-best",
-          "why": "Finds the best model for a task by comparing benchmark scores."
+          "skill": "hf-mem",
+          "why": "Estimates how much GPU memory a model needs (weights, KV cache) before you run it."
         }
       ],
       "beforeInstall": [
@@ -1017,7 +1017,7 @@
       ]
     },
     "ko": {
-      "intro": "Hugging Face의 스킬은 에이전트에게 Hub와 그 주변 라이브러리를 가르칩니다. 기본은 hf-cli로, 모델, 데이터셋, Spaces를 다운로드, 업로드, 관리하는 hf 명령을 다룹니다. 그 주위로 학습(trl-training, huggingface-vision-trainer, train-sentence-transformers), 데이터셋, Gradio 앱과 Spaces, 논문을 위한 작업별 스킬이 있습니다. 별도의 hf-cloud 그룹은 Amazon SageMaker에 모델을 배포하는 일을 맡습니다.\n\n먼저 hf-cli를 설치한 뒤, 실제로 하는 작업에 맞는 스킬을 추가하세요. 대부분은 20개 중 서너 개면 충분합니다.",
+      "intro": "Hugging Face의 스킬은 에이전트에게 Hub와 그 주변 라이브러리를 가르칩니다. 기본은 hf-cli로, 모델, 데이터셋, Spaces를 다운로드, 업로드, 관리하는 hf 명령을 다룹니다. 그 주위로 학습(trl-training, huggingface-vision-trainer, train-sentence-transformers), 데이터셋, Gradio 앱과 Spaces, 논문을 위한 작업별 스킬이 있습니다. 별도의 hf-cloud 그룹은 Amazon SageMaker에 모델을 배포하는 일을 맡습니다.\n\n먼저 hf-cli를 설치한 뒤, 실제로 하는 작업에 맞는 스킬을 추가하세요. 대부분은 19개 중 서너 개면 충분합니다.",
       "bestFor": [
         "업로드, 다운로드, 저장소 설정 같은 Hub 잡무를 에이전트에 맡기고 싶은 ML 엔지니어",
         "Hugging Face Jobs에서 TRL이나 Unsloth로 언어 모델이나 비전 모델을 파인튜닝하는 경우",
@@ -1041,8 +1041,8 @@
           "why": "Python으로 Gradio 인터페이스와 데모를 만듭니다."
         },
         {
-          "skill": "huggingface-best",
-          "why": "벤치마크 점수를 비교해 작업에 가장 알맞은 모델을 찾습니다."
+          "skill": "hf-mem",
+          "why": "모델을 실행하기 전에 필요한 GPU 메모리(가중치, KV 캐시)를 추정합니다."
         }
       ],
       "beforeInstall": [
@@ -1051,7 +1051,7 @@
       ]
     },
     "ja": {
-      "intro": "Hugging Faceのスキルは、Hubとその周辺のライブラリの使い方をエージェントに教えます。基本となるのはhf-cliで、モデル、データセット、Spacesのダウンロード、アップロード、管理を行うhfコマンドをカバーします。その周りに、学習（trl-training、huggingface-vision-trainer、train-sentence-transformers）、データセット、GradioアプリとSpaces、論文のためのタスク別スキルがあります。別のhf-cloudグループは、Amazon SageMakerへのモデルのデプロイを扱います。\n\nまずhf-cliをインストールし、実際に行う作業に合ったスキルを追加してください。ほとんどの人に必要なのは20個のうち3〜4個です。",
+      "intro": "Hugging Faceのスキルは、Hubとその周辺のライブラリの使い方をエージェントに教えます。基本となるのはhf-cliで、モデル、データセット、Spacesのダウンロード、アップロード、管理を行うhfコマンドをカバーします。その周りに、学習（trl-training、huggingface-vision-trainer、train-sentence-transformers）、データセット、GradioアプリとSpaces、論文のためのタスク別スキルがあります。別のhf-cloudグループは、Amazon SageMakerへのモデルのデプロイを扱います。\n\nまずhf-cliをインストールし、実際に行う作業に合ったスキルを追加してください。ほとんどの人に必要なのは19個のうち3〜4個です。",
       "bestFor": [
         "アップロード、ダウンロード、リポジトリ設定といったHubの雑務をエージェントに任せたいMLエンジニア",
         "Hugging Face Jobs上でTRLやUnslothを使った言語モデル・ビジョンモデルのファインチューニング",
@@ -1075,8 +1075,8 @@
           "why": "PythonでGradioのインターフェースやデモを作ります。"
         },
         {
-          "skill": "huggingface-best",
-          "why": "ベンチマークスコアを比べて、タスクに最適なモデルを探します。"
+          "skill": "hf-mem",
+          "why": "モデルを動かす前に、必要な GPU メモリ（重み、KV キャッシュ）を見積もります。"
         }
       ],
       "beforeInstall": [
@@ -1085,7 +1085,7 @@
       ]
     },
     "zh-CN": {
-      "intro": "Hugging Face 的技能教智能体使用 Hub 及其周边的库。hf-cli 是基础：它涵盖用于下载、上传和管理模型、数据集与 Spaces 的 hf 命令。围绕它的是各类任务技能，包括训练（trl-training、huggingface-vision-trainer、train-sentence-transformers）、数据集、Gradio 应用和 Spaces、以及论文。另有一组 hf-cloud 技能负责把模型部署到 Amazon SageMaker。\n\n先安装 hf-cli，再添加你实际工作所需的技能。20 个技能中，大多数人只需要三四个。",
+      "intro": "Hugging Face 的技能教智能体使用 Hub 及其周边的库。hf-cli 是基础：它涵盖用于下载、上传和管理模型、数据集与 Spaces 的 hf 命令。围绕它的是各类任务技能，包括训练（trl-training、huggingface-vision-trainer、train-sentence-transformers）、数据集、Gradio 应用和 Spaces、以及论文。另有一组 hf-cloud 技能负责把模型部署到 Amazon SageMaker。\n\n先安装 hf-cli，再添加你实际工作所需的技能。19 个技能中，大多数人只需要三四个。",
       "bestFor": [
         "希望智能体处理 Hub 琐事（上传、下载、仓库设置）的机器学习工程师",
         "在 Hugging Face Jobs 上用 TRL 或 Unsloth 微调语言或视觉模型",
@@ -1109,8 +1109,8 @@
           "why": "用 Python 构建 Gradio 界面和演示。"
         },
         {
-          "skill": "huggingface-best",
-          "why": "比较基准分数，为任务找到最合适的模型。"
+          "skill": "hf-mem",
+          "why": "在运行模型之前，估算它所需的 GPU 显存（权重、KV 缓存）。"
         }
       ],
       "beforeInstall": [
@@ -1119,7 +1119,7 @@
       ]
     },
     "es": {
-      "intro": "Las skills de Hugging Face enseñan a un agente el Hub y las bibliotecas que lo rodean. hf-cli es la base: cubre el comando hf para descargar, subir y gestionar modelos, datasets y Spaces. A su alrededor hay skills por tarea para entrenamiento (trl-training, huggingface-vision-trainer, train-sentence-transformers), datasets, aplicaciones Gradio y Spaces, y papers. Un grupo aparte, hf-cloud, se encarga de desplegar modelos en Amazon SageMaker.\n\nInstala primero hf-cli y luego añade las skills del trabajo que de verdad haces. La mayoría de la gente necesita tres o cuatro de las 20.",
+      "intro": "Las skills de Hugging Face enseñan a un agente el Hub y las bibliotecas que lo rodean. hf-cli es la base: cubre el comando hf para descargar, subir y gestionar modelos, datasets y Spaces. A su alrededor hay skills por tarea para entrenamiento (trl-training, huggingface-vision-trainer, train-sentence-transformers), datasets, aplicaciones Gradio y Spaces, y papers. Un grupo aparte, hf-cloud, se encarga de desplegar modelos en Amazon SageMaker.\n\nInstala primero hf-cli y luego añade las skills del trabajo que de verdad haces. La mayoría de la gente necesita tres o cuatro de las 19.",
       "bestFor": [
         "Ingenieros de ML que quieren que el agente se encargue de las tareas del Hub: subidas, descargas, configuración de repos",
         "Fine-tuning de modelos de lenguaje o de visión con TRL o Unsloth en Hugging Face Jobs",
@@ -1143,8 +1143,8 @@
           "why": "Crea interfaces y demos de Gradio en Python."
         },
         {
-          "skill": "huggingface-best",
-          "why": "Encuentra el mejor modelo para una tarea comparando puntuaciones de benchmarks."
+          "skill": "hf-mem",
+          "why": "Calcula cuánta memoria de GPU necesita un modelo (pesos, caché KV) antes de ejecutarlo."
         }
       ],
       "beforeInstall": [
@@ -1153,7 +1153,7 @@
       ]
     },
     "de": {
-      "intro": "Die Skills von Hugging Face bringen einem Agenten den Hub und die Bibliotheken drumherum bei. hf-cli ist die Basis: Es deckt den Befehl hf zum Herunterladen, Hochladen und Verwalten von Modellen, Datasets und Spaces ab. Darum herum gibt es Aufgaben-Skills für Training (trl-training, huggingface-vision-trainer, train-sentence-transformers), Datasets, Gradio-Apps und Spaces und Papers. Eine eigene Gruppe hf-cloud kümmert sich um das Deployment von Modellen auf Amazon SageMaker.\n\nInstalliere zuerst hf-cli und ergänze dann die Skills für die Arbeit, die du tatsächlich machst. Die meisten brauchen drei oder vier der 20.",
+      "intro": "Die Skills von Hugging Face bringen einem Agenten den Hub und die Bibliotheken drumherum bei. hf-cli ist die Basis: Es deckt den Befehl hf zum Herunterladen, Hochladen und Verwalten von Modellen, Datasets und Spaces ab. Darum herum gibt es Aufgaben-Skills für Training (trl-training, huggingface-vision-trainer, train-sentence-transformers), Datasets, Gradio-Apps und Spaces und Papers. Eine eigene Gruppe hf-cloud kümmert sich um das Deployment von Modellen auf Amazon SageMaker.\n\nInstalliere zuerst hf-cli und ergänze dann die Skills für die Arbeit, die du tatsächlich machst. Die meisten brauchen drei oder vier der 19.",
       "bestFor": [
         "ML-Engineers, die dem Agenten Hub-Routinearbeit überlassen wollen: Uploads, Downloads, Repo-Einrichtung",
         "Sprach- oder Vision-Modelle mit TRL oder Unsloth auf Hugging Face Jobs feintunen",
@@ -1177,8 +1177,8 @@
           "why": "Baut Gradio-Oberflächen und -Demos in Python."
         },
         {
-          "skill": "huggingface-best",
-          "why": "Findet per Vergleich von Benchmark-Werten das beste Modell für eine Aufgabe."
+          "skill": "hf-mem",
+          "why": "Schätzt vor dem Start, wie viel GPU-Speicher ein Modell braucht (Gewichte, KV-Cache)."
         }
       ],
       "beforeInstall": [
@@ -3176,6 +3176,1256 @@
       "beforeInstall": [
         "Das README nennt das Projekt einen Proof of Concept: Die Skills sind in der Praxis noch nicht ausreichend getestet, also gleiche ihre Ratschläge bei Wichtigem mit der offiziellen Doku ab.",
         "antfu wendet Anthony Fus eigene Vorlieben für ESLint, pnpm und Monorepo-Setups an. Lass ihn weg, wenn dein Projekt anderen Konventionen folgt."
+      ]
+    }
+  },
+  "expo-skills": {
+    "en": {
+      "intro": "Expo's pack starts with expo-overview, which reads the request, applies shared SDK rules and routes to a focused skill. The free, open-source skills handle the app itself: expo-router for navigation, expo-native-ui and expo-ui for screens that look native, expo-animation, expo-data-fetching, expo-module for native code and expo-upgrade for SDK upgrades. The eas-* skills build, submit, update and monitor apps through Expo Application Services.\n\nOn Claude Code or Codex, install the plugin: it stays updated through the marketplace and connects Expo's MCP server. Of the 25 skills, the EAS ones only help if you use EAS, and expo-mascot and expo-migrate-module are experimental.",
+      "bestFor": [
+        "Building Expo Router apps with screens and animations that feel native on iOS and Android",
+        "Upgrading an app to a new Expo SDK and untangling dependency conflicts",
+        "Shipping with EAS: store builds, TestFlight, CI workflows and over-the-air updates"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "Load it first. It works out the goal and picks the right Expo skill, especially when the request is vague."
+        },
+        {
+          "skill": "expo-router",
+          "why": "File-based routes, native stacks, tabs, modals, sheets and headers."
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "Moves the app to a newer Expo SDK and fixes the dependency problems that come with it."
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "Builds and submits to TestFlight, the App Store and Google Play, including versioning and store metadata."
+        }
+      ],
+      "beforeInstall": [
+        "The eas-* skills use paid Expo Application Services. Each one opens with a note on costs and plan limits, so read it before letting the agent start builds or submissions.",
+        "Every skill tells the agent to offer a feedback report to Expo when it runs into a problem. It asks before sending, so decline if you don't want project details shared."
+      ]
+    },
+    "ko": {
+      "intro": "Expo 팩의 출발점은 expo-overview입니다. 요청을 읽고 공통 SDK 규칙을 적용한 뒤 알맞은 스킬로 넘깁니다. 무료 오픈소스 스킬은 앱 자체를 다룹니다. 내비게이션은 expo-router, 네이티브다운 화면은 expo-native-ui와 expo-ui, 그리고 expo-animation, expo-data-fetching, 네이티브 코드를 위한 expo-module, SDK 업그레이드를 위한 expo-upgrade가 있습니다. eas-* 스킬은 Expo Application Services로 앱을 빌드하고, 제출하고, 업데이트하고, 모니터링합니다.\n\nClaude Code나 Codex라면 플러그인으로 설치하세요. 마켓플레이스를 통해 업데이트되고 Expo MCP 서버도 연결됩니다. 25개 스킬 중 EAS 스킬은 EAS를 쓸 때만 도움이 되며, expo-mascot과 expo-migrate-module은 실험 단계입니다.",
+      "bestFor": [
+        "iOS와 Android에서 네이티브처럼 느껴지는 화면과 애니메이션을 갖춘 Expo Router 앱 만들기",
+        "새 Expo SDK로 업그레이드하고 의존성 충돌을 정리하기",
+        "EAS로 출시하기: 스토어 빌드, TestFlight, CI 워크플로, OTA 업데이트"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "가장 먼저 불러오세요. 목표를 파악하고 알맞은 Expo 스킬을 고릅니다. 요청이 모호할 때 특히 유용합니다."
+        },
+        {
+          "skill": "expo-router",
+          "why": "파일 기반 라우트, 네이티브 스택, 탭, 모달, 시트, 헤더를 다룹니다."
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "앱을 더 새로운 Expo SDK로 올리고, 그 과정에서 생기는 의존성 문제를 고칩니다."
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "버전 관리와 스토어 메타데이터를 포함해 TestFlight, App Store, Google Play로 빌드하고 제출합니다."
+        }
+      ],
+      "beforeInstall": [
+        "eas-* 스킬은 유료인 Expo Application Services를 씁니다. 스킬마다 비용과 요금제 한도에 대한 안내로 시작하니, 에이전트가 빌드나 제출을 시작하기 전에 읽어 보세요.",
+        "모든 스킬은 문제가 생기면 Expo에 피드백 보고서를 보내자고 제안하도록 되어 있습니다. 보내기 전에 묻기 때문에 프로젝트 정보를 공유하고 싶지 않다면 거절하면 됩니다."
+      ]
+    },
+    "ja": {
+      "intro": "Expo パックの出発点は expo-overview です。依頼を読み取り、共通の SDK ルールを適用してから、適したスキルに振り分けます。無料のオープンソーススキルはアプリそのものを扱います。ナビゲーションは expo-router、ネイティブらしい画面は expo-native-ui と expo-ui、ほかに expo-animation、expo-data-fetching、ネイティブコード向けの expo-module、SDK アップグレード用の expo-upgrade があります。eas-* スキルは Expo Application Services を使ってアプリのビルド、申請、アップデート、監視を行います。\n\nClaude Code や Codex ならプラグインで入れてください。マーケットプレイス経由で更新され、Expo の MCP サーバーも接続されます。25 個のスキルのうち EAS 系は EAS を使う場合にだけ役立ち、expo-mascot と expo-migrate-module は実験的な扱いです。",
+      "bestFor": [
+        "iOS と Android でネイティブらしく感じられる画面とアニメーションを備えた Expo Router アプリを作る",
+        "新しい Expo SDK にアップグレードし、依存関係の衝突を解消する",
+        "EAS でリリースする：ストア向けビルド、TestFlight、CI ワークフロー、OTA アップデート"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "最初に読み込むスキルです。目的を見極めて適切な Expo スキルを選びます。依頼があいまいなときに特に役立ちます。"
+        },
+        {
+          "skill": "expo-router",
+          "why": "ファイルベースのルート、ネイティブスタック、タブ、モーダル、シート、ヘッダーを扱います。"
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "アプリを新しい Expo SDK に上げ、それに伴う依存関係の問題を直します。"
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "バージョン管理やストア用メタデータも含め、TestFlight、App Store、Google Play へのビルドと申請を行います。"
+        }
+      ],
+      "beforeInstall": [
+        "eas-* スキルは有料の Expo Application Services を使います。各スキルの冒頭に費用とプランの上限についての注記があるので、エージェントにビルドや申請を始めさせる前に目を通してください。",
+        "どのスキルも、問題に突き当たったら Expo へのフィードバック送信を提案するようエージェントに指示しています。送信前に確認されるので、プロジェクトの情報を共有したくなければ断ってください。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "Expo 技能包从 expo-overview 开始：它读取请求，应用通用的 SDK 规则，再转给合适的技能。免费的开源技能负责应用本身：导航用 expo-router，原生质感的界面用 expo-native-ui 和 expo-ui，另外还有 expo-animation、expo-data-fetching、用于原生代码的 expo-module 和用于 SDK 升级的 expo-upgrade。eas-* 技能则通过 Expo Application Services 构建、提交、更新和监控应用。\n\n在 Claude Code 或 Codex 中请以插件方式安装：它会通过插件市场保持更新，并接入 Expo 的 MCP 服务器。25 个技能中，EAS 类技能只有在你使用 EAS 时才有帮助，expo-mascot 和 expo-migrate-module 属于实验性技能。",
+      "bestFor": [
+        "用 Expo Router 构建在 iOS 和 Android 上都有原生手感的界面和动画",
+        "把应用升级到新的 Expo SDK，并理清依赖冲突",
+        "用 EAS 发布：商店构建、TestFlight、CI 工作流和热更新"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "最先加载。它会弄清目标并挑选合适的 Expo 技能，请求比较模糊时尤其有用。"
+        },
+        {
+          "skill": "expo-router",
+          "why": "基于文件的路由、原生栈、标签页、模态框、底部弹层和标题栏。"
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "把应用升级到更新的 Expo SDK，并修复随之出现的依赖问题。"
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "构建并提交到 TestFlight、App Store 和 Google Play，包括版本号和商店元数据。"
+        }
+      ],
+      "beforeInstall": [
+        "eas-* 技能使用付费的 Expo Application Services。每个技能开头都有关于费用和套餐限额的说明，在让智能体开始构建或提交之前先读一读。",
+        "每个技能都会让智能体在遇到问题时提议向 Expo 发送反馈报告。发送前会征求你的同意，如果不想分享项目信息，拒绝即可。"
+      ]
+    },
+    "es": {
+      "intro": "El paquete de Expo empieza por expo-overview, que lee la petición, aplica las reglas comunes del SDK y la deriva a una skill concreta. Las skills gratuitas y de código abierto se ocupan de la app en sí: expo-router para la navegación, expo-native-ui y expo-ui para pantallas con aspecto nativo, expo-animation, expo-data-fetching, expo-module para código nativo y expo-upgrade para cambiar de SDK. Las skills eas-* compilan, envían, actualizan y monitorizan apps con Expo Application Services.\n\nEn Claude Code o Codex, instálalo como plugin: se actualiza desde el marketplace y conecta el servidor MCP de Expo. De las 25 skills, las de EAS solo ayudan si usas EAS, y expo-mascot y expo-migrate-module son experimentales.",
+      "bestFor": [
+        "Crear apps con Expo Router cuyas pantallas y animaciones se sientan nativas en iOS y Android",
+        "Pasar una app a un SDK de Expo más nuevo y resolver conflictos de dependencias",
+        "Publicar con EAS: builds para las tiendas, TestFlight, workflows de CI y actualizaciones over-the-air"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "Cárgala primero. Identifica el objetivo y elige la skill de Expo adecuada, sobre todo cuando la petición es vaga."
+        },
+        {
+          "skill": "expo-router",
+          "why": "Rutas basadas en archivos, stacks nativos, pestañas, modales, sheets y cabeceras."
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "Lleva la app a un SDK de Expo más reciente y corrige los problemas de dependencias que surgen por el camino."
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "Compila y envía a TestFlight, la App Store y Google Play, incluidos el versionado y los metadatos de la tienda."
+        }
+      ],
+      "beforeInstall": [
+        "Las skills eas-* usan Expo Application Services, que es de pago. Cada una empieza con una nota sobre costes y límites del plan; léela antes de dejar que el agente lance builds o envíos.",
+        "Todas las skills piden al agente que ofrezca enviar un informe a Expo cuando encuentre un problema. Pregunta antes de enviarlo, así que recházalo si no quieres compartir datos del proyecto."
+      ]
+    },
+    "de": {
+      "intro": "Expos Paket beginnt mit expo-overview: Der Skill liest die Anfrage, wendet gemeinsame SDK-Regeln an und leitet an einen passenden Skill weiter. Die kostenlosen Open-Source-Skills kümmern sich um die App selbst: expo-router für die Navigation, expo-native-ui und expo-ui für Screens mit nativem Look, dazu expo-animation, expo-data-fetching, expo-module für nativen Code und expo-upgrade für SDK-Updates. Die eas-*-Skills bauen, reichen ein, aktualisieren und überwachen Apps über Expo Application Services.\n\nIn Claude Code oder Codex installierst du am besten das Plugin: Es wird über den Marketplace aktualisiert und bindet Expos MCP-Server an. Von den 25 Skills helfen die EAS-Skills nur, wenn du EAS nutzt, und expo-mascot und expo-migrate-module sind experimentell.",
+      "bestFor": [
+        "Expo-Router-Apps bauen, deren Screens und Animationen sich auf iOS und Android nativ anfühlen",
+        "Eine App auf ein neues Expo SDK heben und Abhängigkeitskonflikte entwirren",
+        "Mit EAS ausliefern: Store-Builds, TestFlight, CI-Workflows und Over-the-Air-Updates"
+      ],
+      "startWith": [
+        {
+          "skill": "expo-overview",
+          "why": "Zuerst laden. Er ermittelt das Ziel und wählt den passenden Expo-Skill, vor allem bei vagen Anfragen."
+        },
+        {
+          "skill": "expo-router",
+          "why": "Dateibasierte Routen, native Stacks, Tabs, Modals, Sheets und Header."
+        },
+        {
+          "skill": "expo-upgrade",
+          "why": "Hebt die App auf ein neueres Expo SDK und behebt die Abhängigkeitsprobleme, die dabei auftreten."
+        },
+        {
+          "skill": "eas-app-stores",
+          "why": "Baut und reicht bei TestFlight, im App Store und bei Google Play ein, inklusive Versionierung und Store-Metadaten."
+        }
+      ],
+      "beforeInstall": [
+        "Die eas-*-Skills nutzen die kostenpflichtigen Expo Application Services. Jeder beginnt mit einem Hinweis zu Kosten und Plan-Limits; lies ihn, bevor du den Agenten Builds oder Einreichungen starten lässt.",
+        "Jeder Skill weist den Agenten an, bei Problemen einen Feedback-Bericht an Expo anzubieten. Er fragt vor dem Senden, also lehne ab, wenn du keine Projektdetails teilen willst."
+      ]
+    }
+  },
+  "hashicorp-agent-skills": {
+    "en": {
+      "intro": "HashiCorp splits its 20 skills into a Terraform bundle and a Packer bundle, and you can install either bundle or single skills by path. For everyday Terraform, terraform-style-guide, terraform-test and refactor-module cover writing, testing and restructuring configuration, and terraform-search-import brings existing cloud resources under management. Most of the Terraform bundle, though, is for provider authors: scaffolding with new-terraform-provider, resources, ephemeral resources, actions, docs, acceptance tests and the move from SDKv2 to the Plugin Framework.\n\nThe Packer bundle has four skills: AWS AMIs, Azure images, Windows images and pushing build metadata to HCP Packer. Install the bundle that matches your work rather than everything.",
+      "bestFor": [
+        "Writing and reviewing Terraform that follows HashiCorp's own style conventions",
+        "Building or maintaining a Terraform provider on the Plugin Framework",
+        "Baking AWS, Azure or Windows machine images with Packer"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "Writes and reviews HCL to HashiCorp's official style conventions."
+        },
+        {
+          "skill": "terraform-test",
+          "why": "Writes .tftest.hcl files and run blocks that check your configuration behaves as intended."
+        },
+        {
+          "skill": "refactor-module",
+          "why": "Breaks a monolithic configuration into reusable modules."
+        },
+        {
+          "skill": "provider-resources",
+          "why": "For provider authors: CRUD, schema design, plan modifiers and validators with the Plugin Framework."
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks and push-to-registry target HCP Terraform and HCP Packer features. Skip them if you only use the open-source CLIs.",
+        "run-acceptance-tests runs TestAcc tests, which create real infrastructure in the account your credentials point to. Check those credentials before the agent starts a run."
+      ]
+    },
+    "ko": {
+      "intro": "HashiCorp는 20개 스킬을 Terraform 번들과 Packer 번들로 나누었고, 번들 단위로 설치하거나 경로를 지정해 스킬 하나만 설치할 수 있습니다. 일상적인 Terraform 작업에는 terraform-style-guide, terraform-test, refactor-module이 구성의 작성, 테스트, 재구성을 맡고, terraform-search-import는 기존 클라우드 리소스를 Terraform 관리 아래로 가져옵니다. 다만 Terraform 번들의 대부분은 프로바이더 개발자용입니다. new-terraform-provider로 뼈대를 만들고, 리소스, 임시(ephemeral) 리소스, 액션, 문서, 인수 테스트, SDKv2에서 Plugin Framework로의 이전까지 다룹니다.\n\nPacker 번들에는 AWS AMI, Azure 이미지, Windows 이미지, HCP Packer로 빌드 메타데이터 보내기의 네 가지 스킬이 있습니다. 전부 설치하기보다 하는 일에 맞는 번들을 고르세요.",
+      "bestFor": [
+        "HashiCorp 자체 스타일 규칙에 맞게 Terraform 코드를 작성하고 리뷰하기",
+        "Plugin Framework로 Terraform 프로바이더를 만들거나 유지보수하기",
+        "Packer로 AWS, Azure, Windows 머신 이미지 굽기"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "HashiCorp 공식 스타일 규칙에 맞춰 HCL을 작성하고 리뷰합니다."
+        },
+        {
+          "skill": "terraform-test",
+          "why": ".tftest.hcl 파일과 run 블록을 작성해 구성이 의도대로 동작하는지 확인합니다."
+        },
+        {
+          "skill": "refactor-module",
+          "why": "하나로 뭉친 구성을 재사용 가능한 모듈로 나눕니다."
+        },
+        {
+          "skill": "provider-resources",
+          "why": "프로바이더 개발자용: Plugin Framework로 CRUD, 스키마 설계, 플랜 수정자와 검증기를 구현합니다."
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks와 push-to-registry는 HCP Terraform과 HCP Packer 기능을 대상으로 합니다. 오픈소스 CLI만 쓴다면 건너뛰세요.",
+        "run-acceptance-tests는 TestAcc 테스트를 실행하며, 이 테스트는 자격 증명이 가리키는 계정에 실제 인프라를 만듭니다. 에이전트가 실행하기 전에 자격 증명을 확인하세요."
+      ]
+    },
+    "ja": {
+      "intro": "HashiCorp は 20 のスキルを Terraform バンドルと Packer バンドルに分けており、バンドル単位でも、パスを指定して一つずつでもインストールできます。日常的な Terraform 作業では、terraform-style-guide、terraform-test、refactor-module が設定の記述、テスト、再構成を担当し、terraform-search-import が既存のクラウドリソースを Terraform の管理下に取り込みます。とはいえ Terraform バンドルの大半はプロバイダー開発者向けで、new-terraform-provider による雛形作りから、リソース、エフェメラルリソース、アクション、ドキュメント、受け入れテスト、SDKv2 から Plugin Framework への移行までを扱います。\n\nPacker バンドルは AWS の AMI、Azure のイメージ、Windows のイメージ、HCP Packer へのビルドメタデータ送信の四つです。すべて入れるのではなく、自分の作業に合ったバンドルを選んでください。",
+      "bestFor": [
+        "HashiCorp 自身のスタイル規約に沿った Terraform を書き、レビューする",
+        "Plugin Framework で Terraform プロバイダーを開発・保守する",
+        "Packer で AWS、Azure、Windows のマシンイメージを作る"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "HashiCorp 公式のスタイル規約に沿って HCL を書き、レビューします。"
+        },
+        {
+          "skill": "terraform-test",
+          "why": ".tftest.hcl ファイルと run ブロックを書き、設定が意図どおりに動くかを確かめます。"
+        },
+        {
+          "skill": "refactor-module",
+          "why": "一枚岩の設定を再利用できるモジュールに分割します。"
+        },
+        {
+          "skill": "provider-resources",
+          "why": "プロバイダー開発者向け：Plugin Framework での CRUD、スキーマ設計、プランモディファイアとバリデーター。"
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks と push-to-registry は HCP Terraform と HCP Packer の機能が対象です。オープンソースの CLI だけを使うなら不要です。",
+        "run-acceptance-tests が実行する TestAcc テストは、認証情報が指すアカウントに実際のインフラを作成します。エージェントに実行させる前に認証情報を確認してください。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "HashiCorp 把 20 个技能分成 Terraform 和 Packer 两个套件，可以整套安装，也可以按路径单独安装某个技能。日常的 Terraform 工作用 terraform-style-guide、terraform-test 和 refactor-module 来编写、测试和重构配置，terraform-search-import 则把已有的云资源纳入 Terraform 管理。不过 Terraform 套件的大部分是给 provider 作者准备的：用 new-terraform-provider 搭建骨架，以及资源、临时（ephemeral）资源、actions、文档、验收测试，还有从 SDKv2 迁移到 Plugin Framework。\n\nPacker 套件有四个技能：AWS AMI、Azure 镜像、Windows 镜像，以及把构建元数据推送到 HCP Packer。按你的工作选择对应的套件，而不是全部装上。",
+      "bestFor": [
+        "按照 HashiCorp 自己的风格规范编写和审查 Terraform 代码",
+        "基于 Plugin Framework 开发或维护 Terraform provider",
+        "用 Packer 制作 AWS、Azure 或 Windows 机器镜像"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "按照 HashiCorp 官方风格规范编写和审查 HCL。"
+        },
+        {
+          "skill": "terraform-test",
+          "why": "编写 .tftest.hcl 文件和 run 块，检查配置是否按预期工作。"
+        },
+        {
+          "skill": "refactor-module",
+          "why": "把一整块的配置拆成可复用的模块。"
+        },
+        {
+          "skill": "provider-resources",
+          "why": "面向 provider 作者：用 Plugin Framework 实现 CRUD、schema 设计、plan modifier 和校验器。"
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks 和 push-to-registry 针对的是 HCP Terraform 和 HCP Packer 的功能；如果只用开源 CLI，可以跳过。",
+        "run-acceptance-tests 会运行 TestAcc 测试，这些测试会在凭证所指向的账号里创建真实的基础设施。在智能体开始运行前先检查凭证。"
+      ]
+    },
+    "es": {
+      "intro": "HashiCorp reparte sus 20 skills en un bundle de Terraform y otro de Packer, y puedes instalar un bundle entero o skills sueltas indicando su ruta. Para el Terraform de cada día, terraform-style-guide, terraform-test y refactor-module cubren escribir, probar y reorganizar la configuración, y terraform-search-import pone bajo gestión recursos de nube que ya existen. Aun así, la mayor parte del bundle de Terraform está pensada para quien desarrolla providers: el andamiaje con new-terraform-provider, recursos, recursos efímeros, actions, documentación, pruebas de aceptación y el paso de SDKv2 al Plugin Framework.\n\nEl bundle de Packer tiene cuatro skills: AMIs de AWS, imágenes de Azure, imágenes de Windows y el envío de metadatos de build a HCP Packer. Instala el bundle que corresponda a tu trabajo en lugar de todo.",
+      "bestFor": [
+        "Escribir y revisar Terraform siguiendo las convenciones de estilo de la propia HashiCorp",
+        "Crear o mantener un provider de Terraform con el Plugin Framework",
+        "Generar imágenes de máquina de AWS, Azure o Windows con Packer"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "Escribe y revisa HCL según las convenciones de estilo oficiales de HashiCorp."
+        },
+        {
+          "skill": "terraform-test",
+          "why": "Escribe archivos .tftest.hcl y bloques run que comprueban que la configuración hace lo que debe."
+        },
+        {
+          "skill": "refactor-module",
+          "why": "Divide una configuración monolítica en módulos reutilizables."
+        },
+        {
+          "skill": "provider-resources",
+          "why": "Para quien desarrolla providers: CRUD, diseño de esquemas, plan modifiers y validadores con el Plugin Framework."
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks y push-to-registry apuntan a funciones de HCP Terraform y HCP Packer. Sáltatelas si solo usas los CLI de código abierto.",
+        "run-acceptance-tests ejecuta pruebas TestAcc, que crean infraestructura real en la cuenta a la que apuntan tus credenciales. Revísalas antes de que el agente lance una ejecución."
+      ]
+    },
+    "de": {
+      "intro": "HashiCorp teilt seine 20 Skills in ein Terraform- und ein Packer-Bundle auf; du kannst ein ganzes Bundle oder einzelne Skills über ihren Pfad installieren. Für den Terraform-Alltag decken terraform-style-guide, terraform-test und refactor-module das Schreiben, Testen und Umstrukturieren von Konfigurationen ab, und terraform-search-import holt bestehende Cloud-Ressourcen unter Terraform-Verwaltung. Der Großteil des Terraform-Bundles richtet sich aber an Provider-Autoren: Grundgerüst mit new-terraform-provider, Ressourcen, ephemere Ressourcen, Actions, Doku, Akzeptanztests und der Umstieg von SDKv2 auf das Plugin Framework.\n\nDas Packer-Bundle hat vier Skills: AWS-AMIs, Azure-Images, Windows-Images und das Übertragen von Build-Metadaten an HCP Packer. Installiere das Bundle, das zu deiner Arbeit passt, statt alles.",
+      "bestFor": [
+        "Terraform nach HashiCorps eigenen Stilkonventionen schreiben und reviewen",
+        "Einen Terraform-Provider mit dem Plugin Framework bauen oder pflegen",
+        "Maschinen-Images für AWS, Azure oder Windows mit Packer bauen"
+      ],
+      "startWith": [
+        {
+          "skill": "terraform-style-guide",
+          "why": "Schreibt und reviewt HCL nach HashiCorps offiziellen Stilkonventionen."
+        },
+        {
+          "skill": "terraform-test",
+          "why": "Schreibt .tftest.hcl-Dateien und run-Blöcke, die prüfen, ob sich die Konfiguration wie gewollt verhält."
+        },
+        {
+          "skill": "refactor-module",
+          "why": "Zerlegt eine monolithische Konfiguration in wiederverwendbare Module."
+        },
+        {
+          "skill": "provider-resources",
+          "why": "Für Provider-Autoren: CRUD, Schema-Design, Plan Modifier und Validatoren mit dem Plugin Framework."
+        }
+      ],
+      "beforeInstall": [
+        "terraform-stacks und push-to-registry zielen auf Funktionen von HCP Terraform und HCP Packer. Lass sie weg, wenn du nur die Open-Source-CLIs nutzt.",
+        "run-acceptance-tests führt TestAcc-Tests aus, die echte Infrastruktur in dem Konto anlegen, auf das deine Zugangsdaten zeigen. Prüfe sie, bevor der Agent einen Lauf startet."
+      ]
+    }
+  },
+  "pulumi-agent-skills": {
+    "en": {
+      "intro": "Pulumi's pack routes everything through pulumi-overview, which takes any infrastructure request and hands it to a specialist. For writing programs there are pulumi-best-practices, pulumi-component and pulumi-automation-api; for running them, pulumi-esc, provider-upgrade and pulumi-debug-failed-operation. The five migration skills are the main reason to install it if you're coming from Terraform, OpenTofu, AWS CDK, CloudFormation, ARM or Bicep.\n\nThe pulumi plugin bundles the authoring, migration and Neo handoff groups in one install. The two package-maintenance skills are only for people who maintain Pulumi provider repositories, so leave them out otherwise.",
+      "bestFor": [
+        "Migrating Terraform, CDK, CloudFormation or ARM and Bicep projects to Pulumi",
+        "Writing reusable Pulumi components and reviewing programs for common mistakes",
+        "Upgrading providers and debugging failed updates without surprise changes"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "The entry point: routes any infrastructure task to the right Pulumi skill."
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "Writing, reviewing and debugging TypeScript and Python programs, including Output<T> and apply() usage."
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "Translates HCL to Pulumi and can import existing Terraform state into a Pulumi stack."
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "Reads the failure Pulumi already recorded for a pulumi up or preview, finds the cause and fixes it."
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview is told to trigger on infrastructure requests even when Pulumi isn't named, such as \"provision a database\". If your team also uses other IaC tools, watch which one the agent reaches for.",
+        "Several skills, including package-usage, pulumi-context-api, pulumi-delivery, pulumi-create-agent and pulumi-neo-handoff, depend on Pulumi Cloud features and won't do much without a Pulumi Cloud organization."
+      ]
+    },
+    "ko": {
+      "intro": "Pulumi 팩은 모든 작업을 pulumi-overview를 거쳐 처리합니다. 어떤 인프라 요청이든 받아서 전문 스킬로 넘깁니다. 프로그램 작성에는 pulumi-best-practices, pulumi-component, pulumi-automation-api가, 운영에는 pulumi-esc, provider-upgrade, pulumi-debug-failed-operation이 있습니다. Terraform, OpenTofu, AWS CDK, CloudFormation, ARM, Bicep에서 넘어오는 중이라면 다섯 개의 마이그레이션 스킬이 이 팩을 설치할 가장 큰 이유입니다.\n\npulumi 플러그인 하나로 작성, 마이그레이션, Neo 인계 그룹을 모두 설치할 수 있습니다. 패키지 유지보수 스킬 두 개는 Pulumi 프로바이더 저장소를 관리하는 사람만을 위한 것이니, 그 외에는 빼 두세요.",
+      "bestFor": [
+        "Terraform, CDK, CloudFormation, ARM·Bicep 프로젝트를 Pulumi로 옮기기",
+        "재사용 가능한 Pulumi 컴포넌트를 작성하고 흔한 실수가 없는지 프로그램 리뷰하기",
+        "예상치 못한 변경 없이 프로바이더를 업그레이드하고 실패한 업데이트 디버깅하기"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "진입점입니다. 어떤 인프라 작업이든 알맞은 Pulumi 스킬로 보냅니다."
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "Output<T>와 apply() 사용법을 포함해 TypeScript·Python 프로그램을 작성, 리뷰, 디버깅합니다."
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "HCL을 Pulumi로 옮기고, 기존 Terraform 상태를 Pulumi 스택으로 가져올 수도 있습니다."
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "pulumi up이나 preview 실패에 대해 Pulumi가 이미 기록한 내용을 읽고, 원인을 찾아 고칩니다."
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview는 \"데이터베이스를 프로비저닝해 줘\"처럼 Pulumi를 언급하지 않은 인프라 요청에도 작동하도록 되어 있습니다. 팀이 다른 IaC 도구도 쓴다면 에이전트가 어떤 도구를 고르는지 지켜보세요.",
+        "package-usage, pulumi-context-api, pulumi-delivery, pulumi-create-agent, pulumi-neo-handoff 등 여러 스킬은 Pulumi Cloud 기능에 의존하므로, Pulumi Cloud 조직이 없으면 별 쓸모가 없습니다."
+      ]
+    },
+    "ja": {
+      "intro": "Pulumi パックでは、すべての作業が pulumi-overview を経由します。あらゆるインフラの依頼を受け取り、専門のスキルへ引き渡します。プログラムの記述には pulumi-best-practices、pulumi-component、pulumi-automation-api が、運用には pulumi-esc、provider-upgrade、pulumi-debug-failed-operation があります。Terraform、OpenTofu、AWS CDK、CloudFormation、ARM、Bicep から移行するなら、五つの移行スキルがこのパックを入れる一番の理由です。\n\npulumi プラグインを入れれば、記述、移行、Neo への引き継ぎのグループがまとめて入ります。パッケージ保守の二つのスキルは Pulumi プロバイダーのリポジトリを保守する人専用なので、それ以外の人は外しておきましょう。",
+      "bestFor": [
+        "Terraform、CDK、CloudFormation、ARM や Bicep のプロジェクトを Pulumi に移行する",
+        "再利用できる Pulumi コンポーネントを書き、よくあるミスがないかプログラムをレビューする",
+        "想定外の変更を起こさずにプロバイダーを更新し、失敗した update をデバッグする"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "入口となるスキルで、どんなインフラ作業も適切な Pulumi スキルに振り分けます。"
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "Output<T> や apply() の使い方を含め、TypeScript と Python のプログラムの記述、レビュー、デバッグを行います。"
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "HCL を Pulumi に変換し、既存の Terraform の state を Pulumi スタックにインポートすることもできます。"
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "pulumi up や preview の失敗について Pulumi が記録した内容を読み、原因を突き止めて修正します。"
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview は「データベースを用意して」のように Pulumi に触れていないインフラの依頼でも発動するよう指示されています。チームでほかの IaC ツールも使っているなら、エージェントがどのツールを選ぶか注意してください。",
+        "package-usage、pulumi-context-api、pulumi-delivery、pulumi-create-agent、pulumi-neo-handoff など、いくつかのスキルは Pulumi Cloud の機能に依存しており、Pulumi Cloud の組織がなければほとんど役に立ちません。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "Pulumi 技能包把所有工作都交给 pulumi-overview：它接收任何基础设施请求，再转给专门的技能。编写程序有 pulumi-best-practices、pulumi-component 和 pulumi-automation-api；运维则有 pulumi-esc、provider-upgrade 和 pulumi-debug-failed-operation。如果你要从 Terraform、OpenTofu、AWS CDK、CloudFormation、ARM 或 Bicep 迁移过来，五个迁移技能就是安装它的主要理由。\n\npulumi 插件一次就能装好编写、迁移和 Neo 交接这几组技能。两个包维护技能只面向维护 Pulumi provider 仓库的人，其他人不必安装。",
+      "bestFor": [
+        "把 Terraform、CDK、CloudFormation 或 ARM/Bicep 项目迁移到 Pulumi",
+        "编写可复用的 Pulumi 组件，并审查程序中的常见错误",
+        "升级 provider、排查失败的更新，同时避免意外变更"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "总入口：把任何基础设施任务转给合适的 Pulumi 技能。"
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "编写、审查和调试 TypeScript 与 Python 程序，包括 Output<T> 和 apply() 的用法。"
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "把 HCL 转换为 Pulumi，还能把现有的 Terraform 状态导入 Pulumi stack。"
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "读取 Pulumi 已记录的 pulumi up 或 preview 失败信息，找出原因并修复。"
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview 被设定为即使请求里没提到 Pulumi 也会触发，比如“开一个数据库”。如果团队还在用其他 IaC 工具，留意智能体选了哪一个。",
+        "package-usage、pulumi-context-api、pulumi-delivery、pulumi-create-agent 和 pulumi-neo-handoff 等技能依赖 Pulumi Cloud 的功能，没有 Pulumi Cloud 组织时基本派不上用场。"
+      ]
+    },
+    "es": {
+      "intro": "El paquete de Pulumi lo canaliza todo a través de pulumi-overview, que recibe cualquier petición de infraestructura y la pasa a una skill especializada. Para escribir programas están pulumi-best-practices, pulumi-component y pulumi-automation-api; para operarlos, pulumi-esc, provider-upgrade y pulumi-debug-failed-operation. Si vienes de Terraform, OpenTofu, AWS CDK, CloudFormation, ARM o Bicep, las cinco skills de migración son el motivo principal para instalarlo.\n\nEl plugin pulumi incluye en una sola instalación los grupos de escritura, migración y traspaso a Neo. Las dos skills de mantenimiento de paquetes son solo para quien mantiene repositorios de providers de Pulumi; si no es tu caso, déjalas fuera.",
+      "bestFor": [
+        "Migrar a Pulumi proyectos de Terraform, CDK, CloudFormation o ARM y Bicep",
+        "Escribir componentes de Pulumi reutilizables y revisar programas en busca de errores habituales",
+        "Actualizar providers y depurar updates fallidos sin cambios inesperados"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "La puerta de entrada: deriva cualquier tarea de infraestructura a la skill de Pulumi adecuada."
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "Escribir, revisar y depurar programas en TypeScript y Python, incluido el uso de Output<T> y apply()."
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "Traduce HCL a Pulumi y puede importar el estado existente de Terraform a un stack de Pulumi."
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "Lee el fallo que Pulumi ya registró en un pulumi up o preview, encuentra la causa y lo corrige."
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview está pensada para activarse con peticiones de infraestructura aunque no mencionen Pulumi, como «aprovisiona una base de datos». Si tu equipo usa también otras herramientas de IaC, fíjate en cuál elige el agente.",
+        "Varias skills, entre ellas package-usage, pulumi-context-api, pulumi-delivery, pulumi-create-agent y pulumi-neo-handoff, dependen de funciones de Pulumi Cloud y aportan poco sin una organización en Pulumi Cloud."
+      ]
+    },
+    "de": {
+      "intro": "Pulumis Paket leitet alles über pulumi-overview: Der Skill nimmt jede Infrastrukturanfrage entgegen und übergibt sie an einen Spezialisten. Zum Schreiben von Programmen gibt es pulumi-best-practices, pulumi-component und pulumi-automation-api, für den Betrieb pulumi-esc, provider-upgrade und pulumi-debug-failed-operation. Wenn du von Terraform, OpenTofu, AWS CDK, CloudFormation, ARM oder Bicep kommst, sind die fünf Migrations-Skills der Hauptgrund für die Installation.\n\nDas pulumi-Plugin bündelt die Gruppen fürs Schreiben, die Migration und die Übergabe an Neo in einer Installation. Die beiden Skills zur Paketpflege sind nur für Leute gedacht, die Pulumi-Provider-Repositories pflegen; alle anderen lassen sie weg.",
+      "bestFor": [
+        "Terraform-, CDK-, CloudFormation- oder ARM- und Bicep-Projekte nach Pulumi migrieren",
+        "Wiederverwendbare Pulumi-Komponenten schreiben und Programme auf typische Fehler prüfen",
+        "Provider aktualisieren und fehlgeschlagene Updates debuggen, ohne böse Überraschungen"
+      ],
+      "startWith": [
+        {
+          "skill": "pulumi-overview",
+          "why": "Der Einstieg: leitet jede Infrastrukturaufgabe an den passenden Pulumi-Skill weiter."
+        },
+        {
+          "skill": "pulumi-best-practices",
+          "why": "TypeScript- und Python-Programme schreiben, reviewen und debuggen, inklusive Output<T> und apply()."
+        },
+        {
+          "skill": "pulumi-terraform-to-pulumi",
+          "why": "Übersetzt HCL nach Pulumi und kann bestehenden Terraform-State in einen Pulumi-Stack importieren."
+        },
+        {
+          "skill": "pulumi-debug-failed-operation",
+          "why": "Liest den Fehler, den Pulumi zu einem pulumi up oder preview schon aufgezeichnet hat, findet die Ursache und behebt sie."
+        }
+      ],
+      "beforeInstall": [
+        "pulumi-overview soll bei Infrastrukturanfragen auch dann greifen, wenn Pulumi nicht erwähnt wird, etwa bei „stell eine Datenbank bereit“. Wenn dein Team auch andere IaC-Tools nutzt, achte darauf, zu welchem der Agent greift.",
+        "Mehrere Skills, darunter package-usage, pulumi-context-api, pulumi-delivery, pulumi-create-agent und pulumi-neo-handoff, hängen von Funktionen in Pulumi Cloud ab und bringen ohne eine Pulumi-Cloud-Organisation wenig."
+      ]
+    }
+  },
+  "redis-agent-skills": {
+    "en": {
+      "intro": "Redis's pack has two parts. The redis-* skills are general Redis guidance that works with any client: redis-core for data structures and key naming, redis-connections for pooling, pipelining and slow commands, redis-search for indexes, vector search and hybrid retrieval, and redis-clustering, redis-security and redis-observability for running Redis in production. redis-semantic-cache covers LangCache on Redis Cloud.\n\nThe add-* skills wire Redis Iris products (agent memory, playbooks, a context gateway, an intent router and Lens tracing) into an existing AI agent, starting from add-redis-iris. Skip that half unless you plan to use Iris.",
+      "bestFor": [
+        "Choosing data structures and key layouts for a new Redis feature",
+        "Building vector or hybrid search and RAG retrieval on Redis",
+        "Reviewing connection handling, cluster key design and security settings before going to production"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "Picks the right data structure (Hash, Sorted Set, Stream, JSON and others) and keeps key names consistent."
+        },
+        {
+          "skill": "redis-connections",
+          "why": "Connection pooling, pipelining, client-side caching and the slow commands to avoid."
+        },
+        {
+          "skill": "redis-search",
+          "why": "Index schemas, field types and query syntax for full-text, vector and hybrid search."
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "If you're adding memory or tracing to an agent: detects its framework and picks the Iris product it needs."
+        }
+      ],
+      "beforeInstall": [
+        "Plugin installs bundle the redis.io docs MCP server, which sends your query text to redis.io. Disable the redis-docs server in your MCP settings if that conflicts with your data policy.",
+        "The add-* skills provision Redis Iris through the iris CLI, and redis-semantic-cache needs LangCache on Redis Cloud. Both assume an account on those Redis products."
+      ]
+    },
+    "ko": {
+      "intro": "Redis 팩은 두 부분으로 되어 있습니다. redis-* 스킬은 어떤 클라이언트와도 함께 쓸 수 있는 범용 Redis 지침입니다. redis-core는 데이터 구조와 키 이름 규칙을, redis-connections는 커넥션 풀링, 파이프라이닝, 느린 명령을, redis-search는 인덱스, 벡터 검색, 하이브리드 검색을 다루고, redis-clustering, redis-security, redis-observability는 프로덕션 운영을 다룹니다. redis-semantic-cache는 Redis Cloud의 LangCache를 다룹니다.\n\nadd-* 스킬은 add-redis-iris를 시작으로 에이전트 메모리, 플레이북, 컨텍스트 게이트웨이, 인텐트 라우터, Lens 추적 같은 Redis Iris 제품을 기존 AI 에이전트에 연결합니다. Iris를 쓸 계획이 없다면 이 절반은 건너뛰세요.",
+      "bestFor": [
+        "새 Redis 기능에 맞는 데이터 구조와 키 구성 정하기",
+        "Redis로 벡터 검색, 하이브리드 검색, RAG 검색 구축하기",
+        "프로덕션에 올리기 전에 연결 처리, 클러스터 키 설계, 보안 설정 점검하기"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "Hash, Sorted Set, Stream, JSON 등 알맞은 데이터 구조를 고르고 키 이름을 일관되게 유지합니다."
+        },
+        {
+          "skill": "redis-connections",
+          "why": "커넥션 풀링, 파이프라이닝, 클라이언트 측 캐싱, 피해야 할 느린 명령을 다룹니다."
+        },
+        {
+          "skill": "redis-search",
+          "why": "전문 검색, 벡터 검색, 하이브리드 검색을 위한 인덱스 스키마, 필드 타입, 쿼리 문법을 다룹니다."
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "에이전트에 메모리나 추적을 붙이려 한다면, 프레임워크를 감지해 필요한 Iris 제품을 골라 줍니다."
+        }
+      ],
+      "beforeInstall": [
+        "플러그인으로 설치하면 redis.io 문서 MCP 서버가 함께 들어오며, 이 서버는 질의 텍스트를 redis.io로 보냅니다. 데이터 정책에 맞지 않는다면 MCP 설정에서 redis-docs 서버를 끄세요.",
+        "add-* 스킬은 iris CLI로 Redis Iris를 프로비저닝하고, redis-semantic-cache는 Redis Cloud의 LangCache가 필요합니다. 둘 다 해당 Redis 제품의 계정이 있다고 가정합니다."
+      ]
+    },
+    "ja": {
+      "intro": "Redis パックは二つの部分からなります。redis-* スキルはどのクライアントでも使える汎用的な Redis の指針で、redis-core がデータ構造とキーの命名を、redis-connections がコネクションプール、パイプライン、遅いコマンドを、redis-search がインデックス、ベクトル検索、ハイブリッド検索を扱い、redis-clustering、redis-security、redis-observability が本番運用を扱います。redis-semantic-cache は Redis Cloud の LangCache が対象です。\n\nadd-* スキルは add-redis-iris を起点に、エージェントメモリ、プレイブック、コンテキストゲートウェイ、インテントルーター、Lens によるトレースといった Redis Iris の製品を既存の AI エージェントに組み込みます。Iris を使う予定がなければ、こちらの半分は不要です。",
+      "bestFor": [
+        "新しい Redis 機能に合うデータ構造とキー設計を決める",
+        "Redis でベクトル検索、ハイブリッド検索、RAG の検索部分を作る",
+        "本番投入前に接続の扱い、クラスターのキー設計、セキュリティ設定を見直す"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "Hash、Sorted Set、Stream、JSON などから適切なデータ構造を選び、キー名の一貫性を保ちます。"
+        },
+        {
+          "skill": "redis-connections",
+          "why": "コネクションプール、パイプライン、クライアントサイドキャッシュ、避けるべき遅いコマンドを扱います。"
+        },
+        {
+          "skill": "redis-search",
+          "why": "全文検索、ベクトル検索、ハイブリッド検索のためのインデックススキーマ、フィールド型、クエリ構文を扱います。"
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "エージェントにメモリやトレースを加えるなら、フレームワークを検出して必要な Iris 製品を選びます。"
+        }
+      ],
+      "beforeInstall": [
+        "プラグインで入れると redis.io のドキュメント MCP サーバーが同梱され、問い合わせのテキストが redis.io に送られます。データポリシーに合わない場合は、MCP の設定で redis-docs サーバーを無効にしてください。",
+        "add-* スキルは iris CLI で Redis Iris をプロビジョニングし、redis-semantic-cache には Redis Cloud の LangCache が必要です。どちらもそれらの Redis 製品のアカウントがある前提です。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "Redis 技能包分为两部分。redis-* 技能是适用于任何客户端的通用 Redis 指导：redis-core 讲数据结构和键命名，redis-connections 讲连接池、管道和慢命令，redis-search 讲索引、向量搜索和混合检索，redis-clustering、redis-security 和 redis-observability 则面向生产环境运维。redis-semantic-cache 针对 Redis Cloud 上的 LangCache。\n\nadd-* 技能以 add-redis-iris 为起点，把智能体记忆、playbook、上下文网关、意图路由和 Lens 追踪等 Redis Iris 产品接入现有的 AI 智能体。如果不打算用 Iris，这一半可以跳过。",
+      "bestFor": [
+        "为新的 Redis 功能选择数据结构和键的布局",
+        "在 Redis 上构建向量搜索、混合搜索和 RAG 检索",
+        "上线前检查连接处理、集群键设计和安全配置"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "挑选合适的数据结构（Hash、Sorted Set、Stream、JSON 等），并保持键名一致。"
+        },
+        {
+          "skill": "redis-connections",
+          "why": "连接池、管道、客户端缓存，以及应当避免的慢命令。"
+        },
+        {
+          "skill": "redis-search",
+          "why": "全文、向量和混合搜索所需的索引结构、字段类型和查询语法。"
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "如果要给智能体加上记忆或追踪：它会识别框架，并选出需要的 Iris 产品。"
+        }
+      ],
+      "beforeInstall": [
+        "以插件方式安装会附带 redis.io 文档 MCP 服务器，它会把你的查询文本发送到 redis.io。如果这与你的数据政策冲突，请在 MCP 设置中禁用 redis-docs 服务器。",
+        "add-* 技能通过 iris CLI 开通 Redis Iris，redis-semantic-cache 需要 Redis Cloud 上的 LangCache，两者都默认你有这些 Redis 产品的账号。"
+      ]
+    },
+    "es": {
+      "intro": "El paquete de Redis tiene dos partes. Las skills redis-* son pautas generales de Redis que sirven con cualquier cliente: redis-core para estructuras de datos y nombres de claves, redis-connections para pools, pipelining y comandos lentos, redis-search para índices, búsqueda vectorial y recuperación híbrida, y redis-clustering, redis-security y redis-observability para operar Redis en producción. redis-semantic-cache trata LangCache en Redis Cloud.\n\nLas skills add-* conectan productos de Redis Iris (memoria de agente, playbooks, una pasarela de contexto, un router de intenciones y trazado con Lens) a un agente de IA existente, empezando por add-redis-iris. Sáltate esa mitad salvo que pienses usar Iris.",
+      "bestFor": [
+        "Elegir estructuras de datos y el diseño de claves para una nueva función con Redis",
+        "Construir búsqueda vectorial o híbrida y recuperación para RAG sobre Redis",
+        "Revisar el manejo de conexiones, el diseño de claves en clúster y la seguridad antes de pasar a producción"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "Elige la estructura de datos adecuada (Hash, Sorted Set, Stream, JSON y otras) y mantiene coherentes los nombres de las claves."
+        },
+        {
+          "skill": "redis-connections",
+          "why": "Pools de conexiones, pipelining, caché del lado del cliente y los comandos lentos que conviene evitar."
+        },
+        {
+          "skill": "redis-search",
+          "why": "Esquemas de índices, tipos de campo y sintaxis de consulta para búsqueda de texto, vectorial e híbrida."
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "Si vas a añadir memoria o trazado a un agente: detecta su framework y elige el producto de Iris que necesita."
+        }
+      ],
+      "beforeInstall": [
+        "La instalación como plugin incluye el servidor MCP de documentación de redis.io, que envía el texto de tus consultas a redis.io. Desactiva el servidor redis-docs en tu configuración de MCP si eso choca con tu política de datos.",
+        "Las skills add-* aprovisionan Redis Iris con el CLI iris, y redis-semantic-cache necesita LangCache en Redis Cloud. Ambas dan por hecho que tienes cuenta en esos productos de Redis."
+      ]
+    },
+    "de": {
+      "intro": "Redis' Paket hat zwei Teile. Die redis-*-Skills sind allgemeine Redis-Regeln, die mit jedem Client funktionieren: redis-core für Datenstrukturen und Key-Namen, redis-connections für Pooling, Pipelining und langsame Befehle, redis-search für Indizes, Vektorsuche und hybride Suche sowie redis-clustering, redis-security und redis-observability für den Produktionsbetrieb. redis-semantic-cache behandelt LangCache in Redis Cloud.\n\nDie add-*-Skills binden Redis-Iris-Produkte (Agenten-Gedächtnis, Playbooks, ein Context Gateway, einen Intent Router und Lens-Tracing) an einen bestehenden KI-Agenten an, beginnend mit add-redis-iris. Diese Hälfte kannst du überspringen, wenn du Iris nicht einsetzen willst.",
+      "bestFor": [
+        "Datenstrukturen und Key-Layout für ein neues Redis-Feature wählen",
+        "Vektor- oder Hybridsuche und RAG-Retrieval auf Redis bauen",
+        "Verbindungshandling, Cluster-Key-Design und Sicherheitseinstellungen vor dem Produktivgang prüfen"
+      ],
+      "startWith": [
+        {
+          "skill": "redis-core",
+          "why": "Wählt die passende Datenstruktur (Hash, Sorted Set, Stream, JSON und andere) und hält Key-Namen einheitlich."
+        },
+        {
+          "skill": "redis-connections",
+          "why": "Connection-Pooling, Pipelining, clientseitiges Caching und die langsamen Befehle, die man meiden sollte."
+        },
+        {
+          "skill": "redis-search",
+          "why": "Index-Schemas, Feldtypen und Abfragesyntax für Volltext-, Vektor- und Hybridsuche."
+        },
+        {
+          "skill": "add-redis-iris",
+          "why": "Wenn du einem Agenten Gedächtnis oder Tracing geben willst: erkennt sein Framework und wählt das passende Iris-Produkt."
+        }
+      ],
+      "beforeInstall": [
+        "Plugin-Installationen bringen den MCP-Server der redis.io-Doku mit, der den Text deiner Anfragen an redis.io schickt. Deaktiviere den redis-docs-Server in deinen MCP-Einstellungen, wenn das gegen deine Datenrichtlinie verstößt.",
+        "Die add-*-Skills richten Redis Iris über die iris-CLI ein, und redis-semantic-cache braucht LangCache in Redis Cloud. Beide setzen ein Konto für diese Redis-Produkte voraus."
+      ]
+    }
+  },
+  "mongodb-agent-skills": {
+    "en": {
+      "intro": "MongoDB's nine skills start at mongodb, the front door for setup and hosting questions, which routes to the narrower skills when they're installed. The most broadly useful are mongodb-schema-design, mongodb-query-optimizer and mongodb-connection, which apply to any MongoDB project and any driver. mongodb-natural-language-querying writes read-only queries and aggregation pipelines from plain-language requests, and mongodb-search-and-ai covers Atlas Search, Vector Search and hybrid search.\n\nInstall the mongodb-atlas plugin for Atlas or the mongodb plugin for self-managed deployments; both bundle the MCP server the query and search skills rely on. mongodb-atlas-stream-processing and mongodb-qe-size-estimation are narrow, so add them only if you use those features.",
+      "bestFor": [
+        "Designing a document schema, or moving a relational model to MongoDB",
+        "Finding the right index for a slow query",
+        "Adding full-text, vector or hybrid search with Atlas"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "Patterns and anti-patterns for data models, including migration from SQL and schema-related performance problems."
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "Explains why a query is slow and which index fixes it."
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "Installs and configures the MongoDB MCP server that the query and search skills need."
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "Chooses between Atlas Search, Vector Search and hybrid search, then creates the indexes and writes the queries."
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying and mongodb-search-and-ai work through the MongoDB MCP server. Installing the skills directly doesn't configure it, so use a plugin or run mongodb-mcp-setup first.",
+        "The MCP server gives the agent access to your databases. Check which cluster and credentials it's connected to before approving its tool calls, especially against production."
+      ]
+    },
+    "ko": {
+      "intro": "MongoDB의 9개 스킬은 mongodb에서 시작합니다. 설정과 호스팅 질문을 받는 입구 역할을 하며, 더 좁은 스킬이 설치되어 있으면 그쪽으로 넘깁니다. 가장 폭넓게 쓸모 있는 것은 mongodb-schema-design, mongodb-query-optimizer, mongodb-connection으로, 어떤 MongoDB 프로젝트와 드라이버에도 적용됩니다. mongodb-natural-language-querying은 일상 언어로 된 요청을 읽기 전용 쿼리와 집계 파이프라인으로 바꾸고, mongodb-search-and-ai는 Atlas Search, Vector Search, 하이브리드 검색을 다룹니다.\n\nAtlas라면 mongodb-atlas 플러그인을, 자체 관리형 배포라면 mongodb 플러그인을 설치하세요. 둘 다 쿼리와 검색 스킬에 필요한 MCP 서버를 포함합니다. mongodb-atlas-stream-processing과 mongodb-qe-size-estimation은 용도가 좁으니 해당 기능을 쓸 때만 추가하세요.",
+      "bestFor": [
+        "문서 스키마를 설계하거나 관계형 모델을 MongoDB로 옮기기",
+        "느린 쿼리에 맞는 인덱스 찾기",
+        "Atlas로 전문 검색, 벡터 검색, 하이브리드 검색 추가하기"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "SQL에서의 이전과 스키마 때문에 생기는 성능 문제를 포함해, 데이터 모델의 패턴과 안티패턴을 다룹니다."
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "쿼리가 왜 느린지, 어떤 인덱스로 고칠 수 있는지 설명합니다."
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "쿼리와 검색 스킬에 필요한 MongoDB MCP 서버를 설치하고 설정합니다."
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "Atlas Search, Vector Search, 하이브리드 검색 중 무엇을 쓸지 고르고, 인덱스를 만들고 쿼리를 작성합니다."
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying과 mongodb-search-and-ai는 MongoDB MCP 서버를 통해 동작합니다. 스킬만 직접 설치하면 서버가 설정되지 않으니, 플러그인을 쓰거나 먼저 mongodb-mcp-setup을 실행하세요.",
+        "MCP 서버는 에이전트에게 데이터베이스 접근 권한을 줍니다. 도구 호출을 승인하기 전에, 특히 프로덕션이라면 어떤 클러스터와 자격 증명에 연결되어 있는지 확인하세요."
+      ]
+    },
+    "ja": {
+      "intro": "MongoDB の 9 つのスキルは mongodb から始まります。セットアップやホスティングに関する質問の入口で、より専門的なスキルがインストールされていればそちらへ振り分けます。最も幅広く役立つのは mongodb-schema-design、mongodb-query-optimizer、mongodb-connection で、どの MongoDB プロジェクトやドライバーにも当てはまります。mongodb-natural-language-querying は普段の言葉での依頼から読み取り専用のクエリや集計パイプラインを書き、mongodb-search-and-ai は Atlas Search、Vector Search、ハイブリッド検索を扱います。\n\nAtlas なら mongodb-atlas プラグインを、セルフマネージドのデプロイなら mongodb プラグインを入れてください。どちらにもクエリと検索のスキルが頼る MCP サーバーが同梱されています。mongodb-atlas-stream-processing と mongodb-qe-size-estimation は用途が狭いので、その機能を使う場合だけ追加しましょう。",
+      "bestFor": [
+        "ドキュメントのスキーマを設計する、またはリレーショナルなモデルを MongoDB に移す",
+        "遅いクエリに合ったインデックスを見つける",
+        "Atlas で全文検索、ベクトル検索、ハイブリッド検索を追加する"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "SQL からの移行やスキーマに起因する性能問題も含め、データモデルのパターンとアンチパターンを扱います。"
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "クエリが遅い理由と、それを解消するインデックスを説明します。"
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "クエリと検索のスキルに必要な MongoDB MCP サーバーをインストールし、設定します。"
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "Atlas Search、Vector Search、ハイブリッド検索のどれを使うかを決め、インデックスを作ってクエリを書きます。"
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying と mongodb-search-and-ai は MongoDB MCP サーバーを通じて動きます。スキルだけを直接入れてもサーバーは設定されないので、プラグインを使うか、先に mongodb-mcp-setup を実行してください。",
+        "MCP サーバーはエージェントにデータベースへのアクセスを与えます。ツール呼び出しを承認する前に、特に本番環境では、どのクラスターと認証情報につながっているかを確認してください。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "MongoDB 的 9 个技能从 mongodb 开始：它是设置和托管类问题的总入口，如果装了更专门的技能，就会把任务转过去。用途最广的是 mongodb-schema-design、mongodb-query-optimizer 和 mongodb-connection，适用于任何 MongoDB 项目和任何驱动。mongodb-natural-language-querying 根据自然语言请求编写只读查询和聚合管道，mongodb-search-and-ai 覆盖 Atlas Search、Vector Search 和混合搜索。\n\n用 Atlas 就装 mongodb-atlas 插件，自管部署就装 mongodb 插件；两者都附带查询和搜索技能所依赖的 MCP 服务器。mongodb-atlas-stream-processing 和 mongodb-qe-size-estimation 用途很窄，只在用到这些功能时再添加。",
+      "bestFor": [
+        "设计文档模型，或把关系模型迁移到 MongoDB",
+        "为慢查询找到合适的索引",
+        "用 Atlas 加入全文搜索、向量搜索或混合搜索"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "数据模型的模式与反模式，包括从 SQL 迁移以及由模式设计引起的性能问题。"
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "解释查询为什么慢，以及用哪个索引来解决。"
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "安装并配置查询和搜索技能所需的 MongoDB MCP 服务器。"
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "在 Atlas Search、Vector Search 和混合搜索之间做选择，然后创建索引并编写查询。"
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying 和 mongodb-search-and-ai 通过 MongoDB MCP 服务器工作。直接安装技能不会配置该服务器，请使用插件，或先运行 mongodb-mcp-setup。",
+        "MCP 服务器让智能体可以访问你的数据库。批准它的工具调用前，先确认连接的是哪个集群、用的是哪组凭证，连接生产环境时尤其要注意。"
+      ]
+    },
+    "es": {
+      "intro": "Las nueve skills de MongoDB empiezan por mongodb, la puerta de entrada para dudas de configuración y alojamiento, que deriva a las skills más específicas cuando están instaladas. Las más útiles en general son mongodb-schema-design, mongodb-query-optimizer y mongodb-connection, válidas para cualquier proyecto con MongoDB y cualquier driver. mongodb-natural-language-querying escribe consultas y pipelines de agregación de solo lectura a partir de peticiones en lenguaje natural, y mongodb-search-and-ai cubre Atlas Search, Vector Search y la búsqueda híbrida.\n\nInstala el plugin mongodb-atlas si usas Atlas o el plugin mongodb para despliegues autogestionados; ambos incluyen el servidor MCP del que dependen las skills de consulta y búsqueda. mongodb-atlas-stream-processing y mongodb-qe-size-estimation son muy específicas, así que añádelas solo si usas esas funciones.",
+      "bestFor": [
+        "Diseñar un esquema de documentos o llevar un modelo relacional a MongoDB",
+        "Encontrar el índice adecuado para una consulta lenta",
+        "Añadir búsqueda de texto completo, vectorial o híbrida con Atlas"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "Patrones y antipatrones de modelado, incluida la migración desde SQL y los problemas de rendimiento causados por el esquema."
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "Explica por qué una consulta es lenta y qué índice lo resuelve."
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "Instala y configura el servidor MCP de MongoDB que necesitan las skills de consulta y búsqueda."
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "Elige entre Atlas Search, Vector Search y búsqueda híbrida, y luego crea los índices y escribe las consultas."
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying y mongodb-search-and-ai funcionan a través del servidor MCP de MongoDB. Instalar las skills directamente no lo configura, así que usa un plugin o ejecuta antes mongodb-mcp-setup.",
+        "El servidor MCP da al agente acceso a tus bases de datos. Comprueba a qué clúster y con qué credenciales está conectado antes de aprobar sus llamadas, sobre todo si es producción."
+      ]
+    },
+    "de": {
+      "intro": "MongoDBs neun Skills beginnen mit mongodb, dem Einstieg für Fragen zu Einrichtung und Hosting, der an die spezielleren Skills weiterleitet, sofern sie installiert sind. Am breitesten nützlich sind mongodb-schema-design, mongodb-query-optimizer und mongodb-connection, die für jedes MongoDB-Projekt und jeden Treiber gelten. mongodb-natural-language-querying schreibt aus Anfragen in normaler Sprache lesende Queries und Aggregation-Pipelines, und mongodb-search-and-ai deckt Atlas Search, Vector Search und hybride Suche ab.\n\nInstalliere das Plugin mongodb-atlas für Atlas oder das Plugin mongodb für selbst betriebene Deployments; beide bringen den MCP-Server mit, auf den die Query- und Such-Skills angewiesen sind. mongodb-atlas-stream-processing und mongodb-qe-size-estimation sind sehr speziell, nimm sie nur dazu, wenn du diese Funktionen nutzt.",
+      "bestFor": [
+        "Ein Dokument-Schema entwerfen oder ein relationales Modell nach MongoDB übertragen",
+        "Den passenden Index für eine langsame Query finden",
+        "Volltext-, Vektor- oder Hybridsuche mit Atlas hinzufügen"
+      ],
+      "startWith": [
+        {
+          "skill": "mongodb-schema-design",
+          "why": "Muster und Anti-Muster für Datenmodelle, inklusive Migration von SQL und schemabedingter Performance-Probleme."
+        },
+        {
+          "skill": "mongodb-query-optimizer",
+          "why": "Erklärt, warum eine Query langsam ist und welcher Index das behebt."
+        },
+        {
+          "skill": "mongodb-mcp-setup",
+          "why": "Installiert und konfiguriert den MongoDB-MCP-Server, den die Query- und Such-Skills brauchen."
+        },
+        {
+          "skill": "mongodb-search-and-ai",
+          "why": "Wählt zwischen Atlas Search, Vector Search und hybrider Suche, legt dann die Indizes an und schreibt die Queries."
+        }
+      ],
+      "beforeInstall": [
+        "mongodb-natural-language-querying und mongodb-search-and-ai arbeiten über den MongoDB-MCP-Server. Eine direkte Skill-Installation richtet ihn nicht ein, also nutze ein Plugin oder führe zuerst mongodb-mcp-setup aus.",
+        "Der MCP-Server gibt dem Agenten Zugriff auf deine Datenbanken. Prüfe vor dem Freigeben seiner Tool-Aufrufe, mit welchem Cluster und welchen Zugangsdaten er verbunden ist, vor allem bei Produktion."
+      ]
+    }
+  },
+  "resend-skills": {
+    "en": {
+      "intro": "Resend's pack is five skills. resend is the core: sending, receiving, templates, domains, webhooks and the SDK, along with gotchas such as idempotency keys and webhook verification. resend-cli runs the same operations from a shell or CI, react-email builds templates as React components, and email-best-practices covers deliverability, authentication records and compliance.\n\nagent-email-inbox is worth reading if anything you build acts on incoming email. It adds sender allowlists, content filtering and sandboxed processing so untrusted mail can't steer your system.",
+      "bestFor": [
+        "Adding transactional email to an app with Resend",
+        "Fixing emails that land in spam, or setting up SPF, DKIM and DMARC",
+        "Building an AI agent or support pipeline that reads incoming email and acts on it"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "Sending, receiving, webhooks and templates, with the production gotchas such as idempotency keys and webhook verification."
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "Deliverability, authentication and compliance rules that apply whichever provider you send with."
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "Security patterns for systems that act on inbound email, so a crafted message can't take control."
+        }
+      ],
+      "beforeInstall": [
+        "You need a Resend account with a verified domain and an API key in the RESEND_API_KEY environment variable.",
+        "resend-cli, react-email and email-best-practices are synced from their own repositories, so report problems with them there rather than in resend-skills."
+      ]
+    },
+    "ko": {
+      "intro": "Resend 팩은 다섯 개의 스킬로 되어 있습니다. 핵심은 resend로, 발송, 수신, 템플릿, 도메인, 웹훅, SDK를 다루며 멱등성 키와 웹훅 검증 같은 함정도 짚어 줍니다. resend-cli는 같은 작업을 셸이나 CI에서 실행하고, react-email은 React 컴포넌트로 템플릿을 만들며, email-best-practices는 전달률, 인증 레코드, 규정 준수를 다룹니다.\n\n들어온 메일에 반응해 동작하는 무언가를 만든다면 agent-email-inbox를 꼭 읽어 보세요. 발신자 허용 목록, 콘텐츠 필터링, 격리된 처리를 더해 신뢰할 수 없는 메일이 시스템을 조종하지 못하게 합니다.",
+      "bestFor": [
+        "Resend로 앱에 트랜잭션 메일 추가하기",
+        "스팸함으로 가는 메일 문제를 고치거나 SPF, DKIM, DMARC 설정하기",
+        "들어온 메일을 읽고 처리하는 AI 에이전트나 고객 지원 파이프라인 만들기"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "발송, 수신, 웹훅, 템플릿을 다루며 멱등성 키와 웹훅 검증 같은 프로덕션 함정을 짚어 줍니다."
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "어떤 서비스로 보내든 적용되는 전달률, 인증, 규정 준수 원칙입니다."
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "수신 메일에 반응하는 시스템을 위한 보안 패턴으로, 조작된 메일이 시스템을 장악하지 못하게 합니다."
+        }
+      ],
+      "beforeInstall": [
+        "인증된 도메인이 있는 Resend 계정과 RESEND_API_KEY 환경 변수에 넣은 API 키가 필요합니다.",
+        "resend-cli, react-email, email-best-practices는 각자의 저장소에서 동기화되므로, 문제가 있으면 resend-skills가 아니라 그 저장소에 알려 주세요."
+      ]
+    },
+    "ja": {
+      "intro": "Resend パックは五つのスキルからなります。中心は resend で、送信、受信、テンプレート、ドメイン、Webhook、SDK を扱い、冪等性キーや Webhook の検証といった落とし穴も押さえています。resend-cli は同じ操作をシェルや CI から実行し、react-email は React コンポーネントでテンプレートを作り、email-best-practices は到達率、認証レコード、法令遵守を扱います。\n\n受信メールをきっかけに動くものを作るなら、agent-email-inbox は読んでおく価値があります。送信者の許可リスト、コンテンツのフィルタリング、隔離された処理を加え、信頼できないメールにシステムを操られないようにします。",
+      "bestFor": [
+        "Resend でアプリにトランザクションメールを追加する",
+        "迷惑メール扱いされる問題を直す、または SPF、DKIM、DMARC を設定する",
+        "受信メールを読んで処理する AI エージェントやサポートの仕組みを作る"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "送信、受信、Webhook、テンプレートを扱い、冪等性キーや Webhook 検証など本番での落とし穴も押さえます。"
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "どの配信サービスを使っても当てはまる、到達率、認証、法令遵守のルールです。"
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "受信メールで動くシステムのためのセキュリティパターンで、細工されたメールに乗っ取られるのを防ぎます。"
+        }
+      ],
+      "beforeInstall": [
+        "認証済みドメインを持つ Resend アカウントと、環境変数 RESEND_API_KEY に設定した API キーが必要です。",
+        "resend-cli、react-email、email-best-practices はそれぞれのリポジトリから同期されているので、問題は resend-skills ではなくそちらに報告してください。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "Resend 技能包共有五个技能。核心是 resend：发送、接收、模板、域名、webhook 和 SDK，还会提醒幂等键、webhook 验证等容易踩的坑。resend-cli 在 shell 或 CI 中执行同样的操作，react-email 用 React 组件构建模板，email-best-practices 讲解送达率、认证记录和合规。\n\n如果你构建的任何系统会根据来信采取行动，就值得读一读 agent-email-inbox。它加入发件人白名单、内容过滤和沙箱化处理，防止不可信邮件操纵你的系统。",
+      "bestFor": [
+        "用 Resend 为应用加入事务邮件",
+        "解决邮件进垃圾箱的问题，或配置 SPF、DKIM 和 DMARC",
+        "构建读取来信并据此行动的 AI 智能体或客服流程"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "发送、接收、webhook 和模板，并提醒幂等键、webhook 验证等生产环境中的坑。"
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "送达率、认证和合规规则，无论用哪家服务发信都适用。"
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "针对根据来信执行操作的系统的安全模式，防止精心构造的邮件夺取控制权。"
+        }
+      ],
+      "beforeInstall": [
+        "你需要一个已验证域名的 Resend 账号，并把 API 密钥放在环境变量 RESEND_API_KEY 中。",
+        "resend-cli、react-email 和 email-best-practices 是从各自的仓库同步过来的，遇到问题请到那些仓库反馈，而不是 resend-skills。"
+      ]
+    },
+    "es": {
+      "intro": "El paquete de Resend son cinco skills. resend es el núcleo: envío, recepción, plantillas, dominios, webhooks y el SDK, junto con trampas como las claves de idempotencia y la verificación de webhooks. resend-cli hace lo mismo desde la terminal o el CI, react-email crea plantillas como componentes de React y email-best-practices cubre la entregabilidad, los registros de autenticación y el cumplimiento normativo.\n\nagent-email-inbox merece una lectura si cualquier cosa que construyas actúa a partir del correo entrante. Añade listas de remitentes permitidos, filtrado de contenido y procesamiento aislado para que el correo no fiable no pueda dirigir tu sistema.",
+      "bestFor": [
+        "Añadir correo transaccional a una app con Resend",
+        "Arreglar correos que acaban en spam o configurar SPF, DKIM y DMARC",
+        "Construir un agente de IA o un flujo de soporte que lea el correo entrante y actúe en consecuencia"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "Envío, recepción, webhooks y plantillas, con las trampas de producción como las claves de idempotencia y la verificación de webhooks."
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "Reglas de entregabilidad, autenticación y cumplimiento que valen con cualquier proveedor de envío."
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "Patrones de seguridad para sistemas que actúan sobre el correo entrante, para que un mensaje manipulado no tome el control."
+        }
+      ],
+      "beforeInstall": [
+        "Necesitas una cuenta de Resend con un dominio verificado y una API key en la variable de entorno RESEND_API_KEY.",
+        "resend-cli, react-email y email-best-practices se sincronizan desde sus propios repositorios, así que informa de los problemas allí y no en resend-skills."
+      ]
+    },
+    "de": {
+      "intro": "Resends Paket besteht aus fünf Skills. resend ist der Kern: Versand, Empfang, Templates, Domains, Webhooks und das SDK, dazu Stolperfallen wie Idempotency Keys und Webhook-Verifizierung. resend-cli erledigt dasselbe aus der Shell oder der CI, react-email baut Templates als React-Komponenten, und email-best-practices behandelt Zustellbarkeit, Authentifizierungs-Records und Compliance.\n\nagent-email-inbox lohnt sich, sobald etwas, das du baust, auf eingehende Mails reagiert. Der Skill ergänzt Absender-Allowlists, Inhaltsfilterung und isolierte Verarbeitung, damit nicht vertrauenswürdige Mails dein System nicht steuern können.",
+      "bestFor": [
+        "Einer App mit Resend Transaktionsmails hinzufügen",
+        "Mails reparieren, die im Spam landen, oder SPF, DKIM und DMARC einrichten",
+        "Einen KI-Agenten oder Support-Ablauf bauen, der eingehende Mails liest und darauf reagiert"
+      ],
+      "startWith": [
+        {
+          "skill": "resend",
+          "why": "Versand, Empfang, Webhooks und Templates, mit den Produktionsfallen wie Idempotency Keys und Webhook-Verifizierung."
+        },
+        {
+          "skill": "email-best-practices",
+          "why": "Regeln zu Zustellbarkeit, Authentifizierung und Compliance, die für jeden Versanddienst gelten."
+        },
+        {
+          "skill": "agent-email-inbox",
+          "why": "Sicherheitsmuster für Systeme, die auf eingehende Mails reagieren, damit eine präparierte Nachricht nicht die Kontrolle übernimmt."
+        }
+      ],
+      "beforeInstall": [
+        "Du brauchst ein Resend-Konto mit verifizierter Domain und einen API-Key in der Umgebungsvariable RESEND_API_KEY.",
+        "resend-cli, react-email und email-best-practices werden aus eigenen Repositories synchronisiert; melde Probleme damit dort statt in resend-skills."
+      ]
+    }
+  },
+  "jeffallan-claude-skills": {
+    "en": {
+      "intro": "Jeffallan's pack has 72 skills, each written as a specialist role with its own reference files. Most are tied to one stack, such as react-expert, nextjs-developer, fastapi-expert, django-expert, spring-boot-engineer, golang-pro or rust-engineer, and activate when your request mentions that stack. A smaller set works on any project: code-reviewer, security-reviewer, debugging-wizard, test-master, architecture-designer and spec-miner.\n\nThe README suggests chaining them, for example feature-forge, architecture-designer, fullstack-guardian, test-master and then devops-engineer for a new feature. The Claude Code plugin also brings spec and ticket workflow commands, but the skills work on their own without them.",
+      "bestFor": [
+        "Full-stack developers who move between several frameworks and languages",
+        "Reviewing code for bugs and security issues across a varied codebase",
+        "Making sense of an inherited, undocumented codebase"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "Reviews diffs and files for bugs, security holes, N+1 queries, naming and architecture problems."
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "Works from error messages, stack traces and logs to a cause, testing one hypothesis at a time."
+        },
+        {
+          "skill": "spec-miner",
+          "why": "Reverse-engineers specifications and architecture notes from legacy or undocumented code."
+        },
+        {
+          "skill": "the-fool",
+          "why": "Plays devil's advocate on a plan: pre-mortems, red-teaming and checking the evidence behind assumptions."
+        }
+      ],
+      "beforeInstall": [
+        "With 72 skills installed, several can match the same request, such as react-expert and nextjs-developer, or vue-expert and vue-expert-js. Install only the stacks you use if the agent keeps loading the wrong one.",
+        "The skills are mostly written by one maintainer and target specific versions, such as Angular 21+, Next.js 15+ and .NET 10+. Check that those match your project."
+      ]
+    },
+    "ko": {
+      "intro": "Jeffallan의 팩에는 72개 스킬이 있고, 각각 자체 참고 파일을 갖춘 전문가 역할로 작성되어 있습니다. 대부분은 react-expert, nextjs-developer, fastapi-expert, django-expert, spring-boot-engineer, golang-pro, rust-engineer처럼 특정 스택에 묶여 있으며, 요청에 그 스택이 언급되면 작동합니다. 어떤 프로젝트에서나 쓸 수 있는 스킬은 더 적습니다. code-reviewer, security-reviewer, debugging-wizard, test-master, architecture-designer, spec-miner가 그렇습니다.\n\nREADME는 스킬을 이어서 쓰는 방법을 권합니다. 예를 들어 새 기능이라면 feature-forge, architecture-designer, fullstack-guardian, test-master, devops-engineer 순서입니다. Claude Code 플러그인에는 명세와 티켓 워크플로 명령도 들어 있지만, 스킬은 그것 없이도 따로 쓸 수 있습니다.",
+      "bestFor": [
+        "여러 프레임워크와 언어를 오가는 풀스택 개발자",
+        "다양한 기술이 섞인 코드베이스에서 버그와 보안 문제 리뷰하기",
+        "문서 없이 물려받은 코드베이스 파악하기"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "diff와 파일에서 버그, 보안 구멍, N+1 쿼리, 이름 짓기와 아키텍처 문제를 찾습니다."
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "오류 메시지, 스택 트레이스, 로그에서 출발해 가설을 하나씩 검증하며 원인을 찾습니다."
+        },
+        {
+          "skill": "spec-miner",
+          "why": "레거시 코드나 문서가 없는 코드에서 명세와 아키텍처 문서를 역으로 만들어 냅니다."
+        },
+        {
+          "skill": "the-fool",
+          "why": "계획에 대해 악마의 변호인 역할을 합니다. 사전 부검, 레드팀, 가정의 근거 점검을 수행합니다."
+        }
+      ],
+      "beforeInstall": [
+        "72개 스킬을 모두 설치하면 react-expert와 nextjs-developer, vue-expert와 vue-expert-js처럼 같은 요청에 여러 스킬이 걸릴 수 있습니다. 에이전트가 계속 엉뚱한 스킬을 불러온다면 쓰는 스택만 설치하세요.",
+        "스킬은 대부분 한 명의 메인테이너가 작성했고 Angular 21+, Next.js 15+, .NET 10+처럼 특정 버전을 대상으로 합니다. 프로젝트와 맞는지 확인하세요."
+      ]
+    },
+    "ja": {
+      "intro": "Jeffallan のパックには 72 個のスキルがあり、それぞれが専用の参考ファイルを持つ専門家の役割として書かれています。大半は react-expert、nextjs-developer、fastapi-expert、django-expert、spring-boot-engineer、golang-pro、rust-engineer のように特定のスタックに結びついており、依頼にそのスタックが出てくると発動します。どのプロジェクトでも使えるものは少なめで、code-reviewer、security-reviewer、debugging-wizard、test-master、architecture-designer、spec-miner がそれにあたります。\n\nREADME はスキルを連ねて使う方法を勧めています。たとえば新機能なら feature-forge、architecture-designer、fullstack-guardian、test-master、devops-engineer の順です。Claude Code プラグインには仕様とチケットのワークフローコマンドも含まれますが、スキルはそれらなしでも単独で使えます。",
+      "bestFor": [
+        "複数のフレームワークや言語を行き来するフルスタック開発者",
+        "さまざまな技術が混在するコードベースでバグやセキュリティ問題をレビューする",
+        "ドキュメントのない、引き継いだコードベースを読み解く"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "差分やファイルから、バグ、セキュリティホール、N+1 クエリ、命名や設計の問題を見つけます。"
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "エラーメッセージ、スタックトレース、ログを手がかりに、仮説を一つずつ検証して原因にたどり着きます。"
+        },
+        {
+          "skill": "spec-miner",
+          "why": "レガシーなコードやドキュメントのないコードから、仕様と設計のドキュメントを逆算して起こします。"
+        },
+        {
+          "skill": "the-fool",
+          "why": "計画にあえて反論する役を担い、プレモーテム、レッドチーム、前提の根拠の検証を行います。"
+        }
+      ],
+      "beforeInstall": [
+        "72 個すべてを入れると、react-expert と nextjs-developer、vue-expert と vue-expert-js のように、同じ依頼に複数のスキルが反応することがあります。エージェントが違うスキルを読み込み続けるなら、使うスタックの分だけ入れてください。",
+        "スキルの大半は一人のメンテナーが書いており、Angular 21+、Next.js 15+、.NET 10+ のように特定のバージョンを対象にしています。プロジェクトと合っているか確認してください。"
+      ]
+    },
+    "zh-CN": {
+      "intro": "Jeffallan 的技能包有 72 个技能，每个都写成一个带有自己参考文件的专家角色。大多数绑定某个技术栈，例如 react-expert、nextjs-developer、fastapi-expert、django-expert、spring-boot-engineer、golang-pro 或 rust-engineer，请求中提到该技术栈时就会启用。适用于任何项目的技能较少：code-reviewer、security-reviewer、debugging-wizard、test-master、architecture-designer 和 spec-miner。\n\nREADME 建议把技能串起来用，比如开发新功能时依次使用 feature-forge、architecture-designer、fullstack-guardian、test-master 和 devops-engineer。Claude Code 插件还带有规格说明和工单工作流命令，不过技能本身不依赖它们也能单独使用。",
+      "bestFor": [
+        "在多种框架和语言之间切换的全栈开发者",
+        "在技术混杂的代码库中审查 bug 和安全问题",
+        "理清接手过来、没有文档的代码库"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "审查 diff 和文件中的 bug、安全漏洞、N+1 查询、命名和架构问题。"
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "从错误信息、堆栈跟踪和日志入手，逐个验证假设，找到问题根源。"
+        },
+        {
+          "skill": "spec-miner",
+          "why": "从遗留代码或没有文档的代码中逆向整理出规格说明和架构文档。"
+        },
+        {
+          "skill": "the-fool",
+          "why": "对计划唱反调：做事前验尸、红队演练，并检验假设背后的证据。"
+        }
+      ],
+      "beforeInstall": [
+        "72 个技能全部装上后，同一个请求可能匹配到多个技能，比如 react-expert 和 nextjs-developer，或者 vue-expert 和 vue-expert-js。如果智能体总是加载错技能，就只安装你用到的技术栈。",
+        "这些技能大多出自一位维护者，并针对特定版本，例如 Angular 21+、Next.js 15+ 和 .NET 10+。请确认它们与你的项目相符。"
+      ]
+    },
+    "es": {
+      "intro": "El paquete de Jeffallan tiene 72 skills, cada una escrita como un rol especialista con sus propios archivos de referencia. La mayoría está ligada a un stack, como react-expert, nextjs-developer, fastapi-expert, django-expert, spring-boot-engineer, golang-pro o rust-engineer, y se activa cuando tu petición menciona ese stack. Un grupo más pequeño sirve para cualquier proyecto: code-reviewer, security-reviewer, debugging-wizard, test-master, architecture-designer y spec-miner.\n\nEl README propone encadenarlas; por ejemplo, para una funcionalidad nueva, feature-forge, architecture-designer, fullstack-guardian, test-master y por último devops-engineer. El plugin de Claude Code trae además comandos de workflow para especificaciones y tickets, pero las skills funcionan por sí solas sin ellos.",
+      "bestFor": [
+        "Desarrolladores full-stack que alternan entre varios frameworks y lenguajes",
+        "Revisar bugs y fallos de seguridad en un código con tecnologías muy variadas",
+        "Entender un código heredado y sin documentación"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "Revisa diffs y archivos en busca de bugs, agujeros de seguridad, consultas N+1 y problemas de nombres y arquitectura."
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "Parte de mensajes de error, stack traces y logs hasta dar con la causa, comprobando una hipótesis cada vez."
+        },
+        {
+          "skill": "spec-miner",
+          "why": "Reconstruye especificaciones y documentación de arquitectura a partir de código heredado o sin documentar."
+        },
+        {
+          "skill": "the-fool",
+          "why": "Hace de abogado del diablo ante un plan: pre-mortems, red teaming y revisión de las pruebas detrás de cada supuesto."
+        }
+      ],
+      "beforeInstall": [
+        "Con las 72 skills instaladas, varias pueden encajar con la misma petición, como react-expert y nextjs-developer, o vue-expert y vue-expert-js. Si el agente sigue cargando la equivocada, instala solo los stacks que uses.",
+        "Las skills las escribe sobre todo un único mantenedor y apuntan a versiones concretas, como Angular 21+, Next.js 15+ y .NET 10+. Comprueba que coinciden con tu proyecto."
+      ]
+    },
+    "de": {
+      "intro": "Jeffallans Paket hat 72 Skills, jeder als Spezialistenrolle mit eigenen Referenzdateien geschrieben. Die meisten hängen an einem Stack, etwa react-expert, nextjs-developer, fastapi-expert, django-expert, spring-boot-engineer, golang-pro oder rust-engineer, und greifen, wenn deine Anfrage diesen Stack erwähnt. Eine kleinere Gruppe passt zu jedem Projekt: code-reviewer, security-reviewer, debugging-wizard, test-master, architecture-designer und spec-miner.\n\nDas README schlägt vor, sie zu verketten, für ein neues Feature etwa feature-forge, architecture-designer, fullstack-guardian, test-master und zuletzt devops-engineer. Das Claude-Code-Plugin bringt außerdem Workflow-Befehle für Spezifikationen und Tickets mit, die Skills funktionieren aber auch ohne sie.",
+      "bestFor": [
+        "Full-Stack-Entwickler, die zwischen mehreren Frameworks und Sprachen wechseln",
+        "Code in einer bunt gemischten Codebasis auf Bugs und Sicherheitslücken prüfen",
+        "Eine geerbte, undokumentierte Codebasis verstehen"
+      ],
+      "startWith": [
+        {
+          "skill": "code-reviewer",
+          "why": "Prüft Diffs und Dateien auf Bugs, Sicherheitslücken, N+1-Queries sowie Probleme bei Benennung und Architektur."
+        },
+        {
+          "skill": "debugging-wizard",
+          "why": "Arbeitet sich von Fehlermeldungen, Stacktraces und Logs zur Ursache vor und prüft dabei eine Hypothese nach der anderen."
+        },
+        {
+          "skill": "spec-miner",
+          "why": "Rekonstruiert Spezifikationen und Architektur-Doku aus Legacy-Code oder undokumentiertem Code."
+        },
+        {
+          "skill": "the-fool",
+          "why": "Spielt bei einem Plan den Advocatus Diaboli: Pre-Mortems, Red-Teaming und Prüfung der Belege hinter Annahmen."
+        }
+      ],
+      "beforeInstall": [
+        "Mit allen 72 Skills können mehrere auf dieselbe Anfrage passen, etwa react-expert und nextjs-developer oder vue-expert und vue-expert-js. Wenn der Agent ständig den falschen lädt, installiere nur die Stacks, die du nutzt.",
+        "Die Skills stammen größtenteils von einem Maintainer und zielen auf bestimmte Versionen wie Angular 21+, Next.js 15+ und .NET 10+. Prüfe, ob das zu deinem Projekt passt."
       ]
     }
   }

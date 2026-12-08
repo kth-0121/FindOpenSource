@@ -1,0 +1,112 @@
+{
+  "name": "AppFlowy",
+  "slug": "appflowy",
+  "description": "Open source workspace for notes, wikis and project tracking that combines rich documents with database views such as grids, kanban boards and calendars, plus optional AI. For individuals and teams who want a Notion-style tool they can run on their own terms.",
+  "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+  "website": "https://appflowy.com",
+  "documentation": "https://docs.appflowy.io/docs",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "notion alternative",
+    "workspace",
+    "note-taking",
+    "kanban",
+    "knowledge base",
+    "flutter"
+  ],
+  "longDescription": "AppFlowy is a cross-platform workspace app in the mould of Notion, built with Flutter for the interface and Rust for its core. Pages are block-based documents that can hold headings, to-do lists, code, images and embedded databases, and they nest into a sidebar tree that serves as a personal knowledge base or a team wiki. Native desktop apps for Windows, macOS and Linux and mobile apps for iOS and Android work offline, keeping data on the device by default.\n\nDatabases can be viewed as a grid, kanban board or calendar, which makes the same data usable for task tracking, content planning or simple CRMs, and templates help set up common layouts. AI features can summarise, rewrite and answer questions, using either the hosted service or local models. Syncing and real-time collaboration require AppFlowy Cloud, the backend kept in a separate repository, which can be self-hosted or used as the company's hosted service. Compared with Notion its integration and plugin ecosystem is still small, and some features differ between desktop and mobile.",
+  "languages": [
+    "Dart",
+    "Rust"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "풍부한 문서 편집과 그리드, 칸반 보드, 캘린더 같은 데이터베이스 보기를 결합하고 선택적으로 AI를 제공하는 노트, 위키, 프로젝트 관리용 오픈소스 워크스페이스입니다. 자신이 정한 방식으로 운영할 수 있는 Notion 스타일 도구를 원하는 개인과 팀을 위한 앱입니다.",
+      "longDescription": "AppFlowy는 Notion과 비슷한 형태의 크로스 플랫폼 워크스페이스 앱으로, 인터페이스는 Flutter, 핵심 로직은 Rust로 만들어졌습니다. 페이지는 블록 기반 문서로서 제목, 할 일 목록, 코드, 이미지, 내장 데이터베이스를 담을 수 있으며, 사이드바 트리로 중첩되어 개인 지식 베이스나 팀 위키 역할을 합니다. Windows, macOS, Linux용 네이티브 데스크톱 앱과 iOS, Android용 모바일 앱은 오프라인에서도 동작하며 기본적으로 데이터를 기기에 보관합니다.\n\n데이터베이스는 그리드, 칸반 보드, 캘린더로 볼 수 있어 같은 데이터를 작업 관리, 콘텐츠 기획, 간단한 CRM 등에 활용할 수 있고, 템플릿으로 자주 쓰는 구성을 빠르게 만들 수 있습니다. AI 기능은 요약, 다시 쓰기, 질문 답변을 지원하며 호스팅 서비스나 로컬 모델 중 하나를 사용합니다. 동기화와 실시간 협업에는 별도 저장소에 있는 백엔드인 AppFlowy Cloud가 필요하며, 이를 직접 호스팅하거나 회사가 운영하는 호스팅 서비스를 이용할 수 있습니다. Notion에 비하면 연동 및 플러그인 생태계가 아직 작고, 데스크톱과 모바일 사이에 기능 차이가 있습니다.",
+      "keywords": [
+        "notion 대안",
+        "워크스페이스",
+        "노트 앱",
+        "칸반",
+        "지식 베이스",
+        "flutter"
+      ],
+      "rationale": "가장 많은 스타를 받은 오픈소스 Notion 대안 중 하나로, 새 생산성 카테고리의 대표 항목입니다. 같은 영역의 AFFiNE와 겹치지만, 네이티브 앱과 데이터베이스 보기 중심이라는 점에서 다릅니다."
+    },
+    "ja": {
+      "description": "リッチなドキュメントとグリッド、かんばんボード、カレンダーなどのデータベースビューを組み合わせ、任意で AI も使えるノート、Wiki、プロジェクト管理向けのオープンソースワークスペースです。自分たちの条件で運用できる Notion 風のツールを求める個人やチーム向けです。",
+      "longDescription": "AppFlowy は Notion に近いスタイルのクロスプラットフォームなワークスペースアプリで、インターフェースは Flutter、中核部分は Rust で作られています。ページはブロックベースのドキュメントで、見出し、ToDo リスト、コード、画像、埋め込みデータベースを含められ、サイドバーのツリーで入れ子にして個人のナレッジベースやチームの Wiki として使えます。Windows、macOS、Linux 向けのネイティブなデスクトップアプリと iOS、Android 向けのモバイルアプリはオフラインでも動作し、既定ではデータを端末内に保存します。\n\nデータベースはグリッド、かんばんボード、カレンダーとして表示できるため、同じデータをタスク管理やコンテンツ計画、簡易的な CRM などに活用でき、テンプレートでよく使う構成をすぐに用意できます。AI 機能は要約、書き換え、質問への回答に対応し、ホスト型サービスかローカルモデルのどちらかを使います。同期とリアルタイム共同編集には、別リポジトリで管理されているバックエンドの AppFlowy Cloud が必要で、自分でホストするか、開発元が運営するホスト型サービスを利用します。Notion と比べると連携やプラグインのエコシステムはまだ小さく、デスクトップとモバイルで機能に差がある部分もあります。",
+      "keywords": [
+        "notion 代替",
+        "ワークスペース",
+        "ノートアプリ",
+        "かんばん",
+        "ナレッジベース",
+        "flutter"
+      ],
+      "rationale": "最も多くのスターを集めるオープンソースの Notion 代替のひとつで、新設の生産性カテゴリを代表する項目です。同分野の AFFiNE と重なりますが、ネイティブアプリとデータベースビュー中心という点で異なります。"
+    },
+    "zh-CN": {
+      "description": "一款开源工作区应用，将富文本文档与表格、看板、日历等数据库视图结合起来，并可选配 AI，用于笔记、知识库和项目跟踪。适合想要一款能按自己方式运行的 Notion 式工具的个人和团队。",
+      "longDescription": "AppFlowy 是一款类似 Notion 的跨平台工作区应用，界面使用 Flutter 构建，核心逻辑则用 Rust 编写。页面是基于块的文档，可以包含标题、待办列表、代码、图片和嵌入式数据库，并在侧边栏中逐级嵌套，充当个人知识库或团队 Wiki。适用于 Windows、macOS 和 Linux 的原生桌面应用以及 iOS 和 Android 移动应用都能离线工作，默认把数据保存在设备上。\n\n数据库可以以表格、看板或日历形式查看，同一份数据可用于任务跟踪、内容规划或简单的 CRM，模板则能快速搭建常用布局。AI 功能可以进行总结、改写和问答，既可使用托管服务，也可使用本地模型。同步与实时协作需要 AppFlowy Cloud，这个后端位于单独的仓库，可以自托管，也可以使用公司提供的托管服务。与 Notion 相比，它的集成和插件生态仍然较小，桌面端和移动端之间也存在一些功能差异。",
+      "keywords": [
+        "notion 替代",
+        "工作区",
+        "笔记应用",
+        "看板",
+        "知识库",
+        "flutter"
+      ],
+      "rationale": "星标数最多的开源 Notion 替代品之一，是新设生产力类别的代表项目；与同领域的 AFFiNE 有重叠，但以原生应用和数据库视图为核心，各有侧重。"
+    },
+    "es": {
+      "description": "Espacio de trabajo de código abierto para notas, wikis y seguimiento de proyectos que une documentos enriquecidos y vistas de base de datos (tablas, kanban, calendarios), con IA opcional. Para personas y equipos que quieren una herramienta tipo Notion bajo su control.",
+      "longDescription": "AppFlowy es una aplicación de espacio de trabajo multiplataforma al estilo de Notion, construida con Flutter para la interfaz y Rust para el núcleo. Las páginas son documentos basados en bloques que admiten encabezados, listas de tareas, código, imágenes y bases de datos incrustadas, y se anidan en un árbol lateral que sirve como base de conocimiento personal o wiki de equipo. Las apps nativas de escritorio para Windows, macOS y Linux y las apps móviles para iOS y Android funcionan sin conexión y, por defecto, guardan los datos en el dispositivo.\n\nLas bases de datos se pueden ver como tabla, tablero kanban o calendario, de modo que los mismos datos sirven para seguir tareas, planificar contenidos o montar un CRM sencillo, y las plantillas ayudan a preparar diseños habituales. Las funciones de IA resumen, reescriben y responden preguntas usando el servicio alojado o modelos locales. La sincronización y la colaboración en tiempo real requieren AppFlowy Cloud, el backend que vive en un repositorio aparte y que puede autoalojarse o usarse como servicio de la empresa. Frente a Notion, su ecosistema de integraciones y plugins todavía es pequeño, y algunas funciones difieren entre escritorio y móvil.",
+      "keywords": [
+        "alternativa a notion",
+        "espacio de trabajo",
+        "toma de notas",
+        "kanban",
+        "base de conocimiento",
+        "flutter"
+      ],
+      "rationale": "Una de las alternativas de código abierto a Notion con más estrellas y referente de la nueva categoría de productividad; se solapa con AFFiNE, pero se distingue por sus apps nativas y su enfoque en vistas de base de datos."
+    },
+    "de": {
+      "description": "Open-Source-Arbeitsbereich für Notizen, Wikis und Projektverfolgung, der Dokumente mit Datenbankansichten wie Tabellen, Kanban und Kalendern sowie optionaler KI verbindet. Für Einzelne und Teams, die ein Notion-ähnliches Werkzeug nach eigenen Regeln betreiben wollen.",
+      "longDescription": "AppFlowy ist eine plattformübergreifende Arbeitsbereich-App nach dem Vorbild von Notion, deren Oberfläche mit Flutter und deren Kern in Rust gebaut ist. Seiten sind blockbasierte Dokumente mit Überschriften, Aufgabenlisten, Code, Bildern und eingebetteten Datenbanken; sie lassen sich in einem Seitenleistenbaum verschachteln und dienen so als persönliche Wissensdatenbank oder Team-Wiki. Die nativen Desktop-Apps für Windows, macOS und Linux sowie die Mobil-Apps für iOS und Android funktionieren offline und speichern Daten standardmäßig auf dem Gerät.\n\nDatenbanken lassen sich als Tabelle, Kanban-Board oder Kalender anzeigen, sodass dieselben Daten für Aufgabenverwaltung, Content-Planung oder ein einfaches CRM taugen; Vorlagen helfen beim Einrichten gängiger Layouts. KI-Funktionen fassen zusammen, formulieren um und beantworten Fragen, entweder über den gehosteten Dienst oder mit lokalen Modellen. Synchronisierung und Echtzeit-Zusammenarbeit setzen AppFlowy Cloud voraus, das Backend in einem separaten Repository, das man selbst hosten oder als Dienst des Unternehmens nutzen kann. Verglichen mit Notion ist das Ökosystem aus Integrationen und Plugins noch klein, und einige Funktionen unterscheiden sich zwischen Desktop und Mobilgeräten.",
+      "keywords": [
+        "notion-alternative",
+        "Arbeitsbereich",
+        "Notizen",
+        "Kanban",
+        "Wissensdatenbank",
+        "flutter"
+      ],
+      "rationale": "Eine der Open-Source-Notion-Alternativen mit den meisten Sternen und ein Aushängeschild der neuen Produktivitätskategorie; überschneidet sich mit AFFiNE, setzt aber auf native Apps und Datenbankansichten."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2021-06-16",
+      "archived": false,
+      "openIssuesCount": 1059,
+      "stargazersCount": 80070,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most-starred open source Notion alternatives and an anchor for the new productivity category; it overlaps with AFFiNE but stands apart through native apps and a database-view focus."
+    },
+    "flag": "ok"
+  }
+}

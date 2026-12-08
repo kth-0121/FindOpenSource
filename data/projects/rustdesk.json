@@ -1,0 +1,112 @@
+{
+  "name": "RustDesk",
+  "slug": "rustdesk",
+  "description": "Open source remote desktop application written in Rust that works out of the box and can run entirely on your own relay server. A self-hostable alternative to TeamViewer and AnyDesk for IT support, homelab admins and anyone wanting remote access without handing data to a vendor.",
+  "repository": "https://github.com/rustdesk/rustdesk",
+  "website": "https://rustdesk.com",
+  "documentation": "https://rustdesk.com/docs/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "remote desktop",
+    "remote access",
+    "teamviewer alternative",
+    "self-hosted",
+    "screen sharing",
+    "file transfer"
+  ],
+  "longDescription": "RustDesk is a cross-platform remote desktop client for viewing and controlling another computer over the internet. Connections are brokered by a rendezvous server and fall back to a relay when a direct peer-to-peer link cannot be made. By default it uses the project's public servers so it works with no configuration, but the server side is also open source and can be self-hosted, which keeps connection metadata and relayed traffic on infrastructure you control. That makes it a popular replacement for proprietary tools such as TeamViewer and AnyDesk.\n\nThe core is written in Rust with a Flutter interface, and clients are available for Windows, macOS, Linux and Android, with an iOS app that can control other machines. Features include unattended access with a permanent password, file transfer, clipboard sync, chat, TCP tunneling and multi-monitor support. Centralized address books, access control and device management are part of the separately sold RustDesk Server Pro rather than this repository, and like any remote-control tool it is a target for misuse by scammers, which the project explicitly warns against.",
+  "languages": [
+    "Rust",
+    "Dart"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 오픈소스 원격 데스크톱 애플리케이션으로, 설정 없이 바로 쓸 수 있고 자체 릴레이 서버만으로 운영할 수도 있습니다. IT 지원 담당자, 홈랩 운영자, 데이터를 업체에 넘기지 않고 원격 접속하려는 사람을 위한 셀프 호스팅 가능한 TeamViewer·AnyDesk 대안입니다.",
+      "longDescription": "RustDesk는 인터넷을 통해 다른 컴퓨터를 보고 제어할 수 있는 크로스 플랫폼 원격 데스크톱 클라이언트입니다. 연결은 랑데부 서버가 중개하며, 직접 P2P 연결이 불가능하면 릴레이를 거칩니다. 기본적으로는 프로젝트의 공개 서버를 사용하므로 별도 설정 없이 동작하지만, 서버 쪽도 오픈소스라 직접 호스팅할 수 있고 이 경우 연결 메타데이터와 중계 트래픽이 자신이 관리하는 인프라에 머뭅니다. 이 때문에 TeamViewer나 AnyDesk 같은 상용 도구의 대체재로 인기가 높습니다.\n\n핵심은 Rust로, 인터페이스는 Flutter로 작성되었으며 Windows, macOS, Linux, Android용 클라이언트와 다른 기기를 제어할 수 있는 iOS 앱이 있습니다. 고정 비밀번호를 이용한 무인 접속, 파일 전송, 클립보드 동기화, 채팅, TCP 터널링, 다중 모니터 지원 등을 제공합니다. 중앙 주소록, 접근 제어, 기기 관리는 이 저장소가 아니라 별도로 판매되는 RustDesk Server Pro에 포함되어 있으며, 다른 원격 제어 도구와 마찬가지로 사기범에게 악용될 수 있어 프로젝트에서도 이에 대해 분명히 경고합니다.",
+      "keywords": [
+        "원격 데스크톱",
+        "원격 접속",
+        "teamviewer 대안",
+        "셀프 호스팅",
+        "화면 공유",
+        "파일 전송"
+      ],
+      "rationale": "매우 인기 있는 오픈소스 원격 데스크톱 도구이자 셀프 호스팅이 가능한 TeamViewer 대안으로, 카탈로그에 겹치는 프로젝트가 없습니다."
+    },
+    "ja": {
+      "description": "Rust で書かれたオープンソースのリモートデスクトップアプリで、設定なしですぐに使え、自前のリレーサーバーだけで運用することもできます。IT サポート担当者やホームラボ管理者、データをベンダーに預けずにリモート接続したい人向けの、セルフホスト可能な TeamViewer・AnyDesk の代替です。",
+      "longDescription": "RustDesk は、インターネット越しに別のコンピューターを表示・操作するためのクロスプラットフォームなリモートデスクトップクライアントです。接続はランデブーサーバーが仲介し、直接の P2P 接続ができない場合はリレーを経由します。初期状態ではプロジェクトの公開サーバーを使うため設定なしで動きますが、サーバー側もオープンソースでセルフホストでき、その場合は接続のメタデータや中継トラフィックを自分の管理するインフラに留められます。そのため TeamViewer や AnyDesk といったプロプライエタリなツールの置き換えとして人気があります。\n\nコアは Rust、UI は Flutter で書かれており、Windows、macOS、Linux、Android 向けのクライアントと、他のマシンを操作できる iOS アプリがあります。固定パスワードによる無人アクセス、ファイル転送、クリップボード同期、チャット、TCP トンネリング、マルチモニター対応などを備えています。集中管理のアドレス帳、アクセス制御、デバイス管理はこのリポジトリではなく別売りの RustDesk Server Pro に含まれます。また、他のリモート操作ツールと同様に詐欺に悪用されるおそれがあり、プロジェクト自身もそれを明確に戒めています。",
+      "keywords": [
+        "リモートデスクトップ",
+        "リモートアクセス",
+        "teamviewer 代替",
+        "セルフホスト",
+        "画面共有",
+        "ファイル転送"
+      ],
+      "rationale": "非常に人気のあるオープンソースのリモートデスクトップツールで、セルフホスト可能な TeamViewer の代替です。カタログ内に重なるプロジェクトはありません。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的开源远程桌面应用，开箱即用，也可以完全运行在你自己的中继服务器上。是 TeamViewer 和 AnyDesk 的可自托管替代品，适合 IT 支持人员、家庭实验室管理员以及不想把数据交给厂商的远程访问用户。",
+      "longDescription": "RustDesk 是一款跨平台远程桌面客户端，用于通过互联网查看和控制另一台计算机。连接由会合（rendezvous）服务器撮合，无法建立点对点直连时会改走中继。默认使用项目的公共服务器，因此无需任何配置即可使用；服务端同样开源并可自行托管，这样连接元数据和中继流量都留在你自己掌控的基础设施上。正因如此，它成为 TeamViewer、AnyDesk 等专有工具的热门替代品。\n\n核心用 Rust 编写，界面基于 Flutter，提供 Windows、macOS、Linux 和 Android 客户端，以及可以控制其他设备的 iOS 应用。功能包括使用固定密码的无人值守访问、文件传输、剪贴板同步、聊天、TCP 隧道和多显示器支持。集中式地址簿、访问控制和设备管理属于单独销售的 RustDesk Server Pro，而不在本仓库中。与其他远程控制工具一样，它也可能被诈骗者滥用，项目对此有明确警告。",
+      "keywords": [
+        "远程桌面",
+        "远程访问",
+        "teamviewer 替代",
+        "自托管",
+        "屏幕共享",
+        "文件传输"
+      ],
+      "rationale": "非常流行的开源远程桌面工具，也是可自托管的 TeamViewer 替代品；目录中没有与之重叠的项目。"
+    },
+    "es": {
+      "description": "Aplicación de escritorio remoto de código abierto escrita en Rust que funciona sin configuración y puede usar tu propio servidor de retransmisión. Alternativa autoalojable a TeamViewer y AnyDesk para soporte técnico y homelabs, sin depender de un proveedor.",
+      "longDescription": "RustDesk es un cliente de escritorio remoto multiplataforma para ver y controlar otro ordenador a través de internet. Las conexiones las negocia un servidor de encuentro (rendezvous) y, si no es posible un enlace directo entre pares, pasan por un relé. De forma predeterminada usa los servidores públicos del proyecto, así que funciona sin configurar nada, pero la parte de servidor también es de código abierto y puede autoalojarse, de modo que los metadatos de conexión y el tráfico retransmitido se quedan en infraestructura propia. Por eso es un sustituto muy popular de herramientas propietarias como TeamViewer y AnyDesk.\n\nEl núcleo está escrito en Rust con una interfaz en Flutter, y hay clientes para Windows, macOS, Linux y Android, además de una app para iOS que puede controlar otros equipos. Ofrece acceso desatendido con contraseña permanente, transferencia de archivos, sincronización del portapapeles, chat, túneles TCP y soporte multimonitor. Las libretas de direcciones centralizadas, el control de acceso y la gestión de dispositivos forman parte de RustDesk Server Pro, que se vende aparte, y como cualquier herramienta de control remoto puede ser usada por estafadores, algo contra lo que el proyecto advierte expresamente.",
+      "keywords": [
+        "escritorio remoto",
+        "acceso remoto",
+        "alternativa a teamviewer",
+        "autoalojado",
+        "compartir pantalla",
+        "transferencia de archivos"
+      ],
+      "rationale": "Herramienta de escritorio remoto de código abierto muy popular y alternativa autoalojable a TeamViewer, sin solapamiento con nada del catálogo."
+    },
+    "de": {
+      "description": "Quelloffene Remote-Desktop-Anwendung in Rust, die ohne Einrichtung funktioniert und sich komplett über einen eigenen Relay-Server betreiben lässt. Eine selbst hostbare Alternative zu TeamViewer und AnyDesk für IT-Support, Homelab-Admins und Fernzugriff ohne Anbieterabhängigkeit.",
+      "longDescription": "RustDesk ist ein plattformübergreifender Remote-Desktop-Client, mit dem man einen anderen Rechner über das Internet sehen und steuern kann. Verbindungen vermittelt ein Rendezvous-Server; ist keine direkte Peer-to-Peer-Verbindung möglich, läuft der Verkehr über ein Relay. Standardmäßig nutzt es die öffentlichen Server des Projekts und funktioniert daher ohne Konfiguration, doch auch die Serverseite ist quelloffen und selbst hostbar, sodass Verbindungsmetadaten und weitergeleiteter Verkehr auf eigener Infrastruktur bleiben. Deshalb ist es ein beliebter Ersatz für proprietäre Werkzeuge wie TeamViewer und AnyDesk.\n\nDer Kern ist in Rust geschrieben, die Oberfläche in Flutter; Clients gibt es für Windows, macOS, Linux und Android sowie eine iOS-App, die andere Geräte steuern kann. Zu den Funktionen gehören unbeaufsichtigter Zugriff mit festem Passwort, Dateiübertragung, Zwischenablage-Synchronisierung, Chat, TCP-Tunnel und Mehrmonitor-Unterstützung. Zentrale Adressbücher, Zugriffskontrolle und Geräteverwaltung sind Teil des separat verkauften RustDesk Server Pro und nicht dieses Repositorys. Wie jedes Fernsteuerungswerkzeug kann es von Betrügern missbraucht werden, wovor das Projekt ausdrücklich warnt.",
+      "keywords": [
+        "Remote Desktop",
+        "Fernzugriff",
+        "TeamViewer-Alternative",
+        "Self-Hosting",
+        "Bildschirmfreigabe",
+        "Dateiübertragung"
+      ],
+      "rationale": "Sehr beliebtes quelloffenes Remote-Desktop-Werkzeug und selbst hostbare TeamViewer-Alternative, ohne Überschneidung mit anderen Projekten im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-09-28",
+      "archived": false,
+      "openIssuesCount": 238,
+      "stargazersCount": 133638,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Hugely popular open source remote desktop tool and self-hostable TeamViewer alternative, with no overlap elsewhere in the catalog."
+    },
+    "flag": "ok"
+  }
+}

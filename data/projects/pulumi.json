@@ -1,0 +1,122 @@
+{
+  "name": "Pulumi",
+  "slug": "pulumi",
+  "description": "Infrastructure as code tool that lets you define cloud resources in TypeScript, Python, Go, C#, Java or YAML and deploy them to AWS, Azure, Google Cloud, Kubernetes and many other providers. For engineers who prefer real programming languages over a configuration DSL.",
+  "repository": "https://github.com/pulumi/pulumi",
+  "website": "https://www.pulumi.com",
+  "documentation": "https://www.pulumi.com/docs/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "infrastructure as code",
+    "iac",
+    "cloud",
+    "typescript",
+    "python",
+    "terraform alternative"
+  ],
+  "longDescription": "Pulumi is an infrastructure-as-code platform in which the desired infrastructure is written as an ordinary program instead of in a domain-specific configuration language. Developers use loops, functions, classes, packages and tests from their language to describe resources, and the Pulumi engine compares the resulting resource graph with recorded state, shows a preview of the changes and then creates, updates or deletes resources through provider plugins. Providers cover the major clouds, Kubernetes and many SaaS APIs, and a bridge makes most Terraform providers usable as well.\n\nThe open source CLI and engine handle previews, deployments, stacks for separate environments, encrypted secrets and policy as code, and state can live in Pulumi Cloud or in self-managed backends such as S3, Azure Blob Storage, Google Cloud Storage or the local filesystem. Component packages let platform teams publish reusable building blocks that work across languages. Teams often choose it when infrastructure and application code should share a language or need unit tests; features such as hosted deployments, team access controls and audit logs belong to the commercial Pulumi Cloud service.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "npm": [
+      "@pulumi/pulumi"
+    ],
+    "pypi": [
+      "pulumi"
+    ],
+    "go": [
+      "github.com/pulumi/pulumi/sdk"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "클라우드 리소스를 TypeScript, Python, Go, C#, Java, YAML로 정의하고 AWS, Azure, Google Cloud, Kubernetes 등 다양한 공급자에 배포할 수 있는 코드형 인프라 도구입니다. 설정용 DSL보다 실제 프로그래밍 언어를 선호하는 엔지니어를 위한 도구입니다.",
+      "longDescription": "Pulumi는 원하는 인프라를 도메인 특화 설정 언어가 아닌 평범한 프로그램으로 작성하는 코드형 인프라 플랫폼입니다. 개발자는 자신이 쓰는 언어의 반복문, 함수, 클래스, 패키지, 테스트를 활용해 리소스를 기술하고, Pulumi 엔진은 그 결과로 만들어진 리소스 그래프를 기록된 상태와 비교해 변경 사항을 미리 보여 준 뒤 공급자 플러그인을 통해 리소스를 생성, 수정, 삭제합니다. 공급자는 주요 클라우드, Kubernetes, 여러 SaaS API를 지원하며, 브리지를 통해 대부분의 Terraform 공급자도 사용할 수 있습니다.\n\n오픈소스 CLI와 엔진이 미리보기, 배포, 환경별 스택, 암호화된 시크릿, 코드형 정책을 처리하며, 상태는 Pulumi Cloud나 S3, Azure Blob Storage, Google Cloud Storage, 로컬 파일 시스템 같은 자체 관리 백엔드에 저장할 수 있습니다. 컴포넌트 패키지를 이용하면 플랫폼 팀이 여러 언어에서 함께 쓸 수 있는 재사용 가능한 구성 요소를 배포할 수 있습니다. 인프라와 애플리케이션 코드를 같은 언어로 쓰고 싶거나 인프라에 단위 테스트가 필요할 때 많이 선택되며, 호스팅 배포, 팀 접근 제어, 감사 로그 같은 기능은 상용 Pulumi Cloud 서비스에 속합니다.",
+      "keywords": [
+        "코드형 인프라",
+        "iac",
+        "클라우드",
+        "typescript",
+        "python",
+        "terraform 대안"
+      ],
+      "rationale": "범용 프로그래밍 언어로 인프라를 작성하는 대표적인 Terraform·OpenTofu 대안으로, TypeScript, Python, Go 등으로 인프라를 다룬다는 점에서 devops 분야에서 뚜렷한 위치를 차지합니다."
+    },
+    "ja": {
+      "description": "クラウドリソースを TypeScript、Python、Go、C#、Java、YAML で定義し、AWS、Azure、Google Cloud、Kubernetes をはじめ多くのプロバイダーにデプロイできる Infrastructure as Code ツールです。設定用 DSL より本物のプログラミング言語を使いたいエンジニア向けです。",
+      "longDescription": "Pulumi は、あるべきインフラをドメイン固有の設定言語ではなく普通のプログラムとして記述する Infrastructure as Code のプラットフォームです。開発者は使い慣れた言語のループ、関数、クラス、パッケージ、テストを使ってリソースを表現し、Pulumi エンジンはそこから得られたリソースグラフを記録済みの状態と比較して変更内容をプレビューしたうえで、プロバイダープラグインを通じてリソースを作成、更新、削除します。プロバイダーは主要なクラウド、Kubernetes、多くの SaaS API をカバーし、ブリッジを介してほとんどの Terraform プロバイダーも利用できます。\n\nオープンソースの CLI とエンジンが、プレビュー、デプロイ、環境ごとのスタック、暗号化されたシークレット、Policy as Code を担います。状態は Pulumi Cloud のほか、S3、Azure Blob Storage、Google Cloud Storage、ローカルファイルシステムといった自前のバックエンドにも保存できます。コンポーネントパッケージを使えば、プラットフォームチームが言語をまたいで使える再利用可能な部品を公開できます。インフラとアプリケーションのコードを同じ言語で書きたい場合や、インフラに単体テストが必要な場合によく選ばれます。ホスト型のデプロイ、チームのアクセス制御、監査ログなどの機能は商用の Pulumi Cloud に含まれます。",
+      "keywords": [
+        "infrastructure as code",
+        "iac",
+        "クラウド",
+        "typescript",
+        "python",
+        "terraform 代替"
+      ],
+      "rationale": "汎用プログラミング言語でインフラを書く代表的な Terraform／OpenTofu の代替で、TypeScript、Python、Go などで書けるインフラとして devops 分野で独自の位置を占めます。"
+    },
+    "zh-CN": {
+      "description": "基础设施即代码工具，可以用 TypeScript、Python、Go、C#、Java 或 YAML 定义云资源，并部署到 AWS、Azure、Google Cloud、Kubernetes 及众多其他平台。适合更愿意使用真正编程语言而非配置 DSL 的工程师。",
+      "longDescription": "Pulumi 是一个基础设施即代码平台，期望的基础设施以普通程序的形式编写，而不是使用领域专用的配置语言。开发者可以利用所用语言中的循环、函数、类、包和测试来描述资源，Pulumi 引擎会把生成的资源图与已记录的状态进行比较，先预览变更，再通过提供方插件创建、更新或删除资源。提供方覆盖各大云平台、Kubernetes 和许多 SaaS API，借助桥接层还能使用大多数 Terraform 提供方。\n\n开源的 CLI 和引擎负责预览、部署、区分环境的 stack、加密的密钥以及策略即代码，状态既可以存放在 Pulumi Cloud，也可以放在 S3、Azure Blob Storage、Google Cloud Storage 或本地文件系统等自管后端中。借助组件包，平台团队可以发布跨语言复用的基础构件。当团队希望基础设施和应用代码使用同一种语言，或需要对基础设施做单元测试时，常会选择它；托管部署、团队访问控制和审计日志等功能则属于商业版 Pulumi Cloud 服务。",
+      "keywords": [
+        "基础设施即代码",
+        "iac",
+        "云",
+        "typescript",
+        "python",
+        "terraform 替代"
+      ],
+      "rationale": "用通用编程语言编写基础设施的主流 Terraform／OpenTofu 替代方案；支持用 TypeScript、Python、Go 等编写基础设施，在 devops 类别中定位鲜明。"
+    },
+    "es": {
+      "description": "Herramienta de infraestructura como código que permite definir recursos en la nube con TypeScript, Python, Go, C#, Java o YAML y desplegarlos en AWS, Azure, Google Cloud, Kubernetes y muchos otros proveedores. Para quien prefiere lenguajes reales frente a un DSL.",
+      "longDescription": "Pulumi es una plataforma de infraestructura como código en la que la infraestructura deseada se escribe como un programa normal en lugar de en un lenguaje de configuración específico. Los desarrolladores usan bucles, funciones, clases, paquetes y pruebas de su lenguaje para describir los recursos, y el motor de Pulumi compara el grafo de recursos resultante con el estado registrado, muestra una vista previa de los cambios y después crea, actualiza o elimina recursos a través de plugins de proveedores. Los proveedores cubren las grandes nubes, Kubernetes y muchas APIs SaaS, y un puente permite usar también la mayoría de los proveedores de Terraform.\n\nLa CLI y el motor de código abierto se encargan de vistas previas, despliegues, stacks para entornos separados, secretos cifrados y políticas como código, y el estado puede guardarse en Pulumi Cloud o en backends autogestionados como S3, Azure Blob Storage, Google Cloud Storage o el sistema de archivos local. Los paquetes de componentes permiten a los equipos de plataforma publicar piezas reutilizables entre lenguajes. Se suele elegir cuando la infraestructura y la aplicación deben compartir lenguaje o necesitan pruebas unitarias; funciones como los despliegues alojados, los controles de acceso por equipos y los registros de auditoría pertenecen al servicio comercial Pulumi Cloud.",
+      "keywords": [
+        "infraestructura como código",
+        "iac",
+        "nube",
+        "typescript",
+        "python",
+        "alternativa a terraform"
+      ],
+      "rationale": "La principal alternativa a Terraform y OpenTofu basada en lenguajes de propósito general; destaca en devops por permitir escribir la infraestructura en TypeScript, Python, Go y otros."
+    },
+    "de": {
+      "description": "Infrastructure-as-Code-Werkzeug, mit dem man Cloud-Ressourcen in TypeScript, Python, Go, C#, Java oder YAML definiert und auf AWS, Azure, Google Cloud, Kubernetes und viele weitere Anbieter ausrollt. Für Ingenieure, die echte Programmiersprachen einer DSL vorziehen.",
+      "longDescription": "Pulumi ist eine Infrastructure-as-Code-Plattform, bei der die gewünschte Infrastruktur als gewöhnliches Programm statt in einer domänenspezifischen Konfigurationssprache geschrieben wird. Entwickler beschreiben Ressourcen mit Schleifen, Funktionen, Klassen, Paketen und Tests ihrer Sprache, und die Pulumi-Engine vergleicht den daraus entstehenden Ressourcengraphen mit dem gespeicherten Zustand, zeigt eine Vorschau der Änderungen und legt Ressourcen dann über Provider-Plugins an, ändert oder löscht sie. Provider decken die großen Clouds, Kubernetes und viele SaaS-APIs ab, und über eine Bridge lassen sich auch die meisten Terraform-Provider nutzen.\n\nOpen-Source-CLI und Engine übernehmen Vorschauen, Deployments, Stacks für getrennte Umgebungen, verschlüsselte Secrets und Policy as Code; der Zustand kann in Pulumi Cloud oder in selbst verwalteten Backends wie S3, Azure Blob Storage, Google Cloud Storage oder dem lokalen Dateisystem liegen. Mit Komponentenpaketen veröffentlichen Plattformteams wiederverwendbare Bausteine, die sprachübergreifend funktionieren. Teams wählen Pulumi oft, wenn Infrastruktur- und Anwendungscode dieselbe Sprache teilen oder Unit-Tests haben sollen; Funktionen wie gehostete Deployments, Team-Zugriffskontrollen und Audit-Logs gehören zum kommerziellen Dienst Pulumi Cloud.",
+      "keywords": [
+        "Infrastructure as Code",
+        "iac",
+        "Cloud",
+        "typescript",
+        "python",
+        "Terraform-Alternative"
+      ],
+      "rationale": "Die führende Alternative zu Terraform und OpenTofu auf Basis allgemeiner Programmiersprachen; im DevOps-Bereich klar abgegrenzt durch Infrastruktur in TypeScript, Python, Go und mehr."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2016-10-31",
+      "archived": false,
+      "openIssuesCount": 2533,
+      "stargazersCount": 25985,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading general-purpose-language alternative to Terraform and OpenTofu; distinct in devops for infrastructure written in TypeScript, Python, Go and more."
+    },
+    "flag": "ok"
+  }
+}

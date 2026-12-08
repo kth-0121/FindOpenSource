@@ -1,0 +1,112 @@
+{
+  "name": "MongoDB Agent Skills",
+  "slug": "mongodb-agent-skills",
+  "description": "Official MongoDB Agent Skills for schema design, query optimization, connection tuning, Atlas Search and Vector Search, plus MCP server setup.",
+  "longDescription": "MongoDB's official pack is small and focused. The mongodb skill is the front door, answering which deployment or Atlas tier to use and routing to narrower skills, and mongodb-mcp-setup connects an agent to the MongoDB MCP server. The strongest skills are general: mongodb-schema-design covers patterns and anti-patterns, including migration from SQL, mongodb-query-optimizer handles indexing and slow queries, mongodb-connection tunes pools and timeouts for any driver, and mongodb-natural-language-querying turns a question into a read-only query or aggregation pipeline. mongodb-search-and-ai covers Atlas Search, Vector Search and hybrid search, and two narrower skills handle Atlas Stream Processing and Queryable Encryption sizing.\n\nIt is worth installing for anyone building on MongoDB. The query and search skills require the MongoDB MCP server; the plugins set it up, while a direct skill install leaves that to you. Atlas-only skills such as Stream Processing won't help self-managed users.",
+  "repository": "https://github.com/mongodb/agent-skills",
+  "website": "https://skills.sh/mongodb/agent-skills",
+  "documentation": "https://www.mongodb.com/docs/agent-skills/",
+  "categories": [
+    "database",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "mongodb",
+    "schema-design",
+    "query-optimization",
+    "vector-search"
+  ],
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "스키마 설계, 쿼리 최적화, 연결 튜닝, Atlas Search와 Vector Search를 다루는 공식 MongoDB Agent Skills. MCP 서버 설정도 포함합니다.",
+      "longDescription": "MongoDB의 공식 팩은 작고 집중되어 있습니다. mongodb 스킬은 입구 역할로, 어떤 배포 방식이나 Atlas 티어를 쓸지 답하고 더 좁은 스킬로 넘깁니다. mongodb-mcp-setup은 에이전트를 MongoDB MCP 서버에 연결합니다. 가장 강한 스킬은 범용적인 것들입니다. mongodb-schema-design은 SQL에서 옮겨 오는 경우를 포함해 설계 패턴과 안티패턴을, mongodb-query-optimizer는 인덱싱과 느린 쿼리를, mongodb-connection은 어떤 드라이버든 커넥션 풀과 타임아웃 튜닝을 다루며, mongodb-natural-language-querying은 질문을 읽기 전용 쿼리나 집계 파이프라인으로 바꿉니다. mongodb-search-and-ai는 Atlas Search, Vector Search, 하이브리드 검색을 다루고, 더 좁은 두 스킬이 Atlas Stream Processing과 Queryable Encryption 용량 추정을 맡습니다.\n\nMongoDB로 개발하는 사람이라면 설치할 만합니다. 쿼리와 검색 스킬은 MongoDB MCP 서버가 필요합니다. 플러그인은 이를 설정해 주지만 스킬만 직접 설치하면 직접 설정해야 합니다. Stream Processing처럼 Atlas 전용인 스킬은 자체 관리형 배포 사용자에게는 쓸모가 없습니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "MongoDB",
+        "스키마 설계",
+        "쿼리 최적화",
+        "벡터 검색"
+      ],
+      "rationale": "MongoDB 공식 스킬로, 스키마 설계와 쿼리 최적화 지침이 MongoDB를 쓰는 모든 프로젝트에 유용합니다. 쿼리와 검색 스킬은 MongoDB MCP 서버가 필요합니다."
+    },
+    "ja": {
+      "description": "スキーマ設計、クエリ最適化、接続チューニング、Atlas Search と Vector Search を扱う公式 MongoDB Agent Skills。MCP サーバーのセットアップも含む。",
+      "longDescription": "MongoDB の公式パックは小さく、焦点が絞られています。mongodb スキルが入口で、どのデプロイ形態や Atlas のティアを選ぶべきかに答え、より専門的なスキルへ振り分けます。mongodb-mcp-setup はエージェントを MongoDB MCP サーバーに接続します。特に強いのは汎用的なスキルです。mongodb-schema-design は SQL からの移行を含む設計パターンとアンチパターンを、mongodb-query-optimizer はインデックス設計と遅いクエリを、mongodb-connection はドライバーを問わずコネクションプールとタイムアウトの調整を扱い、mongodb-natural-language-querying は質問を読み取り専用のクエリや集計パイプラインに変換します。mongodb-search-and-ai は Atlas Search、Vector Search、ハイブリッド検索を扱い、さらに Atlas Stream Processing と Queryable Encryption の容量見積もりを担う専門的なスキルが二つあります。\n\nMongoDB で開発する人なら入れておく価値があります。クエリと検索のスキルには MongoDB MCP サーバーが必要で、プラグインなら自動で設定されますが、スキルだけを直接入れた場合は自分で設定します。Stream Processing のような Atlas 専用のスキルは、セルフマネージド環境の利用者には役立ちません。",
+      "keywords": [
+        "エージェントスキル",
+        "MongoDB",
+        "スキーマ設計",
+        "クエリ最適化",
+        "ベクトル検索"
+      ],
+      "rationale": "MongoDB の公式スキルで、スキーマ設計とクエリ最適化の指針は MongoDB を使うどのプロジェクトにも役立ちます。クエリと検索のスキルには MongoDB MCP サーバーが必要です。"
+    },
+    "zh-CN": {
+      "description": "涵盖模式设计、查询优化、连接调优以及 Atlas Search 和 Vector Search 的官方 MongoDB Agent Skills，并包含 MCP 服务器配置。",
+      "longDescription": "MongoDB 的官方技能包小而专注。mongodb 技能是总入口，回答该选哪种部署方式或 Atlas 层级，并把任务转给更专门的技能；mongodb-mcp-setup 负责把智能体连接到 MongoDB MCP 服务器。最有分量的是几个通用技能：mongodb-schema-design 讲解设计模式与反模式，包括从 SQL 迁移；mongodb-query-optimizer 处理索引和慢查询；mongodb-connection 为任意驱动调优连接池和超时；mongodb-natural-language-querying 把问题转成只读查询或聚合管道。mongodb-search-and-ai 覆盖 Atlas Search、Vector Search 和混合搜索，另有两个更专门的技能负责 Atlas Stream Processing 和 Queryable Encryption 的容量估算。\n\n凡是基于 MongoDB 开发的人都值得安装。查询和搜索技能需要 MongoDB MCP 服务器：插件会帮你配置好，直接安装技能则需要自己配置。Stream Processing 这类仅限 Atlas 的技能对自管部署的用户没有用处。",
+      "keywords": [
+        "智能体技能",
+        "MongoDB",
+        "模式设计",
+        "查询优化",
+        "向量搜索"
+      ],
+      "rationale": "MongoDB 官方技能，模式设计和查询优化的指导对任何使用 MongoDB 的项目都有用；查询和搜索技能需要 MongoDB MCP 服务器。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de MongoDB para diseño de esquemas, optimización de consultas, ajuste de conexiones, Atlas Search y Vector Search, con configuración del servidor MCP.",
+      "longDescription": "El paquete oficial de MongoDB es pequeño y concreto. La skill mongodb es la puerta de entrada: responde qué despliegue o nivel de Atlas usar y deriva a skills más específicas, y mongodb-mcp-setup conecta el agente al servidor MCP de MongoDB. Las skills más fuertes son las generales: mongodb-schema-design cubre patrones y antipatrones, incluida la migración desde SQL; mongodb-query-optimizer se ocupa de índices y consultas lentas; mongodb-connection ajusta pools y timeouts para cualquier driver; y mongodb-natural-language-querying convierte una pregunta en una consulta o un pipeline de agregación de solo lectura. mongodb-search-and-ai cubre Atlas Search, Vector Search y búsqueda híbrida, y dos skills más específicas tratan Atlas Stream Processing y el dimensionamiento de Queryable Encryption.\n\nMerece la pena instalarlo si desarrollas sobre MongoDB. Las skills de consulta y búsqueda requieren el servidor MCP de MongoDB; los plugins lo configuran, mientras que si instalas las skills directamente te toca hacerlo a ti. Las skills exclusivas de Atlas, como Stream Processing, no sirven en despliegues autogestionados.",
+      "keywords": [
+        "skills de agentes",
+        "MongoDB",
+        "diseño de esquemas",
+        "optimización de consultas",
+        "búsqueda vectorial"
+      ],
+      "rationale": "Skills oficiales de MongoDB cuyas pautas de diseño de esquemas y optimización de consultas sirven a cualquier proyecto con MongoDB; las de consulta y búsqueda requieren el servidor MCP de MongoDB."
+    },
+    "de": {
+      "description": "Offizielle MongoDB Agent Skills für Schema-Design, Query-Optimierung, Verbindungs-Tuning, Atlas Search und Vector Search, inklusive MCP-Server-Einrichtung.",
+      "longDescription": "MongoDBs offizielles Paket ist klein und fokussiert. Der mongodb-Skill ist der Einstieg: Er beantwortet, welches Deployment oder welche Atlas-Stufe passt, und leitet an speziellere Skills weiter, während mongodb-mcp-setup den Agenten mit dem MongoDB-MCP-Server verbindet. Am stärksten sind die allgemeinen Skills: mongodb-schema-design behandelt Muster und Anti-Muster, auch für die Migration von SQL, mongodb-query-optimizer kümmert sich um Indizes und langsame Queries, mongodb-connection stimmt Pools und Timeouts für jeden Treiber ab, und mongodb-natural-language-querying macht aus einer Frage eine lesende Query oder Aggregation-Pipeline. mongodb-search-and-ai deckt Atlas Search, Vector Search und hybride Suche ab, und zwei speziellere Skills behandeln Atlas Stream Processing und die Größenabschätzung für Queryable Encryption.\n\nFür alle, die auf MongoDB bauen, lohnt sich die Installation. Die Query- und Such-Skills brauchen den MongoDB-MCP-Server; die Plugins richten ihn ein, bei direkter Skill-Installation musst du das selbst tun. Reine Atlas-Skills wie Stream Processing helfen bei selbst betriebenen Deployments nicht.",
+      "keywords": [
+        "Agenten-Skills",
+        "MongoDB",
+        "Schema-Design",
+        "Query-Optimierung",
+        "Vektorsuche"
+      ],
+      "rationale": "Offizielle MongoDB-Skills, deren Regeln zu Schema-Design und Query-Optimierung jedem MongoDB-Projekt helfen; die Query- und Such-Skills brauchen den MongoDB-MCP-Server."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2026-02-26",
+      "archived": false,
+      "openIssuesCount": 14,
+      "stargazersCount": 212,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 75,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official MongoDB skills whose schema design and query optimization guidance helps any MongoDB project; the query and search skills need the MongoDB MCP server."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

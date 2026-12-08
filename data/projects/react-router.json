@@ -1,0 +1,117 @@
+{
+  "name": "React Router",
+  "slug": "react-router",
+  "description": "Routing library and framework for React that can be used minimally for client-side navigation or as a full framework with server rendering, data loading and actions. For React developers building anything from small single-page apps to full-stack web applications.",
+  "repository": "https://github.com/remix-run/react-router",
+  "website": "https://reactrouter.com",
+  "documentation": "https://reactrouter.com/home",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "react",
+    "routing",
+    "spa",
+    "ssr",
+    "full-stack framework",
+    "remix"
+  ],
+  "longDescription": "React Router is the long-standing standard for mapping URLs to components in React applications. Since version 7 it has absorbed the Remix framework and offers several modes: a declarative mode for classic client-side routing, a data mode with loaders, actions and pending states defined in a route tree, and a framework mode that adds a Vite plugin, file- or config-based routes, server rendering, automatic code splitting and type-safe route modules.\n\nFramework mode ships adapters for Node.js, Express, Cloudflare and Architect and supports static prerendering, streaming and progressively enhanced forms. Common uses range from adding nested routes and navigation to an existing React single-page app to building full-stack applications that would previously have been written with Remix. Major version upgrades have historically brought substantial API changes, so long-lived codebases should plan migrations deliberately, and choosing between the modes adds some upfront decision-making.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "react-router",
+      "@react-router/dev"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "클라이언트 측 내비게이션용으로 가볍게 쓰거나, 서버 렌더링·데이터 로딩·액션을 갖춘 완전한 프레임워크로 쓸 수 있는 React용 라우팅 라이브러리이자 프레임워크입니다. 작은 SPA부터 풀스택 웹 애플리케이션까지 만드는 React 개발자를 위한 도구입니다.",
+      "longDescription": "React Router는 React 애플리케이션에서 URL을 컴포넌트에 연결하는 오랜 표준입니다. 버전 7부터 Remix 프레임워크를 흡수해 여러 모드를 제공합니다. 고전적인 클라이언트 측 라우팅을 위한 선언형 모드, 라우트 트리에 로더·액션·대기 상태를 정의하는 데이터 모드, 그리고 Vite 플러그인, 파일 또는 설정 기반 라우트, 서버 렌더링, 자동 코드 분할, 타입 안전한 라우트 모듈을 더한 프레임워크 모드입니다.\n\n프레임워크 모드는 Node.js, Express, Cloudflare, Architect용 어댑터를 제공하며 정적 사전 렌더링, 스트리밍, 점진적으로 향상되는 폼을 지원합니다. 기존 React SPA에 중첩 라우트와 내비게이션을 추가하는 것부터, 예전 같으면 Remix로 작성했을 풀스택 애플리케이션을 만드는 것까지 폭넓게 쓰입니다. 메이저 버전 업그레이드 때마다 API가 크게 바뀐 이력이 있어 오래 유지되는 코드베이스는 마이그레이션을 신중히 계획해야 하며, 여러 모드 중 무엇을 쓸지 처음에 결정해야 하는 부담도 있습니다.",
+      "keywords": [
+        "react",
+        "라우팅",
+        "spa",
+        "ssr",
+        "풀스택 프레임워크",
+        "remix"
+      ],
+      "rationale": "React에서 가장 널리 쓰이는 라우팅 라이브러리이자 Remix 프레임워크의 후계자로, 카탈로그의 React 관련 항목들에 빠져 있던 필수 선택지입니다."
+    },
+    "ja": {
+      "description": "クライアントサイドのナビゲーション用に最小限で使うことも、サーバーレンダリングやデータ読み込み、アクションを備えたフルフレームワークとして使うこともできる React 向けのルーティングライブラリ兼フレームワークです。小さな SPA からフルスタックアプリまで作る React 開発者向けです。",
+      "longDescription": "React Router は、React アプリケーションで URL をコンポーネントに対応付けるための長年の定番です。バージョン 7 で Remix フレームワークを取り込み、複数のモードを提供するようになりました。従来型のクライアントサイドルーティングを行う宣言的モード、ルートツリーにローダー、アクション、保留状態を定義するデータモード、そして Vite プラグイン、ファイルまたは設定ベースのルート、サーバーレンダリング、自動コード分割、型安全なルートモジュールを加えたフレームワークモードです。\n\nフレームワークモードには Node.js、Express、Cloudflare、Architect 向けのアダプターがあり、静的プリレンダリング、ストリーミング、プログレッシブエンハンスメントされたフォームに対応します。既存の React SPA にネストしたルートやナビゲーションを加える用途から、以前なら Remix で書いていたようなフルスタックアプリの構築まで幅広く使われています。メジャーバージョンアップのたびに API が大きく変わってきた経緯があるため、長く保守するコードベースでは移行を計画的に進める必要があり、どのモードを選ぶかを最初に決める手間もあります。",
+      "keywords": [
+        "react",
+        "ルーティング",
+        "spa",
+        "ssr",
+        "フルスタックフレームワーク",
+        "remix"
+      ],
+      "rationale": "React で最も広く使われているルーティングライブラリで、Remix フレームワークの後継でもあります。カタログの React 関連エントリーに欠けていた必須の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "面向 React 的路由库兼框架，既可以轻量地用于客户端导航，也可以作为带有服务端渲染、数据加载和 action 的完整框架使用。适合构建从小型单页应用到全栈 Web 应用的 React 开发者。",
+      "longDescription": "React Router 是 React 应用中将 URL 映射到组件的长期标准方案。从第 7 版开始，它吸收了 Remix 框架，提供多种模式：用于经典客户端路由的声明式模式；在路由树中定义 loader、action 和等待状态的数据模式；以及加入 Vite 插件、基于文件或配置的路由、服务端渲染、自动代码分割和类型安全路由模块的框架模式。\n\n框架模式提供 Node.js、Express、Cloudflare 和 Architect 适配器，支持静态预渲染、流式渲染以及渐进增强的表单。常见用途既包括为现有 React 单页应用添加嵌套路由和导航，也包括构建过去会用 Remix 编写的全栈应用。它在大版本升级时历来会带来较大的 API 变化，长期维护的代码库需要有计划地进行迁移，而且在多种模式之间做选择也需要一些前期决策。",
+      "keywords": [
+        "react",
+        "路由",
+        "spa",
+        "ssr",
+        "全栈框架",
+        "remix"
+      ],
+      "rationale": "React 生态中使用最广的路由库，也是 Remix 框架的继任者；目录中的 React 相关项目一直缺少这一必备选择。"
+    },
+    "es": {
+      "description": "Librería de enrutamiento y framework para React que puede usarse de forma mínima para la navegación en el cliente o como framework completo con renderizado en servidor, carga de datos y acciones. Para quienes crean con React desde pequeñas SPA hasta apps full-stack.",
+      "longDescription": "React Router es desde hace años el estándar para asociar URL con componentes en aplicaciones React. A partir de la versión 7 absorbió el framework Remix y ofrece varios modos: un modo declarativo para el enrutamiento clásico en el cliente, un modo de datos con loaders, acciones y estados pendientes definidos en un árbol de rutas, y un modo framework que añade un plugin de Vite, rutas basadas en archivos o en configuración, renderizado en servidor, división automática de código y módulos de ruta con tipos seguros.\n\nEl modo framework incluye adaptadores para Node.js, Express, Cloudflare y Architect, y admite prerenderizado estático, streaming y formularios con mejora progresiva. Se usa tanto para añadir rutas anidadas y navegación a una SPA de React existente como para construir aplicaciones full-stack que antes se habrían escrito con Remix. Las versiones mayores han traído históricamente cambios de API importantes, así que los proyectos de larga vida deben planificar bien las migraciones, y elegir entre los modos exige tomar algunas decisiones desde el principio.",
+      "keywords": [
+        "react",
+        "enrutamiento",
+        "spa",
+        "ssr",
+        "framework full-stack",
+        "remix"
+      ],
+      "rationale": "La librería de enrutamiento más usada en React y, además, sucesora del framework Remix; una opción esencial que faltaba entre las entradas relacionadas con React del catálogo."
+    },
+    "de": {
+      "description": "Routing-Bibliothek und Framework für React, minimal für clientseitige Navigation oder als vollständiges Framework mit Server-Rendering, Data Loading und Actions nutzbar. Für React-Entwickler, die von kleinen Single-Page-Apps bis zu Full-Stack-Webanwendungen alles bauen.",
+      "longDescription": "React Router ist seit Langem der Standard, um in React-Anwendungen URLs auf Komponenten abzubilden. Seit Version 7 hat es das Remix-Framework aufgenommen und bietet mehrere Modi: einen deklarativen Modus für klassisches clientseitiges Routing, einen Data-Modus mit Loadern, Actions und Pending-Zuständen in einem Routenbaum sowie einen Framework-Modus mit Vite-Plugin, datei- oder konfigurationsbasierten Routen, Server-Rendering, automatischem Code-Splitting und typsicheren Routenmodulen.\n\nDer Framework-Modus bringt Adapter für Node.js, Express, Cloudflare und Architect mit und unterstützt statisches Prerendering, Streaming und progressiv erweiterte Formulare. Eingesetzt wird es vom Nachrüsten verschachtelter Routen und Navigation in einer bestehenden React-SPA bis hin zu Full-Stack-Anwendungen, die man früher mit Remix geschrieben hätte. Major-Versionen brachten in der Vergangenheit erhebliche API-Änderungen, daher sollten langlebige Codebasen Migrationen bewusst planen, und die Wahl zwischen den Modi erfordert einige Entscheidungen vorab.",
+      "keywords": [
+        "react",
+        "Routing",
+        "spa",
+        "ssr",
+        "Full-Stack-Framework",
+        "remix"
+      ],
+      "rationale": "Die meistgenutzte Routing-Bibliothek für React und zugleich Nachfolger des Remix-Frameworks; eine unverzichtbare Wahl, die unter den React-nahen Einträgen im Katalog bisher fehlte."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2014-05-16",
+      "archived": false,
+      "openIssuesCount": 183,
+      "stargazersCount": 56665,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used routing library for React and now also the successor to the Remix framework; an essential pick missing from the catalog's React-related entries."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "Babylon.js",
+  "slug": "babylonjs",
+  "description": "Full-featured 3D game and rendering engine for the web, written in TypeScript and running on WebGL and WebGPU, with physics, PBR materials, WebXR and browser-based tooling. For developers building 3D games, product viewers and immersive experiences.",
+  "repository": "https://github.com/BabylonJS/Babylon.js",
+  "website": "https://www.babylonjs.com",
+  "documentation": "https://doc.babylonjs.com",
+  "categories": [
+    "ui",
+    "media"
+  ],
+  "keywords": [
+    "3d engine",
+    "webgl",
+    "webgpu",
+    "game engine",
+    "webxr",
+    "typescript"
+  ],
+  "longDescription": "Babylon.js is an open source 3D engine that renders real-time scenes in the browser through WebGL and WebGPU. Developed largely by a team at Microsoft together with outside contributors, it aims to be a complete engine rather than a thin rendering layer, giving developers cameras, lights, meshes, materials, animation and scene management out of the box, with a strong focus on backwards compatibility between releases.\n\nIt offers physically based rendering, a node-based material editor, glTF import, skeletal and morph target animation, particle systems, a 2D and 3D GUI layer, spatial audio, Havok-powered physics and WebXR support for VR and AR headsets. Browser tools such as the Playground for sharing live code samples, the Inspector for debugging scenes and visual editors make experimentation quick. It is used for web games, e-commerce product configurators, digital twins and training simulations. As a comprehensive engine it has a larger footprint than a minimal library such as three.js, and it does not ship a full desktop editor comparable to native game engines.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@babylonjs/core",
+      "@babylonjs/loaders",
+      "@babylonjs/gui"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "TypeScript로 작성되어 WebGL과 WebGPU에서 동작하는 웹용 종합 3D 게임·렌더링 엔진으로, 물리, PBR 재질, WebXR, 브라우저 기반 도구를 제공합니다. 3D 게임, 제품 뷰어, 몰입형 경험을 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "Babylon.js는 WebGL과 WebGPU를 통해 브라우저에서 실시간 장면을 렌더링하는 오픈소스 3D 엔진입니다. 주로 Microsoft 팀이 외부 기여자와 함께 개발하며, 얇은 렌더링 계층이 아닌 완전한 엔진을 지향합니다. 카메라, 조명, 메시, 재질, 애니메이션, 씬 관리를 기본으로 제공하고, 릴리스 사이의 하위 호환성을 특히 중시합니다.\n\n물리 기반 렌더링, 노드 기반 재질 편집기, glTF 가져오기, 스켈레탈·모프 타깃 애니메이션, 파티클 시스템, 2D·3D GUI 계층, 공간 오디오, Havok 기반 물리, VR·AR 헤드셋을 위한 WebXR을 지원합니다. 라이브 코드 예제를 공유하는 Playground, 씬을 디버깅하는 Inspector, 각종 시각적 편집기 같은 브라우저 도구 덕분에 빠르게 실험할 수 있습니다. 웹 게임, 이커머스 제품 구성기, 디지털 트윈, 교육용 시뮬레이션에 쓰입니다. 종합 엔진인 만큼 three.js 같은 최소한의 라이브러리보다 용량이 크고, 네이티브 게임 엔진에 견줄 만한 완전한 데스크톱 에디터는 제공하지 않습니다.",
+      "keywords": [
+        "3d 엔진",
+        "webgl",
+        "webgpu",
+        "게임 엔진",
+        "webxr",
+        "typescript"
+      ],
+      "rationale": "물리, XR, 도구까지 갖춘 '배터리 포함형' 웹 3D 엔진으로 좋은 추가 선택지지만, 카탈로그에 이미 있는 three.js와 상당 부분 겹칩니다."
+    },
+    "ja": {
+      "description": "TypeScript で書かれ WebGL と WebGPU で動く、Web 向けの多機能な 3D ゲーム／レンダリングエンジンで、物理演算、PBR マテリアル、WebXR、ブラウザベースのツールを備えています。3D ゲーム、製品ビューア、没入型体験を作る開発者向けです。",
+      "longDescription": "Babylon.js は、WebGL と WebGPU を通じてブラウザでリアルタイムのシーンを描画するオープンソースの 3D エンジンです。主に Microsoft のチームが外部のコントリビューターとともに開発しており、薄い描画レイヤーではなく完全なエンジンを目指しています。カメラ、ライト、メッシュ、マテリアル、アニメーション、シーン管理を標準で提供し、リリース間の後方互換性を特に重視しています。\n\n物理ベースレンダリング、ノードベースのマテリアルエディター、glTF の読み込み、スケルタル／モーフターゲットアニメーション、パーティクルシステム、2D・3D の GUI レイヤー、空間オーディオ、Havok による物理演算、VR・AR ヘッドセット向けの WebXR をサポートします。ライブコードを共有できる Playground、シーンをデバッグする Inspector、各種ビジュアルエディターといったブラウザツールにより、素早く試行錯誤できます。Web ゲーム、EC の製品コンフィギュレーター、デジタルツイン、トレーニング用シミュレーションに使われています。包括的なエンジンなので three.js のような最小限のライブラリよりサイズが大きく、ネイティブのゲームエンジンに匹敵する本格的なデスクトップエディターは用意されていません。",
+      "keywords": [
+        "3D エンジン",
+        "webgl",
+        "webgpu",
+        "ゲームエンジン",
+        "webxr",
+        "typescript"
+      ],
+      "rationale": "物理演算、XR、ツールまで揃った「全部入り」の Web 3D エンジンで、追加の選択肢として有用ですが、既存の three.js とはかなり重なります。"
+    },
+    "zh-CN": {
+      "description": "一个用 TypeScript 编写、运行在 WebGL 和 WebGPU 上的全功能 Web 3D 游戏与渲染引擎，提供物理、PBR 材质、WebXR 以及基于浏览器的工具。适合开发 3D 游戏、产品展示器和沉浸式体验的开发者。",
+      "longDescription": "Babylon.js 是一个开源 3D 引擎，通过 WebGL 和 WebGPU 在浏览器中渲染实时场景。它主要由 Microsoft 的团队与外部贡献者共同开发，目标是成为完整的引擎而不是一层薄薄的渲染封装：相机、灯光、网格、材质、动画和场景管理开箱即用，并且特别重视版本之间的向后兼容。\n\n它支持基于物理的渲染、基于节点的材质编辑器、glTF 导入、骨骼动画和变形目标动画、粒子系统、2D 和 3D GUI 层、空间音频、基于 Havok 的物理以及面向 VR 和 AR 头显的 WebXR。用于分享在线代码示例的 Playground、用于调试场景的 Inspector 以及各种可视化编辑器等浏览器工具，让实验变得非常快捷。它被用于网页游戏、电商产品配置器、数字孪生和培训仿真。作为一个综合性引擎，它的体积比 three.js 这类精简库更大，也没有提供可与原生游戏引擎相比的完整桌面编辑器。",
+      "keywords": [
+        "3D 引擎",
+        "webgl",
+        "webgpu",
+        "游戏引擎",
+        "webxr",
+        "typescript"
+      ],
+      "rationale": "集物理、XR 和工具于一体的“开箱即用”型 Web 3D 引擎，是不错的补充选择，但与目录中已有的 three.js 有明显重叠。"
+    },
+    "es": {
+      "description": "Motor 3D completo de juegos y renderizado para la web, escrito en TypeScript y basado en WebGL y WebGPU, con física, materiales PBR, WebXR y herramientas en el navegador. Para quienes crean juegos 3D, visores de productos y experiencias inmersivas.",
+      "longDescription": "Babylon.js es un motor 3D de código abierto que renderiza escenas en tiempo real en el navegador mediante WebGL y WebGPU. Lo desarrolla principalmente un equipo de Microsoft junto con colaboradores externos y aspira a ser un motor completo, no una fina capa de renderizado: ofrece de serie cámaras, luces, mallas, materiales, animación y gestión de escenas, con especial atención a la compatibilidad hacia atrás entre versiones.\n\nIncluye renderizado basado en física, un editor de materiales por nodos, importación glTF, animación esquelética y por morph targets, sistemas de partículas, una capa de GUI 2D y 3D, audio espacial, física con Havok y soporte WebXR para visores de realidad virtual y aumentada. Herramientas en el navegador como el Playground para compartir ejemplos de código en vivo, el Inspector para depurar escenas y varios editores visuales agilizan la experimentación. Se usa en juegos web, configuradores de productos para comercio electrónico, gemelos digitales y simulaciones de formación. Al ser un motor tan completo pesa más que una biblioteca mínima como three.js, y no incluye un editor de escritorio comparable al de los motores de juego nativos.",
+      "keywords": [
+        "motor 3d",
+        "webgl",
+        "webgpu",
+        "motor de juegos",
+        "webxr",
+        "typescript"
+      ],
+      "rationale": "Motor 3D web con todo incluido (física, XR y herramientas); una buena opción adicional, aunque se solapa bastante con three.js, que ya está en el catálogo."
+    },
+    "de": {
+      "description": "Umfassende 3D-Spiel- und Rendering-Engine für das Web, geschrieben in TypeScript und lauffähig auf WebGL und WebGPU, mit Physik, PBR-Materialien, WebXR und browserbasierten Werkzeugen. Für Entwickler von 3D-Spielen, Produktviewern und immersiven Anwendungen.",
+      "longDescription": "Babylon.js ist eine Open-Source-3D-Engine, die Echtzeitszenen über WebGL und WebGPU im Browser rendert. Entwickelt wird sie größtenteils von einem Team bei Microsoft zusammen mit externen Mitwirkenden. Sie versteht sich als vollständige Engine statt als dünne Rendering-Schicht und bringt Kameras, Licht, Meshes, Materialien, Animation und Szenenverwaltung direkt mit, wobei viel Wert auf Abwärtskompatibilität zwischen Versionen gelegt wird.\n\nGeboten werden physikalisch basiertes Rendering, ein knotenbasierter Material-Editor, glTF-Import, Skelett- und Morph-Target-Animation, Partikelsysteme, eine 2D- und 3D-GUI-Schicht, räumliches Audio, Physik auf Basis von Havok und WebXR-Unterstützung für VR- und AR-Headsets. Browserwerkzeuge wie der Playground zum Teilen von Live-Codebeispielen, der Inspector zum Debuggen von Szenen und visuelle Editoren machen das Experimentieren schnell. Eingesetzt wird die Engine für Webspiele, Produktkonfiguratoren im E-Commerce, digitale Zwillinge und Trainingssimulationen. Als umfassende Engine ist sie größer als eine minimalistische Bibliothek wie three.js und bietet keinen vollwertigen Desktop-Editor wie native Game-Engines.",
+      "keywords": [
+        "3D-Engine",
+        "webgl",
+        "webgpu",
+        "Game-Engine",
+        "webxr",
+        "typescript"
+      ],
+      "rationale": "Web-3D-Engine mit allem Drum und Dran, von Physik über XR bis zu Werkzeugen; eine gute zusätzliche Option, überschneidet sich aber deutlich mit dem bereits gelisteten three.js."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2013-06-27",
+      "archived": false,
+      "openIssuesCount": 48,
+      "stargazersCount": 26603,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A batteries-included web 3D engine with physics, XR and tooling; a good additional option, though it overlaps substantially with three.js already in the catalog."
+    },
+    "flag": "ok"
+  }
+}

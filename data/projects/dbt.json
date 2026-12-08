@@ -1,0 +1,117 @@
+{
+  "name": "dbt",
+  "slug": "dbt",
+  "description": "Data transformation framework where analysts and engineers build warehouse models as SQL select statements with tests, docs and version control. This repo (formerly dbt-core) holds dbt v2.0, a Rust rewrite shipped as one binary; v1 lives on a branch.",
+  "repository": "https://github.com/dbt-labs/dbt",
+  "website": "https://www.getdbt.com",
+  "documentation": "https://docs.getdbt.com/docs/introduction",
+  "categories": [
+    "analytics",
+    "database"
+  ],
+  "keywords": [
+    "data transformation",
+    "sql",
+    "analytics engineering",
+    "data warehouse",
+    "elt",
+    "data modeling"
+  ],
+  "longDescription": "dbt brings software engineering practices to analytics work. Users write models as SQL select statements, optionally templated with Jinja, and dbt turns them into tables and views in a data warehouse, ordering runs by the dependency graph inferred from references between models. Tests, documentation and lineage live alongside the code, so transformations can be reviewed, versioned and deployed like application code. The repository's main branch now holds dbt v2.0, a ground-up rewrite in Rust, while v1 Python development continues on the 1.latest branch.\n\nv2.0 targets large projects with much faster parsing and compilation, a stricter language specification that catches errors at parse time, Parquet artifacts next to the familiar JSON ones, a rebuilt local docs site, and a self-contained binary with no Python runtime to manage. It is used to build staging and mart layers in ELT pipelines on warehouses such as Snowflake, BigQuery, Databricks and Redshift. The source here is Apache-2.0, but dbt Labs' official binary adds customizations under a proprietary dbt product license, and the hosted dbt platform is commercial.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "pypi": [
+      "dbt-core"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "분석가와 엔지니어가 테스트, 문서화, 버전 관리를 갖춘 SQL select 문으로 데이터 웨어하우스 모델을 만드는 데이터 변환 프레임워크입니다. 이 저장소(구 dbt-core)에는 단일 바이너리로 배포되는 Rust 재작성판 dbt v2.0이 있고, v1은 별도 브랜치에 있습니다.",
+      "longDescription": "dbt는 소프트웨어 엔지니어링의 관행을 분석 업무에 도입합니다. 사용자는 필요에 따라 Jinja 템플릿을 곁들인 SQL select 문으로 모델을 작성하고, dbt는 모델 간 참조에서 추론한 의존성 그래프 순서대로 이를 데이터 웨어하우스의 테이블과 뷰로 만듭니다. 테스트, 문서, 리니지가 코드와 함께 관리되므로 데이터 변환 로직을 애플리케이션 코드처럼 리뷰하고 버전 관리하고 배포할 수 있습니다. 저장소의 main 브랜치에는 이제 Rust로 처음부터 다시 작성한 dbt v2.0이 있으며, v1 Python 버전 개발은 1.latest 브랜치에서 이어집니다.\n\nv2.0은 대규모 프로젝트를 겨냥해 파싱과 컴파일 속도를 크게 높였고, 파싱 단계에서 오류를 잡아내는 더 엄격한 언어 명세, 기존 JSON과 함께 제공되는 Parquet 아티팩트, 새로 만든 로컬 문서 사이트, Python 런타임 관리가 필요 없는 독립 실행형 바이너리를 제공합니다. Snowflake, BigQuery, Databricks, Redshift 같은 웨어하우스에서 ELT 파이프라인의 스테이징 및 마트 계층을 만드는 데 쓰입니다. 이 저장소의 소스는 Apache-2.0이지만, dbt Labs의 공식 바이너리에는 독점 dbt 제품 라이선스가 적용되는 맞춤 기능이 추가되어 있고, 호스팅형 dbt 플랫폼은 상용 서비스입니다.",
+      "keywords": [
+        "데이터 변환",
+        "sql",
+        "분석 엔지니어링",
+        "데이터 웨어하우스",
+        "elt",
+        "데이터 모델링"
+      ],
+      "rationale": "분석 엔지니어링에서 SQL 기반 데이터 변환의 사실상 표준으로, 카탈로그에 이에 상응하는 프로젝트가 없습니다."
+    },
+    "ja": {
+      "description": "アナリストやエンジニアが、テスト・ドキュメント・バージョン管理を備えた SQL の select 文でデータウェアハウスのモデルを構築するデータ変換フレームワークです。このリポジトリ(旧 dbt-core)には単一バイナリで配布される Rust 製の dbt v2.0 があり、v1 は別ブランチにあります。",
+      "longDescription": "dbt はソフトウェアエンジニアリングの手法を分析業務に持ち込みます。ユーザーは必要に応じて Jinja でテンプレート化した SQL の select 文としてモデルを書き、dbt はモデル間の参照から推論した依存グラフの順にそれらをデータウェアハウスのテーブルやビューとして構築します。テスト、ドキュメント、リネージがコードと一緒に管理されるため、データ変換をアプリケーションコードと同じようにレビュー、バージョン管理、デプロイできます。リポジトリの main ブランチには現在、Rust でゼロから書き直された dbt v2.0 が置かれており、v1 の Python 実装の開発は 1.latest ブランチで続いています。\n\nv2.0 は大規模プロジェクトを意識しており、パースとコンパイルの大幅な高速化、パース時にエラーを検出する厳密な言語仕様、従来の JSON に加えた Parquet 形式のアーティファクト、作り直されたローカルドキュメントサイト、Python ランタイムの管理が不要な自己完結型バイナリを備えています。Snowflake、BigQuery、Databricks、Redshift などのウェアハウス上で、ELT パイプラインのステージング層やマート層を構築するのに使われます。このリポジトリのソースは Apache-2.0 ですが、dbt Labs の公式バイナリには独自の dbt 製品ライセンスによるカスタマイズが加わっており、ホスト型の dbt プラットフォームは商用サービスです。",
+      "keywords": [
+        "データ変換",
+        "sql",
+        "アナリティクスエンジニアリング",
+        "データウェアハウス",
+        "elt",
+        "データモデリング"
+      ],
+      "rationale": "アナリティクスエンジニアリングにおける SQL ベースのデータ変換の事実上の標準で、カタログに同等のプロジェクトはありません。"
+    },
+    "zh-CN": {
+      "description": "数据转换框架，分析师和工程师用 SQL select 语句构建数据仓库模型，并配有测试、文档和版本控制。本仓库（原 dbt-core）存放以单一二进制分发、用 Rust 重写的 dbt v2.0，v1 则位于单独分支。",
+      "longDescription": "dbt 把软件工程实践带入数据分析工作。用户以 SQL select 语句编写模型（可选用 Jinja 模板），dbt 根据模型之间的引用推断依赖图，并按顺序把它们构建成数据仓库中的表和视图。测试、文档和数据血缘与代码放在一起，因此数据转换可以像应用代码一样被评审、版本化和部署。仓库的 main 分支现在存放的是用 Rust 从头重写的 dbt v2.0，而 v1 的 Python 实现则在 1.latest 分支上继续开发。\n\nv2.0 面向大型项目，大幅提升了解析和编译速度，采用在解析阶段即可发现错误的更严格语言规范，在原有 JSON 之外生成 Parquet 格式的产物，重建了本地文档站点，并以无需管理 Python 运行时的独立二进制文件发布。它常用于在 Snowflake、BigQuery、Databricks、Redshift 等数据仓库上构建 ELT 流水线中的 staging 层和 mart 层。本仓库源码采用 Apache-2.0 许可，但 dbt Labs 官方发布的二进制包含受专有 dbt 产品许可约束的定制内容，托管的 dbt 平台则是商业服务。",
+      "keywords": [
+        "数据转换",
+        "sql",
+        "分析工程",
+        "数据仓库",
+        "elt",
+        "数据建模"
+      ],
+      "rationale": "分析工程领域基于 SQL 的数据转换的事实标准，目录中没有同类项目。"
+    },
+    "es": {
+      "description": "Framework de transformación de datos: analistas e ingenieros crean modelos del warehouse como sentencias SQL select con tests, documentación y control de versiones. Este repo (antes dbt-core) aloja dbt v2.0, reescrito en Rust como un único binario; v1 sigue en otra rama.",
+      "longDescription": "dbt lleva las prácticas de ingeniería de software al trabajo analítico. Los usuarios escriben modelos como sentencias SQL select, opcionalmente con plantillas Jinja, y dbt los convierte en tablas y vistas del data warehouse, ordenando las ejecuciones según el grafo de dependencias que infiere de las referencias entre modelos. Los tests, la documentación y el linaje viven junto al código, de modo que las transformaciones se revisan, versionan y despliegan como código de aplicación. La rama principal del repositorio contiene ahora dbt v2.0, una reescritura completa en Rust, mientras que el desarrollo de la versión 1 en Python continúa en la rama 1.latest.\n\nLa versión 2.0 está pensada para proyectos grandes: análisis y compilación mucho más rápidos, una especificación del lenguaje más estricta que detecta errores al analizar, artefactos Parquet junto a los JSON de siempre, un sitio de documentación local renovado y un binario autocontenido sin entorno de Python que gestionar. Se usa para construir capas de staging y marts en pipelines ELT sobre warehouses como Snowflake, BigQuery, Databricks o Redshift. El código de este repositorio es Apache-2.0, pero el binario oficial de dbt Labs añade personalizaciones bajo una licencia de producto propietaria, y la plataforma dbt alojada es comercial.",
+      "keywords": [
+        "transformación de datos",
+        "sql",
+        "ingeniería analítica",
+        "data warehouse",
+        "elt",
+        "modelado de datos"
+      ],
+      "rationale": "El estándar de facto para la transformación de datos basada en SQL en ingeniería analítica, sin equivalente en el catálogo."
+    },
+    "de": {
+      "description": "Datentransformations-Framework: Analysten und Engineers bauen Warehouse-Modelle als SQL-Selects mit Tests, Doku und Versionskontrolle. Dieses Repo (früher dbt-core) enthält dbt v2.0, eine Rust-Neuentwicklung als einzelnes Binary; v1 liegt auf einem eigenen Branch.",
+      "longDescription": "dbt überträgt Praktiken der Softwareentwicklung auf die Analytics-Arbeit. Modelle werden als SQL-Select-Statements geschrieben, optional mit Jinja-Templates, und dbt baut daraus Tabellen und Views im Data Warehouse – in der Reihenfolge des Abhängigkeitsgraphen, den es aus den Verweisen zwischen Modellen ableitet. Tests, Dokumentation und Lineage liegen neben dem Code, sodass Transformationen wie Anwendungscode reviewt, versioniert und ausgerollt werden können. Der Hauptbranch des Repositorys enthält inzwischen dbt v2.0, eine komplette Neuentwicklung in Rust; die Python-basierte Version 1 wird auf dem Branch 1.latest weiterentwickelt.\n\nVersion 2.0 zielt auf große Projekte: deutlich schnelleres Parsen und Kompilieren, eine strengere Sprachspezifikation, die Fehler schon beim Parsen erkennt, Parquet-Artefakte neben den bekannten JSON-Dateien, eine neu gebaute lokale Dokumentationsseite und ein eigenständiges Binary ohne zu verwaltende Python-Laufzeit. Eingesetzt wird dbt für Staging- und Mart-Schichten in ELT-Pipelines auf Warehouses wie Snowflake, BigQuery, Databricks und Redshift. Der Quellcode hier steht unter Apache-2.0, das offizielle Binary von dbt Labs enthält jedoch Anpassungen unter einer proprietären dbt-Produktlizenz, und die gehostete dbt-Plattform ist kommerziell.",
+      "keywords": [
+        "Datentransformation",
+        "sql",
+        "Analytics Engineering",
+        "Data Warehouse",
+        "elt",
+        "Datenmodellierung"
+      ],
+      "rationale": "Der De-facto-Standard für SQL-basierte Datentransformation im Analytics Engineering, ohne Gegenstück im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2016-03-10",
+      "archived": false,
+      "openIssuesCount": 2046,
+      "stargazersCount": 14262,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The de facto standard for SQL-based data transformation in analytics engineering, with no equivalent in the catalog."
+    },
+    "flag": "ok"
+  }
+}

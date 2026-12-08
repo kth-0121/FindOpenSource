@@ -1,0 +1,117 @@
+{
+  "name": "NumPy",
+  "slug": "numpy",
+  "description": "The fundamental array-computing package for Python, providing a fast N-dimensional array type, vectorized math, linear algebra, random numbers and FFTs. The base layer for scientists, engineers and nearly every Python data and machine learning library.",
+  "repository": "https://github.com/numpy/numpy",
+  "website": "https://numpy.org",
+  "documentation": "https://numpy.org/doc/stable/",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "python",
+    "arrays",
+    "scientific computing",
+    "linear algebra",
+    "numerical computing",
+    "vectorization"
+  ],
+  "longDescription": "NumPy provides the ndarray, a typed N-dimensional array whose operations are implemented in compiled C, letting Python code process large numeric datasets without slow element-by-element loops. Its array model became the shared foundation of scientific Python: pandas, SciPy, scikit-learn, Matplotlib and many deep-learning tools either build on it or interoperate with it through the array protocols it defined.\n\nThe library offers broadcasting rules for combining arrays of different shapes, a large set of universal functions for element-wise math, linear algebra routines backed by BLAS and LAPACK, random number generation, Fourier transforms, and a C API for writing extensions. It is used directly for numerical simulation, signal and image processing and data preprocessing, and indirectly by almost every Python analytics stack. NumPy targets in-memory computation on the CPU; GPU execution or arrays larger than memory require companion libraries such as CuPy, JAX or Dask.",
+  "languages": [
+    "Python",
+    "C"
+  ],
+  "packages": {
+    "pypi": [
+      "numpy"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Python 배열 연산의 기본 패키지로, 빠른 N차원 배열 타입과 벡터화된 수학 연산, 선형대수, 난수 생성, FFT를 제공합니다. 과학자와 엔지니어, 그리고 거의 모든 Python 데이터·머신러닝 라이브러리의 토대입니다.",
+      "longDescription": "NumPy는 컴파일된 C 코드로 연산이 구현된 타입 지정 N차원 배열인 ndarray를 제공합니다. 이를 통해 Python 코드에서도 원소 하나하나를 도는 느린 루프 없이 대규모 수치 데이터를 처리할 수 있습니다. NumPy의 배열 모델은 과학 계산용 Python의 공통 기반이 되었고, pandas, SciPy, scikit-learn, Matplotlib과 많은 딥러닝 도구가 NumPy 위에 만들어졌거나 NumPy가 정의한 배열 프로토콜로 상호 운용됩니다.\n\n모양이 다른 배열을 결합하는 브로드캐스팅 규칙, 원소별 연산을 위한 방대한 유니버설 함수, BLAS와 LAPACK 기반의 선형대수 루틴, 난수 생성, 푸리에 변환, 확장 모듈 작성을 위한 C API를 제공합니다. 수치 시뮬레이션, 신호·이미지 처리, 데이터 전처리에 직접 쓰이고, 거의 모든 Python 분석 스택에서 간접적으로 쓰입니다. NumPy는 CPU에서의 인메모리 연산을 대상으로 하므로, GPU 실행이나 메모리보다 큰 배열을 다루려면 CuPy, JAX, Dask 같은 보조 라이브러리가 필요합니다.",
+      "keywords": [
+        "python",
+        "배열",
+        "과학 계산",
+        "선형대수",
+        "수치 계산",
+        "벡터화"
+      ],
+      "rationale": "Python 데이터·머신러닝 생태계 거의 전체를 떠받치는 기초 수치 배열 라이브러리로, 핵심 대표 프로젝트입니다."
+    },
+    "ja": {
+      "description": "Python における配列計算の基盤パッケージで、高速な N 次元配列型、ベクトル化された数値演算、線形代数、乱数、FFT を提供します。科学者やエンジニア、そしてほぼすべての Python データ・機械学習ライブラリの土台です。",
+      "longDescription": "NumPy は、演算がコンパイル済みの C で実装された型付き N 次元配列 ndarray を提供します。これにより Python のコードでも、要素ごとの遅いループを書かずに大量の数値データを処理できます。その配列モデルは科学技術計算向け Python の共通基盤となり、pandas、SciPy、scikit-learn、Matplotlib や多くのディープラーニングツールが NumPy の上に構築されるか、NumPy が定めた配列プロトコルを通じて連携しています。\n\n形状の異なる配列を組み合わせるブロードキャスト規則、要素ごとの演算を行う豊富なユニバーサル関数、BLAS と LAPACK を利用した線形代数ルーチン、乱数生成、フーリエ変換、拡張を書くための C API を備えています。数値シミュレーション、信号処理や画像処理、データ前処理で直接使われるほか、ほぼすべての Python 分析スタックの内部で間接的に使われています。NumPy は CPU 上のインメモリ計算を対象としているため、GPU での実行やメモリを超える配列には CuPy、JAX、Dask などの補完ライブラリが必要です。",
+      "keywords": [
+        "python",
+        "配列",
+        "科学技術計算",
+        "線形代数",
+        "数値計算",
+        "ベクトル化"
+      ],
+      "rationale": "Python のデータ・機械学習エコシステムのほぼ全体を支える基礎的な数値配列ライブラリで、中心的な代表プロジェクトです。"
+    },
+    "zh-CN": {
+      "description": "Python 数组计算的基础包，提供高速的 N 维数组类型、向量化数学运算、线性代数、随机数和 FFT，是科学家、工程师以及几乎所有 Python 数据与机器学习库的底层基础。",
+      "longDescription": "NumPy 提供 ndarray——一种带类型的 N 维数组，其运算由编译后的 C 代码实现，让 Python 代码无需逐元素的低效循环即可处理大规模数值数据。它的数组模型成为科学 Python 的共同基础：pandas、SciPy、scikit-learn、Matplotlib 以及许多深度学习工具，要么直接构建在 NumPy 之上，要么通过它定义的数组协议与之互通。\n\n该库提供用于组合不同形状数组的广播规则、大量逐元素运算的通用函数、基于 BLAS 和 LAPACK 的线性代数例程、随机数生成、傅里叶变换，以及用于编写扩展的 C API。它被直接用于数值模拟、信号与图像处理和数据预处理，也间接支撑着几乎所有 Python 分析技术栈。NumPy 面向 CPU 上的内存内计算；如需 GPU 执行或处理超出内存的数组，需要借助 CuPy、JAX 或 Dask 等配套库。",
+      "keywords": [
+        "python",
+        "数组",
+        "科学计算",
+        "线性代数",
+        "数值计算",
+        "向量化"
+      ],
+      "rationale": "几乎整个 Python 数据与机器学习生态都依赖的基础数值数组库，是核心代表项目。"
+    },
+    "es": {
+      "description": "El paquete fundamental de cálculo con arrays en Python: un tipo de array N-dimensional rápido, matemáticas vectorizadas, álgebra lineal, números aleatorios y FFT. La base para científicos, ingenieros y casi todas las bibliotecas de datos y aprendizaje automático de Python.",
+      "longDescription": "NumPy proporciona el ndarray, un array N-dimensional con tipo cuyas operaciones están implementadas en C compilado, lo que permite a código Python procesar grandes volúmenes de datos numéricos sin lentos bucles elemento a elemento. Su modelo de arrays se convirtió en la base común del Python científico: pandas, SciPy, scikit-learn, Matplotlib y muchas herramientas de deep learning se construyen sobre él o interoperan con él mediante los protocolos de arrays que definió.\n\nLa biblioteca ofrece reglas de broadcasting para combinar arrays de distintas formas, un amplio conjunto de funciones universales para operaciones elemento a elemento, rutinas de álgebra lineal respaldadas por BLAS y LAPACK, generación de números aleatorios, transformadas de Fourier y una API en C para escribir extensiones. Se usa directamente en simulación numérica, procesamiento de señales e imágenes y preprocesamiento de datos, e indirectamente en casi cualquier stack analítico de Python. NumPy está pensado para cálculo en memoria en la CPU; la ejecución en GPU o los arrays más grandes que la memoria requieren bibliotecas complementarias como CuPy, JAX o Dask.",
+      "keywords": [
+        "python",
+        "arrays",
+        "computación científica",
+        "álgebra lineal",
+        "cálculo numérico",
+        "vectorización"
+      ],
+      "rationale": "La biblioteca de arrays numéricos sobre la que descansa casi todo el ecosistema de datos y ML de Python; un proyecto representativo esencial."
+    },
+    "de": {
+      "description": "Das grundlegende Paket für Array-Berechnungen in Python mit schnellem N-dimensionalem Array-Typ, vektorisierter Mathematik, linearer Algebra, Zufallszahlen und FFTs. Die Basis für Forschende, Ingenieure und fast jede Python-Bibliothek für Daten und Machine Learning.",
+      "longDescription": "NumPy stellt das ndarray bereit, ein typisiertes N-dimensionales Array, dessen Operationen in kompiliertem C implementiert sind. So kann Python-Code große numerische Datenmengen ohne langsame Schleifen über einzelne Elemente verarbeiten. Das Array-Modell wurde zur gemeinsamen Grundlage des wissenschaftlichen Python: pandas, SciPy, scikit-learn, Matplotlib und viele Deep-Learning-Werkzeuge bauen darauf auf oder arbeiten über die von NumPy definierten Array-Protokolle damit zusammen.\n\nDie Bibliothek bietet Broadcasting-Regeln zum Kombinieren unterschiedlich geformter Arrays, eine große Sammlung universeller Funktionen für elementweise Mathematik, auf BLAS und LAPACK gestützte Routinen der linearen Algebra, Zufallszahlengenerierung, Fourier-Transformationen und eine C-API für Erweiterungen. Direkt genutzt wird sie für numerische Simulation, Signal- und Bildverarbeitung sowie Datenvorverarbeitung, indirekt von nahezu jedem Python-Analytics-Stack. NumPy zielt auf Berechnungen im Arbeitsspeicher auf der CPU; GPU-Ausführung oder Arrays, die größer als der Speicher sind, erfordern Begleitbibliotheken wie CuPy, JAX oder Dask.",
+      "keywords": [
+        "python",
+        "Arrays",
+        "wissenschaftliches Rechnen",
+        "lineare Algebra",
+        "numerisches Rechnen",
+        "Vektorisierung"
+      ],
+      "rationale": "Die grundlegende numerische Array-Bibliothek unter nahezu dem gesamten Python-Daten- und ML-Ökosystem; ein zentrales Referenzprojekt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2010-09-13",
+      "archived": false,
+      "openIssuesCount": 2267,
+      "stargazersCount": 33663,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The foundational numerical array library underneath nearly the entire Python data and ML ecosystem; a core representative project."
+    },
+    "flag": "ok"
+  }
+}

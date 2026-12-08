@@ -1,0 +1,111 @@
+{
+  "name": "frp",
+  "slug": "frp",
+  "description": "Fast reverse proxy that exposes a local server behind NAT or a firewall to the internet through a server you control. For developers and self-hosters who need self-hosted tunneling for TCP, UDP, HTTP and HTTPS services instead of a hosted tunnel provider.",
+  "repository": "https://github.com/fatedier/frp",
+  "website": "https://gofrp.org/en/",
+  "documentation": "https://gofrp.org/en/docs/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "reverse proxy",
+    "tunneling",
+    "nat traversal",
+    "port forwarding",
+    "self-hosted",
+    "networking"
+  ],
+  "longDescription": "frp solves a common problem: a service runs on a machine inside a home or office network with no public IP, and you need to reach it from outside. You run the frps server on a host with a public address and the frpc client next to the private service; the client opens an outbound connection, and frps forwards incoming traffic for configured ports or domains back through it. It works much like hosted tunnel services, except the relay server is your own.\n\nIt can proxy TCP, UDP, HTTP and HTTPS, route several web services by custom domain or subdomain on shared ports, expose services privately so only another frpc can reach them, and try direct peer-to-peer connections in its XTCP mode. Configuration lives in TOML, YAML or JSON files, with token or OIDC client authentication, TLS, compression, bandwidth limits, load balancing, health checks, a server dashboard and Prometheus metrics. It is a networking tool rather than a security product: putting a service on the internet with frp still means hardening that service and its authentication yourself.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "NAT나 방화벽 뒤에 있는 로컬 서버를 직접 관리하는 서버를 거쳐 인터넷에 노출하는 빠른 리버스 프록시입니다. 호스팅형 터널 서비스 대신 TCP, UDP, HTTP, HTTPS 서비스를 위한 셀프 호스팅 터널이 필요한 개발자와 셀프 호스터를 위한 도구입니다.",
+      "longDescription": "frp는 흔한 문제를 해결합니다. 공인 IP가 없는 집이나 사무실 네트워크 안의 기기에서 서비스가 돌고 있는데, 이를 외부에서 접속해야 하는 경우입니다. 공인 주소가 있는 호스트에서 frps 서버를, 사설 서비스 옆에서 frpc 클라이언트를 실행하면 클라이언트가 바깥으로 연결을 맺고, frps는 설정된 포트나 도메인으로 들어온 트래픽을 그 연결을 통해 되돌려 보냅니다. 호스팅형 터널 서비스와 비슷하게 동작하지만 중계 서버가 내 것이라는 점이 다릅니다.\n\nTCP, UDP, HTTP, HTTPS를 프록시할 수 있고, 여러 웹 서비스를 공유 포트에서 커스텀 도메인이나 서브도메인으로 라우팅하며, 다른 frpc만 접근할 수 있도록 서비스를 비공개로 노출하거나 XTCP 모드로 P2P 직접 연결을 시도할 수도 있습니다. 설정은 TOML, YAML, JSON 파일로 작성하며 토큰 또는 OIDC 클라이언트 인증, TLS, 압축, 대역폭 제한, 로드 밸런싱, 헬스 체크, 서버 대시보드, Prometheus 메트릭을 지원합니다. 다만 보안 제품이 아니라 네트워킹 도구이므로, frp로 서비스를 인터넷에 공개한다면 그 서비스의 보안과 인증은 직접 강화해야 합니다.",
+      "keywords": [
+        "리버스 프록시",
+        "터널링",
+        "nat 통과",
+        "포트 포워딩",
+        "셀프 호스팅",
+        "네트워킹"
+      ],
+      "rationale": "가장 널리 쓰이는 셀프 호스팅 터널링 도구로, 카탈로그에 이에 대응하는 프로젝트가 없어 셀프 호스팅 네트워킹 영역을 실질적으로 넓혀 줍니다."
+    },
+    "ja": {
+      "description": "NAT やファイアウォールの内側にあるローカルサーバーを、自分で管理するサーバー経由でインターネットに公開する高速なリバースプロキシです。ホスト型のトンネルサービスではなく、TCP、UDP、HTTP、HTTPS のサービス向けにセルフホストのトンネルが必要な開発者やセルフホスター向けです。",
+      "longDescription": "frp はよくある問題を解決します。グローバル IP のない自宅やオフィスのネットワーク内のマシンでサービスが動いていて、それに外部からアクセスしたい、という場面です。グローバルアドレスを持つホストで frps サーバーを、プライベートなサービスの隣で frpc クライアントを動かすと、クライアントが外向きの接続を張り、frps は設定したポートやドメインに届いたトラフィックをその接続経由で転送します。ホスト型のトンネルサービスに似ていますが、中継サーバーが自分のものである点が違います。\n\nTCP、UDP、HTTP、HTTPS をプロキシでき、複数の Web サービスを共有ポート上でカスタムドメインやサブドメインごとに振り分けたり、別の frpc からしか届かないようにサービスを非公開で公開したり、XTCP モードでピアツーピアの直接接続を試したりできます。設定は TOML、YAML、JSON のファイルで書き、トークンや OIDC によるクライアント認証、TLS、圧縮、帯域制限、負荷分散、ヘルスチェック、サーバーダッシュボード、Prometheus メトリクスに対応しています。あくまでネットワーキングツールでありセキュリティ製品ではないため、frp でサービスをインターネットに出すなら、そのサービス自体の堅牢化や認証は自分で行う必要があります。",
+      "keywords": [
+        "リバースプロキシ",
+        "トンネリング",
+        "nat 越え",
+        "ポートフォワーディング",
+        "セルフホスト",
+        "ネットワーキング"
+      ],
+      "rationale": "最も広く使われているセルフホスト型のトンネリングツールで、カタログに相当するプロジェクトがなく、セルフホストのネットワーキング領域を実質的に広げてくれます。"
+    },
+    "zh-CN": {
+      "description": "一款高性能反向代理，可通过你自己掌控的服务器，把位于 NAT 或防火墙之后的本地服务暴露到互联网。适合需要为 TCP、UDP、HTTP、HTTPS 服务搭建自托管内网穿透、而不想依赖托管隧道服务的开发者和自托管用户。",
+      "longDescription": "frp 解决的是一个常见问题：服务运行在家庭或办公网络中一台没有公网 IP 的机器上，而你需要从外部访问它。在有公网地址的主机上运行 frps 服务端，在内网服务旁运行 frpc 客户端；客户端主动向外建立连接，frps 再把发往指定端口或域名的流量经由这条连接转发回去。它的工作方式类似托管隧道服务，区别在于中转服务器是你自己的。\n\n它可以代理 TCP、UDP、HTTP 和 HTTPS，在共享端口上按自定义域名或子域名路由多个 Web 服务，以私密方式暴露服务使其只能被另一个 frpc 访问，还能通过 XTCP 模式尝试点对点直连。配置写在 TOML、YAML 或 JSON 文件中，支持 Token 或 OIDC 客户端认证、TLS、压缩、带宽限制、负载均衡、健康检查、服务端仪表盘和 Prometheus 指标。它是网络工具而不是安全产品：用 frp 把服务暴露到公网，仍需自行加固该服务及其认证。",
+      "keywords": [
+        "反向代理",
+        "内网穿透",
+        "nat 穿透",
+        "端口转发",
+        "自托管",
+        "网络"
+      ],
+      "rationale": "最流行的自托管内网穿透工具，目录中没有同类项目，切实扩展了自托管网络方面的覆盖。"
+    },
+    "es": {
+      "description": "Proxy inverso rápido que expone a internet un servidor local tras NAT o cortafuegos a través de un servidor que tú controlas. Para desarrolladores y quienes autoalojan servicios y necesitan túneles propios para TCP, UDP, HTTP y HTTPS en vez de un proveedor alojado.",
+      "longDescription": "frp resuelve un problema habitual: un servicio corre en una máquina dentro de la red de casa o de la oficina, sin IP pública, y necesitas llegar a él desde fuera. Ejecutas el servidor frps en un equipo con dirección pública y el cliente frpc junto al servicio privado; el cliente abre una conexión saliente y frps reenvía por ella el tráfico entrante de los puertos o dominios configurados. Funciona de forma parecida a los servicios de túneles alojados, salvo que el servidor de relé es tuyo.\n\nPuede hacer de proxy para TCP, UDP, HTTP y HTTPS, enrutar varios servicios web por dominio o subdominio propio en puertos compartidos, exponer servicios de forma privada para que solo otro frpc pueda alcanzarlos e intentar conexiones directas de igual a igual con su modo XTCP. La configuración se escribe en archivos TOML, YAML o JSON, con autenticación de clientes por token u OIDC, TLS, compresión, límites de ancho de banda, balanceo de carga, comprobaciones de salud, un panel del servidor y métricas de Prometheus. Es una herramienta de red, no un producto de seguridad: publicar un servicio en internet con frp sigue exigiendo que endurezcas ese servicio y su autenticación por tu cuenta.",
+      "keywords": [
+        "proxy inverso",
+        "túneles",
+        "atravesado de nat",
+        "redirección de puertos",
+        "autoalojado",
+        "redes"
+      ],
+      "rationale": "La herramienta de túneles autoalojados más utilizada; no tiene equivalente en el catálogo y amplía de forma real la cobertura de redes autoalojadas."
+    },
+    "de": {
+      "description": "Schneller Reverse Proxy, der einen lokalen Server hinter NAT oder Firewall über einen selbst kontrollierten Server im Internet erreichbar macht. Für Entwickler und Self-Hoster, die eigene Tunnel für TCP, UDP, HTTP und HTTPS statt eines gehosteten Anbieters brauchen.",
+      "longDescription": "frp löst ein verbreitetes Problem: Ein Dienst läuft auf einem Rechner im Heim- oder Büronetz ohne öffentliche IP, soll aber von außen erreichbar sein. Auf einem Host mit öffentlicher Adresse läuft der Server frps, neben dem privaten Dienst der Client frpc. Der Client baut eine ausgehende Verbindung auf, und frps leitet eingehenden Verkehr für konfigurierte Ports oder Domains darüber zurück. Das funktioniert ähnlich wie gehostete Tunneldienste, nur dass der Relay-Server einem selbst gehört.\n\nEs kann TCP, UDP, HTTP und HTTPS weiterleiten, mehrere Webdienste über eigene Domains oder Subdomains auf gemeinsamen Ports routen, Dienste privat freigeben, sodass nur ein anderer frpc sie erreicht, und im XTCP-Modus direkte Peer-to-Peer-Verbindungen versuchen. Konfiguriert wird über TOML-, YAML- oder JSON-Dateien, mit Client-Authentifizierung per Token oder OIDC, TLS, Kompression, Bandbreitenlimits, Lastverteilung, Health-Checks, einem Server-Dashboard und Prometheus-Metriken. Es ist ein Netzwerkwerkzeug, kein Sicherheitsprodukt: Wer einen Dienst mit frp ins Internet stellt, muss diesen Dienst und seine Authentifizierung weiterhin selbst absichern.",
+      "keywords": [
+        "Reverse Proxy",
+        "Tunneling",
+        "NAT-Traversal",
+        "Portweiterleitung",
+        "Self-Hosting",
+        "Netzwerk"
+      ],
+      "rationale": "Das meistgenutzte Werkzeug für selbst gehostete Tunnel; im Katalog gibt es kein Gegenstück, es erweitert den Bereich selbst gehosteter Netzwerke spürbar."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-01",
+      "repoCreatedAt": "2015-12-21",
+      "archived": false,
+      "openIssuesCount": 48,
+      "stargazersCount": 111060,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used self-hosted tunneling tool; nothing equivalent exists in the catalog, so it meaningfully extends coverage of self-hosted networking."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Headscale",
+  "slug": "headscale",
+  "description": "Open source, self-hosted implementation of the Tailscale coordination server. For self-hosters, homelabs and small organizations that want a WireGuard mesh network with the official Tailscale clients but without depending on Tailscale's hosted control plane.",
+  "repository": "https://github.com/juanfont/headscale",
+  "website": "https://headscale.net",
+  "documentation": "https://headscale.net/stable/",
+  "categories": [
+    "devops",
+    "authentication"
+  ],
+  "keywords": [
+    "tailscale",
+    "wireguard",
+    "vpn",
+    "mesh network",
+    "self-hosted",
+    "control server"
+  ],
+  "longDescription": "Headscale replaces the one piece of Tailscale that is not open source: the coordination server that exchanges WireGuard public keys between nodes, hands out IP addresses, applies access rules and distributes advertised routes. With Headscale running on your own machine, the standard Tailscale clients on Linux, macOS, Windows, iOS and Android can join a private mesh network that you control end to end, with no account at Tailscale's hosted service.\n\nIt supports pre-auth keys, OpenID Connect login, ACL policies, subnet routers and exit nodes, MagicDNS-style DNS settings, and an optional embedded DERP relay for peers that cannot connect directly. It is managed through a CLI and a gRPC/REST API, with community-built web interfaces available separately. The project deliberately keeps a narrow scope: it serves a single tailnet aimed at personal use or small organizations, and it trails the commercial service on some newer features, so larger multi-team deployments usually need to evaluate those gaps first.",
+  "languages": [
+    "Go"
+  ],
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Tailscale 조정(coordination) 서버를 오픈소스로 직접 구현해 셀프 호스팅할 수 있게 한 프로젝트입니다. Tailscale의 호스팅 컨트롤 플레인에 의존하지 않고 공식 Tailscale 클라이언트로 WireGuard 메시 네트워크를 구성하려는 셀프 호스터, 홈랩, 소규모 조직을 위한 도구입니다.",
+      "longDescription": "Headscale은 Tailscale에서 유일하게 오픈소스가 아닌 부분, 즉 노드 간 WireGuard 공개 키를 교환하고 IP 주소를 할당하며 접근 규칙을 적용하고 광고된 라우트를 배포하는 조정 서버를 대체합니다. 직접 운영하는 서버에서 Headscale을 실행하면 Linux, macOS, Windows, iOS, Android용 표준 Tailscale 클라이언트가 Tailscale 호스팅 서비스 계정 없이도 처음부터 끝까지 내가 통제하는 프라이빗 메시 네트워크에 참여할 수 있습니다.\n\n사전 인증 키, OpenID Connect 로그인, ACL 정책, 서브넷 라우터와 출구 노드, MagicDNS 방식의 DNS 설정, 그리고 직접 연결이 어려운 피어를 위한 내장 DERP 릴레이(선택)를 지원합니다. CLI와 gRPC/REST API로 관리하며, 커뮤니티가 만든 웹 UI는 별도로 쓸 수 있습니다. 프로젝트는 의도적으로 범위를 좁게 유지해 개인이나 소규모 조직용 단일 tailnet만 다루고, 상용 서비스의 일부 최신 기능은 뒤따라가는 상태이므로 여러 팀이 쓰는 대규모 환경이라면 이런 차이를 먼저 검토하는 것이 좋습니다.",
+      "keywords": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "메시 네트워크",
+        "셀프 호스팅",
+        "컨트롤 서버"
+      ],
+      "rationale": "Tailscale 클라이언트를 그대로 쓰면서 컨트롤 플레인까지 직접 운영할 수 있는 사실상 유일한 오픈소스 선택지로, 셀프 호스팅 네트워킹 분야에서 독보적인 위치를 차지합니다."
+    },
+    "ja": {
+      "description": "Tailscale のコーディネーションサーバーをオープンソースで再実装し、セルフホストできるようにしたプロジェクトです。Tailscale のホスト型コントロールプレーンに頼らず、公式クライアントで WireGuard メッシュネットワークを組みたいセルフホスター、ホームラボ、小規模組織向けです。",
+      "longDescription": "Headscale は、Tailscale のなかで唯一オープンソースになっていない部分、つまりノード間で WireGuard の公開鍵を交換し、IP アドレスを割り当て、アクセスルールを適用し、広告されたルートを配布するコーディネーションサーバーを置き換えます。自分のマシンで Headscale を動かせば、Linux、macOS、Windows、iOS、Android の標準 Tailscale クライアントが、Tailscale のホスト型サービスのアカウントなしで、端から端まで自分で管理するプライベートなメッシュネットワークに参加できます。\n\n事前認証キー、OpenID Connect によるログイン、ACL ポリシー、サブネットルーターとエグジットノード、MagicDNS 風の DNS 設定、直接つながらないピアのための組み込み DERP リレー（任意）に対応しています。管理は CLI と gRPC/REST API で行い、コミュニティ製の Web UI も別途利用できます。プロジェクトは意図的にスコープを絞っており、個人や小規模組織向けの単一 tailnet だけを扱います。商用サービスの新しい機能には追いついていないものもあるため、複数チームで使う大規模環境では事前にその差を確認しておくべきです。",
+      "keywords": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "メッシュネットワーク",
+        "セルフホスト",
+        "コントロールサーバー"
+      ],
+      "rationale": "Tailscale クライアントをそのまま使いながらコントロールプレーンまで自前で運用できる、事実上唯一のオープンソースの選択肢で、セルフホスト型ネットワーキングのなかで独自の位置を占めています。"
+    },
+    "zh-CN": {
+      "description": "Tailscale 协调服务器的开源自托管实现。适合希望使用官方 Tailscale 客户端组建 WireGuard 网状网络、又不想依赖 Tailscale 托管控制平面的自托管用户、家庭实验室和小型组织。",
+      "longDescription": "Headscale 替代的是 Tailscale 中唯一没有开源的部分：协调服务器。它负责在节点之间交换 WireGuard 公钥、分配 IP 地址、执行访问规则并分发各节点通告的路由。在自己的机器上运行 Headscale 之后，Linux、macOS、Windows、iOS 和 Android 上的标准 Tailscale 客户端无需 Tailscale 托管服务的账号，就能加入一个完全由你掌控的私有网状网络。\n\n它支持预授权密钥、OpenID Connect 登录、ACL 策略、子网路由器和出口节点、类似 MagicDNS 的 DNS 设置，以及可选的内置 DERP 中继，供无法直连的节点使用。管理方式是 CLI 和 gRPC/REST API，社区另有现成的 Web 界面可选。项目刻意保持较窄的范围：只服务于单个 tailnet，面向个人或小型组织；对于商业服务的部分新功能也有所滞后，因此多团队的大规模部署最好先评估这些差距。",
+      "keywords": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "网状网络",
+        "自托管",
+        "控制服务器"
+      ],
+      "rationale": "在继续使用 Tailscale 客户端的同时自行运营控制平面，几乎只有这一个开源选择，在自托管网络领域地位独特。"
+    },
+    "es": {
+      "description": "Implementación abierta y autoalojada del servidor de coordinación de Tailscale. Para quienes autoalojan servicios, homelabs y organizaciones pequeñas que quieren una red mallada WireGuard con los clientes oficiales de Tailscale sin depender de su plano de control.",
+      "longDescription": "Headscale sustituye la única pieza de Tailscale que no es de código abierto: el servidor de coordinación que intercambia las claves públicas de WireGuard entre nodos, asigna direcciones IP, aplica las reglas de acceso y distribuye las rutas anunciadas. Con Headscale funcionando en tu propia máquina, los clientes estándar de Tailscale para Linux, macOS, Windows, iOS y Android pueden unirse a una red mallada privada que controlas de principio a fin, sin cuenta en el servicio alojado de Tailscale.\n\nAdmite claves de preautorización, inicio de sesión con OpenID Connect, políticas ACL, routers de subred y nodos de salida, ajustes de DNS al estilo MagicDNS y un relé DERP integrado opcional para los pares que no logran conectarse directamente. Se gestiona mediante una CLI y una API gRPC/REST, y la comunidad ofrece interfaces web por separado. El proyecto mantiene un alcance deliberadamente acotado: sirve una única tailnet pensada para uso personal u organizaciones pequeñas, y va por detrás del servicio comercial en algunas funciones recientes, así que los despliegues grandes con varios equipos conviene que evalúen esas carencias primero.",
+      "keywords": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "red mallada",
+        "autoalojado",
+        "servidor de control"
+      ],
+      "rationale": "Prácticamente la única opción de código abierto para operar uno mismo el plano de control manteniendo los clientes de Tailscale; ocupa un lugar propio dentro de las redes autoalojadas."
+    },
+    "de": {
+      "description": "Quelloffene, selbst gehostete Implementierung des Tailscale-Koordinationsservers. Für Self-Hoster, Homelabs und kleine Organisationen, die mit den offiziellen Tailscale-Clients ein WireGuard-Mesh-Netz betreiben wollen, ohne von Tailscales gehosteter Control Plane abzuhängen.",
+      "longDescription": "Headscale ersetzt das einzige Stück von Tailscale, das nicht quelloffen ist: den Koordinationsserver, der die öffentlichen WireGuard-Schlüssel zwischen den Knoten austauscht, IP-Adressen vergibt, Zugriffsregeln anwendet und angekündigte Routen verteilt. Läuft Headscale auf dem eigenen Rechner, können die regulären Tailscale-Clients für Linux, macOS, Windows, iOS und Android einem privaten Mesh-Netz beitreten, das man vollständig selbst kontrolliert, ganz ohne Konto beim gehosteten Tailscale-Dienst.\n\nUnterstützt werden Pre-Auth-Keys, Anmeldung per OpenID Connect, ACL-Richtlinien, Subnet-Router und Exit-Nodes, DNS-Einstellungen im Stil von MagicDNS sowie ein optional eingebautes DERP-Relay für Peers, die sich nicht direkt verbinden können. Verwaltet wird es über eine CLI und eine gRPC/REST-API; Weboberflächen aus der Community gibt es separat. Das Projekt hält seinen Umfang bewusst schmal: Es bedient ein einzelnes Tailnet für den privaten Einsatz oder kleine Organisationen und hinkt dem kommerziellen Dienst bei manchen neueren Funktionen hinterher. Größere Installationen mit mehreren Teams sollten diese Lücken daher vorher prüfen.",
+      "keywords": [
+        "tailscale",
+        "wireguard",
+        "vpn",
+        "Mesh-Netzwerk",
+        "Self-Hosting",
+        "Control-Server"
+      ],
+      "rationale": "Praktisch die einzige quelloffene Möglichkeit, mit den Tailscale-Clients auch die Control Plane selbst zu betreiben; damit hat es im Bereich selbst gehosteter Netzwerke eine eigene Rolle."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2020-06-21",
+      "archived": false,
+      "openIssuesCount": 82,
+      "stargazersCount": 46550,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Effectively the only open source way to run the control plane yourself while keeping the Tailscale clients; it fills a distinct niche in self-hosted networking."
+    },
+    "flag": "ok"
+  }
+}

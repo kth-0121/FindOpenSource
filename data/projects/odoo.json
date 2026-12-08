@@ -1,0 +1,113 @@
+{
+  "name": "Odoo",
+  "slug": "odoo",
+  "description": "Suite of integrated open source business apps covering CRM, accounting, inventory, sales, eCommerce, website building, HR and manufacturing. For small and mid-sized companies that want one modular ERP they can self-host and extend in Python.",
+  "repository": "https://github.com/odoo/odoo",
+  "website": "https://www.odoo.com",
+  "documentation": "https://www.odoo.com/documentation/master/",
+  "categories": [
+    "productivity",
+    "ecommerce"
+  ],
+  "keywords": [
+    "erp",
+    "crm",
+    "accounting",
+    "inventory management",
+    "ecommerce",
+    "business apps"
+  ],
+  "longDescription": "Odoo is a modular suite of web-based business applications that together form an ERP system. Each app, such as CRM, invoicing and accounting, inventory, purchasing, point of sale, project management, website builder, eCommerce, HR or manufacturing, can be installed on its own, and the apps share one database so that a sale, its stock movement and its invoice stay connected. The server is written in Python on PostgreSQL, with a JavaScript web client.\n\nA large module system and its own ORM make Odoo highly extensible, and thousands of community and commercial add-ons exist for industry-specific needs; many companies run it self-hosted or through integration partners. This repository is Odoo Community Edition under LGPL-3.0. Odoo Enterprise, which adds apps and features such as full accounting, studio customization and mobile apps, is a separate proprietary product sold by Odoo S.A., so the open source edition is narrower than what the vendor markets. Major versions are released yearly and upgrading customized installations between them is a known effort.",
+  "languages": [
+    "Python",
+    "JavaScript"
+  ],
+  "license": "LGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "CRM, 회계, 재고, 영업, 이커머스, 웹사이트 빌더, 인사, 생산 관리를 아우르는 통합 오픈소스 비즈니스 앱 모음입니다. 직접 호스팅하고 Python으로 확장할 수 있는 모듈형 ERP 하나로 업무를 운영하려는 중소기업을 위한 도구입니다.",
+      "longDescription": "Odoo는 여러 웹 기반 비즈니스 애플리케이션이 모여 하나의 ERP 시스템을 이루는 모듈형 제품군입니다. CRM, 청구·회계, 재고, 구매, POS, 프로젝트 관리, 웹사이트 빌더, 이커머스, 인사, 생산 등 각 앱을 따로 설치할 수 있고, 모든 앱이 하나의 데이터베이스를 공유하기 때문에 판매 건과 그에 따른 재고 이동, 청구서가 서로 연결된 상태로 유지됩니다. 서버는 PostgreSQL 위에서 동작하는 Python으로, 웹 클라이언트는 JavaScript로 작성되었습니다.\n\n방대한 모듈 시스템과 자체 ORM 덕분에 확장성이 매우 높고, 업종별 요구를 위한 커뮤니티 및 상용 애드온이 수천 개 존재합니다. 많은 기업이 직접 호스팅하거나 도입 파트너를 통해 운영합니다. 이 저장소는 LGPL-3.0 라이선스의 Odoo Community Edition입니다. 완전한 회계, Studio 커스터마이징, 모바일 앱 등 추가 앱과 기능을 제공하는 Odoo Enterprise는 Odoo S.A.가 판매하는 별도의 독점 제품이므로, 오픈소스 에디션은 회사가 홍보하는 기능보다 범위가 좁습니다. 메이저 버전은 매년 출시되며, 커스터마이징한 설치본을 버전 간에 업그레이드하는 데는 상당한 노력이 듭니다.",
+      "keywords": [
+        "erp",
+        "crm",
+        "회계",
+        "재고 관리",
+        "이커머스",
+        "비즈니스 앱"
+      ],
+      "rationale": "가장 널리 도입된 오픈소스 ERP로 새 생산성 카테고리를 대표하는 프로젝트입니다. 단, Community만 오픈소스이고 Enterprise는 독점 제품입니다."
+    },
+    "ja": {
+      "description": "CRM、会計、在庫、販売、EC、Web サイト作成、人事、製造をカバーする統合型のオープンソース業務アプリ群です。セルフホストでき Python で拡張できるモジュール型 ERP で業務をまとめたい中小企業向けです。",
+      "longDescription": "Odoo は、Web ベースの業務アプリケーションが組み合わさってひとつの ERP システムを構成するモジュール型のスイートです。CRM、請求・会計、在庫、購買、POS、プロジェクト管理、Web サイトビルダー、EC、人事、製造といった各アプリは単独でもインストールでき、すべてが同じデータベースを共有するため、販売とそれに伴う在庫移動や請求書がつながったまま管理されます。サーバーは PostgreSQL 上で動く Python、Web クライアントは JavaScript で書かれています。\n\n大規模なモジュールシステムと独自の ORM によって拡張性が非常に高く、業種ごとのニーズに応えるコミュニティ製・商用のアドオンが数千あります。多くの企業がセルフホストするか、導入パートナー経由で運用しています。このリポジトリは LGPL-3.0 の Odoo Community Edition です。本格的な会計機能、Studio によるカスタマイズ、モバイルアプリなどを追加する Odoo Enterprise は Odoo S.A. が販売する別のプロプライエタリ製品であり、オープンソース版はベンダーが宣伝している機能より範囲が狭くなります。メジャーバージョンは毎年リリースされ、カスタマイズした環境のバージョンアップにはそれなりの手間がかかります。",
+      "keywords": [
+        "erp",
+        "crm",
+        "会計",
+        "在庫管理",
+        "EC",
+        "業務アプリ"
+      ],
+      "rationale": "最も広く導入されているオープンソース ERP で、新しい生産性カテゴリを代表するプロジェクトです。ただしオープンソースなのは Community 版のみで、Enterprise はプロプライエタリです。"
+    },
+    "zh-CN": {
+      "description": "一套集成化的开源企业应用，涵盖 CRM、会计、库存、销售、电商、网站建设、人力资源和生产制造。适合希望用一个可自托管、可用 Python 扩展的模块化 ERP 来管理业务的中小企业。",
+      "longDescription": "Odoo 是一套模块化的 Web 企业应用，多个应用组合起来构成完整的 ERP 系统。CRM、开票与会计、库存、采购、POS、项目管理、网站构建器、电商、人力资源、生产制造等应用都可以单独安装，而且共用同一个数据库，因此一笔销售及其对应的库存变动和发票始终相互关联。服务端使用 Python 并基于 PostgreSQL，Web 客户端使用 JavaScript。\n\n庞大的模块体系和自研 ORM 让 Odoo 具有极强的可扩展性，社区和商业的行业插件数以千计；许多企业选择自行部署，或通过实施伙伴来运行。本仓库是采用 LGPL-3.0 许可的 Odoo 社区版（Community Edition）。Odoo 企业版（Enterprise）提供完整会计、Studio 定制、移动应用等额外应用和功能，是 Odoo S.A. 单独销售的专有产品，因此开源版本的功能范围比厂商宣传的要窄。大版本每年发布一次，已做大量定制的系统跨版本升级需要不小的工作量。",
+      "keywords": [
+        "erp",
+        "crm",
+        "会计",
+        "库存管理",
+        "电商",
+        "企业应用"
+      ],
+      "rationale": "部署最广泛的开源 ERP，是新的生产力类别的代表项目；但只有社区版是开源的，企业版为专有软件。"
+    },
+    "es": {
+      "description": "Conjunto de aplicaciones empresariales de código abierto integradas que abarca CRM, contabilidad, inventario, ventas, comercio electrónico, creación de sitios web, RR. HH. y fabricación. Para pymes que quieren un ERP modular autoalojable y ampliable en Python.",
+      "longDescription": "Odoo es una suite modular de aplicaciones empresariales web que, en conjunto, forman un sistema ERP. Cada aplicación, como CRM, facturación y contabilidad, inventario, compras, punto de venta, gestión de proyectos, creador de sitios web, comercio electrónico, recursos humanos o fabricación, puede instalarse por separado, y todas comparten una misma base de datos, de modo que una venta, su movimiento de stock y su factura siguen conectados. El servidor está escrito en Python sobre PostgreSQL, con un cliente web en JavaScript.\n\nSu amplio sistema de módulos y su propio ORM lo hacen muy extensible, y existen miles de complementos comunitarios y comerciales para necesidades sectoriales; muchas empresas lo autoalojan o lo implantan a través de partners. Este repositorio es Odoo Community Edition, bajo LGPL-3.0. Odoo Enterprise, que añade aplicaciones y funciones como la contabilidad completa, la personalización con Studio y las apps móviles, es un producto propietario independiente que vende Odoo S.A., así que la edición de código abierto es más limitada de lo que anuncia el fabricante. Cada año sale una versión mayor y migrar instalaciones muy personalizadas entre versiones exige un esfuerzo considerable.",
+      "keywords": [
+        "erp",
+        "crm",
+        "contabilidad",
+        "gestión de inventario",
+        "comercio electrónico",
+        "aplicaciones empresariales"
+      ],
+      "rationale": "El ERP de código abierto más implantado y proyecto representativo de la nueva categoría de productividad; ojo: solo la edición Community es abierta, Enterprise es propietaria."
+    },
+    "de": {
+      "description": "Suite integrierter Open-Source-Geschäftsanwendungen für CRM, Buchhaltung, Lager, Vertrieb, E-Commerce, Website-Erstellung, Personalwesen und Fertigung. Für kleine und mittlere Unternehmen, die ein modulares, selbst hostbares und in Python erweiterbares ERP suchen.",
+      "longDescription": "Odoo ist eine modulare Suite webbasierter Geschäftsanwendungen, die zusammen ein ERP-System bilden. Jede App, etwa CRM, Rechnungsstellung und Buchhaltung, Lager, Einkauf, Kassensystem, Projektmanagement, Website-Baukasten, E-Commerce, Personalwesen oder Fertigung, lässt sich einzeln installieren. Alle Apps teilen sich eine Datenbank, sodass ein Verkauf, die zugehörige Lagerbewegung und die Rechnung miteinander verknüpft bleiben. Der Server ist in Python auf PostgreSQL geschrieben, der Webclient in JavaScript.\n\nEin umfangreiches Modulsystem und ein eigenes ORM machen Odoo sehr erweiterbar, und es gibt Tausende Community- und kommerzielle Add-ons für branchenspezifische Anforderungen; viele Unternehmen betreiben es selbst gehostet oder über Integrationspartner. Dieses Repository ist die Odoo Community Edition unter LGPL-3.0. Odoo Enterprise, das zusätzliche Apps und Funktionen wie die vollständige Buchhaltung, Anpassungen mit Studio und mobile Apps bietet, ist ein separates proprietäres Produkt von Odoo S.A.; die Open-Source-Edition ist daher schmaler als das, was der Hersteller bewirbt. Hauptversionen erscheinen jährlich, und das Upgrade stark angepasster Installationen ist erfahrungsgemäß aufwendig.",
+      "keywords": [
+        "erp",
+        "crm",
+        "Buchhaltung",
+        "Lagerverwaltung",
+        "E-Commerce",
+        "Geschäftsanwendungen"
+      ],
+      "rationale": "Das am weitesten verbreitete Open-Source-ERP und repräsentatives Projekt der neuen Produktivitätskategorie; Achtung: Nur die Community Edition ist offen, Enterprise ist proprietär."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2014-05-13",
+      "archived": false,
+      "openIssuesCount": 11610,
+      "stargazersCount": 56344,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The most widely deployed open source ERP and a representative project for the new productivity category; note only Community Edition is open source, while Odoo Enterprise is proprietary."
+    },
+    "flag": "ok"
+  }
+}

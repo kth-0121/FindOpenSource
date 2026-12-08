@@ -1,0 +1,110 @@
+{
+  "name": "Firefly III",
+  "slug": "firefly-iii",
+  "description": "Self-hosted personal finance manager based on double-entry bookkeeping, with budgets, categories, recurring transactions, a rule engine and detailed reports. For tech-savvy users who want full insight into their money without uploading records to the cloud.",
+  "repository": "https://github.com/firefly-iii/firefly-iii",
+  "website": "https://firefly-iii.org/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "personal finance",
+    "double-entry bookkeeping",
+    "budgeting",
+    "expense tracking",
+    "self-hosted",
+    "money management"
+  ],
+  "longDescription": "Firefly III is a web application for tracking personal income, expenses and savings on your own server. Under the hood it uses double-entry bookkeeping, so every transaction moves money between asset, expense, revenue or liability accounts and balances always add up. That makes it well suited to people who want an accurate picture of where money goes across several bank accounts, credit cards, loans and currencies, rather than a quick spending tracker.\n\nBudgets, categories and tags slice spending in different ways, piggy banks track savings goals, bills and recurring transactions handle regular payments, and a rule engine categorises incoming transactions automatically. Charts and reports cover net worth, income versus expenses and budget performance, and a JSON REST API supports scripts and companion apps. Importing bank statements or connecting to bank-data providers is handled by a separate Data Importer tool. It is a Laravel PHP application, typically run with Docker and MySQL, MariaDB, PostgreSQL or SQLite. The project is largely the work of one maintainer, and its bookkeeping model has a steeper learning curve than envelope-style budgeting apps.",
+  "languages": [
+    "PHP"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "복식 부기를 바탕으로 예산, 카테고리, 반복 거래, 규칙 엔진, 상세 보고서를 갖춘 셀프 호스팅 개인 재무 관리 도구입니다. 금융 기록을 클라우드에 올리지 않고 돈의 흐름을 속속들이 파악하고 싶은, 기술에 익숙한 사용자를 위한 앱입니다.",
+      "longDescription": "Firefly III는 개인의 수입, 지출, 저축을 자기 서버에서 관리하는 웹 애플리케이션입니다. 내부적으로 복식 부기를 사용하므로 모든 거래는 자산, 비용, 수익, 부채 계정 사이에서 돈을 옮기는 형태로 기록되고 잔액이 항상 맞아떨어집니다. 그래서 간단한 지출 기록보다는 여러 은행 계좌, 신용카드, 대출, 통화에 걸쳐 돈이 어디로 가는지 정확히 파악하고 싶은 사람에게 잘 맞습니다.\n\n예산, 카테고리, 태그로 지출을 여러 관점에서 나눠 보고, 저금통 기능으로 저축 목표를 관리하며, 청구서와 반복 거래로 정기 결제를 처리하고, 규칙 엔진이 들어오는 거래를 자동으로 분류합니다. 차트와 보고서는 순자산, 수입 대비 지출, 예산 달성도를 보여 주고, JSON REST API로 스크립트나 보조 앱과 연동할 수 있습니다. 은행 명세서를 가져오거나 은행 데이터 제공업체와 연결하는 작업은 별도의 Data Importer 도구가 담당합니다. Laravel 기반 PHP 애플리케이션이며 보통 Docker와 MySQL, MariaDB, PostgreSQL 또는 SQLite로 실행합니다. 대부분 한 명의 메인테이너가 개발하고 있으며, 부기 모델 때문에 봉투 예산형 앱보다 익히는 데 시간이 더 걸립니다.",
+      "keywords": [
+        "개인 재무",
+        "복식 부기",
+        "예산 관리",
+        "지출 추적",
+        "셀프 호스팅",
+        "자산 관리"
+      ],
+      "rationale": "오래되고 널리 쓰이는 셀프 호스팅 재무 관리 도구로, 복식 부기를 통해 함께 추가된 Actual Budget과 다른 접근을 보여 줍니다. 다만 두 항목이 같은 수요를 상당 부분 공유합니다."
+    },
+    "ja": {
+      "description": "複式簿記に基づき、予算、カテゴリ、定期取引、ルールエンジン、詳細なレポートを備えたセルフホスト型の個人資産管理ツールです。金融記録をクラウドに上げずにお金の流れを細かく把握したい、技術に慣れたユーザー向けです。",
+      "longDescription": "Firefly III は、個人の収入、支出、貯蓄を自分のサーバーで管理するための Web アプリケーションです。内部では複式簿記を採用しているため、すべての取引は資産、費用、収益、負債の各勘定のあいだでお金を動かす形で記録され、残高は常に整合します。そのため、手軽な支出記録よりも、複数の銀行口座、クレジットカード、ローン、通貨にまたがってお金の行き先を正確に把握したい人に向いています。\n\n予算、カテゴリ、タグで支出をさまざまな切り口から分析でき、貯金箱機能で貯蓄目標を追い、請求書と定期取引で定期的な支払いを扱い、ルールエンジンが入ってくる取引を自動で分類します。チャートとレポートでは純資産、収支、予算の達成状況を確認でき、JSON の REST API でスクリプトや連携アプリとつなげられます。銀行明細の取り込みや銀行データ提供サービスとの接続は、別ツールの Data Importer が担います。Laravel 製の PHP アプリケーションで、通常は Docker と MySQL、MariaDB、PostgreSQL、SQLite のいずれかで動かします。開発の大部分を一人のメンテナーが担っており、簿記モデルのため封筒予算型のアプリより習得に時間がかかります。",
+      "keywords": [
+        "資産管理",
+        "複式簿記",
+        "予算管理",
+        "支出管理",
+        "セルフホスト",
+        "家計簿"
+      ],
+      "rationale": "歴史が長く広く使われているセルフホスト型の資産管理ツールで、複式簿記によって同時に追加した Actual Budget とは異なるアプローチを示します。ただし両者は同じ需要をかなり共有しています。"
+    },
+    "zh-CN": {
+      "description": "一款基于复式记账的自托管个人财务管理工具，提供预算、分类、周期性交易、规则引擎和详细报表。适合希望全面掌握资金流向、又不想把财务记录上传到云端的技术型用户。",
+      "longDescription": "Firefly III 是一个在自己的服务器上管理个人收入、支出和储蓄的 Web 应用。它在底层采用复式记账，每笔交易都表现为资金在资产、支出、收入或负债账户之间的流动，因此余额总能对得上。这使它更适合想要准确了解资金在多个银行账户、信用卡、贷款和币种之间流向的人，而不是只想快速记一笔开销的用户。\n\n预算、分类和标签可以从不同角度拆分支出，存钱罐功能用于追踪储蓄目标，账单和周期性交易处理定期付款，规则引擎会自动为新进交易归类。图表和报表展示净资产、收支对比和预算执行情况，JSON REST API 则支持脚本和配套应用。导入银行对账单或连接银行数据服务商由单独的 Data Importer 工具负责。它是一个基于 Laravel 的 PHP 应用，通常使用 Docker 搭配 MySQL、MariaDB、PostgreSQL 或 SQLite 运行。项目主要由一位维护者开发，其记账模型的学习曲线也比信封预算类应用更陡。",
+      "keywords": [
+        "个人理财",
+        "复式记账",
+        "预算管理",
+        "支出追踪",
+        "自托管",
+        "财务管理"
+      ],
+      "rationale": "历史悠久、使用广泛的自托管财务管理工具，以复式记账提供了与同批加入的 Actual Budget 不同的思路；不过两者在需求上有相当程度的重叠。"
+    },
+    "es": {
+      "description": "Gestor de finanzas personales autoalojado basado en contabilidad de partida doble, con presupuestos, categorías, transacciones recurrentes, motor de reglas e informes detallados. Para usuarios con soltura técnica que quieren controlar su dinero sin subir sus datos a la nube.",
+      "longDescription": "Firefly III es una aplicación web para controlar ingresos, gastos y ahorros personales en tu propio servidor. Internamente usa contabilidad de partida doble, de modo que cada transacción mueve dinero entre cuentas de activo, gasto, ingreso o pasivo y los saldos siempre cuadran. Por eso encaja con quien quiere una visión precisa de adónde va el dinero entre varias cuentas bancarias, tarjetas de crédito, préstamos y divisas, más que con quien busca un simple registro de gastos.\n\nPresupuestos, categorías y etiquetas permiten analizar el gasto desde distintos ángulos, las huchas siguen objetivos de ahorro, las facturas y transacciones recurrentes cubren los pagos periódicos y un motor de reglas clasifica automáticamente los movimientos entrantes. Gráficos e informes muestran patrimonio neto, ingresos frente a gastos y cumplimiento del presupuesto, y una API REST en JSON da servicio a scripts y apps complementarias. La importación de extractos o la conexión con proveedores de datos bancarios corre a cargo de una herramienta aparte, Data Importer. Es una aplicación PHP con Laravel que suele ejecutarse con Docker y MySQL, MariaDB, PostgreSQL o SQLite. El proyecto es en gran parte obra de un solo mantenedor, y su modelo contable cuesta más de aprender que las apps de presupuesto por sobres.",
+      "keywords": [
+        "finanzas personales",
+        "partida doble",
+        "presupuesto",
+        "control de gastos",
+        "autoalojado",
+        "gestión del dinero"
+      ],
+      "rationale": "Gestor financiero autoalojado veterano y muy usado; su contabilidad de partida doble ofrece un enfoque distinto al de Actual Budget, añadido a la vez, aunque ambos cubren en gran medida la misma necesidad."
+    },
+    "de": {
+      "description": "Selbst gehosteter Finanzmanager auf Basis doppelter Buchführung, mit Budgets, Kategorien, wiederkehrenden Buchungen, Regel-Engine und ausführlichen Berichten. Für technisch versierte Nutzer, die ihre Finanzen genau im Blick haben wollen, ohne Daten in die Cloud zu laden.",
+      "longDescription": "Firefly III ist eine Webanwendung, mit der man private Einnahmen, Ausgaben und Ersparnisse auf dem eigenen Server verwaltet. Intern arbeitet sie mit doppelter Buchführung: Jede Buchung verschiebt Geld zwischen Bestands-, Aufwands-, Ertrags- oder Verbindlichkeitskonten, sodass die Salden immer stimmen. Damit eignet sie sich für alle, die genau wissen wollen, wohin ihr Geld über mehrere Bankkonten, Kreditkarten, Kredite und Währungen hinweg fließt, und weniger für ein schnelles Ausgabenprotokoll.\n\nBudgets, Kategorien und Tags schlüsseln Ausgaben unterschiedlich auf, Sparschweine verfolgen Sparziele, Rechnungen und Daueraufträge decken regelmäßige Zahlungen ab, und eine Regel-Engine ordnet eingehende Buchungen automatisch zu. Diagramme und Berichte zeigen Nettovermögen, Einnahmen gegenüber Ausgaben und die Budgeteinhaltung; eine JSON-REST-API bedient Skripte und Begleit-Apps. Den Import von Kontoauszügen und die Anbindung an Bankdaten-Anbieter übernimmt das separate Werkzeug Data Importer. Firefly III ist eine Laravel-Anwendung in PHP und läuft meist per Docker mit MySQL, MariaDB, PostgreSQL oder SQLite. Das Projekt stammt größtenteils von einem einzigen Maintainer, und das Buchhaltungsmodell erfordert mehr Einarbeitung als Budget-Apps nach dem Umschlagprinzip.",
+      "keywords": [
+        "persönliche Finanzen",
+        "doppelte Buchführung",
+        "Budgetplanung",
+        "Ausgabenverfolgung",
+        "selbst gehostet",
+        "Geldverwaltung"
+      ],
+      "rationale": "Langjähriger, weit verbreiteter selbst gehosteter Finanzmanager, der mit doppelter Buchführung einen anderen Ansatz als das gleichzeitig ergänzte Actual Budget bietet; beide decken aber weitgehend denselben Bedarf ab."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2014-06-28",
+      "archived": false,
+      "openIssuesCount": 153,
+      "stargazersCount": 25420,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 75,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Long-running, widely used self-hosted finance manager whose double-entry model offers a different approach from Actual Budget, added alongside it, though the two serve much the same need."
+    },
+    "flag": "ok"
+  }
+}

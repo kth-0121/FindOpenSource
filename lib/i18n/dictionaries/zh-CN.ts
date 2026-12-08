@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "技能构建器", body: "一段提示词安装技能" },
         search: { title: "开源搜索", body: "按功能查找开源项目" },
-        categories: { title: "分类", body: "浏览 21 个分类" },
+        categories: { title: "分类", body: "浏览 22 个分类" },
         analyze: { title: "仓库分析", body: "查看仓库在用的开源项目" },
         compare: { title: "项目对比", body: "两个项目并排比较" },
         contribute: { title: "参与贡献", body: "推荐一个项目" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "移动端",
       description: "用于构建跨平台移动应用的框架。",
     },
+    productivity: {
+      name: "效率与协作",
+      description: "可自托管的笔记、文档、项目管理、CRM、记账等日常团队应用。",
+    },
     "ai-agents": {
       name: "AI 智能体与智能体工具",
       description: "用于构建 AI 智能体、让智能体使用工具并完成实际工作的框架与基础设施。",
@@ -252,11 +256,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "Hugging Face 机器学习",
-        description: "Hub 操作、数据集、模型训练与选型。",
+        description: "Hub 操作、数据集、模型训练与显存估算。",
         benefits: [
           "用 hf CLI 管理 Hub 上的模型、数据集和 Space",
           "通过 Dataset Viewer API 浏览、搜索和筛选数据集",
-          "用 TRL 做后训练（SFT、DPO、GRPO），并按基准分数为任务挑选最佳模型",
+          "用 TRL 做后训练（SFT、DPO、GRPO），并估算模型所需的 GPU 显存",
         ],
       },
       shortform: {

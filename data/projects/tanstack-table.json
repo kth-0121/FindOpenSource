@@ -1,0 +1,117 @@
+{
+  "name": "TanStack Table",
+  "slug": "tanstack-table",
+  "description": "Headless, framework-agnostic library for building tables and datagrids with sorting, filtering, grouping, pagination and more, while leaving all markup and styling to you. For developers who need powerful data tables in React, Vue, Solid, Svelte, Angular and other frameworks.",
+  "repository": "https://github.com/TanStack/table",
+  "website": "https://tanstack.com/table",
+  "documentation": "https://tanstack.com/table/latest/docs/overview",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "datagrid",
+    "tables",
+    "headless ui",
+    "react",
+    "typescript",
+    "sorting"
+  ],
+  "longDescription": "TanStack Table, formerly known as React Table, provides the logic of a datagrid without any UI. You define columns and data, and its core computes the row model with sorting, global and per-column filtering, grouping, aggregation, row expansion and selection, column ordering, pinning, visibility and resizing, then hands you state and helpers to render with your own table elements, components or design system. A framework-agnostic core is paired with adapters for React, Vue, Solid, Svelte, Angular, Lit, Preact and others.\n\nBeing headless keeps the library small and fully typed, and it can drive anything from simple sortable lists to complex admin datagrids, including server-side pagination and filtering when the data lives behind an API. It pairs with virtualization libraries such as TanStack Virtual for very large datasets. The trade-off is that you build the UI yourself; teams that want a ready-made grid with built-in cell editing, spreadsheet-like behaviour or export usually reach for a full datagrid component instead.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@tanstack/react-table",
+      "@tanstack/table-core"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "정렬, 필터링, 그룹화, 페이지네이션 등을 갖춘 테이블과 데이터 그리드를 만들되 마크업과 스타일은 전부 직접 정할 수 있게 해 주는 헤드리스·프레임워크 독립 라이브러리입니다. React, Vue, Solid, Svelte, Angular 등에서 강력한 데이터 테이블이 필요한 개발자를 위한 도구입니다.",
+      "longDescription": "예전에 React Table로 알려졌던 TanStack Table은 UI 없이 데이터 그리드의 로직만 제공합니다. 열과 데이터를 정의하면 코어가 정렬, 전역 및 열별 필터링, 그룹화, 집계, 행 펼치기와 선택, 열 순서 변경, 고정, 표시 여부, 크기 조절을 반영한 행 모델을 계산하고, 직접 만든 테이블 요소나 컴포넌트, 디자인 시스템으로 렌더링할 수 있도록 상태와 헬퍼를 넘겨 줍니다. 프레임워크 독립적인 코어에 React, Vue, Solid, Svelte, Angular, Lit, Preact 등을 위한 어댑터가 함께 제공됩니다.\n\n헤드리스 구조 덕분에 라이브러리는 작고 타입이 완전히 지정되어 있으며, 단순한 정렬 목록부터 복잡한 관리자용 데이터 그리드까지 구현할 수 있고, 데이터가 API 뒤에 있을 때는 서버 측 페이지네이션과 필터링도 지원합니다. 매우 큰 데이터셋에는 TanStack Virtual 같은 가상화 라이브러리와 함께 쓸 수 있습니다. 대신 UI는 직접 만들어야 하므로, 셀 편집, 스프레드시트 같은 동작, 내보내기 기능이 내장된 완성형 그리드를 원하는 팀은 보통 완전한 데이터 그리드 컴포넌트를 선택합니다.",
+      "keywords": [
+        "데이터 그리드",
+        "테이블",
+        "헤드리스 ui",
+        "react",
+        "typescript",
+        "정렬"
+      ],
+      "rationale": "여러 프레임워크를 아우르는 대표적인 헤드리스 테이블·데이터 그리드 라이브러리로, 카탈로그의 다른 항목이 채우지 못하는 역할을 맡으며 TanStack Query를 보완합니다."
+    },
+    "ja": {
+      "description": "ソート、フィルタリング、グルーピング、ページネーションなどを備えたテーブルやデータグリッドを、マークアップとスタイルはすべて自分で決めながら構築できるヘッドレスでフレームワーク非依存のライブラリです。React、Vue、Solid、Svelte、Angular などで高機能なデータテーブルが必要な開発者向けです。",
+      "longDescription": "以前は React Table として知られていた TanStack Table は、UI を持たずにデータグリッドのロジックだけを提供します。列とデータを定義すると、コアがソート、全体および列ごとのフィルタリング、グルーピング、集計、行の展開と選択、列の並べ替え、固定、表示切り替え、リサイズを反映した行モデルを計算し、独自のテーブル要素やコンポーネント、デザインシステムで描画するための状態とヘルパーを渡してくれます。フレームワーク非依存のコアに、React、Vue、Solid、Svelte、Angular、Lit、Preact などのアダプターが用意されています。\n\nヘッドレスな設計によりライブラリは小さく完全に型付けされており、シンプルなソート可能リストから複雑な管理画面のデータグリッドまで扱え、データが API の向こうにある場合はサーバーサイドのページネーションやフィルタリングにも対応します。非常に大きなデータセットには TanStack Virtual などの仮想化ライブラリと組み合わせられます。その代わり UI は自分で作る必要があり、セル編集やスプレッドシート風の操作、エクスポートを備えた完成品のグリッドが欲しいチームは、通常フル機能のデータグリッドコンポーネントを選びます。",
+      "keywords": [
+        "データグリッド",
+        "テーブル",
+        "ヘッドレス ui",
+        "react",
+        "typescript",
+        "ソート"
+      ],
+      "rationale": "フレームワークをまたいで使える代表的なヘッドレスのテーブル・データグリッドライブラリで、カタログ内の他のエントリーが担わない役割を果たし、TanStack Query を補完します。"
+    },
+    "zh-CN": {
+      "description": "一个无头、框架无关的库，用于构建具备排序、筛选、分组、分页等功能的表格和数据网格，所有标记和样式都由你自己掌控。适合需要在 React、Vue、Solid、Svelte、Angular 等框架中实现强大数据表格的开发者。",
+      "longDescription": "TanStack Table 的前身是 React Table，它只提供数据网格的逻辑而不包含任何 UI。你定义列和数据，它的核心就会计算出行模型，涵盖排序、全局及按列筛选、分组、聚合、行展开与选择、列排序、固定、显示隐藏和宽度调整，然后把状态和辅助方法交给你，用自己的表格元素、组件或设计系统来渲染。框架无关的核心搭配了 React、Vue、Solid、Svelte、Angular、Lit、Preact 等框架的适配器。\n\n无头设计让这个库保持小巧且类型完备，既能实现简单的可排序列表，也能驱动复杂的后台数据网格；当数据位于 API 之后时，还支持服务端分页和筛选。面对超大数据集时，可以与 TanStack Virtual 等虚拟化库配合使用。代价是 UI 需要自己构建；想要内置单元格编辑、类电子表格操作或导出功能的现成网格的团队，通常会选择完整的数据网格组件。",
+      "keywords": [
+        "数据网格",
+        "表格",
+        "无头 ui",
+        "react",
+        "typescript",
+        "排序"
+      ],
+      "rationale": "跨框架领先的无头表格与数据网格库；承担了目录中其他项目都没有覆盖的角色，并与 TanStack Query 形成互补。"
+    },
+    "es": {
+      "description": "Librería headless e independiente del framework para crear tablas y datagrids con ordenación, filtrado, agrupación, paginación y más, dejando todo el marcado y el estilo en tus manos. Para quien necesita tablas de datos potentes en React, Vue, Solid, Svelte, Angular y otros.",
+      "longDescription": "TanStack Table, antes conocida como React Table, aporta la lógica de un datagrid sin ninguna interfaz. Defines las columnas y los datos, y su núcleo calcula el modelo de filas con ordenación, filtrado global y por columna, agrupación, agregación, expansión y selección de filas, reordenación, fijado, visibilidad y redimensionado de columnas, y te entrega el estado y las utilidades para renderizar con tus propios elementos de tabla, componentes o sistema de diseño. Un núcleo independiente del framework se acompaña de adaptadores para React, Vue, Solid, Svelte, Angular, Lit, Preact y otros.\n\nAl ser headless, la librería es pequeña y está completamente tipada, y puede dar soporte desde listas ordenables sencillas hasta datagrids de administración complejos, con paginación y filtrado en el servidor cuando los datos están detrás de una API. Se combina con librerías de virtualización como TanStack Virtual para conjuntos de datos muy grandes. La contrapartida es que la interfaz la construyes tú; los equipos que quieren un grid listo para usar con edición de celdas, comportamiento tipo hoja de cálculo o exportación suelen optar por un componente de datagrid completo.",
+      "keywords": [
+        "datagrid",
+        "tablas",
+        "ui headless",
+        "react",
+        "typescript",
+        "ordenación"
+      ],
+      "rationale": "La librería headless de referencia para tablas y datagrids en varios frameworks; cubre un papel que ninguna otra entrada del catálogo ocupa y complementa a TanStack Query."
+    },
+    "de": {
+      "description": "Headless, frameworkunabhängige Bibliothek für Tabellen und Datagrids mit Sortieren, Filtern, Gruppieren, Paginierung und mehr, wobei Markup und Styling ganz bei Ihnen bleiben. Für leistungsfähige Datentabellen in React, Vue, Solid, Svelte, Angular und anderen.",
+      "longDescription": "TanStack Table, früher als React Table bekannt, liefert die Logik eines Datagrids ganz ohne UI. Man definiert Spalten und Daten, und der Kern berechnet das Zeilenmodell mit Sortierung, globaler und spaltenweiser Filterung, Gruppierung, Aggregation, Aufklappen und Auswählen von Zeilen sowie Reihenfolge, Fixierung, Sichtbarkeit und Breite von Spalten. Anschließend stellt er Zustand und Helfer bereit, um mit eigenen Tabellenelementen, Komponenten oder einem Designsystem zu rendern. Ein frameworkunabhängiger Kern wird durch Adapter für React, Vue, Solid, Svelte, Angular, Lit, Preact und weitere ergänzt.\n\nDurch den Headless-Ansatz bleibt die Bibliothek klein und vollständig typisiert. Sie trägt alles von einfachen sortierbaren Listen bis zu komplexen Admin-Datagrids, einschließlich serverseitiger Paginierung und Filterung, wenn die Daten hinter einer API liegen. Für sehr große Datenmengen lässt sie sich mit Virtualisierungsbibliotheken wie TanStack Virtual kombinieren. Der Preis ist, dass man die UI selbst baut; Teams, die ein fertiges Grid mit Zellbearbeitung, tabellenkalkulationsähnlichem Verhalten oder Export wollen, greifen meist zu einer vollständigen Datagrid-Komponente.",
+      "keywords": [
+        "Datagrid",
+        "Tabellen",
+        "Headless UI",
+        "react",
+        "typescript",
+        "Sortierung"
+      ],
+      "rationale": "Die führende Headless-Bibliothek für Tabellen und Datagrids über Frameworks hinweg; übernimmt eine Rolle, die kein anderer Katalogeintrag abdeckt, und ergänzt TanStack Query."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2016-10-20",
+      "archived": false,
+      "openIssuesCount": 104,
+      "stargazersCount": 28745,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading headless table and datagrid library across frameworks; covers a role no other catalog entry fills and complements TanStack Query."
+    },
+    "flag": "ok"
+  }
+}

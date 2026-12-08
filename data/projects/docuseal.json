@@ -1,0 +1,117 @@
+{
+  "name": "DocuSeal",
+  "slug": "docuseal",
+  "description": "Open source document filling and e-signature platform: build fillable PDF forms in the browser, send them to one or more signers, and get back digitally signed, verifiable PDFs. For businesses that want a self-hosted alternative to DocuSign.",
+  "repository": "https://github.com/docusealco/docuseal",
+  "website": "https://www.docuseal.com",
+  "documentation": "https://www.docuseal.com/docs",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "e-signature",
+    "docusign alternative",
+    "pdf forms",
+    "document signing",
+    "self-hosted",
+    "rails"
+  ],
+  "longDescription": "DocuSeal is a web application for preparing documents, collecting data and signatures, and producing signed PDFs, intended as a self-hostable replacement for commercial e-signature services. Users upload a PDF, place fields such as signatures, dates, checkboxes, text and file uploads with a WYSIWYG builder, and send the document to one or more submitters who can complete it from a mobile-friendly signing page. It is built with Ruby on Rails and Vue and deploys with a single Docker image.\n\nCompleted documents are signed digitally so that their integrity can be verified later, and the app includes signature verification, automated email via SMTP, storage on local disk or S3, Google Cloud Storage or Azure, user management, multiple interface languages, and an API with webhooks for integrations. The core is AGPL-3.0 with an added attribution term. Several features, including white-labeling, user roles, SSO/SAML, bulk sending, conditional fields and embeddable signing forms, are offered only in the paid Pro plan rather than in the open source edition.",
+  "languages": [
+    "Ruby",
+    "Vue"
+  ],
+  "packages": {
+    "npm": [
+      "@docuseal/react"
+    ]
+  },
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "브라우저에서 입력 가능한 PDF 양식을 만들고, 한 명 이상의 서명자에게 보낸 뒤, 디지털 서명되어 검증 가능한 PDF를 돌려받는 오픈소스 문서 작성·전자서명 플랫폼입니다. DocuSign을 셀프 호스팅으로 대체하려는 기업을 위한 도구입니다.",
+      "longDescription": "DocuSeal은 문서를 준비하고, 데이터와 서명을 받고, 서명된 PDF를 만들어 내는 웹 애플리케이션으로, 상용 전자서명 서비스를 셀프 호스팅으로 대체하는 것을 목표로 합니다. 사용자가 PDF를 올린 뒤 WYSIWYG 빌더로 서명, 날짜, 체크박스, 텍스트, 파일 업로드 같은 필드를 배치하고, 한 명 이상의 제출자에게 보내면 이들은 모바일에 최적화된 서명 페이지에서 문서를 작성할 수 있습니다. Ruby on Rails와 Vue로 만들어졌으며 Docker 이미지 하나로 배포할 수 있습니다.\n\n완료된 문서는 나중에 무결성을 검증할 수 있도록 디지털 서명되며, 서명 검증, SMTP를 통한 자동 이메일, 로컬 디스크나 S3, Google Cloud Storage, Azure 저장소, 사용자 관리, 다국어 인터페이스, 연동용 API와 웹훅을 제공합니다. 코어는 저작자 표시 조항이 추가된 AGPL-3.0입니다. 화이트 라벨, 사용자 역할, SSO/SAML, 대량 발송, 조건부 필드, 임베드형 서명 양식 같은 여러 기능은 오픈소스 에디션이 아닌 유료 Pro 요금제에서만 제공됩니다.",
+      "keywords": [
+        "전자서명",
+        "docusign 대안",
+        "pdf 양식",
+        "문서 서명",
+        "셀프 호스팅",
+        "rails"
+      ],
+      "rationale": "인기 있는 셀프 호스팅 전자서명 도구로 Documenso와 함께 카탈로그의 문서 서명 영역을 채웁니다. Docker 배포가 간단하고 PDF 양식 작성 기능이 강점입니다."
+    },
+    "ja": {
+      "description": "ブラウザで入力可能な PDF フォームを作り、1 人以上の署名者に送付し、電子署名済みで検証可能な PDF を受け取れるオープンソースの文書入力・電子署名プラットフォームです。DocuSign をセルフホストで置き換えたい企業向けです。",
+      "longDescription": "DocuSeal は、文書を準備し、データと署名を集め、署名済み PDF を作成する Web アプリケーションで、商用の電子署名サービスをセルフホストで置き換えることを目指しています。PDF をアップロードしたら、WYSIWYG ビルダーで署名、日付、チェックボックス、テキスト、ファイル添付などのフィールドを配置し、1 人以上の提出者に送付します。受け取った人はモバイルに最適化された署名ページから記入できます。Ruby on Rails と Vue で作られており、Docker イメージひとつでデプロイできます。\n\n完了した文書には後から改ざんの有無を検証できるよう電子署名が施され、署名の検証、SMTP による自動メール送信、ローカルディスクや S3、Google Cloud Storage、Azure への保存、ユーザー管理、多言語のインターフェース、連携用の API と Webhook を備えています。コアは帰属表示の追加条項付きの AGPL-3.0 です。ホワイトラベル、ユーザーロール、SSO/SAML、一括送信、条件付きフィールド、埋め込み型の署名フォームなど一部の機能は、オープンソース版ではなく有料の Pro プランでのみ提供されます。",
+      "keywords": [
+        "電子署名",
+        "docusign 代替",
+        "pdf フォーム",
+        "文書署名",
+        "セルフホスト",
+        "rails"
+      ],
+      "rationale": "人気のセルフホスト型電子署名ツールで、Documenso とともにカタログの文書署名分野を担います。Docker での導入が簡単で、PDF フォーム入力に強みがあります。"
+    },
+    "zh-CN": {
+      "description": "开源的文档填写与电子签名平台：在浏览器中创建可填写的 PDF 表单，发送给一位或多位签署人，并取回经过数字签名、可验证的 PDF。适合希望以自托管方式替代 DocuSign 的企业。",
+      "longDescription": "DocuSeal 是一个用于准备文档、收集数据和签名并生成已签署 PDF 的 Web 应用，目标是以自托管方式替代商业电子签名服务。用户上传 PDF 后，用所见即所得的构建器放置签名、日期、复选框、文本、文件上传等字段，再发送给一位或多位提交人，对方可以在适配移动端的签署页面上完成填写。它基于 Ruby on Rails 和 Vue 构建，只需一个 Docker 镜像即可部署。\n\n完成的文档会进行数字签名，以便日后验证其完整性。应用还提供签名验证、通过 SMTP 自动发送邮件、本地磁盘或 S3、Google Cloud Storage、Azure 存储、用户管理、多语言界面，以及用于集成的 API 和 Webhook。核心代码采用附加署名条款的 AGPL-3.0。白标、用户角色、SSO/SAML、批量发送、条件字段、可嵌入的签署表单等多项功能只在付费的 Pro 套餐中提供，而不在开源版本中。",
+      "keywords": [
+        "电子签名",
+        "docusign 替代",
+        "pdf 表单",
+        "文档签署",
+        "自托管",
+        "rails"
+      ],
+      "rationale": "流行的自托管电子签名工具，与 Documenso 一起覆盖目录中的文档签署领域；Docker 部署简单，PDF 表单填写能力突出。"
+    },
+    "es": {
+      "description": "Plataforma de código abierto para rellenar documentos y firmarlos electrónicamente: crea formularios PDF en el navegador, envíalos a uno o varios firmantes y recibe PDF con firma digital verificable. Para empresas que quieren una alternativa autoalojada a DocuSign.",
+      "longDescription": "DocuSeal es una aplicación web para preparar documentos, recoger datos y firmas y generar PDF firmados, pensada como sustituto autoalojable de los servicios comerciales de firma electrónica. El usuario sube un PDF, coloca campos como firmas, fechas, casillas, texto o adjuntos con un editor WYSIWYG y envía el documento a uno o varios remitentes, que pueden completarlo desde una página de firma adaptada al móvil. Está hecha con Ruby on Rails y Vue y se despliega con una sola imagen de Docker.\n\nLos documentos completados se firman digitalmente para poder verificar su integridad más adelante, y la aplicación incluye verificación de firmas, correo automático vía SMTP, almacenamiento en disco local o en S3, Google Cloud Storage o Azure, gestión de usuarios, varios idiomas de interfaz y una API con webhooks para integraciones. El núcleo es AGPL-3.0 con una cláusula de atribución añadida. Varias funciones, como la marca blanca, los roles de usuario, SSO/SAML, los envíos masivos, los campos condicionales y los formularios de firma incrustables, solo están disponibles en el plan Pro de pago y no en la edición de código abierto.",
+      "keywords": [
+        "firma electrónica",
+        "alternativa a docusign",
+        "formularios pdf",
+        "firma de documentos",
+        "autoalojado",
+        "rails"
+      ],
+      "rationale": "Popular herramienta autoalojada de firma electrónica que, junto con Documenso, cubre la firma de documentos en el catálogo; destaca por su despliegue sencillo con Docker y el rellenado de PDF."
+    },
+    "de": {
+      "description": "Open-Source-Plattform zum Ausfüllen und elektronischen Signieren: ausfüllbare PDF-Formulare im Browser erstellen, an einen oder mehrere Unterzeichner senden und digital signierte, prüfbare PDFs zurückerhalten. Selbst gehostete DocuSign-Alternative für Unternehmen.",
+      "longDescription": "DocuSeal ist eine Webanwendung, um Dokumente vorzubereiten, Daten und Unterschriften einzuholen und signierte PDFs zu erzeugen – gedacht als selbst hostbarer Ersatz für kommerzielle E-Signatur-Dienste. Nutzer laden ein PDF hoch, platzieren mit einem WYSIWYG-Editor Felder wie Unterschrift, Datum, Checkbox, Text oder Datei-Upload und senden das Dokument an eine oder mehrere Personen, die es auf einer mobil optimierten Signaturseite ausfüllen. Die Anwendung ist mit Ruby on Rails und Vue gebaut und wird mit einem einzigen Docker-Image ausgerollt.\n\nFertige Dokumente werden digital signiert, damit sich ihre Integrität später prüfen lässt. Dazu kommen Signaturprüfung, automatischer E-Mail-Versand per SMTP, Speicherung auf lokaler Festplatte oder in S3, Google Cloud Storage bzw. Azure, Benutzerverwaltung, mehrere Oberflächensprachen sowie eine API mit Webhooks für Integrationen. Der Kern steht unter AGPL-3.0 mit einer zusätzlichen Namensnennungsklausel. Mehrere Funktionen, darunter White-Labeling, Benutzerrollen, SSO/SAML, Massenversand, bedingte Felder und einbettbare Signaturformulare, gibt es nur im kostenpflichtigen Pro-Tarif und nicht in der Open-Source-Edition.",
+      "keywords": [
+        "E-Signatur",
+        "DocuSign-Alternative",
+        "PDF-Formulare",
+        "Dokumentensignatur",
+        "Self-Hosting",
+        "rails"
+      ],
+      "rationale": "Beliebtes selbst gehostetes E-Signatur-Werkzeug, das zusammen mit Documenso die Dokumentensignatur im Katalog abdeckt; punktet mit einfachem Docker-Deployment und PDF-Formularen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-30",
+      "repoCreatedAt": "2023-07-03",
+      "archived": false,
+      "openIssuesCount": 133,
+      "stargazersCount": 19255,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular self-hosted e-signature tool that, together with Documenso, covers document signing in the catalog; stands out for simple Docker deployment and PDF form filling."
+    },
+    "flag": "ok"
+  }
+}

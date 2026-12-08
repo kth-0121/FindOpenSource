@@ -1,0 +1,116 @@
+{
+  "name": "Zellij",
+  "slug": "zellij",
+  "description": "Terminal workspace and multiplexer written in Rust, with panes, tabs, floating windows, persistent sessions, layouts and WebAssembly plugins. For developers and operators who live in the terminal and want something friendlier than tmux.",
+  "repository": "https://github.com/zellij-org/zellij",
+  "website": "https://zellij.dev",
+  "documentation": "https://zellij.dev/documentation/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "terminal multiplexer",
+    "terminal",
+    "tmux alternative",
+    "cli",
+    "webassembly plugins",
+    "rust"
+  ],
+  "longDescription": "Zellij is a terminal workspace in the same family as tmux and GNU Screen: it splits one terminal into panes and tabs and keeps sessions alive after you detach, so long-running work survives a closed laptop or a dropped SSH connection. Its focus is a good out-of-the-box experience, with an on-screen status bar that shows the available keybindings, so newcomers do not have to memorize a configuration before being productive.\n\nBeyond the basics it offers floating and stacked panes, layouts written in KDL that recreate a whole workspace of commands with one invocation, session resurrection, and multiplayer sessions where several people work in the same session at once. A plugin system lets developers extend it in any language that compiles to WebAssembly, and a built-in web client can serve sessions to a browser. Zellij is still pre-1.0, its configuration is not compatible with tmux, and its default keybindings can clash with keys used by editors and other terminal programs, although presets exist to reduce that.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "cargo": [
+      "zellij"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 터미널 워크스페이스이자 멀티플렉서로, 창 분할, 탭, 플로팅 창, 유지되는 세션, 레이아웃, WebAssembly 플러그인을 제공합니다. 터미널에서 주로 일하며 tmux보다 친절한 도구를 원하는 개발자와 운영자를 위한 도구입니다.",
+      "longDescription": "Zellij는 tmux, GNU Screen과 같은 계열의 터미널 워크스페이스입니다. 터미널 하나를 여러 창과 탭으로 나누고, 연결을 끊은 뒤에도 세션을 살려 두기 때문에 노트북을 덮거나 SSH 연결이 끊겨도 오래 걸리는 작업이 이어집니다. 기본 상태에서 쓰기 좋은 경험에 초점을 맞추며, 사용 가능한 단축키를 화면 하단 상태 표시줄에 보여 주므로 처음 쓰는 사람도 설정을 외우지 않고 바로 작업할 수 있습니다.\n\n기본 기능 외에도 플로팅 창과 겹쳐 쌓는 창, 명령으로 구성된 작업 공간 전체를 한 번에 되살리는 KDL 레이아웃, 세션 복원, 여러 사람이 같은 세션에서 동시에 작업하는 멀티플레이어 세션을 지원합니다. 플러그인 시스템을 통해 WebAssembly로 컴파일되는 어떤 언어로든 기능을 확장할 수 있고, 내장 웹 클라이언트로 세션을 브라우저에 띄울 수도 있습니다. 다만 Zellij는 아직 1.0 이전 버전이고 설정이 tmux와 호환되지 않으며, 기본 단축키가 에디터나 다른 터미널 프로그램의 키와 겹칠 수 있습니다. 이를 줄이기 위한 프리셋은 제공됩니다.",
+      "keywords": [
+        "터미널 멀티플렉서",
+        "터미널",
+        "tmux 대안",
+        "cli",
+        "webassembly 플러그인",
+        "rust"
+      ],
+      "rationale": "카탈로그에 처음 들어오는 터미널 멀티플렉서로, 친절한 기본값과 플러그인 시스템을 갖춘 현대적인 선택지이며 겹치는 항목이 거의 없습니다."
+    },
+    "ja": {
+      "description": "Rust で書かれたターミナルワークスペース兼マルチプレクサで、ペイン分割、タブ、フローティングウィンドウ、永続セッション、レイアウト、WebAssembly プラグインを備えます。ターミナル中心で働き、tmux より扱いやすい道具を求める開発者や運用者向けです。",
+      "longDescription": "Zellij は tmux や GNU Screen と同じ系統のターミナルワークスペースです。ひとつのターミナルをペインやタブに分割し、デタッチ後もセッションを維持するので、ノートパソコンを閉じたり SSH 接続が切れたりしても長時間の作業を続けられます。最初から使いやすいことを重視しており、利用できるキー操作を画面上のステータスバーに表示するため、初めての人でも設定を覚えずにすぐ作業を始められます。\n\n基本機能に加えて、フローティングペインやスタックペイン、コマンド込みのワークスペース全体を一度に再現できる KDL 形式のレイアウト、セッションの復元、複数人が同じセッションで同時に作業できるマルチプレイヤー機能を備えています。プラグインシステムにより WebAssembly にコンパイルできる任意の言語で拡張でき、内蔵の Web クライアントでセッションをブラウザに配信することもできます。一方で、Zellij はまだ 1.0 未満で、設定に tmux との互換性はなく、既定のキー割り当てがエディタなど他のターミナルプログラムと衝突することがあります（それを和らげるプリセットは用意されています）。",
+      "keywords": [
+        "ターミナルマルチプレクサ",
+        "ターミナル",
+        "tmux 代替",
+        "cli",
+        "webassembly プラグイン",
+        "rust"
+      ],
+      "rationale": "カタログ初のターミナルマルチプレクサで、親しみやすい初期設定とプラグインシステムを備えた現代的な選択肢です。既存項目との重なりもほとんどありません。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的终端工作区和终端复用器，提供分屏、标签页、浮动窗口、持久会话、布局和 WebAssembly 插件。适合长时间在终端中工作、想要比 tmux 更易上手的工具的开发者和运维人员。",
+      "longDescription": "Zellij 是与 tmux、GNU Screen 同类的终端工作区：它把一个终端拆分成多个窗格和标签页，并在断开连接后保持会话运行，因此合上笔记本或 SSH 断线后，长时间运行的任务依然可以继续。它注重开箱即用的体验，会在屏幕上的状态栏中显示当前可用的快捷键，新用户无需先记住一套配置就能上手。\n\n除基础功能外，它还提供浮动窗格和堆叠窗格、用 KDL 编写并能一次性重建整套命令工作区的布局、会话恢复，以及多人同时在同一会话中协作的多人模式。插件系统允许用任何可以编译为 WebAssembly 的语言进行扩展，内置的 Web 客户端还能把会话提供给浏览器访问。需要注意的是，Zellij 仍处于 1.0 之前，配置与 tmux 不兼容，默认快捷键也可能与编辑器等终端程序冲突，不过官方提供了缓解冲突的预设。",
+      "keywords": [
+        "终端复用器",
+        "终端",
+        "tmux 替代品",
+        "cli",
+        "webassembly 插件",
+        "rust"
+      ],
+      "rationale": "目录中第一个终端复用器，默认体验友好且带有插件系统，是一个现代化的选择，与现有项目几乎没有重叠。"
+    },
+    "es": {
+      "description": "Espacio de trabajo y multiplexor de terminal escrito en Rust, con paneles, pestañas, ventanas flotantes, sesiones persistentes, layouts y plugins en WebAssembly. Para desarrolladores y operadores que viven en la terminal y quieren algo más amable que tmux.",
+      "longDescription": "Zellij es un espacio de trabajo para la terminal de la misma familia que tmux y GNU Screen: divide una terminal en paneles y pestañas y mantiene las sesiones vivas al desconectarse, de modo que el trabajo largo sobrevive al cerrar el portátil o a una conexión SSH caída. Apuesta por una buena experiencia desde el primer momento, con una barra de estado que muestra los atajos disponibles, para que quien empieza no tenga que memorizar una configuración antes de ser productivo.\n\nAdemás de lo básico, ofrece paneles flotantes y apilados, layouts escritos en KDL que recrean de una vez todo un espacio de trabajo con sus comandos, recuperación de sesiones y sesiones multijugador en las que varias personas trabajan a la vez en la misma sesión. Su sistema de plugins permite ampliarlo en cualquier lenguaje que compile a WebAssembly, y un cliente web integrado puede servir las sesiones en el navegador. Zellij aún no ha llegado a la 1.0, su configuración no es compatible con tmux y sus atajos por defecto pueden chocar con los de editores y otros programas de terminal, aunque hay presets para reducirlo.",
+      "keywords": [
+        "multiplexor de terminal",
+        "terminal",
+        "alternativa a tmux",
+        "cli",
+        "plugins webassembly",
+        "rust"
+      ],
+      "rationale": "Primer multiplexor de terminal del catálogo: una opción moderna con buenos valores por defecto y sistema de plugins, sin apenas solapamiento con lo existente."
+    },
+    "de": {
+      "description": "Terminal-Workspace und Multiplexer in Rust mit Panes, Tabs, schwebenden Fenstern, persistenten Sessions, Layouts und WebAssembly-Plugins. Für Entwickler und Admins, die im Terminal leben und etwas Zugänglicheres als tmux suchen.",
+      "longDescription": "Zellij ist ein Terminal-Workspace aus derselben Familie wie tmux und GNU Screen: Es teilt ein Terminal in Panes und Tabs auf und hält Sessions nach dem Trennen am Leben, sodass lang laufende Arbeit einen zugeklappten Laptop oder eine abgebrochene SSH-Verbindung übersteht. Der Fokus liegt auf einem guten Erlebnis ohne Vorarbeit: Eine Statusleiste zeigt die verfügbaren Tastenkürzel, damit Einsteiger nicht erst eine Konfiguration auswendig lernen müssen.\n\nÜber die Grundlagen hinaus bietet es schwebende und gestapelte Panes, in KDL geschriebene Layouts, die einen ganzen Workspace samt Befehlen mit einem Aufruf wiederherstellen, Session-Wiederherstellung sowie Multiplayer-Sessions, in denen mehrere Personen gleichzeitig arbeiten. Ein Pluginsystem erlaubt Erweiterungen in jeder Sprache, die nach WebAssembly kompiliert, und ein eingebauter Webclient kann Sessions im Browser bereitstellen. Zellij ist noch vor Version 1.0, seine Konfiguration ist nicht mit tmux kompatibel, und die Standard-Tastenkürzel können mit denen von Editoren und anderen Terminalprogrammen kollidieren, wofür es allerdings Presets gibt.",
+      "keywords": [
+        "Terminal-Multiplexer",
+        "Terminal",
+        "tmux-Alternative",
+        "cli",
+        "WebAssembly-Plugins",
+        "rust"
+      ],
+      "rationale": "Erster Terminal-Multiplexer im Katalog: eine moderne Wahl mit guten Standardeinstellungen und Pluginsystem, die kaum mit bestehenden Einträgen überlappt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-09-01",
+      "archived": false,
+      "openIssuesCount": 2043,
+      "stargazersCount": 36554,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "First terminal multiplexer in the catalog: a modern option with friendly defaults and a plugin system, with little overlap with existing entries."
+    },
+    "flag": "ok"
+  }
+}

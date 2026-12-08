@@ -1,0 +1,116 @@
+{
+  "name": "Jest",
+  "slug": "jest",
+  "description": "JavaScript testing framework that bundles a test runner, assertion library, mocking and snapshot testing with little configuration. For developers testing Node.js libraries, React apps and other JavaScript or TypeScript code.",
+  "repository": "https://github.com/jestjs/jest",
+  "website": "https://jestjs.io",
+  "documentation": "https://jestjs.io/docs/getting-started",
+  "categories": [
+    "testing"
+  ],
+  "keywords": [
+    "testing",
+    "javascript",
+    "unit testing",
+    "test runner",
+    "mocking",
+    "snapshot testing"
+  ],
+  "longDescription": "Jest is a testing framework for JavaScript and TypeScript that aims to work out of the box. It combines everything a typical project needs in one package: a test runner that runs files in parallel worker processes, the expect assertion API, function and module mocking, fake timers, code coverage reporting, and an interactive watch mode that reruns only tests related to changed files. Originally created at Facebook and now stewarded by the OpenJS Foundation, it became the default choice for React applications and a large part of the Node.js ecosystem.\n\nSnapshot testing lets you record rendered output or data structures and fail when they change unexpectedly. Tests can run in a Node.js environment or in a simulated browser DOM via jsdom, and the architecture of runners, reporters and transformers is pluggable. TypeScript and modern syntax are handled through transformers such as babel-jest, ts-jest or @swc/jest. Native ES module support still needs extra setup, and newer runners such as Vitest are often faster in Vite-based projects, but Jest remains very widely used.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "jest"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "테스트 러너, 단언 라이브러리, 모킹, 스냅샷 테스트를 하나로 묶어 거의 설정 없이 쓸 수 있는 JavaScript 테스트 프레임워크입니다. Node.js 라이브러리, React 앱 등 JavaScript·TypeScript 코드를 테스트하는 개발자를 위한 도구입니다.",
+      "longDescription": "Jest는 별도 설정 없이 바로 동작하는 것을 목표로 하는 JavaScript·TypeScript용 테스트 프레임워크입니다. 일반적인 프로젝트에 필요한 것을 하나의 패키지에 모두 담고 있습니다. 여러 워커 프로세스에서 파일을 병렬로 실행하는 테스트 러너, expect 단언 API, 함수와 모듈 모킹, 가짜 타이머, 코드 커버리지 리포트, 그리고 변경된 파일과 관련된 테스트만 다시 실행하는 대화형 감시 모드를 제공합니다. Facebook에서 처음 만들어졌고 현재는 OpenJS Foundation이 관리하며, React 애플리케이션과 Node.js 생태계 상당 부분에서 기본 선택지가 되었습니다.\n\n스냅샷 테스트를 이용하면 렌더링 결과나 데이터 구조를 기록해 두고 예상치 못하게 바뀌었을 때 실패하게 할 수 있습니다. 테스트는 Node.js 환경이나 jsdom을 통한 가상 브라우저 DOM에서 실행할 수 있고, 러너, 리포터, 변환기 구조가 플러그인 방식으로 되어 있습니다. TypeScript와 최신 문법은 babel-jest, ts-jest, @swc/jest 같은 변환기로 처리합니다. 네이티브 ES 모듈 지원에는 아직 추가 설정이 필요하고 Vite 기반 프로젝트에서는 Vitest 같은 최신 러너가 더 빠른 경우가 많지만, Jest는 여전히 매우 널리 쓰이고 있습니다.",
+      "keywords": [
+        "테스트",
+        "javascript",
+        "단위 테스트",
+        "테스트 러너",
+        "모킹",
+        "스냅샷 테스트"
+      ],
+      "rationale": "가장 널리 쓰이는 JavaScript 단위 테스트 프레임워크로 테스트 카테고리를 대표합니다. Vitest와 겹치지만 Jest 기반 코드베이스의 규모를 생각하면 빠질 수 없는 프로젝트입니다."
+    },
+    "ja": {
+      "description": "テストランナー、アサーションライブラリ、モック、スナップショットテストをひとまとめにし、ほとんど設定なしで使える JavaScript のテストフレームワークです。Node.js ライブラリや React アプリなど、JavaScript や TypeScript のコードをテストする開発者向けです。",
+      "longDescription": "Jest は、設定なしですぐ動くことを目指した JavaScript と TypeScript 向けのテストフレームワークです。一般的なプロジェクトに必要なものをひとつのパッケージにまとめており、複数のワーカープロセスでファイルを並列実行するテストランナー、expect によるアサーション API、関数やモジュールのモック、フェイクタイマー、コードカバレッジのレポート、変更されたファイルに関係するテストだけを再実行する対話的なウォッチモードを備えています。もともと Facebook で生まれ、現在は OpenJS Foundation のもとで運営されており、React アプリケーションや Node.js エコシステムの大部分で標準的な選択肢になりました。\n\nスナップショットテストでは、描画結果やデータ構造を記録しておき、予期せず変わったときにテストを失敗させられます。テストは Node.js 環境でも、jsdom による疑似的なブラウザー DOM 上でも実行でき、ランナー、レポーター、トランスフォーマーの構成はプラガブルです。TypeScript や新しい構文は babel-jest、ts-jest、@swc/jest などのトランスフォーマーで扱います。ネイティブの ES モジュール対応にはまだ追加の設定が必要で、Vite ベースのプロジェクトでは Vitest のような新しいランナーのほうが速いことも多いものの、Jest は今も非常に広く使われています。",
+      "keywords": [
+        "テスト",
+        "javascript",
+        "ユニットテスト",
+        "テストランナー",
+        "モック",
+        "スナップショットテスト"
+      ],
+      "rationale": "最も広く使われている JavaScript のユニットテストフレームワークで、テストカテゴリーを代表する存在です。Vitest と重なりますが、Jest を使うコードベースの多さを考えると欠かせません。"
+    },
+    "zh-CN": {
+      "description": "一个 JavaScript 测试框架，把测试运行器、断言库、mock 和快照测试整合在一起，几乎无需配置即可使用。适合测试 Node.js 库、React 应用以及其他 JavaScript 或 TypeScript 代码的开发者。",
+      "longDescription": "Jest 是一个以开箱即用为目标的 JavaScript 和 TypeScript 测试框架。它把一般项目所需的功能都集成在一个包里：在多个 worker 进程中并行执行测试文件的运行器、expect 断言 API、函数和模块的 mock、假定时器、代码覆盖率报告，以及只重跑与改动文件相关测试的交互式监听模式。Jest 最初诞生于 Facebook，现由 OpenJS Foundation 管理，已成为 React 应用和 Node.js 生态中很大一部分项目的默认选择。\n\n快照测试可以把渲染结果或数据结构记录下来，在其意外变化时让测试失败。测试既可以在 Node.js 环境中运行，也可以通过 jsdom 在模拟的浏览器 DOM 中运行，运行器、报告器和转换器的架构都是可插拔的。TypeScript 和新语法通过 babel-jest、ts-jest 或 @swc/jest 等转换器处理。原生 ES 模块支持仍需额外配置，在基于 Vite 的项目中 Vitest 等新一代运行器往往更快，但 Jest 依然被极其广泛地使用。",
+      "keywords": [
+        "测试",
+        "javascript",
+        "单元测试",
+        "测试运行器",
+        "mock",
+        "快照测试"
+      ],
+      "rationale": "使用最广泛的 JavaScript 单元测试框架，是测试分类的代表项目；虽与 Vitest 有重叠，但考虑到基于 Jest 的代码库规模，它不可或缺。"
+    },
+    "es": {
+      "description": "Framework de testing para JavaScript que reúne ejecutor de tests, librería de aserciones, mocks y snapshot testing con muy poca configuración. Para desarrolladores que prueban librerías de Node.js, aplicaciones React y otro código JavaScript o TypeScript.",
+      "longDescription": "Jest es un framework de testing para JavaScript y TypeScript que busca funcionar sin configuración. Reúne en un solo paquete todo lo que suele necesitar un proyecto: un ejecutor que corre los archivos en paralelo en procesos worker, la API de aserciones expect, mocks de funciones y módulos, temporizadores falsos, informes de cobertura de código y un modo watch interactivo que solo vuelve a ejecutar los tests relacionados con los archivos modificados. Nació en Facebook, hoy lo gestiona la OpenJS Foundation y se convirtió en la opción por defecto para aplicaciones React y buena parte del ecosistema Node.js.\n\nEl snapshot testing permite guardar la salida renderizada o estructuras de datos y fallar cuando cambian de forma inesperada. Los tests pueden ejecutarse en un entorno Node.js o en un DOM de navegador simulado con jsdom, y la arquitectura de ejecutores, reporters y transformadores es extensible. TypeScript y la sintaxis moderna se procesan con transformadores como babel-jest, ts-jest o @swc/jest. El soporte nativo de módulos ES aún requiere configuración extra, y en proyectos basados en Vite ejecutores más nuevos como Vitest suelen ser más rápidos, pero Jest sigue siendo muy utilizado.",
+      "keywords": [
+        "testing",
+        "javascript",
+        "tests unitarios",
+        "ejecutor de tests",
+        "mocks",
+        "snapshot testing"
+      ],
+      "rationale": "El framework de tests unitarios de JavaScript más utilizado y un referente de la categoría de testing; se solapa con Vitest, pero la cantidad de código basado en Jest lo hace imprescindible."
+    },
+    "de": {
+      "description": "JavaScript-Testframework, das Test-Runner, Assertion-Bibliothek, Mocking und Snapshot-Tests mit wenig Konfiguration bündelt. Für Entwickler, die Node.js-Bibliotheken, React-Apps und anderen JavaScript- oder TypeScript-Code testen.",
+      "longDescription": "Jest ist ein Testframework für JavaScript und TypeScript, das ohne Konfiguration funktionieren soll. Es vereint in einem Paket, was ein typisches Projekt braucht: einen Runner, der Testdateien parallel in Worker-Prozessen ausführt, die expect-Assertion-API, Mocking von Funktionen und Modulen, Fake-Timer, Coverage-Berichte und einen interaktiven Watch-Modus, der nur die Tests zu geänderten Dateien erneut ausführt. Ursprünglich bei Facebook entstanden und heute von der OpenJS Foundation betreut, wurde Jest zur Standardwahl für React-Anwendungen und große Teile des Node.js-Ökosystems.\n\nMit Snapshot-Tests lassen sich gerenderte Ausgaben oder Datenstrukturen festhalten, sodass Tests bei unerwarteten Änderungen fehlschlagen. Tests laufen in einer Node.js-Umgebung oder in einem simulierten Browser-DOM über jsdom, und die Architektur aus Runnern, Reportern und Transformern ist erweiterbar. TypeScript und moderne Syntax werden über Transformer wie babel-jest, ts-jest oder @swc/jest verarbeitet. Native ES-Module erfordern noch zusätzliche Einrichtung, und in Vite-basierten Projekten sind neuere Runner wie Vitest oft schneller, doch Jest ist nach wie vor sehr weit verbreitet.",
+      "keywords": [
+        "Testen",
+        "javascript",
+        "Unit-Tests",
+        "Test-Runner",
+        "Mocking",
+        "Snapshot-Tests"
+      ],
+      "rationale": "Das meistgenutzte Unit-Testframework für JavaScript und ein Leitprojekt der Testing-Kategorie; es überschneidet sich mit Vitest, ist angesichts der vielen Jest-Codebasen aber unverzichtbar."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2013-12-10",
+      "archived": false,
+      "openIssuesCount": 305,
+      "stargazersCount": 45490,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The most widely used JavaScript unit testing framework and a representative project for the testing category; overlaps with Vitest, but the sheer number of Jest codebases makes it essential."
+    },
+    "flag": "ok"
+  }
+}

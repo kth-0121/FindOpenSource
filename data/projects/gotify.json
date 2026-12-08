@@ -1,0 +1,113 @@
+{
+  "name": "Gotify",
+  "slug": "gotify",
+  "description": "Simple self-hosted server for sending and receiving messages in real time: applications push notifications through a REST API, and clients receive them over WebSocket in a web UI, CLI or Android app. For homelab users who want private push alerts without third-party services.",
+  "repository": "https://github.com/gotify/server",
+  "website": "https://gotify.net",
+  "documentation": "https://gotify.net/docs/",
+  "categories": [
+    "chat",
+    "monitoring"
+  ],
+  "keywords": [
+    "push notifications",
+    "websocket",
+    "self-hosted",
+    "rest api",
+    "alerts",
+    "android"
+  ],
+  "longDescription": "Gotify is a small Go server that delivers messages from your own software to your own devices. Each sending application gets a token and posts messages with a title, body and priority to a REST endpoint, and every connected client receives them immediately over a WebSocket. It was created because few maintained, self-hostable alternatives existed to commercial push services, and it is typically used for server alerts, backup reports, home automation events and CI notifications.\n\nThe server includes a web interface for reading messages and managing users, clients and applications, with Markdown rendering and per-application icons. A companion command-line tool sends messages from scripts, an Android app shows them as native notifications, and a Go plugin system can add custom message sources or behaviour. The REST API is documented and widely supported by other self-hosted tools. Gotify deliberately stays minimal: there is no official iOS app, the Android client keeps its own WebSocket connection instead of using Google's push service, and there are no topics, scheduling or delivery to email or SMS.",
+  "languages": [
+    "Go",
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "실시간으로 메시지를 주고받는 간단한 셀프 호스팅 서버입니다. 애플리케이션은 REST API로 알림을 보내고, 클라이언트는 웹 UI, CLI, Android 앱에서 WebSocket으로 받습니다. 외부 서비스 없이 비공개 푸시 알림을 원하는 홈랩 사용자에게 적합합니다.",
+      "longDescription": "Gotify는 자신의 소프트웨어에서 자신의 기기로 메시지를 전달하는 작은 Go 서버입니다. 메시지를 보내는 각 애플리케이션은 토큰을 받아 제목, 본문, 우선순위가 담긴 메시지를 REST 엔드포인트에 올리고, 연결된 모든 클라이언트는 이를 WebSocket으로 즉시 받습니다. 상용 푸시 서비스를 대신할 만한, 유지보수되는 셀프 호스팅 도구가 거의 없어서 만들어졌으며, 서버 경보, 백업 보고, 홈 오토메이션 이벤트, CI 알림에 주로 쓰입니다.\n\n서버에는 메시지를 읽고 사용자, 클라이언트, 애플리케이션을 관리하는 웹 인터페이스가 포함되어 있으며, Markdown 렌더링과 애플리케이션별 아이콘을 지원합니다. 함께 제공되는 명령줄 도구로 스크립트에서 메시지를 보낼 수 있고, Android 앱은 이를 네이티브 알림으로 보여 주며, Go 플러그인 시스템으로 메시지 출처나 동작을 추가할 수 있습니다. REST API는 문서화되어 있고 다른 셀프 호스팅 도구에서도 널리 지원됩니다. Gotify는 의도적으로 최소한의 기능만 유지합니다. 공식 iOS 앱이 없고, Android 클라이언트는 Google 푸시 서비스 대신 자체 WebSocket 연결을 유지하며, 토픽, 예약 전송, 이메일·SMS 전달 기능도 없습니다.",
+      "keywords": [
+        "푸시 알림",
+        "websocket",
+        "셀프 호스팅",
+        "rest api",
+        "경보",
+        "android"
+      ],
+      "rationale": "오래 쓰여 온 가벼운 셀프 호스팅 알림 서버로, 기능이 더 많은 ntfy와 겹치지만 단순한 REST와 WebSocket 모델과 폭넓은 통합 지원 덕분에 의미 있는 대안입니다."
+    },
+    "ja": {
+      "description": "リアルタイムでメッセージを送受信するシンプルなセルフホスト型サーバーです。アプリケーションは REST API で通知を送り、クライアントは Web UI、CLI、Android アプリで WebSocket 経由で受け取ります。外部サービスに頼らず非公開のプッシュ通知を使いたいホームラボ利用者向けです。",
+      "longDescription": "Gotify は、自分のソフトウェアから自分の端末へメッセージを届ける小さな Go 製サーバーです。送信側のアプリケーションはそれぞれトークンを受け取り、タイトル、本文、優先度を持つメッセージを REST エンドポイントに投稿し、接続中のすべてのクライアントはそれを WebSocket で即座に受け取ります。商用のプッシュサービスに代わる、保守されたセルフホスト可能なツールがほとんどなかったことから作られ、サーバーのアラート、バックアップの報告、ホームオートメーションのイベント、CI の通知によく使われています。\n\nサーバーには、メッセージの閲覧やユーザー・クライアント・アプリケーションの管理を行う Web 画面が含まれ、Markdown の表示やアプリケーションごとのアイコンにも対応しています。付属のコマンドラインツールでスクリプトからメッセージを送れ、Android アプリはそれをネイティブ通知として表示し、Go のプラグインシステムで独自のメッセージ送信元や動作を追加できます。REST API はドキュメント化されており、他のセルフホストツールでも広くサポートされています。Gotify はあえて最小限にとどまっており、公式の iOS アプリはなく、Android クライアントは Google のプッシュサービスではなく独自の WebSocket 接続を維持し、トピック、配信予約、メールや SMS への転送もありません。",
+      "keywords": [
+        "プッシュ通知",
+        "websocket",
+        "セルフホスト",
+        "rest api",
+        "アラート",
+        "android"
+      ],
+      "rationale": "長く使われてきた軽量なセルフホスト型通知サーバーです。より多機能な ntfy と重なりますが、シンプルな REST と WebSocket のモデルと幅広い連携サポートにより、意味のある代替となります。"
+    },
+    "zh-CN": {
+      "description": "一个用于实时收发消息的简单自托管服务器：应用通过 REST API 推送通知，客户端则在 Web 界面、命令行或 Android 应用中通过 WebSocket 接收。适合希望不依赖第三方服务、拥有私有推送提醒的家庭实验室用户。",
+      "longDescription": "Gotify 是一个小巧的 Go 服务器，用于把你自己软件发出的消息送到你自己的设备上。每个发送方应用都有一个令牌，通过 REST 接口提交带有标题、正文和优先级的消息，所有已连接的客户端会通过 WebSocket 立即收到。它的诞生是因为当时几乎没有仍在维护、可自托管的商业推送服务替代品；常见用途包括服务器告警、备份报告、家庭自动化事件和 CI 通知。\n\n服务器自带 Web 界面，用于阅读消息以及管理用户、客户端和应用，支持 Markdown 渲染和按应用设置图标。配套的命令行工具可以从脚本发送消息，Android 应用把消息显示为原生通知，Go 插件系统则可以添加自定义的消息来源或行为。REST API 有完整文档，也被许多其他自托管工具广泛支持。Gotify 有意保持精简：没有官方 iOS 应用，Android 客户端自行维持 WebSocket 连接而不使用 Google 推送服务，也没有主题、定时发送或转发到邮件和短信的功能。",
+      "keywords": [
+        "推送通知",
+        "websocket",
+        "自托管",
+        "rest api",
+        "告警",
+        "android"
+      ],
+      "rationale": "长期使用的轻量自托管通知服务器。它与功能更丰富的 ntfy 有重叠，但凭借简单的 REST 加 WebSocket 模型和广泛的集成支持，仍是有意义的替代选择。"
+    },
+    "es": {
+      "description": "Servidor autoalojado y sencillo para enviar y recibir mensajes en tiempo real: las aplicaciones envían notificaciones por una API REST y los clientes las reciben por WebSocket en una interfaz web, una CLI o una app Android. Para homelabs que quieren avisos push privados.",
+      "longDescription": "Gotify es un pequeño servidor en Go que lleva mensajes de tu propio software a tus propios dispositivos. Cada aplicación emisora recibe un token y publica mensajes con título, cuerpo y prioridad en un endpoint REST, y todos los clientes conectados los reciben al instante por WebSocket. Nació porque apenas había alternativas mantenidas y autoalojables a los servicios push comerciales, y se usa sobre todo para alertas de servidores, informes de copias de seguridad, eventos de domótica y notificaciones de CI.\n\nEl servidor incluye una interfaz web para leer mensajes y gestionar usuarios, clientes y aplicaciones, con renderizado de Markdown e iconos por aplicación. Una herramienta de línea de comandos complementaria envía mensajes desde scripts, una app Android los muestra como notificaciones nativas y un sistema de plugins en Go permite añadir fuentes de mensajes o comportamientos propios. La API REST está documentada y muchas otras herramientas autoalojadas la soportan. Gotify se mantiene minimalista a propósito: no tiene app oficial para iOS, el cliente Android mantiene su propia conexión WebSocket en lugar de usar el servicio push de Google y no ofrece temas, envíos programados ni reenvío a correo o SMS.",
+      "keywords": [
+        "notificaciones push",
+        "websocket",
+        "autoalojado",
+        "api rest",
+        "alertas",
+        "android"
+      ],
+      "rationale": "Servidor de notificaciones autoalojado, ligero y veterano; se solapa con ntfy, más completo, pero su modelo simple de REST y WebSocket y su amplio soporte en integraciones lo convierten en una alternativa válida."
+    },
+    "de": {
+      "description": "Einfacher, selbst gehosteter Server zum Senden und Empfangen von Nachrichten in Echtzeit: Anwendungen schicken Benachrichtigungen per REST-API, Clients empfangen sie per WebSocket in Web-UI, CLI oder Android-App. Für Homelab-Nutzer, die private Push-Alarme wollen.",
+      "longDescription": "Gotify ist ein kleiner Go-Server, der Nachrichten aus der eigenen Software an die eigenen Geräte zustellt. Jede sendende Anwendung erhält ein Token und schickt Nachrichten mit Titel, Text und Priorität an einen REST-Endpunkt; alle verbundenen Clients empfangen sie sofort über einen WebSocket. Entstanden ist es, weil es kaum gepflegte, selbst hostbare Alternativen zu kommerziellen Push-Diensten gab, und eingesetzt wird es vor allem für Serveralarme, Backup-Berichte, Ereignisse aus der Hausautomation und CI-Benachrichtigungen.\n\nDer Server bringt eine Weboberfläche mit, in der man Nachrichten liest und Benutzer, Clients und Anwendungen verwaltet, inklusive Markdown-Darstellung und Symbolen pro Anwendung. Ein begleitendes Kommandozeilenwerkzeug sendet Nachrichten aus Skripten, eine Android-App zeigt sie als native Benachrichtigungen an, und ein Plugin-System in Go erlaubt eigene Nachrichtenquellen oder Verhaltensweisen. Die REST-API ist dokumentiert und wird von vielen anderen selbst gehosteten Werkzeugen unterstützt. Gotify bleibt bewusst minimal: Es gibt keine offizielle iOS-App, der Android-Client hält eine eigene WebSocket-Verbindung statt Googles Push-Dienst zu nutzen, und Topics, zeitversetzte Zustellung oder Weiterleitung per E-Mail oder SMS fehlen.",
+      "keywords": [
+        "Push-Benachrichtigungen",
+        "websocket",
+        "Self-Hosting",
+        "rest api",
+        "Alarme",
+        "android"
+      ],
+      "rationale": "Bewährter, schlanker selbst gehosteter Benachrichtigungsserver; überschneidet sich mit dem funktionsreicheren ntfy, ist dank seines einfachen REST- und WebSocket-Modells und breiter Integrationsunterstützung aber eine sinnvolle Alternative."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2018-01-15",
+      "archived": false,
+      "openIssuesCount": 83,
+      "stargazersCount": 16265,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Long-running, lightweight self-hosted notification server; it overlaps with the more feature-rich ntfy, but its simple REST-plus-WebSocket model and broad integration support make it a meaningful alternative."
+    },
+    "flag": "ok"
+  }
+}

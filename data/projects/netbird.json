@@ -1,0 +1,112 @@
+{
+  "name": "NetBird",
+  "slug": "netbird",
+  "description": "WireGuard-based overlay network and zero trust access platform that connects machines peer to peer and manages who can reach what from one admin UI. Fully self-hostable, for organizations and homelabs that want a private mesh VPN with SSO, MFA and access policies.",
+  "repository": "https://github.com/netbirdio/netbird",
+  "website": "https://netbird.io",
+  "documentation": "https://docs.netbird.io",
+  "categories": [
+    "devops",
+    "authentication"
+  ],
+  "keywords": [
+    "wireguard",
+    "vpn",
+    "zero trust",
+    "mesh network",
+    "self-hosted",
+    "access control"
+  ],
+  "longDescription": "NetBird pairs a peer-to-peer WireGuard network with a central control plane. Each machine runs the NetBird client, which talks to a management service that holds network state and assigns addresses, finds connection candidates with ICE and STUN, negotiates through a signal service, and falls back to a relay when a direct path is not possible. Because the management, signal and relay components are open source, the whole stack can be run on your own server, not only consumed as NetBird's cloud service.\n\nFeatures include SSO and MFA through common identity providers, group-based access policies, device posture checks, routes to private networks, exit nodes, private DNS, SSH with central policies, activity logging and an admin web UI, with clients for desktop, mobile, routers, NAS devices and containers. Licensing is split: the client and most of the repository are BSD-3-Clause, while the management, signal, relay and combined server directories are AGPL-3.0, so the AGPL applies to the self-hosted server stack.",
+  "languages": [
+    "Go"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "기기들을 P2P로 연결하고 누가 무엇에 접근할 수 있는지를 하나의 관리 UI에서 다루는 WireGuard 기반 오버레이 네트워크이자 제로 트러스트 접근 플랫폼입니다. 전체를 셀프 호스팅할 수 있어 SSO, MFA, 접근 정책을 갖춘 프라이빗 메시 VPN을 원하는 조직과 홈랩에 적합합니다.",
+      "longDescription": "NetBird는 P2P WireGuard 네트워크와 중앙 컨트롤 플레인을 결합합니다. 각 기기에서 실행되는 NetBird 클라이언트는 네트워크 상태를 보관하고 주소를 할당하는 관리 서비스와 통신하고, ICE와 STUN으로 연결 후보를 찾으며, 시그널 서비스를 통해 연결을 협상하고, 직접 경로가 불가능하면 릴레이로 우회합니다. 관리·시그널·릴레이 구성 요소가 모두 오픈소스이므로 NetBird 클라우드 서비스를 쓰는 것뿐 아니라 전체 스택을 자체 서버에서 운영할 수도 있습니다.\n\n주요 기능으로는 일반적인 ID 공급자를 통한 SSO와 MFA, 그룹 기반 접근 정책, 기기 상태(posture) 점검, 사설 네트워크로의 라우트, 출구 노드, 사설 DNS, 중앙 정책이 적용되는 SSH, 활동 로그, 관리 웹 UI가 있으며 데스크톱, 모바일, 라우터, NAS, 컨테이너용 클라이언트를 제공합니다. 라이선스는 나뉘어 있습니다. 클라이언트와 저장소 대부분은 BSD-3-Clause이지만 management, signal, relay, combined 서버 디렉터리는 AGPL-3.0이므로, 셀프 호스팅하는 서버 스택에는 AGPL이 적용됩니다.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "제로 트러스트",
+        "메시 네트워크",
+        "셀프 호스팅",
+        "접근 제어"
+      ],
+      "rationale": "Tailscale과 Headscale의 영역과 겹치지만, 클라이언트·컨트롤 플레인·관리 UI를 모두 직접 운영할 수 있는 완전 셀프 호스팅 메시 VPN이라는 점에서 차별화됩니다."
+    },
+    "ja": {
+      "description": "マシン同士をピアツーピアでつなぎ、誰が何に到達できるかを一つの管理 UI で制御する、WireGuard ベースのオーバーレイネットワーク兼ゼロトラストアクセス基盤です。すべてセルフホストでき、SSO、MFA、アクセスポリシーを備えたプライベートなメッシュ VPN を求める組織やホームラボ向けです。",
+      "longDescription": "NetBird は、ピアツーピアの WireGuard ネットワークと中央のコントロールプレーンを組み合わせています。各マシンで動く NetBird クライアントは、ネットワークの状態を保持してアドレスを割り当てる管理サービスと通信し、ICE と STUN で接続候補を見つけ、シグナルサービスを介して接続をネゴシエートし、直接つながらないときはリレーにフォールバックします。管理・シグナル・リレーの各コンポーネントがオープンソースなので、NetBird のクラウドサービスを使うだけでなく、スタック全体を自分のサーバーで運用することもできます。\n\n一般的な ID プロバイダーによる SSO と MFA、グループ単位のアクセスポリシー、デバイスのポスチャチェック、プライベートネットワークへのルート、エグジットノード、プライベート DNS、中央ポリシーで管理される SSH、アクティビティログ、管理用 Web UI を備え、デスクトップ、モバイル、ルーター、NAS、コンテナ向けのクライアントがあります。ライセンスは分かれており、クライアントとリポジトリの大部分は BSD-3-Clause ですが、management、signal、relay、combined の各サーバーディレクトリは AGPL-3.0 です。そのため、セルフホストするサーバースタックには AGPL が適用されます。",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "ゼロトラスト",
+        "メッシュネットワーク",
+        "セルフホスト",
+        "アクセス制御"
+      ],
+      "rationale": "Tailscale や Headscale と領域は重なりますが、クライアント、コントロールプレーン、管理 UI まですべて自前で運用できる完全セルフホスト型のメッシュ VPN である点が差別化要因です。"
+    },
+    "zh-CN": {
+      "description": "基于 WireGuard 的覆盖网络与零信任访问平台，让机器之间点对点互联，并在同一个管理界面中控制谁能访问什么。可完全自托管，适合需要带 SSO、MFA 和访问策略的私有网状 VPN 的组织和家庭实验室。",
+      "longDescription": "NetBird 将点对点的 WireGuard 网络与集中式控制平面结合在一起。每台机器运行 NetBird 客户端，客户端与保存网络状态、分配地址的管理服务通信，借助 ICE 和 STUN 发现连接候选，通过信令服务协商连接，在无法直连时回退到中继。由于管理、信令和中继组件都是开源的，整套系统既可以作为 NetBird 云服务使用，也可以部署在自己的服务器上。\n\n功能包括通过常见身份提供商实现的 SSO 与 MFA、基于分组的访问策略、设备合规（posture）检查、通往私有网络的路由、出口节点、私有 DNS、受集中策略管控的 SSH、活动日志以及管理 Web 界面，并提供桌面、移动端、路由器、NAS 和容器等平台的客户端。许可证是拆分的：客户端和仓库大部分内容采用 BSD-3-Clause，而 management、signal、relay 和 combined 这几个服务端目录采用 AGPL-3.0，因此自托管的服务端栈受 AGPL 约束。",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "零信任",
+        "网状网络",
+        "自托管",
+        "访问控制"
+      ],
+      "rationale": "与 Tailscale 和 Headscale 的领域有所重叠，但它是客户端、控制平面和管理界面都能自行运营的完全自托管网状 VPN，这一点使其与众不同。"
+    },
+    "es": {
+      "description": "Red superpuesta basada en WireGuard y plataforma zero trust que conecta máquinas de igual a igual y controla quién llega a qué desde una sola interfaz. Totalmente autoalojable, para organizaciones y homelabs que quieren una VPN mallada con SSO, MFA y políticas de acceso.",
+      "longDescription": "NetBird combina una red WireGuard de igual a igual con un plano de control central. Cada máquina ejecuta el cliente de NetBird, que se comunica con un servicio de gestión que guarda el estado de la red y asigna direcciones, descubre candidatos de conexión con ICE y STUN, negocia a través de un servicio de señalización y recurre a un relé cuando no hay ruta directa. Como los componentes de gestión, señalización y relé son de código abierto, toda la pila puede funcionar en tu propio servidor y no solo como el servicio en la nube de NetBird.\n\nIncluye SSO y MFA con los proveedores de identidad habituales, políticas de acceso por grupos, comprobaciones de postura del dispositivo, rutas hacia redes privadas, nodos de salida, DNS privado, SSH con políticas centralizadas, registro de actividad y una interfaz web de administración, con clientes para escritorio, móviles, routers, NAS y contenedores. La licencia está dividida: el cliente y la mayor parte del repositorio son BSD-3-Clause, mientras que los directorios de servidor management, signal, relay y combined son AGPL-3.0, por lo que la AGPL se aplica a la pila de servidor autoalojada.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "zero trust",
+        "red mallada",
+        "autoalojado",
+        "control de acceso"
+      ],
+      "rationale": "Se solapa con Tailscale y Headscale, pero se distingue por ser una VPN mallada totalmente autoalojable en la que cliente, plano de control e interfaz de administración se pueden operar por cuenta propia."
+    },
+    "de": {
+      "description": "WireGuard-basiertes Overlay-Netz und Zero-Trust-Plattform, die Rechner Peer-to-Peer verbindet und zentral regelt, wer was erreichen darf. Vollständig selbst hostbar, für Organisationen und Homelabs, die ein privates Mesh-VPN mit SSO, MFA und Zugriffsrichtlinien wollen.",
+      "longDescription": "NetBird verbindet ein Peer-to-Peer-Netz auf WireGuard-Basis mit einer zentralen Control Plane. Auf jedem Rechner läuft der NetBird-Client. Er spricht mit einem Management-Dienst, der den Netzwerkzustand hält und Adressen vergibt, ermittelt Verbindungskandidaten per ICE und STUN, handelt Verbindungen über einen Signal-Dienst aus und weicht auf ein Relay aus, wenn kein direkter Weg möglich ist. Da Management-, Signal- und Relay-Komponenten quelloffen sind, lässt sich der gesamte Stack auf eigenen Servern betreiben, statt nur den Cloud-Dienst von NetBird zu nutzen.\n\nZum Funktionsumfang gehören SSO und MFA über gängige Identity Provider, gruppenbasierte Zugriffsrichtlinien, Posture-Checks für Geräte, Routen in private Netze, Exit-Nodes, privates DNS, SSH mit zentralen Richtlinien, Aktivitätsprotokolle und eine Web-Admin-Oberfläche; Clients gibt es für Desktop, Mobilgeräte, Router, NAS-Systeme und Container. Die Lizenzierung ist geteilt: Der Client und der Großteil des Repositorys stehen unter BSD-3-Clause, die Serververzeichnisse management, signal, relay und combined dagegen unter AGPL-3.0. Für den selbst gehosteten Server-Stack gilt also die AGPL.",
+      "keywords": [
+        "wireguard",
+        "vpn",
+        "Zero Trust",
+        "Mesh-Netzwerk",
+        "Self-Hosting",
+        "Zugriffskontrolle"
+      ],
+      "rationale": "Überschneidet sich mit Tailscale und Headscale, hebt sich aber als vollständig selbst hostbares Mesh-VPN ab, bei dem Client, Control Plane und Admin-Oberfläche in eigener Hand bleiben."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2021-04-14",
+      "archived": false,
+      "openIssuesCount": 807,
+      "stargazersCount": 31580,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Overlaps with Tailscale and Headscale, but stands apart as a fully self-hostable mesh VPN where client, control plane and admin UI can all be run in-house."
+    },
+    "flag": "ok"
+  }
+}

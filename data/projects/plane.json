@@ -1,0 +1,112 @@
+{
+  "name": "Plane",
+  "slug": "plane",
+  "description": "Open source project management platform for tracking work items, running sprint-style cycles, organising modules and writing docs, as a self-hostable alternative to Jira, Linear and ClickUp. For software and product teams that want to keep planning data in-house.",
+  "repository": "https://github.com/makeplane/plane",
+  "website": "https://plane.so",
+  "documentation": "https://docs.plane.so/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "project management",
+    "issue tracker",
+    "jira alternative",
+    "sprint planning",
+    "kanban",
+    "self-hosted"
+  ],
+  "longDescription": "Plane is a web-based project management tool for teams that plan and ship work in iterations. Work items carry states, priorities, assignees, labels, estimates and sub-items, and can be shown as lists, kanban boards, spreadsheets, calendars or Gantt-style timelines. Cycles provide time-boxed sprints with burn-down charts, modules group related work into larger deliverables, and saved views filter everything down to what a person or team cares about. It is positioned as an open alternative to Jira and Linear that can run on your own infrastructure.\n\nPages give each project a built-in place for specs and notes that can be turned into work items, an intake queue collects requests for triage, and analytics show progress and workload across projects. The backend is a Django application with a TypeScript frontend, deployable with Docker Compose, an all-in-one container or Kubernetes, and a REST API and webhooks support integrations. The repository holds the Community Edition; Plane also sells a hosted cloud and paid plans that add features beyond it, and the self-hosted stack involves several services to operate.",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "작업 항목 추적, 스프린트 방식의 사이클 운영, 모듈 정리, 문서 작성을 지원하는 오픈소스 프로젝트 관리 플랫폼으로, Jira, Linear, ClickUp을 대신해 직접 호스팅할 수 있습니다. 계획 데이터를 사내에 두고 싶은 소프트웨어 및 제품 팀을 위한 도구입니다.",
+      "longDescription": "Plane은 반복 주기로 일을 계획하고 출시하는 팀을 위한 웹 기반 프로젝트 관리 도구입니다. 작업 항목에는 상태, 우선순위, 담당자, 라벨, 추정치, 하위 항목이 있으며 목록, 칸반 보드, 스프레드시트, 캘린더, 간트 형태의 타임라인으로 볼 수 있습니다. 사이클은 번다운 차트가 있는 기간 제한 스프린트를 제공하고, 모듈은 관련 작업을 더 큰 결과물 단위로 묶으며, 저장된 보기는 개인이나 팀이 신경 쓰는 항목만 걸러 보여 줍니다. 자체 인프라에서 운영할 수 있는 Jira와 Linear의 개방형 대안을 지향합니다.\n\n페이지 기능은 프로젝트마다 사양 문서와 메모를 위한 공간을 제공하며 그 내용을 작업 항목으로 바꿀 수 있고, 인테이크 대기열은 분류할 요청을 모으며, 분석 기능은 여러 프로젝트에 걸친 진행 상황과 업무량을 보여 줍니다. 백엔드는 Django 애플리케이션, 프런트엔드는 TypeScript로 작성되었고 Docker Compose, 올인원 컨테이너, Kubernetes로 배포할 수 있으며 REST API와 웹훅으로 연동을 지원합니다. 저장소에는 커뮤니티 에디션이 들어 있으며, Plane은 이 밖에 기능이 추가된 호스팅 클라우드와 유료 플랜도 판매합니다. 셀프 호스팅 구성은 여러 서비스를 함께 운영해야 합니다.",
+      "keywords": [
+        "프로젝트 관리",
+        "이슈 트래커",
+        "jira 대안",
+        "스프린트 계획",
+        "칸반",
+        "셀프 호스팅"
+      ],
+      "rationale": "가장 인기 있는 오픈소스 Jira 및 Linear 대안으로, 카탈로그에 비슷한 이슈 및 프로젝트 관리 도구가 없습니다. 생산성 카테고리에 실질적인 다양성을 더합니다."
+    },
+    "ja": {
+      "description": "作業項目の追跡、スプリント形式のサイクル運用、モジュールの整理、ドキュメント作成ができるオープンソースのプロジェクト管理プラットフォームで、Jira、Linear、ClickUp の代わりにセルフホストできます。計画データを社内に置きたいソフトウェア・プロダクトチーム向けです。",
+      "longDescription": "Plane は、反復サイクルで仕事を計画しリリースするチームのための Web ベースのプロジェクト管理ツールです。作業項目にはステータス、優先度、担当者、ラベル、見積もり、子項目があり、リスト、かんばんボード、スプレッドシート、カレンダー、ガント風のタイムラインで表示できます。サイクルはバーンダウンチャート付きの期間を区切ったスプリントを、モジュールは関連する作業をより大きな成果物単位にまとめる仕組みを提供し、保存済みビューは個人やチームが気にかける項目だけを絞り込みます。自前のインフラで運用できる Jira や Linear のオープンな代替を目指しています。\n\nページ機能は各プロジェクトに仕様書やメモの置き場を用意し、その内容を作業項目に変換でき、インテークキューはトリアージ待ちの依頼を集め、分析機能は複数プロジェクトにわたる進捗や作業量を示します。バックエンドは Django アプリケーション、フロントエンドは TypeScript で、Docker Compose、オールインワンコンテナ、Kubernetes でデプロイでき、REST API と Webhook で連携を支えます。リポジトリにあるのはコミュニティ版で、Plane はこれに機能を加えたホスト型クラウドや有料プランも販売しています。セルフホスト構成では複数のサービスを運用する必要があります。",
+      "keywords": [
+        "プロジェクト管理",
+        "課題管理",
+        "jira 代替",
+        "スプリント計画",
+        "かんばん",
+        "セルフホスト"
+      ],
+      "rationale": "最も人気のあるオープンソースの Jira・Linear 代替で、カタログに同様の課題・プロジェクト管理ツールはありません。生産性カテゴリに実質的な多様性をもたらします。"
+    },
+    "zh-CN": {
+      "description": "一款开源项目管理平台，可跟踪工作项、运行冲刺式周期、组织模块并撰写文档，是可自托管的 Jira、Linear 和 ClickUp 替代品。适合希望把规划数据留在内部的软件和产品团队。",
+      "longDescription": "Plane 是一款基于 Web 的项目管理工具，面向以迭代方式规划和交付工作的团队。工作项包含状态、优先级、负责人、标签、估算和子项，可以用列表、看板、电子表格、日历或甘特式时间线来查看。周期功能提供带燃尽图的限时冲刺，模块把相关工作归入更大的交付单元，保存的视图则把内容筛选成个人或团队关心的部分。它定位为可以运行在自有基础设施上的开放式 Jira 和 Linear 替代品。\n\n页面功能为每个项目提供存放规格说明和笔记的空间，并能把内容转成工作项；收件队列收集待分诊的请求；分析功能展示跨项目的进度和工作量。后端是 Django 应用，前端使用 TypeScript，可通过 Docker Compose、一体化容器或 Kubernetes 部署，并提供 REST API 和 Webhook 便于集成。仓库中是社区版，Plane 另外还销售功能更多的托管云服务和付费方案；自托管部署需要同时运维多个服务。",
+      "keywords": [
+        "项目管理",
+        "问题跟踪",
+        "jira 替代",
+        "冲刺规划",
+        "看板",
+        "自托管"
+      ],
+      "rationale": "最受欢迎的开源 Jira 与 Linear 替代品，目录中尚无类似的问题与项目管理工具，为生产力类别增添了实质性的多样性。"
+    },
+    "es": {
+      "description": "Plataforma de gestión de proyectos de código abierto para seguir tareas, organizar ciclos tipo sprint y módulos y redactar documentación, como alternativa autoalojable a Jira, Linear y ClickUp. Para equipos de software y producto que quieren mantener su planificación en casa.",
+      "longDescription": "Plane es una herramienta web de gestión de proyectos para equipos que planifican y entregan trabajo por iteraciones. Los elementos de trabajo tienen estados, prioridades, responsables, etiquetas, estimaciones y subelementos, y se pueden ver como listas, tableros kanban, hojas de cálculo, calendarios o líneas de tiempo tipo Gantt. Los ciclos ofrecen sprints con duración fija y gráficos de burn-down, los módulos agrupan el trabajo relacionado en entregables mayores y las vistas guardadas filtran todo hasta lo que le importa a cada persona o equipo. Se presenta como una alternativa abierta a Jira y Linear que puede ejecutarse en tu propia infraestructura.\n\nLas páginas dan a cada proyecto un espacio integrado para especificaciones y notas que pueden convertirse en elementos de trabajo, una cola de entrada recoge solicitudes para clasificarlas y la analítica muestra el avance y la carga de trabajo entre proyectos. El backend es una aplicación Django con un frontend en TypeScript, desplegable con Docker Compose, un contenedor todo en uno o Kubernetes, y una API REST con webhooks facilita las integraciones. El repositorio contiene la Community Edition; Plane vende además una nube alojada y planes de pago con funciones adicionales, y la instalación propia implica operar varios servicios.",
+      "keywords": [
+        "gestión de proyectos",
+        "seguimiento de incidencias",
+        "alternativa a jira",
+        "planificación de sprints",
+        "kanban",
+        "autoalojado"
+      ],
+      "rationale": "La alternativa abierta a Jira y Linear más popular, sin herramienta similar de incidencias y proyectos en el catálogo; aporta diversidad real a la categoría de productividad."
+    },
+    "de": {
+      "description": "Open-Source-Projektmanagement zum Verfolgen von Aufgaben, Planen von Sprint-Zyklen und Modulen und Schreiben von Dokumenten – als selbst hostbare Alternative zu Jira, Linear und ClickUp. Für Software- und Produktteams mit Daten im eigenen Haus.",
+      "longDescription": "Plane ist ein webbasiertes Projektmanagement-Werkzeug für Teams, die Arbeit in Iterationen planen und ausliefern. Arbeitselemente haben Status, Prioritäten, Zuständige, Labels, Schätzungen und Unterelemente und lassen sich als Liste, Kanban-Board, Tabelle, Kalender oder Gantt-ähnliche Zeitleiste anzeigen. Zyklen bilden zeitlich begrenzte Sprints mit Burn-down-Diagrammen ab, Module bündeln zusammengehörige Arbeit zu größeren Lieferungen, und gespeicherte Ansichten filtern alles auf das, was eine Person oder ein Team braucht. Plane versteht sich als offene Alternative zu Jira und Linear, die auf eigener Infrastruktur läuft.\n\nSeiten geben jedem Projekt einen eingebauten Ort für Spezifikationen und Notizen, aus denen sich Arbeitselemente erzeugen lassen; eine Eingangswarteschlange sammelt Anfragen zur Triage, und Auswertungen zeigen Fortschritt und Auslastung über Projekte hinweg. Das Backend ist eine Django-Anwendung mit TypeScript-Frontend, bereitstellbar per Docker Compose, als All-in-one-Container oder auf Kubernetes; REST-API und Webhooks ermöglichen Integrationen. Das Repository enthält die Community Edition; Plane verkauft zusätzlich eine gehostete Cloud und kostenpflichtige Pläne mit weiteren Funktionen, und der selbst gehostete Betrieb umfasst mehrere Dienste.",
+      "keywords": [
+        "Projektmanagement",
+        "Issue-Tracker",
+        "jira-alternative",
+        "Sprintplanung",
+        "Kanban",
+        "selbst gehostet"
+      ],
+      "rationale": "Die populärste offene Alternative zu Jira und Linear, ohne vergleichbares Issue- und Projektmanagement-Tool im Katalog; sie bringt echte Vielfalt in die Produktivitätskategorie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2022-11-19",
+      "archived": false,
+      "openIssuesCount": 1227,
+      "stargazersCount": 63826,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular open alternative to Jira and Linear, with no comparable issue and project tracker in the catalog; it adds real diversity to the productivity category."
+    },
+    "flag": "ok"
+  }
+}

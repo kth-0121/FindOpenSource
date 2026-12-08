@@ -1,0 +1,118 @@
+{
+  "name": "Chart.js",
+  "slug": "chartjs",
+  "description": "Simple, flexible JavaScript charting library that draws responsive, animated charts on the HTML canvas element. For web developers who want common chart types like line, bar and pie in dashboards and reports without building visualizations from scratch.",
+  "repository": "https://github.com/chartjs/Chart.js",
+  "website": "https://www.chartjs.org",
+  "documentation": "https://www.chartjs.org/docs/latest/",
+  "categories": [
+    "ui",
+    "analytics"
+  ],
+  "keywords": [
+    "charts",
+    "data visualization",
+    "canvas",
+    "javascript",
+    "dashboard",
+    "graphs"
+  ],
+  "longDescription": "Chart.js is a JavaScript library for drawing charts in the browser using the HTML canvas element. You describe a chart with a configuration object of datasets, labels and options, and it handles layout, scales, legends, tooltips, resizing and animation, which makes it a common default when a web app needs standard charts quickly rather than a custom visualization.\n\nBuilt-in chart types include line, bar, area, pie and doughnut, radar, polar area, scatter and bubble, and they can be mixed in one chart. It supports linear, logarithmic, category and time scales, is tree-shakable so bundles only include the pieces you register, and exposes a plugin API used by community add-ons for zooming, annotations and data labels. Wrappers exist for React, Vue and other frameworks. Because it renders to canvas instead of SVG, individual chart elements are not DOM nodes you can style with CSS, and very specialized or highly interactive visualizations are usually easier to build with a lower-level tool such as D3.",
+  "languages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "chart.js"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "HTML canvas 요소에 반응형 애니메이션 차트를 그리는 간단하고 유연한 JavaScript 차트 라이브러리입니다. 시각화를 처음부터 만들지 않고 대시보드나 보고서에 선, 막대, 파이 같은 일반적인 차트를 넣고 싶은 웹 개발자를 위한 도구입니다.",
+      "longDescription": "Chart.js는 HTML canvas 요소를 사용해 브라우저에서 차트를 그리는 JavaScript 라이브러리입니다. 데이터셋, 레이블, 옵션을 담은 설정 객체로 차트를 기술하면 레이아웃, 축, 범례, 툴팁, 크기 조정, 애니메이션을 알아서 처리해 줍니다. 그래서 맞춤형 시각화보다 표준 차트를 빠르게 넣어야 하는 웹 앱에서 흔히 기본 선택지가 됩니다.\n\n선, 막대, 영역, 파이와 도넛, 레이더, 극좌표 영역, 산점도, 버블 차트를 기본 제공하며 한 차트 안에서 섞어 쓸 수도 있습니다. 선형, 로그, 카테고리, 시간 축을 지원하고, 트리 셰이킹이 가능해 등록한 요소만 번들에 포함되며, 커뮤니티 확대/축소, 주석, 데이터 레이블 애드온이 쓰는 플러그인 API를 제공합니다. React, Vue 등 여러 프레임워크용 래퍼도 있습니다. 다만 SVG가 아닌 canvas에 그리기 때문에 개별 차트 요소를 CSS로 꾸밀 수 있는 DOM 노드로 다룰 수 없고, 아주 특수하거나 상호작용이 많은 시각화는 D3 같은 저수준 도구로 만드는 편이 대개 더 쉽습니다.",
+      "keywords": [
+        "차트",
+        "데이터 시각화",
+        "canvas",
+        "javascript",
+        "대시보드",
+        "그래프"
+      ],
+      "rationale": "웹에서 가장 많이 쓰이는 차트 라이브러리 중 하나로, 저수준인 D3와 기능이 방대한 ECharts 사이에서 가볍고 쉬운 선택지가 되지만 둘과 겹치는 부분도 있습니다."
+    },
+    "ja": {
+      "description": "HTML の canvas 要素にレスポンシブでアニメーション付きのグラフを描く、シンプルで柔軟な JavaScript チャートライブラリです。可視化を一から作らずに、ダッシュボードやレポートに折れ線・棒・円などの一般的なグラフを載せたい Web 開発者向けです。",
+      "longDescription": "Chart.js は、HTML の canvas 要素を使ってブラウザ上にグラフを描画する JavaScript ライブラリです。データセット、ラベル、オプションをまとめた設定オブジェクトでグラフを記述すれば、レイアウト、軸、凡例、ツールチップ、リサイズ、アニメーションを引き受けてくれます。そのため、独自の可視化よりも標準的なグラフを素早く入れたい Web アプリで定番の選択肢になっています。\n\n折れ線、棒、面、円とドーナツ、レーダー、鶏頭図（polar area）、散布図、バブルチャートを標準で備え、ひとつのグラフ内で組み合わせることもできます。線形・対数・カテゴリ・時間軸をサポートし、ツリーシェイキングにより登録した部品だけがバンドルに含まれます。ズーム、注釈、データラベルといったコミュニティ製アドオンが使うプラグイン API もあり、React や Vue などのラッパーも揃っています。ただし SVG ではなく canvas に描画するため、個々の要素を CSS でスタイルできる DOM ノードとして扱うことはできず、特殊な可視化やインタラクティブ性の高い可視化は D3 のような低レベルのツールで作る方が通常は簡単です。",
+      "keywords": [
+        "グラフ",
+        "データ可視化",
+        "canvas",
+        "javascript",
+        "ダッシュボード",
+        "チャート"
+      ],
+      "rationale": "Web で最もよく使われるチャートライブラリのひとつで、低レベルな D3 と多機能な ECharts の間に位置する手軽な選択肢ですが、両者とは重なる部分もあります。"
+    },
+    "zh-CN": {
+      "description": "一个简单灵活的 JavaScript 图表库，在 HTML canvas 元素上绘制响应式、带动画的图表。适合想在仪表盘和报表中快速加入折线图、柱状图、饼图等常见图表，而不必从零构建可视化的 Web 开发者。",
+      "longDescription": "Chart.js 是一个使用 HTML canvas 元素在浏览器中绘制图表的 JavaScript 库。你只需用包含数据集、标签和选项的配置对象来描述图表，它就会处理布局、坐标轴、图例、提示框、尺寸调整和动画。因此，当 Web 应用需要快速加入标准图表而不是定制可视化时，它常常是默认之选。\n\n它内置折线图、柱状图、面积图、饼图和环形图、雷达图、极地区域图、散点图和气泡图，并可在同一图表中混合使用。支持线性、对数、类别和时间坐标轴；支持 tree-shaking，只有注册过的组件才会进入打包结果；还提供插件 API，社区据此开发了缩放、标注和数据标签等扩展。React、Vue 等框架也都有对应的封装。由于它渲染到 canvas 而不是 SVG，单个图表元素不是可用 CSS 设置样式的 DOM 节点；高度定制或交互性很强的可视化通常更适合用 D3 这类底层工具来实现。",
+      "keywords": [
+        "图表",
+        "数据可视化",
+        "canvas",
+        "javascript",
+        "仪表盘",
+        "统计图"
+      ],
+      "rationale": "Web 上最常用的图表库之一，介于底层的 D3 和功能庞大的 ECharts 之间，是更轻便易用的选择，但与两者都有一定重叠。"
+    },
+    "es": {
+      "description": "Biblioteca de gráficos para JavaScript, sencilla y flexible, que dibuja gráficos responsivos y animados sobre el canvas de HTML. Para desarrolladores web que quieren gráficos de líneas, barras o sectores en paneles e informes sin crear visualizaciones desde cero.",
+      "longDescription": "Chart.js es una biblioteca de JavaScript para dibujar gráficos en el navegador usando el elemento canvas de HTML. Basta con describir el gráfico mediante un objeto de configuración con conjuntos de datos, etiquetas y opciones, y la biblioteca se ocupa del diseño, las escalas, las leyendas, los tooltips, el redimensionado y las animaciones. Por eso suele ser la opción por defecto cuando una aplicación web necesita gráficos estándar rápidamente en lugar de una visualización a medida.\n\nIncluye gráficos de líneas, barras, áreas, sectores y anillos, radar, área polar, dispersión y burbujas, que se pueden combinar en un mismo gráfico. Admite escalas lineales, logarítmicas, de categorías y de tiempo, permite tree-shaking para que el bundle solo incluya las piezas registradas y ofrece una API de plugins que usan complementos de la comunidad para zoom, anotaciones y etiquetas de datos. Hay envoltorios para React, Vue y otros frameworks. Como dibuja en canvas y no en SVG, los elementos del gráfico no son nodos del DOM que se puedan estilizar con CSS, y las visualizaciones muy especializadas o interactivas suelen resultar más fáciles con una herramienta de bajo nivel como D3.",
+      "keywords": [
+        "gráficos",
+        "visualización de datos",
+        "canvas",
+        "javascript",
+        "panel de control",
+        "diagramas"
+      ],
+      "rationale": "Una de las bibliotecas de gráficos más usadas en la web; una opción ligera y sencilla entre el bajo nivel de D3 y la amplitud de ECharts, aunque se solapa con ambas."
+    },
+    "de": {
+      "description": "Einfache, flexible JavaScript-Diagrammbibliothek, die responsive, animierte Charts auf das HTML-Canvas-Element zeichnet. Für Webentwickler, die gängige Linien-, Balken- und Kreisdiagramme in Dashboards und Berichte bringen wollen, ohne selbst Visualisierungen zu bauen.",
+      "longDescription": "Chart.js ist eine JavaScript-Bibliothek, die Diagramme im Browser mithilfe des HTML-Canvas-Elements zeichnet. Man beschreibt ein Diagramm über ein Konfigurationsobjekt mit Datensätzen, Beschriftungen und Optionen, und die Bibliothek kümmert sich um Layout, Achsen, Legenden, Tooltips, Größenanpassung und Animationen. Deshalb ist sie eine verbreitete Standardwahl, wenn eine Web-App schnell klassische Diagramme statt einer individuellen Visualisierung braucht.\n\nEingebaut sind Linien-, Balken-, Flächen-, Kreis- und Ringdiagramme sowie Radar-, Polarflächen-, Streu- und Blasendiagramme, die sich in einem Chart kombinieren lassen. Unterstützt werden lineare, logarithmische, kategoriale und Zeitachsen. Die Bibliothek ist tree-shakable, sodass nur registrierte Bausteine im Bundle landen, und bietet eine Plugin-API, die Community-Erweiterungen für Zoom, Annotationen und Datenbeschriftungen nutzen. Wrapper gibt es für React, Vue und weitere Frameworks. Da auf Canvas statt SVG gezeichnet wird, sind einzelne Diagrammelemente keine per CSS gestaltbaren DOM-Knoten, und sehr spezielle oder stark interaktive Visualisierungen gelingen meist leichter mit einem Low-Level-Werkzeug wie D3.",
+      "keywords": [
+        "Diagramme",
+        "Datenvisualisierung",
+        "Canvas",
+        "javascript",
+        "Dashboard",
+        "Charts"
+      ],
+      "rationale": "Eine der meistgenutzten Diagrammbibliotheken im Web; eine leichte, einfache Option zwischen dem Low-Level-Ansatz von D3 und dem Funktionsumfang von ECharts, überschneidet sich aber mit beiden."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2013-03-17",
+      "archived": false,
+      "openIssuesCount": 502,
+      "stargazersCount": 67863,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "One of the most used charting libraries on the web; a lighter, simpler option between low-level D3 and feature-heavy ECharts, though it overlaps with both."
+    },
+    "flag": "ok"
+  }
+}

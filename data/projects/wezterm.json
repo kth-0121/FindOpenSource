@@ -1,0 +1,111 @@
+{
+  "name": "WezTerm",
+  "slug": "wezterm",
+  "description": "GPU-accelerated, cross-platform terminal emulator and multiplexer written in Rust, with tabs, panes, SSH and persistent sessions, and configuration written in Lua. For developers who want one scriptable terminal on Linux, macOS and Windows.",
+  "repository": "https://github.com/wezterm/wezterm",
+  "website": "https://wezterm.org",
+  "documentation": "https://wezterm.org/config/files.html",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "terminal emulator",
+    "terminal multiplexer",
+    "lua",
+    "gpu rendering",
+    "cross-platform",
+    "ssh"
+  ],
+  "longDescription": "WezTerm is a terminal emulator by Wez Furlong that combines a GPU-rendered terminal with a built-in multiplexer. Tabs, split panes and workspaces are part of the program itself, and multiplexing domains let it attach to sessions running over SSH, on a local Unix-socket server or on a remote wezterm server, so work can persist and be resumed much as with tmux, without a separate tool. The same build runs on Linux, macOS, Windows and FreeBSD, which suits people who switch operating systems.\n\nConfiguration is a Lua file that is reloaded live, so key bindings, appearance and behavior can be computed, scripted and driven by events instead of only declared. It supports font ligatures and fallback, color emoji, hundreds of bundled color schemes, the iTerm2, Kitty and Sixel image protocols, and even serial-port connections. WezTerm is largely a one-person spare-time project: the last tagged stable release dates from February 2024, and most users run the regularly published nightly builds instead.",
+  "languages": [
+    "Rust"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 GPU 가속 크로스 플랫폼 터미널 에뮬레이터이자 멀티플렉서로, 탭, 창 분할, SSH와 유지되는 세션을 지원하며 Lua로 설정합니다. Linux, macOS, Windows에서 스크립트로 다룰 수 있는 터미널 하나를 원하는 개발자를 위한 도구입니다.",
+      "longDescription": "WezTerm은 Wez Furlong이 만든 터미널 에뮬레이터로, GPU로 렌더링하는 터미널과 내장 멀티플렉서를 결합했습니다. 탭, 창 분할, 워크스페이스가 프로그램 자체에 들어 있고, 멀티플렉싱 도메인을 통해 SSH 너머, 로컬 Unix 소켓 서버, 원격 wezterm 서버에서 실행 중인 세션에 연결할 수 있어 별도 도구 없이도 tmux처럼 작업을 유지하고 다시 이어 갈 수 있습니다. 같은 빌드가 Linux, macOS, Windows, FreeBSD에서 동작하므로 여러 운영체제를 오가는 사람에게 잘 맞습니다.\n\n설정은 실시간으로 다시 읽히는 Lua 파일이어서 단축키, 모양, 동작을 단순히 선언하는 데 그치지 않고 계산하고 스크립트로 작성하며 이벤트에 반응하게 만들 수 있습니다. 폰트 합자와 대체 글꼴, 컬러 이모지, 수백 가지 내장 색상 테마, iTerm2, Kitty, Sixel 이미지 프로토콜, 심지어 시리얼 포트 연결까지 지원합니다. 다만 WezTerm은 대체로 한 사람이 여가 시간에 관리하는 프로젝트로, 마지막 정식 태그 릴리스는 2024년 2월이며 대부분의 사용자는 정기적으로 배포되는 나이틀리 빌드를 씁니다.",
+      "keywords": [
+        "터미널 에뮬레이터",
+        "터미널 멀티플렉서",
+        "lua",
+        "gpu 렌더링",
+        "크로스 플랫폼",
+        "ssh"
+      ],
+      "rationale": "Lua로 스크립트할 수 있고 멀티플렉서를 내장한 크로스 플랫폼 터미널로 독특한 강점이 있지만, 함께 추가된 다른 터미널과 겹치고 정식 릴리스가 드뭅니다."
+    },
+    "ja": {
+      "description": "Rust で書かれた GPU アクセラレーション対応のクロスプラットフォーム端末エミュレータ兼マルチプレクサで、タブ、ペイン、SSH、永続セッションを備え、設定は Lua で書きます。Linux、macOS、Windows でスクリプト可能な端末をひとつに統一したい開発者向けです。",
+      "longDescription": "WezTerm は Wez Furlong が開発したターミナルエミュレータで、GPU で描画するターミナルと組み込みのマルチプレクサを組み合わせています。タブ、ペイン分割、ワークスペースはプログラム自体の機能で、マルチプレクシングドメインを使えば SSH 越し、ローカルの Unix ソケットサーバー、リモートの wezterm サーバーで動くセッションに接続できるため、別のツールなしで tmux のように作業を維持して再開できます。同じビルドが Linux、macOS、Windows、FreeBSD で動くので、OS をまたいで作業する人に向いています。\n\n設定はライブで再読み込みされる Lua ファイルで、キーバインドや見た目、動作を宣言するだけでなく、計算したりスクリプトで組んだりイベントに応じて変えたりできます。フォントの合字とフォールバック、カラー絵文字、数百種類の同梱カラースキーム、iTerm2・Kitty・Sixel の画像プロトコル、さらにはシリアルポート接続にも対応しています。ただし WezTerm は主に一人の開発者が余暇で維持しているプロジェクトで、最後のタグ付き安定版は 2024 年 2 月のものです。多くのユーザーは定期的に公開されるナイトリービルドを使っています。",
+      "keywords": [
+        "ターミナルエミュレータ",
+        "ターミナルマルチプレクサ",
+        "lua",
+        "gpu レンダリング",
+        "クロスプラットフォーム",
+        "ssh"
+      ],
+      "rationale": "Lua でスクリプトでき、マルチプレクサを内蔵したクロスプラットフォーム端末という独自の強みがありますが、同時に追加された他の端末と重なり、正式リリースもまれです。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的 GPU 加速跨平台终端模拟器兼终端复用器，支持标签页、窗格、SSH 和持久会话，使用 Lua 编写配置。适合想在 Linux、macOS 和 Windows 上统一使用一个可编程终端的开发者。",
+      "longDescription": "WezTerm 是 Wez Furlong 开发的终端模拟器，把 GPU 渲染的终端和内置的终端复用器结合在一起。标签页、分屏窗格和工作区都是程序自带的功能；借助复用域，它可以连接运行在 SSH 远端、本地 Unix 套接字服务器或远程 wezterm 服务器上的会话，因此无需额外工具，就能像使用 tmux 一样保持并恢复工作。同一个构建可以运行在 Linux、macOS、Windows 和 FreeBSD 上，很适合经常切换操作系统的人。\n\n配置是一个可实时重新加载的 Lua 文件，因此快捷键、外观和行为不仅可以声明，还可以计算、编写脚本并由事件驱动。它支持字体连字与回退字体、彩色 emoji、数百种内置配色方案，iTerm2、Kitty 和 Sixel 图像协议，甚至还支持串口连接。需要注意的是，WezTerm 基本上是一位作者利用业余时间维护的项目，最近一次打标签的稳定版发布于 2024 年 2 月，大多数用户使用的是定期发布的 nightly 构建。",
+      "keywords": [
+        "终端模拟器",
+        "终端复用器",
+        "lua",
+        "gpu 渲染",
+        "跨平台",
+        "ssh"
+      ],
+      "rationale": "可用 Lua 编程并内置复用功能的跨平台终端，优势独特，但与同批加入的其他终端有重叠，且正式版本发布稀少。"
+    },
+    "es": {
+      "description": "Emulador y multiplexor de terminal multiplataforma, acelerado por GPU y escrito en Rust, con pestañas, paneles, SSH y sesiones persistentes, y configuración en Lua. Para desarrolladores que quieren un único terminal programable en Linux, macOS y Windows.",
+      "longDescription": "WezTerm es un emulador de terminal creado por Wez Furlong que combina un terminal renderizado por GPU con un multiplexor integrado. Las pestañas, los paneles divididos y los espacios de trabajo forman parte del propio programa, y sus dominios de multiplexación permiten conectarse a sesiones que se ejecutan por SSH, en un servidor local mediante socket Unix o en un servidor wezterm remoto, de modo que el trabajo puede persistir y retomarse como con tmux, sin otra herramienta. La misma versión funciona en Linux, macOS, Windows y FreeBSD, algo útil para quien cambia de sistema operativo.\n\nLa configuración es un archivo Lua que se recarga en caliente, así que atajos, apariencia y comportamiento pueden calcularse, programarse y reaccionar a eventos en lugar de solo declararse. Admite ligaduras y fuentes de respaldo, emoji en color, cientos de esquemas de color incluidos, los protocolos de imagen de iTerm2, Kitty y Sixel, e incluso conexiones por puerto serie. WezTerm es en gran medida un proyecto de una sola persona en su tiempo libre: la última versión estable etiquetada es de febrero de 2024 y la mayoría de usuarios usa las compilaciones nightly que se publican con regularidad.",
+      "keywords": [
+        "emulador de terminal",
+        "multiplexor de terminal",
+        "lua",
+        "renderizado gpu",
+        "multiplataforma",
+        "ssh"
+      ],
+      "rationale": "Terminal multiplataforma programable en Lua y con multiplexor integrado, con puntos fuertes propios; se solapa con los otros terminales añadidos a la vez y publica versiones estables con poca frecuencia."
+    },
+    "de": {
+      "description": "GPU-beschleunigter, plattformübergreifender Terminalemulator und Multiplexer in Rust mit Tabs, Panes, SSH und persistenten Sessions sowie Konfiguration in Lua. Für Entwickler, die ein skriptbares Terminal für Linux, macOS und Windows wollen.",
+      "longDescription": "WezTerm ist ein Terminalemulator von Wez Furlong, der ein per GPU gerendertes Terminal mit einem eingebauten Multiplexer verbindet. Tabs, geteilte Panes und Workspaces gehören zum Programm selbst, und über Multiplexing-Domains kann es sich mit Sessions verbinden, die per SSH, auf einem lokalen Unix-Socket-Server oder auf einem entfernten wezterm-Server laufen. So bleibt Arbeit erhalten und lässt sich wie bei tmux fortsetzen, ohne zusätzliches Werkzeug. Derselbe Build läuft unter Linux, macOS, Windows und FreeBSD, was gut zu Menschen passt, die zwischen Betriebssystemen wechseln.\n\nDie Konfiguration ist eine live neu geladene Lua-Datei, sodass Tastenbelegungen, Aussehen und Verhalten nicht nur deklariert, sondern berechnet, geskriptet und ereignisgesteuert werden können. Unterstützt werden Schriftligaturen und Fallback-Schriften, farbige Emoji, Hunderte mitgelieferte Farbschemata, die Bildprotokolle von iTerm2, Kitty und Sixel und sogar serielle Verbindungen. WezTerm ist weitgehend ein Freizeitprojekt einer einzelnen Person: Das letzte getaggte stabile Release stammt vom Februar 2024, und die meisten Nutzer verwenden die regelmäßig veröffentlichten Nightly-Builds.",
+      "keywords": [
+        "Terminalemulator",
+        "Terminal-Multiplexer",
+        "lua",
+        "GPU-Rendering",
+        "plattformübergreifend",
+        "ssh"
+      ],
+      "rationale": "Plattformübergreifendes, in Lua skriptbares Terminal mit eingebautem Multiplexer und eigenen Stärken; überschneidet sich mit den gleichzeitig aufgenommenen Terminals und veröffentlicht selten stabile Releases."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2018-02-07",
+      "archived": false,
+      "openIssuesCount": 2009,
+      "stargazersCount": 29846,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Cross-platform terminal scriptable in Lua with a built-in multiplexer gives it distinct strengths, but it overlaps with the other terminals added alongside it and ships stable releases rarely."
+    },
+    "flag": "ok"
+  }
+}

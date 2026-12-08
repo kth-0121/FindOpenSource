@@ -1,0 +1,112 @@
+{
+  "name": "SigNoz",
+  "slug": "signoz",
+  "description": "OpenTelemetry-native observability platform that brings application traces, metrics, logs, alerts and dashboards together in one self-hostable tool. For engineering teams that want an open source alternative to Datadog or New Relic for APM.",
+  "repository": "https://github.com/SigNoz/signoz",
+  "website": "https://signoz.io",
+  "documentation": "https://signoz.io/docs/",
+  "categories": [
+    "monitoring"
+  ],
+  "keywords": [
+    "observability",
+    "opentelemetry",
+    "apm",
+    "distributed tracing",
+    "log management",
+    "clickhouse"
+  ],
+  "longDescription": "SigNoz is a full-stack observability platform designed around OpenTelemetry. Applications are instrumented with standard OpenTelemetry SDKs, telemetry flows through an OpenTelemetry Collector, and SigNoz stores everything in a single ClickHouse-based columnar backend. Because traces, metrics and logs live in the same place, a developer can move from a latency spike on a service chart to the slow traces behind it and then to the related log lines without switching tools, which is the main reason teams choose it over assembling separate systems.\n\nIts interface covers APM views such as latency, error rate and throughput per service, distributed tracing with flame graphs, log search with a visual query builder, infrastructure and Kubernetes monitoring, exception tracking, alerting and custom dashboards built with the query builder, PromQL or ClickHouse SQL. Newer additions include LLM tracing and an MCP server for coding agents. The community edition is self-hosted with Docker, Kubernetes or directly on Linux and is MIT-licensed, while code in its ee/ directory and some enterprise features are covered by a separate commercial license.",
+  "languages": [
+    "TypeScript",
+    "Go"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "애플리케이션 트레이스, 메트릭, 로그, 알림, 대시보드를 하나의 셀프 호스팅 도구로 모아 주는 OpenTelemetry 네이티브 관측성 플랫폼입니다. APM을 위해 Datadog이나 New Relic의 오픈소스 대안을 찾는 엔지니어링 팀을 위한 도구입니다.",
+      "longDescription": "SigNoz는 OpenTelemetry를 중심으로 설계된 풀스택 관측성 플랫폼입니다. 애플리케이션은 표준 OpenTelemetry SDK로 계측하고, 텔레메트리는 OpenTelemetry Collector를 거쳐 전달되며, SigNoz는 모든 데이터를 ClickHouse 기반의 단일 컬럼형 백엔드에 저장합니다. 트레이스, 메트릭, 로그가 한곳에 있기 때문에 서비스 차트에서 지연 시간 급증을 발견하면 그 원인이 된 느린 트레이스로, 다시 관련 로그로 도구를 바꾸지 않고 이동할 수 있습니다. 여러 시스템을 따로 조합하는 대신 SigNoz를 선택하는 가장 큰 이유입니다.\n\n서비스별 지연 시간, 오류율, 처리량을 보여 주는 APM 화면, 플레임 그래프를 갖춘 분산 트레이싱, 시각적 쿼리 빌더를 이용한 로그 검색, 인프라와 Kubernetes 모니터링, 예외 추적, 알림, 그리고 쿼리 빌더나 PromQL, ClickHouse SQL로 만드는 사용자 정의 대시보드를 제공합니다. 최근에는 LLM 트레이싱과 코딩 에이전트용 MCP 서버도 추가되었습니다. 커뮤니티 에디션은 Docker, Kubernetes 또는 Linux에 직접 설치해 셀프 호스팅하며 MIT 라이선스이지만, ee/ 디렉터리의 코드와 일부 엔터프라이즈 기능은 별도의 상용 라이선스를 따릅니다.",
+      "keywords": [
+        "관측성",
+        "opentelemetry",
+        "apm",
+        "분산 트레이싱",
+        "로그 관리",
+        "clickhouse"
+      ],
+      "rationale": "OpenTelemetry 네이티브 올인원 관측성 플랫폼으로 인기가 높습니다. Jaeger나 Loki처럼 신호 하나에 집중한 카탈로그의 도구들을 Datadog 스타일의 통합 APM 경험으로 보완합니다."
+    },
+    "ja": {
+      "description": "アプリケーションのトレース、メトリクス、ログ、アラート、ダッシュボードをひとつのセルフホスト可能なツールにまとめる、OpenTelemetry ネイティブのオブザーバビリティ基盤です。APM 向けに Datadog や New Relic のオープンソース代替を求めるチーム向けです。",
+      "longDescription": "SigNoz は OpenTelemetry を軸に設計されたフルスタックのオブザーバビリティプラットフォームです。アプリケーションは標準の OpenTelemetry SDK で計装し、テレメトリは OpenTelemetry Collector を経由して送られ、SigNoz はすべてを ClickHouse ベースの単一のカラム型バックエンドに保存します。トレース、メトリクス、ログが同じ場所にあるため、サービスのグラフでレイテンシの急上昇を見つけたら、その原因となった遅いトレース、さらに関連するログへとツールを切り替えずにたどれます。複数のシステムを個別に組み合わせるのではなく SigNoz を選ぶ一番の理由がここにあります。\n\nサービスごとのレイテンシ、エラー率、スループットを示す APM 画面、フレームグラフ付きの分散トレーシング、ビジュアルなクエリビルダーによるログ検索、インフラと Kubernetes の監視、例外の追跡、アラート、そしてクエリビルダーや PromQL、ClickHouse SQL で作るカスタムダッシュボードを備えています。最近は LLM のトレーシングやコーディングエージェント向けの MCP サーバーも加わりました。コミュニティ版は Docker、Kubernetes、または Linux 上に直接セルフホストでき MIT ライセンスですが、ee/ ディレクトリのコードと一部のエンタープライズ機能は別の商用ライセンスの対象です。",
+      "keywords": [
+        "オブザーバビリティ",
+        "opentelemetry",
+        "apm",
+        "分散トレーシング",
+        "ログ管理",
+        "clickhouse"
+      ],
+      "rationale": "人気の OpenTelemetry ネイティブなオールインワン型オブザーバビリティ基盤です。Jaeger や Loki のような単一シグナルのツールが中心のカタログを、Datadog 風の統合 APM 体験で補完します。"
+    },
+    "zh-CN": {
+      "description": "原生基于 OpenTelemetry 的可观测性平台，把应用链路追踪、指标、日志、告警和仪表盘整合进一个可自托管的工具中。适合希望用开源方案替代 Datadog 或 New Relic 来做 APM 的工程团队。",
+      "longDescription": "SigNoz 是一个围绕 OpenTelemetry 设计的全栈可观测性平台。应用使用标准的 OpenTelemetry SDK 进行埋点，遥测数据经由 OpenTelemetry Collector 传输，SigNoz 将所有数据存入一个基于 ClickHouse 的统一列式后端。由于链路、指标和日志都在同一处，开发者可以从服务图表上的延迟尖峰直接跳到背后的慢链路，再跳到相关日志，而无需切换工具，这也是团队选择它而不是自行拼装多套系统的主要原因。\n\n它的界面涵盖按服务展示延迟、错误率和吞吐量的 APM 视图、带火焰图的分布式追踪、基于可视化查询构建器的日志搜索、基础设施与 Kubernetes 监控、异常追踪、告警，以及可用查询构建器、PromQL 或 ClickHouse SQL 编写的自定义仪表盘。近期还加入了 LLM 追踪和面向编码智能体的 MCP 服务器。社区版可通过 Docker、Kubernetes 或直接在 Linux 上自托管，采用 MIT 许可；而 ee/ 目录中的代码和部分企业功能则适用单独的商业许可。",
+      "keywords": [
+        "可观测性",
+        "opentelemetry",
+        "apm",
+        "分布式追踪",
+        "日志管理",
+        "clickhouse"
+      ],
+      "rationale": "流行的原生 OpenTelemetry 一体化可观测性平台；在目录中 Jaeger、Loki 等单一信号工具之外，补充了类似 Datadog 的统一 APM 体验。"
+    },
+    "es": {
+      "description": "Plataforma de observabilidad nativa de OpenTelemetry que reúne trazas, métricas, logs, alertas y paneles de aplicaciones en una sola herramienta autoalojable. Para equipos de ingeniería que buscan una alternativa de código abierto a Datadog o New Relic para APM.",
+      "longDescription": "SigNoz es una plataforma de observabilidad de pila completa diseñada en torno a OpenTelemetry. Las aplicaciones se instrumentan con los SDK estándar de OpenTelemetry, la telemetría pasa por un OpenTelemetry Collector y SigNoz lo guarda todo en un único backend columnar basado en ClickHouse. Como trazas, métricas y logs viven en el mismo sitio, un desarrollador puede pasar de un pico de latencia en el gráfico de un servicio a las trazas lentas que lo causan y de ahí a las líneas de log relacionadas sin cambiar de herramienta, que es la razón principal por la que los equipos lo eligen en lugar de montar sistemas separados.\n\nSu interfaz incluye vistas de APM con latencia, tasa de errores y rendimiento por servicio, trazado distribuido con flame graphs, búsqueda de logs con un constructor visual de consultas, monitorización de infraestructura y Kubernetes, seguimiento de excepciones, alertas y paneles personalizados creados con el constructor, PromQL o ClickHouse SQL. Entre las novedades están el trazado de LLM y un servidor MCP para agentes de programación. La edición comunitaria se autoaloja con Docker, Kubernetes o directamente en Linux y tiene licencia MIT, mientras que el código del directorio ee/ y algunas funciones empresariales están bajo una licencia comercial aparte.",
+      "keywords": [
+        "observabilidad",
+        "opentelemetry",
+        "apm",
+        "trazado distribuido",
+        "gestión de logs",
+        "clickhouse"
+      ],
+      "rationale": "Popular plataforma de observabilidad todo en uno nativa de OpenTelemetry; complementa las herramientas de una sola señal del catálogo, como Jaeger y Loki, con una experiencia de APM unificada al estilo de Datadog."
+    },
+    "de": {
+      "description": "OpenTelemetry-native Observability-Plattform, die Traces, Metriken, Logs, Alerts und Dashboards von Anwendungen in einem selbst hostbaren Werkzeug vereint. Für Engineering-Teams, die eine Open-Source-Alternative zu Datadog oder New Relic für APM suchen.",
+      "longDescription": "SigNoz ist eine Full-Stack-Observability-Plattform, die rund um OpenTelemetry entworfen wurde. Anwendungen werden mit den Standard-SDKs von OpenTelemetry instrumentiert, die Telemetrie läuft über einen OpenTelemetry Collector, und SigNoz speichert alles in einem einzigen spaltenorientierten Backend auf Basis von ClickHouse. Weil Traces, Metriken und Logs am selben Ort liegen, kann man von einer Latenzspitze im Service-Diagramm direkt zu den langsamen Traces dahinter und weiter zu den passenden Logzeilen springen, ohne das Werkzeug zu wechseln. Das ist der Hauptgrund, warum Teams SigNoz statt eines Verbunds getrennter Systeme wählen.\n\nDie Oberfläche umfasst APM-Ansichten mit Latenz, Fehlerrate und Durchsatz pro Service, Distributed Tracing mit Flame Graphs, Logsuche mit visuellem Query Builder, Infrastruktur- und Kubernetes-Monitoring, Exception-Tracking, Alerting und eigene Dashboards, die mit dem Query Builder, PromQL oder ClickHouse SQL erstellt werden. Neu hinzugekommen sind LLM-Tracing und ein MCP-Server für Coding-Agenten. Die Community-Edition wird mit Docker, Kubernetes oder direkt unter Linux selbst betrieben und steht unter MIT-Lizenz, während Code im Verzeichnis ee/ und einige Enterprise-Funktionen einer separaten kommerziellen Lizenz unterliegen.",
+      "keywords": [
+        "Observability",
+        "opentelemetry",
+        "apm",
+        "Distributed Tracing",
+        "Log-Management",
+        "clickhouse"
+      ],
+      "rationale": "Beliebte OpenTelemetry-native All-in-one-Observability-Plattform; ergänzt die auf ein Signal spezialisierten Katalogwerkzeuge wie Jaeger und Loki um ein einheitliches APM-Erlebnis im Stil von Datadog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2021-01-03",
+      "archived": false,
+      "openIssuesCount": 1656,
+      "stargazersCount": 32801,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Popular OpenTelemetry-native all-in-one observability platform; complements the catalog's single-signal tools such as Jaeger and Loki with a unified, Datadog-style APM experience."
+    },
+    "flag": "ok"
+  }
+}

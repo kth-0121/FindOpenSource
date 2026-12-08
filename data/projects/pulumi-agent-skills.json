@@ -1,0 +1,111 @@
+{
+  "name": "Pulumi Agent Skills",
+  "slug": "pulumi-agent-skills",
+  "description": "Official Pulumi Agent Skills for writing, migrating and operating infrastructure as code with AI coding agents.",
+  "longDescription": "Pulumi's official skills come in four groups. pulumi-overview is the entry point for any infrastructure task and routes to the rest: pulumi-best-practices and pulumi-component for writing programs, pulumi-automation-api for driving Pulumi from code, pulumi-esc for secrets and configuration, provider-upgrade for bumping providers without unintended changes, and pulumi-debug-failed-operation for finding why an update or preview failed. The migration group stands out, with dedicated skills for converting Terraform or OpenTofu, AWS CDK, CloudFormation and Azure ARM or Bicep to Pulumi. A package-maintenance group serves provider authors, and pulumi-neo-handoff passes work to Pulumi Neo.\n\nIt fits teams already on Pulumi and, above all, teams planning a move to it. Several skills, including package-usage, pulumi-context-api, pulumi-delivery and the Pulumi Agent and Neo skills, depend on Pulumi Cloud, and the repository is young and lightly adopted so far.",
+  "repository": "https://github.com/pulumi/agent-skills",
+  "website": "https://skills.sh/pulumi/agent-skills",
+  "categories": [
+    "devops",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "pulumi",
+    "infrastructure-as-code",
+    "terraform-migration",
+    "cloud"
+  ],
+  "languages": [
+    "Python"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "AI 코딩 에이전트로 코드형 인프라를 작성하고, 마이그레이션하고, 운영하기 위한 공식 Pulumi Agent Skills.",
+      "longDescription": "Pulumi의 공식 스킬은 네 그룹으로 나뉩니다. pulumi-overview는 모든 인프라 작업의 진입점으로, 나머지 스킬로 작업을 넘깁니다. pulumi-best-practices와 pulumi-component는 프로그램 작성을, pulumi-automation-api는 코드로 Pulumi를 구동하는 일을, pulumi-esc는 시크릿과 구성을, provider-upgrade는 의도치 않은 변경 없이 프로바이더를 올리는 일을, pulumi-debug-failed-operation은 update나 preview가 실패한 원인을 찾는 일을 맡습니다. 가장 돋보이는 것은 마이그레이션 그룹으로, Terraform이나 OpenTofu, AWS CDK, CloudFormation, Azure ARM이나 Bicep을 Pulumi로 옮기는 전용 스킬이 있습니다. 패키지 유지보수 그룹은 프로바이더 작성자를 위한 것이고, pulumi-neo-handoff는 작업을 Pulumi Neo로 넘깁니다.\n\n이미 Pulumi를 쓰는 팀, 무엇보다 Pulumi로 옮기려는 팀에 맞습니다. package-usage, pulumi-context-api, pulumi-delivery, Pulumi Agent와 Neo 관련 스킬 등 여러 스킬이 Pulumi Cloud를 전제로 하며, 저장소는 아직 새롭고 사용자도 많지 않습니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "Pulumi",
+        "코드형 인프라",
+        "Terraform 마이그레이션",
+        "클라우드"
+      ],
+      "rationale": "Pulumi 공식 스킬로, 특히 Terraform, CDK, CloudFormation, ARM에서 넘어오는 마이그레이션 스킬이 강합니다. 아직 새롭고 일부 스킬은 Pulumi Cloud가 필요합니다."
+    },
+    "ja": {
+      "description": "AI コーディングエージェントで Infrastructure as Code を記述、移行、運用するための公式 Pulumi Agent Skills。",
+      "longDescription": "Pulumi の公式スキルは四つのグループに分かれています。pulumi-overview はあらゆるインフラ作業の入口で、他のスキルへ振り分けます。pulumi-best-practices と pulumi-component がプログラムの記述を、pulumi-automation-api がコードからの Pulumi 操作を、pulumi-esc がシークレットと設定を、provider-upgrade が意図しない変更なしのプロバイダー更新を、pulumi-debug-failed-operation が update や preview の失敗原因の調査を担当します。特に目立つのは移行グループで、Terraform や OpenTofu、AWS CDK、CloudFormation、Azure ARM や Bicep から Pulumi へ変換する専用スキルがあります。パッケージ保守のグループはプロバイダー作成者向けで、pulumi-neo-handoff は作業を Pulumi Neo に引き継ぎます。\n\nすでに Pulumi を使っているチーム、そして何より Pulumi への移行を考えているチームに向いています。package-usage、pulumi-context-api、pulumi-delivery、Pulumi Agent や Neo 関連のスキルなど、いくつかは Pulumi Cloud が前提です。リポジトリはまだ新しく、利用者もそれほど多くありません。",
+      "keywords": [
+        "エージェントスキル",
+        "Pulumi",
+        "Infrastructure as Code",
+        "Terraform 移行",
+        "クラウド"
+      ],
+      "rationale": "Pulumi の公式スキルで、Terraform、CDK、CloudFormation、ARM からの移行スキルが特に強力です。まだ新しく、一部のスキルは Pulumi Cloud を必要とします。"
+    },
+    "zh-CN": {
+      "description": "借助 AI 编程智能体编写、迁移和运维基础设施即代码的官方 Pulumi Agent Skills。",
+      "longDescription": "Pulumi 的官方技能分为四组。pulumi-overview 是所有基础设施任务的入口，会把工作分派给其他技能：pulumi-best-practices 和 pulumi-component 负责编写程序，pulumi-automation-api 负责用代码驱动 Pulumi，pulumi-esc 负责密钥和配置，provider-upgrade 负责在不引起意外变更的前提下升级 provider，pulumi-debug-failed-operation 负责查明 update 或 preview 失败的原因。最突出的是迁移组，提供把 Terraform 或 OpenTofu、AWS CDK、CloudFormation 以及 Azure ARM 或 Bicep 转换为 Pulumi 的专用技能。包维护组面向 provider 作者，pulumi-neo-handoff 则把工作交给 Pulumi Neo。\n\n它适合已经在用 Pulumi 的团队，尤其是打算迁移到 Pulumi 的团队。package-usage、pulumi-context-api、pulumi-delivery 以及 Pulumi Agent 和 Neo 相关技能都依赖 Pulumi Cloud，而且这个仓库还很新，目前用的人不多。",
+      "keywords": [
+        "智能体技能",
+        "Pulumi",
+        "基础设施即代码",
+        "Terraform 迁移",
+        "云"
+      ],
+      "rationale": "Pulumi 官方技能，从 Terraform、CDK、CloudFormation 和 ARM 迁移过来的技能尤其扎实；项目还很新，部分技能需要 Pulumi Cloud。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de Pulumi para escribir, migrar y operar infraestructura como código con agentes de programación.",
+      "longDescription": "Las skills oficiales de Pulumi se organizan en cuatro grupos. pulumi-overview es la entrada para cualquier tarea de infraestructura y deriva al resto: pulumi-best-practices y pulumi-component para escribir programas, pulumi-automation-api para manejar Pulumi desde código, pulumi-esc para secretos y configuración, provider-upgrade para actualizar providers sin cambios no deseados y pulumi-debug-failed-operation para averiguar por qué falló un update o un preview. Destaca el grupo de migración, con skills específicas para convertir a Pulumi proyectos de Terraform u OpenTofu, AWS CDK, CloudFormation y Azure ARM o Bicep. Un grupo de mantenimiento de paquetes sirve a quienes desarrollan providers, y pulumi-neo-handoff traspasa el trabajo a Pulumi Neo.\n\nEncaja con equipos que ya usan Pulumi y, sobre todo, con los que planean pasarse a él. Varias skills, entre ellas package-usage, pulumi-context-api, pulumi-delivery y las de Pulumi Agent y Neo, dependen de Pulumi Cloud, y el repositorio es reciente y aún poco adoptado.",
+      "keywords": [
+        "skills de agentes",
+        "Pulumi",
+        "infraestructura como código",
+        "migración desde Terraform",
+        "nube"
+      ],
+      "rationale": "Skills oficiales de Pulumi, especialmente sólidas para migrar desde Terraform, CDK, CloudFormation y ARM; son recientes y varias requieren Pulumi Cloud."
+    },
+    "de": {
+      "description": "Offizielle Pulumi Agent Skills zum Schreiben, Migrieren und Betreiben von Infrastructure as Code mit KI-Coding-Agenten.",
+      "longDescription": "Pulumis offizielle Skills sind in vier Gruppen gegliedert. pulumi-overview ist der Einstieg für jede Infrastrukturaufgabe und leitet an die übrigen weiter: pulumi-best-practices und pulumi-component zum Schreiben von Programmen, pulumi-automation-api zum Steuern von Pulumi aus Code, pulumi-esc für Secrets und Konfiguration, provider-upgrade zum Aktualisieren von Providern ohne ungewollte Änderungen und pulumi-debug-failed-operation, um herauszufinden, warum ein Update oder Preview fehlschlug. Herausragend ist die Migrationsgruppe mit eigenen Skills, um Terraform oder OpenTofu, AWS CDK, CloudFormation und Azure ARM oder Bicep nach Pulumi zu überführen. Eine Gruppe zur Paketpflege richtet sich an Provider-Autoren, und pulumi-neo-handoff übergibt Arbeit an Pulumi Neo.\n\nDas passt zu Teams, die schon Pulumi nutzen, und vor allem zu Teams, die einen Umstieg planen. Mehrere Skills, darunter package-usage, pulumi-context-api, pulumi-delivery und die Skills für Pulumi Agents und Neo, setzen Pulumi Cloud voraus, und das Repository ist jung und bisher wenig verbreitet.",
+      "keywords": [
+        "Agenten-Skills",
+        "Pulumi",
+        "Infrastructure as Code",
+        "Terraform-Migration",
+        "Cloud"
+      ],
+      "rationale": "Offizielle Pulumi-Skills, besonders stark bei der Migration von Terraform, CDK, CloudFormation und ARM; noch jung, und einige Skills brauchen Pulumi Cloud."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2026-01-20",
+      "archived": false,
+      "openIssuesCount": 10,
+      "stargazersCount": 82,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 69,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official Pulumi skills, strongest on migrating from Terraform, CDK, CloudFormation and ARM; still young, and several skills require Pulumi Cloud."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

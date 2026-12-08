@@ -1,0 +1,111 @@
+{
+  "name": "ERPNext",
+  "slug": "erpnext",
+  "description": "Fully open source ERP covering accounting, inventory, sales and purchasing, manufacturing, projects, assets and HR, built on the Frappe Framework. For small and mid-sized businesses that want a complete ERP without paid-only editions.",
+  "repository": "https://github.com/frappe/erpnext",
+  "website": "https://frappe.io/erpnext",
+  "documentation": "https://docs.frappe.io/erpnext/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "erp",
+    "accounting",
+    "inventory management",
+    "manufacturing",
+    "frappe framework",
+    "self-hosted"
+  ],
+  "longDescription": "ERPNext is an enterprise resource planning system that brings accounting, order management, inventory, purchasing, manufacturing, asset management, projects and timesheets into a single application, so that a business does not need a separate tool for each of those jobs. It is developed by Frappe Technologies and released in full under GPL-3.0, without a proprietary enterprise edition holding back modules.\n\nIt runs on the Frappe Framework, a Python and JavaScript full-stack framework with MariaDB, where business objects are defined as metadata-driven DocTypes, which makes custom fields, forms, reports, workflows and whole custom apps possible without forking the core. Teams self-host it with Docker or the bench tool, or use the vendor's Frappe Cloud hosting. Accounting localizations and regional compliance vary by country and are often supplied by community apps, and adopting it well usually requires careful setup of masters and processes, as with any ERP.",
+  "languages": [
+    "Python"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "회계, 재고, 판매·구매, 생산, 프로젝트, 자산, 인사를 아우르는 완전한 오픈소스 ERP로, Frappe Framework 위에서 동작합니다. 유료 전용 에디션 없이 온전한 ERP를 쓰고 싶은 중소기업을 위한 도구입니다.",
+      "longDescription": "ERPNext는 회계, 주문 관리, 재고, 구매, 생산, 자산 관리, 프로젝트와 작업 시간 기록을 하나의 애플리케이션으로 묶은 전사적 자원 관리(ERP) 시스템으로, 기업이 업무마다 별도의 도구를 둘 필요가 없게 해 줍니다. Frappe Technologies가 개발하며, 모듈을 막아 두는 독점 엔터프라이즈 에디션 없이 전체가 GPL-3.0으로 공개되어 있습니다.\n\nPython과 JavaScript 기반의 풀스택 프레임워크이자 MariaDB를 사용하는 Frappe Framework 위에서 동작합니다. 비즈니스 객체는 메타데이터 기반의 DocType으로 정의되므로, 코어를 포크하지 않고도 사용자 정의 필드, 양식, 보고서, 워크플로, 나아가 별도 앱까지 만들 수 있습니다. Docker나 bench 도구로 직접 호스팅하거나 개발사의 Frappe Cloud 호스팅을 이용할 수 있습니다. 회계 현지화와 국가별 규제 대응 수준은 나라마다 다르며 커뮤니티 앱으로 보완하는 경우가 많고, 여느 ERP와 마찬가지로 기준 정보와 프로세스를 신중하게 설정해야 제대로 활용할 수 있습니다.",
+      "keywords": [
+        "erp",
+        "회계",
+        "재고 관리",
+        "생산 관리",
+        "frappe framework",
+        "셀프 호스팅"
+      ],
+      "rationale": "Odoo와 겹치지만 오픈코어가 아닌 완전한 GPL ERP라는 점에서 분명히 차별화되며, 유료 에디션 없이 모든 모듈이 필요한 사용자에게 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "会計、在庫、販売・購買、製造、プロジェクト、資産、人事をカバーする完全オープンソースの ERP で、Frappe Framework 上に構築されています。有料限定エディションなしで本格的な ERP を使いたい中小企業向けです。",
+      "longDescription": "ERPNext は、会計、受注管理、在庫、購買、製造、資産管理、プロジェクト、工数管理をひとつのアプリケーションにまとめた ERP システムで、業務ごとに別々のツールを用意する必要をなくします。開発は Frappe Technologies が担い、モジュールを出し惜しみするプロプライエタリなエンタープライズ版はなく、全体が GPL-3.0 で公開されています。\n\nPython と JavaScript によるフルスタックフレームワークで MariaDB を使う Frappe Framework の上で動作します。業務オブジェクトはメタデータ駆動の DocType として定義されるため、コアをフォークせずにカスタムフィールド、フォーム、レポート、ワークフロー、さらには独自アプリまで作れます。Docker や bench ツールでセルフホストするか、開発元の Frappe Cloud を利用できます。会計のローカライズや各国の法令対応は国によって差があり、コミュニティ製アプリで補うことも多く、他の ERP と同様にマスタや業務プロセスを丁寧に設定しないと本領を発揮しません。",
+      "keywords": [
+        "erp",
+        "会計",
+        "在庫管理",
+        "製造管理",
+        "frappe framework",
+        "セルフホスト"
+      ],
+      "rationale": "Odoo と重なる部分はあるものの、オープンコアではない完全 GPL の ERP という明確な違いがあり、有料版なしで全モジュールを使いたい人にとって有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款完全开源的 ERP，涵盖会计、库存、销售与采购、生产制造、项目、资产和人力资源，基于 Frappe Framework 构建。适合不想受限于付费专属版本、需要完整 ERP 的中小企业。",
+      "longDescription": "ERPNext 是一个企业资源计划系统，把会计、订单管理、库存、采购、生产制造、资产管理、项目和工时记录整合进同一个应用，企业无需为每项业务单独采购工具。它由 Frappe Technologies 开发，全部代码以 GPL-3.0 发布，没有把模块锁在专有企业版里。\n\n它运行在 Frappe Framework 之上，这是一个使用 Python、JavaScript 和 MariaDB 的全栈框架。业务对象以元数据驱动的 DocType 定义，因此无需 fork 核心代码，就能添加自定义字段、表单、报表、工作流，甚至开发完整的自定义应用。团队可以通过 Docker 或 bench 工具自行部署，也可以使用官方的 Frappe Cloud 托管服务。各国的会计本地化与合规支持程度不一，常常需要社区应用补充；和任何 ERP 一样，要用好它也需要认真配置主数据和业务流程。",
+      "keywords": [
+        "erp",
+        "会计",
+        "库存管理",
+        "生产制造",
+        "frappe framework",
+        "自托管"
+      ],
+      "rationale": "与 Odoo 有重叠，但它是完全采用 GPL、并非开放核心模式的 ERP，差异明显；对于希望无需付费版本即可使用全部模块的用户是有力的选择。"
+    },
+    "es": {
+      "description": "ERP totalmente de código abierto que abarca contabilidad, inventario, compras y ventas, fabricación, proyectos, activos y RR. HH., construido sobre Frappe Framework. Para pymes que quieren un ERP completo sin ediciones de pago exclusivas.",
+      "longDescription": "ERPNext es un sistema de planificación de recursos empresariales que reúne contabilidad, gestión de pedidos, inventario, compras, fabricación, gestión de activos, proyectos y partes de horas en una sola aplicación, para que una empresa no necesite una herramienta distinta para cada tarea. Lo desarrolla Frappe Technologies y se publica íntegramente bajo GPL-3.0, sin una edición empresarial propietaria que retenga módulos.\n\nFunciona sobre Frappe Framework, un framework full-stack en Python y JavaScript con MariaDB en el que los objetos de negocio se definen como DocTypes basados en metadatos, lo que permite crear campos, formularios, informes, flujos de trabajo e incluso aplicaciones propias sin bifurcar el núcleo. Los equipos lo autoalojan con Docker o con la herramienta bench, o usan el alojamiento Frappe Cloud del propio fabricante. La localización contable y el cumplimiento normativo varían según el país y a menudo se cubren con aplicaciones de la comunidad, y, como en cualquier ERP, sacarle partido exige configurar con cuidado los datos maestros y los procesos.",
+      "keywords": [
+        "erp",
+        "contabilidad",
+        "gestión de inventario",
+        "fabricación",
+        "frappe framework",
+        "autoalojado"
+      ],
+      "rationale": "Se solapa con Odoo, pero se distingue claramente por ser un ERP íntegramente GPL y no open core; una opción sólida para quien quiere todos los módulos sin edición de pago."
+    },
+    "de": {
+      "description": "Vollständig quelloffenes ERP für Buchhaltung, Lager, Ein- und Verkauf, Fertigung, Projekte, Anlagen und Personalwesen auf Basis des Frappe Framework. Für kleine und mittlere Unternehmen, die ein komplettes ERP ohne kostenpflichtige Sonderedition wollen.",
+      "longDescription": "ERPNext ist ein ERP-System, das Buchhaltung, Auftragsverwaltung, Lager, Einkauf, Fertigung, Anlagenverwaltung, Projekte und Zeiterfassung in einer Anwendung vereint, sodass ein Unternehmen nicht für jede Aufgabe ein eigenes Werkzeug braucht. Entwickelt wird es von Frappe Technologies und vollständig unter GPL-3.0 veröffentlicht, ohne proprietäre Enterprise-Edition, die Module zurückhält.\n\nEs läuft auf dem Frappe Framework, einem Full-Stack-Framework mit Python, JavaScript und MariaDB, in dem Geschäftsobjekte als metadatengesteuerte DocTypes definiert werden. Dadurch lassen sich eigene Felder, Formulare, Berichte, Workflows und sogar komplette Apps umsetzen, ohne den Kern zu forken. Teams hosten es selbst mit Docker oder dem bench-Werkzeug oder nutzen das Hosting Frappe Cloud des Herstellers. Buchhaltungslokalisierung und länderspezifische Compliance sind unterschiedlich weit entwickelt und werden oft durch Community-Apps ergänzt; wie bei jedem ERP erfordert eine gute Einführung eine sorgfältige Konfiguration von Stammdaten und Prozessen.",
+      "keywords": [
+        "erp",
+        "Buchhaltung",
+        "Lagerverwaltung",
+        "Fertigung",
+        "frappe framework",
+        "Self-Hosting"
+      ],
+      "rationale": "Überschneidet sich mit Odoo, hebt sich aber klar als vollständig GPL-lizenziertes ERP ohne Open-Core-Modell ab; eine starke Wahl für alle, die jedes Modul ohne Bezahledition nutzen wollen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2011-06-08",
+      "archived": false,
+      "openIssuesCount": 1646,
+      "stargazersCount": 41929,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Overlaps with Odoo but is clearly differentiated as a fully GPL ERP with no open-core split; a strong pick for anyone who wants every module without a paid edition."
+    },
+    "flag": "ok"
+  }
+}

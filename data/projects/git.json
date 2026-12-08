@@ -1,0 +1,111 @@
+{
+  "name": "Git",
+  "slug": "git",
+  "description": "Distributed version control system originally written by Linus Torvalds for Linux kernel development. Tracks changes, supports fast branching and merging, and works fully offline. The standard tool for developers managing source code history.",
+  "repository": "https://github.com/git/git",
+  "website": "https://git-scm.com",
+  "documentation": "https://git-scm.com/doc",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "version control",
+    "vcs",
+    "distributed",
+    "branching",
+    "source code management",
+    "command line"
+  ],
+  "longDescription": "Git is the distributed version control system that most software projects use to record and share their history. Linus Torvalds created it in 2005 to manage Linux kernel development, and Junio Hamano has maintained it since shortly afterwards. Every clone carries the full history of a repository, so commits, diffs, logs and branches work locally and offline, and content is stored as a content-addressed graph of snapshots that makes branching and merging cheap.\n\nThe command-line suite covers committing, branching, merging, rebasing, tagging, bisecting regressions, stashing work and synchronizing with remotes over SSH or HTTPS, along with plumbing commands that hosting platforms and GUIs build on. It underlies GitHub, GitLab, Gitea and virtually every CI system. The GitHub repository is a read-only mirror: patches are reviewed on the Git mailing list, though GitGitGadget can turn pull requests into emailed patches. The command-line interface is known for a steep learning curve, and very large binary files usually need extensions such as Git LFS.",
+  "languages": [
+    "C"
+  ],
+  "license": "GPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Linus Torvalds가 Linux 커널 개발을 위해 처음 만든 분산 버전 관리 시스템입니다. 변경 이력을 추적하고 빠른 브랜치와 병합을 지원하며 완전히 오프라인으로도 동작합니다. 소스 코드 이력을 관리하는 개발자의 표준 도구입니다.",
+      "longDescription": "Git은 대부분의 소프트웨어 프로젝트가 이력을 기록하고 공유하는 데 쓰는 분산 버전 관리 시스템입니다. Linus Torvalds가 2005년 Linux 커널 개발을 관리하려고 만들었고, 얼마 지나지 않아 Junio Hamano가 관리자를 맡아 지금까지 유지하고 있습니다. 모든 클론이 저장소의 전체 이력을 갖고 있어 커밋, diff, 로그, 브랜치 작업을 로컬과 오프라인에서 할 수 있으며, 콘텐츠는 내용 주소 기반의 스냅샷 그래프로 저장되어 브랜치와 병합의 비용이 매우 낮습니다.\n\n명령줄 도구 모음은 커밋, 브랜치, 병합, 리베이스, 태그, 회귀 버그 이분 탐색(bisect), 작업 임시 저장(stash), SSH나 HTTPS를 통한 원격 동기화를 다루며, 호스팅 플랫폼과 GUI가 기반으로 삼는 저수준(plumbing) 명령도 제공합니다. GitHub, GitLab, Gitea와 사실상 모든 CI 시스템의 토대입니다. GitHub 저장소는 읽기 전용 미러이며, 패치는 Git 메일링 리스트에서 리뷰됩니다. 다만 GitGitGadget을 쓰면 풀 리퀘스트를 이메일 패치로 바꿔 보낼 수 있습니다. 명령줄 인터페이스는 배우기 어렵기로 유명하고, 매우 큰 바이너리 파일에는 보통 Git LFS 같은 확장이 필요합니다.",
+      "keywords": [
+        "버전 관리",
+        "vcs",
+        "분산",
+        "브랜치",
+        "소스 코드 관리",
+        "명령줄"
+      ],
+      "rationale": "사실상 모든 개발 워크플로의 기반이 되는 버전 관리 시스템으로, 카탈로그의 Git 호스팅·도구 프로젝트가 모두 이를 전제로 합니다. 대체 불가능한 핵심 항목입니다."
+    },
+    "ja": {
+      "description": "Linus Torvalds が Linux カーネル開発のために書いた分散バージョン管理システムです。変更を追跡し、高速なブランチとマージに対応し、完全にオフラインでも動作します。ソースコードの履歴を管理する開発者にとっての標準ツールです。",
+      "longDescription": "Git は、ほとんどのソフトウェアプロジェクトが履歴の記録と共有に使っている分散バージョン管理システムです。2005 年に Linus Torvalds が Linux カーネル開発を管理するために作り、その直後から Junio Hamano がメンテナーを務めています。すべてのクローンがリポジトリの全履歴を持つため、コミット、差分、ログ、ブランチ操作をローカルかつオフラインで行えます。コンテンツはスナップショットをコンテンツアドレスで結んだグラフとして保存され、ブランチやマージを低コストで扱えます。\n\nコマンドライン群は、コミット、ブランチ、マージ、リベース、タグ付け、bisect による不具合の原因コミット特定、stash による作業の一時退避、SSH や HTTPS を介したリモートとの同期をカバーし、ホスティングサービスや GUI ツールが土台にする低レベル（plumbing）コマンドも備えています。GitHub、GitLab、Gitea、そして事実上あらゆる CI システムの基盤です。GitHub のリポジトリは読み取り専用のミラーで、パッチは Git のメーリングリストでレビューされます。ただし GitGitGadget を使えばプルリクエストをメールのパッチに変換して送れます。コマンドラインは学習コストが高いことで知られ、非常に大きなバイナリファイルには通常 Git LFS などの拡張が必要です。",
+      "keywords": [
+        "バージョン管理",
+        "vcs",
+        "分散型",
+        "ブランチ",
+        "ソースコード管理",
+        "コマンドライン"
+      ],
+      "rationale": "事実上あらゆる開発ワークフローの基盤となるバージョン管理システムで、カタログ内の Git ホスティングや関連ツールはすべてこれを前提にしています。欠かせない中核項目です。"
+    },
+    "zh-CN": {
+      "description": "由 Linus Torvalds 最初为 Linux 内核开发编写的分布式版本控制系统。它记录变更，支持快速的分支与合并，并能完全离线工作，是开发者管理源代码历史的标准工具。",
+      "longDescription": "Git 是大多数软件项目用来记录和共享历史的分布式版本控制系统。Linus Torvalds 在 2005 年为管理 Linux 内核开发而创建了它，此后不久便由 Junio Hamano 担任维护者至今。每个克隆都包含仓库的完整历史，因此提交、比较差异、查看日志和分支操作都可以在本地离线完成；内容以基于内容寻址的快照图存储，使分支和合并的成本极低。\n\n其命令行工具集涵盖提交、分支、合并、变基、打标签、用 bisect 定位回归问题、用 stash 暂存工作，以及通过 SSH 或 HTTPS 与远程仓库同步，同时提供托管平台和图形界面工具所依赖的底层（plumbing）命令。GitHub、GitLab、Gitea 以及几乎所有 CI 系统都构建在它之上。GitHub 上的仓库只是只读镜像，补丁在 Git 邮件列表中评审，不过可以借助 GitGitGadget 把拉取请求转换为邮件补丁。命令行界面以学习曲线陡峭著称，超大的二进制文件通常需要 Git LFS 等扩展。",
+      "keywords": [
+        "版本控制",
+        "vcs",
+        "分布式",
+        "分支",
+        "源代码管理",
+        "命令行"
+      ],
+      "rationale": "几乎所有开发工作流的基础版本控制系统，目录中的 Git 托管平台和相关工具都以它为前提，是不可替代的核心条目。"
+    },
+    "es": {
+      "description": "Sistema de control de versiones distribuido escrito originalmente por Linus Torvalds para el desarrollo del kernel de Linux. Registra cambios, permite ramas y fusiones rápidas y funciona sin conexión. La herramienta estándar para gestionar el historial del código fuente.",
+      "longDescription": "Git es el sistema de control de versiones distribuido que la mayoría de los proyectos de software usan para registrar y compartir su historial. Linus Torvalds lo creó en 2005 para gestionar el desarrollo del kernel de Linux, y Junio Hamano lo mantiene desde poco después. Cada clon contiene el historial completo del repositorio, así que commits, diffs, registros y ramas funcionan en local y sin conexión, y el contenido se guarda como un grafo de instantáneas direccionado por contenido que hace baratas las ramas y las fusiones.\n\nSu conjunto de comandos cubre commits, ramas, fusiones, rebase, etiquetas, bisect para localizar regresiones, stash para apartar trabajo y sincronización con remotos por SSH o HTTPS, además de comandos de bajo nivel (plumbing) sobre los que se construyen plataformas de alojamiento e interfaces gráficas. Es la base de GitHub, GitLab, Gitea y prácticamente cualquier sistema de CI. El repositorio de GitHub es un espejo de solo lectura: los parches se revisan en la lista de correo de Git, aunque GitGitGadget permite convertir pull requests en parches por correo. La interfaz de línea de comandos tiene fama de curva de aprendizaje pronunciada, y los archivos binarios muy grandes suelen requerir extensiones como Git LFS.",
+      "keywords": [
+        "control de versiones",
+        "vcs",
+        "distribuido",
+        "ramas",
+        "gestión de código fuente",
+        "línea de comandos"
+      ],
+      "rationale": "El sistema de control de versiones en el que se apoya prácticamente todo flujo de desarrollo; las plataformas Git y herramientas relacionadas del catálogo lo presuponen. Una entrada central e insustituible."
+    },
+    "de": {
+      "description": "Verteiltes Versionskontrollsystem, ursprünglich von Linus Torvalds für die Entwicklung des Linux-Kernels geschrieben. Verfolgt Änderungen, ermöglicht schnelles Branching und Merging und arbeitet komplett offline. Das Standardwerkzeug für die Quellcode-Historie.",
+      "longDescription": "Git ist das verteilte Versionskontrollsystem, mit dem die meisten Softwareprojekte ihre Historie festhalten und teilen. Linus Torvalds schuf es 2005 für die Entwicklung des Linux-Kernels, und Junio Hamano betreut es seit kurz danach als Maintainer. Jeder Klon enthält die vollständige Historie eines Repositorys, sodass Commits, Diffs, Logs und Branches lokal und offline funktionieren. Inhalte werden als inhaltsadressierter Graph von Snapshots gespeichert, was Branching und Merging günstig macht.\n\nDie Kommandozeilen-Suite deckt Committen, Branchen, Mergen, Rebasen, Taggen, das Eingrenzen von Regressionen per bisect, das Zwischenspeichern mit stash und die Synchronisierung mit Remotes über SSH oder HTTPS ab, dazu Plumbing-Befehle, auf denen Hosting-Plattformen und GUIs aufbauen. Git bildet die Grundlage von GitHub, GitLab, Gitea und praktisch jedem CI-System. Das GitHub-Repository ist ein reiner Lese-Spiegel: Patches werden auf der Git-Mailingliste geprüft, wobei GitGitGadget Pull Requests in E-Mail-Patches umwandeln kann. Die Kommandozeile gilt als schwer zu erlernen, und sehr große Binärdateien erfordern meist Erweiterungen wie Git LFS.",
+      "keywords": [
+        "Versionskontrolle",
+        "vcs",
+        "verteilt",
+        "Branching",
+        "Quellcodeverwaltung",
+        "Kommandozeile"
+      ],
+      "rationale": "Das Versionskontrollsystem, auf dem praktisch jeder Entwicklungsworkflow beruht; Git-Hosting und verwandte Werkzeuge im Katalog setzen es voraus. Ein unersetzlicher Kerneintrag."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2008-07-23",
+      "archived": false,
+      "openIssuesCount": 425,
+      "stargazersCount": 64653,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The version control system virtually every development workflow rests on; Git hosting and related tools in this catalog all assume it. An irreplaceable core entry."
+    },
+    "flag": "ok"
+  }
+}

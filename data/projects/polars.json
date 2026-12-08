@@ -1,0 +1,121 @@
+{
+  "name": "Polars",
+  "slug": "polars",
+  "description": "Analytical query engine and DataFrame library written in Rust, used from Python, Rust or SQL, with multithreaded vectorized execution, a lazy query optimizer and Apache Arrow memory. For anyone who needs to process large tables quickly on one machine.",
+  "repository": "https://github.com/pola-rs/polars",
+  "website": "https://pola.rs",
+  "documentation": "https://docs.pola.rs",
+  "categories": [
+    "analytics",
+    "database"
+  ],
+  "keywords": [
+    "dataframe",
+    "query engine",
+    "rust",
+    "python",
+    "apache arrow",
+    "data processing"
+  ],
+  "longDescription": "Polars is an analytical query engine for DataFrames, built from scratch in Rust and used mainly from Python. Queries can be written with its expression-based DataFrame API, in SQL, or a mix of both, and all of them pass through the same optimizer and execution engine. The lazy API lets Polars see a whole query before running it, so it can push filters and column selections down into file scans and parallelize work across all CPU cores.\n\nData is held in the Apache Arrow columnar format for zero-copy exchange with other tools, and Polars reads and writes CSV, Parquet, JSON and Arrow IPC, including files on cloud object storage, as well as databases. A streaming engine can spill operations that exceed available memory to disk, an optional GPU engine accelerates queries on NVIDIA hardware, and plugins add custom expressions and I/O sources. It is often adopted as a faster replacement for pandas in ETL scripts and feature engineering, but its API differs, so existing pandas code has to be rewritten, and the open-source engine runs on a single machine.",
+  "languages": [
+    "Rust",
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "polars"
+    ],
+    "cargo": [
+      "polars"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 분석용 쿼리 엔진이자 DataFrame 라이브러리로, Python, Rust, SQL에서 사용할 수 있으며 멀티스레드 벡터화 실행, 지연 쿼리 최적화, Apache Arrow 메모리를 갖췄습니다. 한 대의 머신에서 큰 테이블을 빠르게 처리해야 하는 사용자에게 적합합니다.",
+      "longDescription": "Polars는 Rust로 처음부터 새로 만든 DataFrame용 분석 쿼리 엔진으로, 주로 Python에서 사용됩니다. 표현식 기반 DataFrame API나 SQL, 또는 둘을 섞어 쿼리를 작성할 수 있으며, 어떤 방식이든 같은 최적화기와 실행 엔진을 거칩니다. 지연(lazy) API를 쓰면 Polars가 실행 전에 쿼리 전체를 파악하므로 필터와 열 선택을 파일 스캔 단계로 밀어 넣고 모든 CPU 코어에 작업을 병렬로 분산할 수 있습니다.\n\n데이터는 Apache Arrow 열 형식으로 보관되어 다른 도구와 복사 없이 데이터를 주고받을 수 있고, CSV, Parquet, JSON, Arrow IPC 파일(클라우드 오브젝트 스토리지 포함)과 데이터베이스를 읽고 쓸 수 있습니다. 스트리밍 엔진은 메모리를 초과하는 연산을 디스크로 내보낼 수 있고, 선택적인 GPU 엔진은 NVIDIA 하드웨어에서 쿼리를 가속하며, 플러그인으로 사용자 정의 표현식과 I/O 소스를 추가할 수 있습니다. ETL 스크립트와 피처 엔지니어링에서 pandas를 대체하는 더 빠른 도구로 자주 도입되지만, API가 달라 기존 pandas 코드는 다시 작성해야 하고, 오픈소스 엔진은 단일 머신에서 동작합니다.",
+      "keywords": [
+        "데이터프레임",
+        "쿼리 엔진",
+        "rust",
+        "python",
+        "apache arrow",
+        "데이터 처리"
+      ],
+      "rationale": "Rust 기반의 빠른 DataFrame 엔진이자 pandas의 대표적인 현대적 대안입니다. DuckDB와 일부 겹치지만 DataFrame 중심의 고유한 API를 제공합니다."
+    },
+    "ja": {
+      "description": "Rust で書かれた分析用クエリエンジン兼 DataFrame ライブラリで、Python、Rust、SQL から利用でき、マルチスレッドのベクトル化実行、遅延評価のクエリ最適化、Apache Arrow のメモリ形式を備えます。1 台のマシンで大きな表を高速に処理したい人向けです。",
+      "longDescription": "Polars は、Rust でゼロから構築された DataFrame 向けの分析クエリエンジンで、主に Python から使われます。式ベースの DataFrame API、SQL、あるいはその組み合わせでクエリを書くことができ、いずれも同じオプティマイザーと実行エンジンを通ります。遅延 API を使うと Polars は実行前にクエリ全体を把握できるため、フィルターや列の選択をファイルスキャンの段階まで押し下げ、すべての CPU コアで処理を並列化できます。\n\nデータは Apache Arrow の列指向形式で保持されるため他のツールとゼロコピーで受け渡しでき、CSV、Parquet、JSON、Arrow IPC(クラウドオブジェクトストレージ上のファイルを含む)やデータベースの読み書きに対応しています。ストリーミングエンジンはメモリに収まらない処理をディスクに退避でき、オプションの GPU エンジンは NVIDIA ハードウェアでクエリを高速化し、プラグインで独自の式や I/O ソースを追加できます。ETL スクリプトや特徴量エンジニアリングで pandas のより高速な代替として採用されることが多い一方、API が異なるため既存の pandas コードは書き直しが必要で、オープンソースのエンジンは単一マシンで動作します。",
+      "keywords": [
+        "データフレーム",
+        "クエリエンジン",
+        "rust",
+        "python",
+        "apache arrow",
+        "データ処理"
+      ],
+      "rationale": "Rust 製の高速な DataFrame エンジンで、pandas の代表的なモダンな代替です。DuckDB と一部重なるものの、DataFrame を中心とした独自の API を提供します。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的分析型查询引擎和 DataFrame 库，可通过 Python、Rust 或 SQL 使用，具备多线程向量化执行、惰性查询优化和 Apache Arrow 内存格式，适合需要在单机上快速处理大表的用户。",
+      "longDescription": "Polars 是一个从零开始用 Rust 构建的 DataFrame 分析查询引擎，主要通过 Python 使用。查询可以用基于表达式的 DataFrame API、SQL 或两者混合来编写，它们都会经过同一个优化器和执行引擎。借助惰性 API，Polars 能在执行前看到完整查询，从而把过滤条件和列选择下推到文件扫描阶段，并在所有 CPU 核心上并行处理。\n\n数据以 Apache Arrow 列式格式保存，可与其他工具零拷贝交换；Polars 支持读写 CSV、Parquet、JSON 和 Arrow IPC 文件（包括云对象存储上的文件）以及数据库。流式引擎可以把超出可用内存的操作溢写到磁盘，可选的 GPU 引擎能在 NVIDIA 硬件上加速查询，插件机制则可添加自定义表达式和 I/O 数据源。它常被用作 ETL 脚本和特征工程中更快的 pandas 替代品，但两者 API 不同，现有 pandas 代码需要重写，而且开源引擎只在单机上运行。",
+      "keywords": [
+        "数据框",
+        "查询引擎",
+        "rust",
+        "python",
+        "apache arrow",
+        "数据处理"
+      ],
+      "rationale": "基于 Rust 的高速 DataFrame 引擎，是 pandas 最主要的现代替代方案；与 DuckDB 有部分重叠，但提供独特的以 DataFrame 为中心的 API。"
+    },
+    "es": {
+      "description": "Motor de consultas analíticas y biblioteca DataFrame escrita en Rust, utilizable desde Python, Rust o SQL, con ejecución vectorizada multihilo, optimizador de consultas perezoso y memoria Apache Arrow. Para quien necesita procesar tablas grandes rápidamente en una sola máquina.",
+      "longDescription": "Polars es un motor de consultas analíticas para DataFrames construido desde cero en Rust y usado principalmente desde Python. Las consultas se escriben con su API de DataFrame basada en expresiones, en SQL o combinando ambos, y todas pasan por el mismo optimizador y motor de ejecución. La API perezosa permite a Polars ver la consulta completa antes de ejecutarla, de modo que puede llevar filtros y selecciones de columnas hasta la lectura de archivos y paralelizar el trabajo en todos los núcleos de la CPU.\n\nLos datos se guardan en el formato columnar de Apache Arrow para intercambiarlos sin copias con otras herramientas, y Polars lee y escribe CSV, Parquet, JSON y Arrow IPC, también en almacenamiento de objetos en la nube, además de bases de datos. Un motor de streaming puede volcar a disco las operaciones que no caben en memoria, un motor GPU opcional acelera consultas en hardware NVIDIA y los plugins añaden expresiones y fuentes de E/S personalizadas. Suele adoptarse como sustituto más rápido de pandas en scripts ETL e ingeniería de variables, aunque su API es distinta, así que el código de pandas existente debe reescribirse, y el motor de código abierto se ejecuta en una sola máquina.",
+      "keywords": [
+        "dataframe",
+        "motor de consultas",
+        "rust",
+        "python",
+        "apache arrow",
+        "procesamiento de datos"
+      ],
+      "rationale": "Motor DataFrame rápido basado en Rust y la principal alternativa moderna a pandas; se solapa en parte con DuckDB pero ofrece una API distinta centrada en DataFrames."
+    },
+    "de": {
+      "description": "In Rust geschriebene analytische Query-Engine und DataFrame-Bibliothek, nutzbar aus Python, Rust oder SQL, mit mehrfädiger vektorisierter Ausführung, Lazy-Query-Optimierer und Apache-Arrow-Speicherformat. Für alle, die große Tabellen schnell auf einem Rechner verarbeiten wollen.",
+      "longDescription": "Polars ist eine analytische Query-Engine für DataFrames, von Grund auf in Rust gebaut und überwiegend aus Python genutzt. Abfragen lassen sich mit der ausdrucksbasierten DataFrame-API, in SQL oder gemischt formulieren; alle durchlaufen denselben Optimierer und dieselbe Ausführungs-Engine. Über die Lazy-API sieht Polars die gesamte Abfrage vor der Ausführung, kann Filter und Spaltenauswahl bis in den Dateiscan verschieben und die Arbeit auf alle CPU-Kerne verteilen.\n\nDaten liegen im spaltenorientierten Apache-Arrow-Format und lassen sich ohne Kopien mit anderen Werkzeugen austauschen. Polars liest und schreibt CSV, Parquet, JSON und Arrow IPC, auch auf Cloud-Objektspeichern, sowie Datenbanken. Eine Streaming-Engine kann Operationen, die den Arbeitsspeicher übersteigen, auf die Festplatte auslagern, eine optionale GPU-Engine beschleunigt Abfragen auf NVIDIA-Hardware, und Plugins ergänzen eigene Ausdrücke und I/O-Quellen. Häufig ersetzt Polars pandas in ETL-Skripten und beim Feature Engineering als schnellere Alternative; die API unterscheidet sich jedoch, vorhandener pandas-Code muss also umgeschrieben werden, und die Open-Source-Engine läuft auf einem einzelnen Rechner.",
+      "keywords": [
+        "DataFrame",
+        "Query-Engine",
+        "rust",
+        "python",
+        "apache arrow",
+        "Datenverarbeitung"
+      ],
+      "rationale": "Schnelle DataFrame-Engine auf Rust-Basis und die führende moderne Alternative zu pandas; überschneidet sich teils mit DuckDB, bietet aber eine eigenständige DataFrame-zentrierte API."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2020-05-13",
+      "archived": false,
+      "openIssuesCount": 2952,
+      "stargazersCount": 40773,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Fast Rust-based DataFrame engine and the leading modern alternative to pandas; partly overlaps DuckDB but offers a distinct DataFrame-first API."
+    },
+    "flag": "ok"
+  }
+}

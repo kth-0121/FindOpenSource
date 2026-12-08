@@ -1,0 +1,112 @@
+{
+  "name": "Audiobookshelf",
+  "slug": "audiobookshelf",
+  "description": "Self-hosted audiobook and podcast server that streams your library to a web player and mobile apps, syncs listening progress across devices and downloads new podcast episodes automatically. For people who want their own Audible-like service for books and shows they own.",
+  "repository": "https://github.com/advplyr/audiobookshelf",
+  "website": "https://audiobookshelf.org",
+  "documentation": "https://audiobookshelf.org/docs/documentation/introduction/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "audiobooks",
+    "podcasts",
+    "media server",
+    "self-hosted",
+    "audio streaming",
+    "progress sync"
+  ],
+  "longDescription": "Audiobookshelf is a server for listening to a personal collection of audiobooks and podcasts. It scans folders of audio files, matches them with metadata and cover art from several online sources, and presents them through a web app and companion Android and iOS apps. Each user's position in every book or episode is stored on the server, so you can stop on the phone and resume on a laptop, and multiple users with their own permissions can share one library.\n\nFor podcasts it can search directories, subscribe and download new episodes automatically, and it can expose open RSS feeds of your own content. Library tooling includes a chapter editor with online chapter lookup, merging multi-file books into a single M4B, embedding metadata into files, bulk uploads and automated metadata backups; basic ebook reading and send-to-Kindle are also supported. Audiobookshelf relies on a specific folder layout to recognise books correctly, its mobile apps are still labelled beta, and the web frontend is being rewritten, so outside contributions to the current interface are on hold.",
+  "languages": [
+    "JavaScript",
+    "Vue"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "라이브러리를 웹 플레이어와 모바일 앱으로 스트리밍하고, 기기 간 청취 진행 상황을 동기화하며, 새 팟캐스트 에피소드를 자동으로 내려받는 셀프 호스팅 오디오북·팟캐스트 서버입니다. 직접 가진 책과 방송으로 자신만의 Audible 같은 서비스를 만들고 싶은 사람에게 적합합니다.",
+      "longDescription": "Audiobookshelf는 개인이 소장한 오디오북과 팟캐스트를 듣기 위한 서버입니다. 오디오 파일이 담긴 폴더를 스캔해 여러 온라인 출처의 메타데이터와 표지 이미지를 연결하고, 웹 앱과 함께 제공되는 Android·iOS 앱으로 보여 줍니다. 사용자마다 각 책이나 에피소드의 재생 위치가 서버에 저장되므로 휴대폰에서 멈춘 곳부터 노트북에서 이어 들을 수 있고, 권한이 각기 다른 여러 사용자가 하나의 라이브러리를 함께 쓸 수 있습니다.\n\n팟캐스트는 디렉터리에서 검색해 구독하고 새 에피소드를 자동으로 내려받을 수 있으며, 자신의 콘텐츠를 공개 RSS 피드로 내보낼 수도 있습니다. 온라인 챕터 조회가 가능한 챕터 편집기, 여러 파일로 된 책을 하나의 M4B로 합치기, 파일에 메타데이터 넣기, 일괄 업로드, 메타데이터 자동 백업 같은 라이브러리 관리 도구를 갖추고 있으며, 기본적인 전자책 읽기와 Kindle로 보내기도 지원합니다. 책을 제대로 인식하려면 정해진 폴더 구조를 따라야 하고, 모바일 앱은 아직 베타로 표시되어 있으며, 웹 프론트엔드를 새로 작성하는 중이라 현재 인터페이스에 대한 외부 기여는 받지 않고 있습니다.",
+      "keywords": [
+        "오디오북",
+        "팟캐스트",
+        "미디어 서버",
+        "셀프 호스팅",
+        "오디오 스트리밍",
+        "진행 상황 동기화"
+      ],
+      "rationale": "셀프 호스팅 오디오북·팟캐스트 서버의 대표 주자로, 카탈로그에서 Jellyfin과 Navidrome이 다루지 않는 공백을 메웁니다."
+    },
+    "ja": {
+      "description": "ライブラリーを Web プレーヤーやモバイルアプリへストリーミングし、端末間で再生位置を同期し、新しいポッドキャストのエピソードを自動でダウンロードするセルフホスト型のオーディオブック・ポッドキャストサーバーです。手持ちの本や番組で自分だけの Audible のようなサービスを作りたい人向けです。",
+      "longDescription": "Audiobookshelf は、個人で所有するオーディオブックやポッドキャストを聴くためのサーバーです。オーディオファイルのフォルダーをスキャンし、複数のオンラインソースからメタデータやカバー画像を照合して、Web アプリと Android・iOS のコンパニオンアプリで表示します。各ユーザーがどの本やエピソードのどこまで聴いたかはサーバーに保存されるため、スマートフォンで止めたところからノート PC で再開でき、権限の異なる複数のユーザーで 1 つのライブラリーを共有できます。\n\nポッドキャストはディレクトリーから検索して購読し、新しいエピソードを自動でダウンロードでき、自分のコンテンツを公開 RSS フィードとして配信することもできます。オンラインでのチャプター検索に対応したチャプターエディター、複数ファイルの本を 1 つの M4B にまとめる機能、ファイルへのメタデータ埋め込み、一括アップロード、メタデータの自動バックアップといった管理ツールを備え、簡単な電子書籍の閲覧や Kindle への送信にも対応しています。本を正しく認識させるには決まったフォルダー構成が必要で、モバイルアプリはまだベータ扱いです。また Web フロントエンドは書き直し中のため、現行 UI への外部からの貢献は受け付けていません。",
+      "keywords": [
+        "オーディオブック",
+        "ポッドキャスト",
+        "メディアサーバー",
+        "セルフホスト",
+        "音声ストリーミング",
+        "再生位置の同期"
+      ],
+      "rationale": "セルフホスト型オーディオブック・ポッドキャストサーバーの代表格で、カタログ内で Jellyfin や Navidrome がカバーしていない領域を埋めます。"
+    },
+    "zh-CN": {
+      "description": "一款自托管的有声书与播客服务器，可将你的资料库串流到网页播放器和移动应用，在设备间同步收听进度，并自动下载新的播客节目。适合想用自己拥有的书和节目搭建类似 Audible 服务的人。",
+      "longDescription": "Audiobookshelf 是一个用于收听个人有声书和播客收藏的服务器。它会扫描存放音频文件的文件夹，从多个在线来源匹配元数据和封面，并通过 Web 应用以及配套的 Android、iOS 应用呈现出来。每位用户在每本书或每集节目中的播放位置都保存在服务器上，因此可以在手机上暂停、再在笔记本上接着听；多个拥有不同权限的用户也可以共用一个资料库。\n\n播客方面，它可以从目录中搜索并订阅节目、自动下载新剧集，还可以把你自己的内容以公开 RSS 订阅源的形式提供出去。资料库工具包括支持在线查询章节的章节编辑器、将多文件有声书合并为单个 M4B、把元数据写入文件、批量上传以及元数据自动备份；同时也支持基础的电子书阅读和发送到 Kindle。要正确识别书籍，需要遵循特定的文件夹结构；移动应用目前仍标注为测试版；Web 前端正在重写，因此暂不接受针对现有界面的外部贡献。",
+      "keywords": [
+        "有声书",
+        "播客",
+        "媒体服务器",
+        "自托管",
+        "音频串流",
+        "进度同步"
+      ],
+      "rationale": "自托管有声书和播客服务器的代表项目，填补了目录中 Jellyfin 和 Navidrome 未覆盖的空白。"
+    },
+    "es": {
+      "description": "Servidor autoalojado de audiolibros y podcasts que transmite tu biblioteca a un reproductor web y a apps móviles, sincroniza el progreso entre dispositivos y descarga nuevos episodios automáticamente. Para quien quiere su propio servicio tipo Audible con lo que ya tiene.",
+      "longDescription": "Audiobookshelf es un servidor para escuchar una colección personal de audiolibros y podcasts. Analiza carpetas de archivos de audio, les asocia metadatos y portadas de varias fuentes en línea y los presenta en una app web y en apps complementarias para Android e iOS. La posición de cada usuario en cada libro o episodio se guarda en el servidor, así que se puede pausar en el móvil y continuar en el portátil, y varios usuarios con permisos propios pueden compartir una misma biblioteca.\n\nEn podcasts permite buscar en directorios, suscribirse y descargar automáticamente los nuevos episodios, y también puede publicar feeds RSS abiertos con tu propio contenido. Entre sus herramientas de biblioteca hay un editor de capítulos con búsqueda de capítulos en línea, la fusión de libros de varios archivos en un único M4B, la incrustación de metadatos en los archivos, subidas masivas y copias de seguridad automáticas de los metadatos; también ofrece lectura básica de ebooks y envío a Kindle. Necesita una estructura de carpetas concreta para reconocer bien los libros, sus apps móviles siguen marcadas como beta y la interfaz web se está reescribiendo, por lo que las contribuciones externas a la actual están en pausa.",
+      "keywords": [
+        "audiolibros",
+        "podcasts",
+        "servidor multimedia",
+        "autoalojado",
+        "streaming de audio",
+        "sincronización de progreso"
+      ],
+      "rationale": "El servidor autoalojado de referencia para audiolibros y podcasts; cubre un hueco del catálogo que no atienden ni Jellyfin ni Navidrome."
+    },
+    "de": {
+      "description": "Selbst gehosteter Hörbuch- und Podcast-Server, der deine Bibliothek an einen Webplayer und mobile Apps streamt, den Hörfortschritt geräteübergreifend synchronisiert und neue Podcast-Folgen automatisch lädt. Für alle, die ein eigenes Audible für ihre Bücher wollen.",
+      "longDescription": "Audiobookshelf ist ein Server zum Anhören einer persönlichen Sammlung von Hörbüchern und Podcasts. Er durchsucht Ordner mit Audiodateien, ergänzt Metadaten und Cover aus mehreren Online-Quellen und stellt alles in einer Web-App sowie in begleitenden Apps für Android und iOS bereit. Die Position jedes Nutzers in jedem Buch und jeder Folge wird auf dem Server gespeichert, sodass man auf dem Smartphone pausieren und am Laptop weiterhören kann; mehrere Nutzer mit eigenen Berechtigungen teilen sich eine Bibliothek.\n\nBei Podcasts kann er Verzeichnisse durchsuchen, Sendungen abonnieren und neue Folgen automatisch herunterladen, außerdem eigene Inhalte als offene RSS-Feeds bereitstellen. Zu den Bibliothekswerkzeugen gehören ein Kapiteleditor mit Online-Kapitelabfrage, das Zusammenführen mehrteiliger Bücher zu einer M4B-Datei, das Einbetten von Metadaten in Dateien, Massen-Uploads und automatische Metadaten-Backups; einfaches E-Book-Lesen und Senden an Kindle werden ebenfalls unterstützt. Audiobookshelf erwartet eine bestimmte Ordnerstruktur, um Bücher korrekt zu erkennen, die Mobil-Apps gelten noch als Beta, und das Web-Frontend wird gerade neu geschrieben, weshalb externe Beiträge zur aktuellen Oberfläche pausieren.",
+      "keywords": [
+        "Hörbücher",
+        "Podcasts",
+        "Medienserver",
+        "Self-Hosting",
+        "Audio-Streaming",
+        "Fortschritts-Sync"
+      ],
+      "rationale": "Der maßgebliche selbst gehostete Server für Hörbücher und Podcasts; er schließt eine Lücke im Katalog, die weder Jellyfin noch Navidrome abdecken."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2021-08-17",
+      "archived": false,
+      "openIssuesCount": 1330,
+      "stargazersCount": 15228,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The go-to self-hosted audiobook and podcast server; it fills a gap in the catalog that neither Jellyfin nor Navidrome covers."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": "Robot Framework",
+  "slug": "robot-framework",
+  "description": "Generic open source automation framework for acceptance testing and robotic process automation, using a readable keyword-driven syntax. For QA teams and testers who want test cases that people without programming backgrounds can read and extend.",
+  "repository": "https://github.com/robotframework/robotframework",
+  "website": "https://robotframework.org",
+  "documentation": "https://robotframework.org/robotframework/",
+  "categories": [
+    "testing",
+    "automation"
+  ],
+  "keywords": [
+    "acceptance testing",
+    "keyword-driven testing",
+    "test automation",
+    "rpa",
+    "python",
+    "bdd"
+  ],
+  "longDescription": "Robot Framework expresses tests as tables of keywords in plain-text .robot files, which keeps test cases readable for testers, business analysts and developers alike. Keywords can be composed from other keywords or implemented in Python, and every run produces detailed HTML logs and reports. The project is governed by the non-profit Robot Framework Foundation, which is funded by member companies.\n\nThe core is technology-agnostic and capabilities come from libraries: SeleniumLibrary and the Playwright-based Browser library for web testing, AppiumLibrary for mobile, RequestsLibrary for HTTP APIs, and libraries for databases, SSH and desktop UIs. It supports data-driven and behavior-driven styles, tagging, parallel execution through Pabot and editor support through language server tooling. The keyword layer adds an indirection that can feel slow to developers used to writing tests in a general-purpose language, and large suites need discipline to stay maintainable.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "robotframework"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "읽기 쉬운 키워드 기반 문법을 사용하는 인수 테스트와 로보틱 프로세스 자동화(RPA)용 범용 오픈소스 자동화 프레임워크입니다. 프로그래밍 경험이 없는 사람도 읽고 확장할 수 있는 테스트 케이스를 원하는 QA 팀과 테스터를 위한 도구입니다.",
+      "longDescription": "Robot Framework는 일반 텍스트 .robot 파일에 테스트를 키워드 표로 표현하므로, 테스터와 비즈니스 분석가, 개발자 모두가 테스트 케이스를 쉽게 읽을 수 있습니다. 키워드는 다른 키워드를 조합해 만들거나 Python으로 구현할 수 있고, 실행할 때마다 상세한 HTML 로그와 보고서가 생성됩니다. 프로젝트는 회원 기업의 후원으로 운영되는 비영리 단체 Robot Framework Foundation이 관리합니다.\n\n코어는 특정 기술에 얽매이지 않으며 기능은 라이브러리에서 나옵니다. 웹 테스트용 SeleniumLibrary와 Playwright 기반 Browser 라이브러리, 모바일용 AppiumLibrary, HTTP API용 RequestsLibrary를 비롯해 데이터베이스, SSH, 데스크톱 UI용 라이브러리가 있습니다. 데이터 기반과 행동 기반(BDD) 스타일, 태그, Pabot을 통한 병렬 실행, 랭귀지 서버 도구를 통한 편집기 지원을 제공합니다. 키워드 계층이 한 단계의 간접성을 더하기 때문에 범용 언어로 테스트를 작성하는 데 익숙한 개발자에게는 번거롭게 느껴질 수 있으며, 큰 테스트 묶음을 유지보수하려면 규율이 필요합니다.",
+      "keywords": [
+        "인수 테스트",
+        "키워드 기반 테스트",
+        "테스트 자동화",
+        "rpa",
+        "python",
+        "bdd"
+      ],
+      "rationale": "널리 쓰이는 키워드 기반 인수 테스트 프레임워크로, 코드 중심인 카탈로그의 테스트 도구에 비개발자도 읽고 쓸 수 있는 방식을 더합니다."
+    },
+    "ja": {
+      "description": "読みやすいキーワード駆動の構文を使う、受け入れテストとロボティック・プロセス・オートメーション(RPA)のための汎用オープンソース自動化フレームワークです。プログラミング経験のない人でも読んで拡張できるテストケースを求める QA チームやテスター向けです。",
+      "longDescription": "Robot Framework では、テストをプレーンテキストの .robot ファイルにキーワードの表として記述するため、テスター、ビジネスアナリスト、開発者の誰にとってもテストケースが読みやすくなります。キーワードは他のキーワードを組み合わせて作ることも、Python で実装することもでき、実行のたびに詳細な HTML のログとレポートが生成されます。プロジェクトは会員企業の資金で運営される非営利団体 Robot Framework Foundation が統括しています。\n\nコアは特定の技術に依存せず、機能はライブラリによって提供されます。Web テスト向けの SeleniumLibrary と Playwright ベースの Browser ライブラリ、モバイル向けの AppiumLibrary、HTTP API 向けの RequestsLibrary に加え、データベース、SSH、デスクトップ UI 向けのライブラリもあります。データ駆動型やビヘイビア駆動型のスタイル、タグ付け、Pabot による並列実行、言語サーバーによるエディター支援にも対応しています。キーワード層がひと手間の間接性を生むため、汎用言語でテストを書き慣れた開発者には回りくどく感じられることがあり、大規模なテストスイートの保守には規律が必要です。",
+      "keywords": [
+        "受け入れテスト",
+        "キーワード駆動テスト",
+        "テスト自動化",
+        "rpa",
+        "python",
+        "bdd"
+      ],
+      "rationale": "広く使われているキーワード駆動の受け入れテストフレームワークで、コード中心のカタログ内テストツールに、開発者以外でも読み書きできるスタイルを加えます。"
+    },
+    "zh-CN": {
+      "description": "一个通用的开源自动化框架，用于验收测试和机器人流程自动化（RPA），采用易读的关键字驱动语法。适合希望测试用例能让没有编程背景的人也读得懂、改得动的 QA 团队和测试人员。",
+      "longDescription": "Robot Framework 在纯文本 .robot 文件中以关键字表格的形式描述测试，让测试人员、业务分析师和开发者都能轻松读懂测试用例。关键字可以由其他关键字组合而成，也可以用 Python 实现，每次运行都会生成详细的 HTML 日志和报告。该项目由非营利组织 Robot Framework Foundation 管理，资金来自其会员企业。\n\n核心与具体技术无关，各种能力来自库：用于 Web 测试的 SeleniumLibrary 和基于 Playwright 的 Browser 库、用于移动端的 AppiumLibrary、用于 HTTP API 的 RequestsLibrary，以及面向数据库、SSH 和桌面 UI 的库。它支持数据驱动和行为驱动（BDD）风格、标签、通过 Pabot 并行执行，以及借助语言服务器工具获得编辑器支持。关键字层带来了一层间接性，习惯用通用编程语言写测试的开发者可能会觉得繁琐，大型测试套件也需要一定规范才能保持可维护。",
+      "keywords": [
+        "验收测试",
+        "关键字驱动测试",
+        "测试自动化",
+        "rpa",
+        "python",
+        "bdd"
+      ],
+      "rationale": "广泛使用的关键字驱动验收测试框架；为目录中以代码为主的测试工具补充了一种非开发人员也能读写的风格。"
+    },
+    "es": {
+      "description": "Framework de automatización genérico y de código abierto para pruebas de aceptación y automatización robótica de procesos (RPA), con una sintaxis legible basada en palabras clave. Para equipos de QA que quieren pruebas que también puedan leer y ampliar quienes no programan.",
+      "longDescription": "Robot Framework expresa las pruebas como tablas de palabras clave en archivos .robot de texto plano, de modo que los casos de prueba resultan legibles para testers, analistas de negocio y desarrolladores por igual. Las palabras clave pueden componerse a partir de otras o implementarse en Python, y cada ejecución genera registros e informes HTML detallados. El proyecto lo gobierna la Robot Framework Foundation, una entidad sin ánimo de lucro financiada por empresas miembro.\n\nEl núcleo es independiente de la tecnología y las capacidades llegan a través de bibliotecas: SeleniumLibrary y la biblioteca Browser basada en Playwright para pruebas web, AppiumLibrary para móvil, RequestsLibrary para APIs HTTP, y bibliotecas para bases de datos, SSH e interfaces de escritorio. Admite estilos guiados por datos y por comportamiento (BDD), etiquetado, ejecución en paralelo con Pabot y soporte en editores mediante herramientas de language server. La capa de palabras clave añade una indirección que puede resultar lenta para desarrolladores acostumbrados a escribir pruebas en un lenguaje de propósito general, y las suites grandes requieren disciplina para seguir siendo mantenibles.",
+      "keywords": [
+        "pruebas de aceptación",
+        "pruebas basadas en palabras clave",
+        "automatización de pruebas",
+        "rpa",
+        "python",
+        "bdd"
+      ],
+      "rationale": "Un framework de pruebas de aceptación basado en palabras clave muy utilizado; complementa las herramientas de pruebas orientadas a código del catálogo con un estilo que también pueden leer y escribir quienes no programan."
+    },
+    "de": {
+      "description": "Generisches Open-Source-Automatisierungsframework für Akzeptanztests und Robotic Process Automation mit gut lesbarer, schlüsselwortbasierter Syntax. Für QA-Teams und Tester, die Testfälle wollen, die auch Menschen ohne Programmierkenntnisse lesen und erweitern können.",
+      "longDescription": "Robot Framework beschreibt Tests als Tabellen von Schlüsselwörtern in .robot-Dateien aus reinem Text, sodass Testfälle für Tester, Businessanalysten und Entwickler gleichermaßen lesbar bleiben. Schlüsselwörter lassen sich aus anderen Schlüsselwörtern zusammensetzen oder in Python implementieren, und jeder Lauf erzeugt ausführliche HTML-Logs und -Berichte. Getragen wird das Projekt von der gemeinnützigen Robot Framework Foundation, die von Mitgliedsunternehmen finanziert wird.\n\nDer Kern ist technologieunabhängig, die Fähigkeiten kommen aus Bibliotheken: SeleniumLibrary und die Playwright-basierte Browser-Bibliothek für Webtests, AppiumLibrary für Mobilgeräte, RequestsLibrary für HTTP-APIs sowie Bibliotheken für Datenbanken, SSH und Desktop-Oberflächen. Unterstützt werden datengetriebene und verhaltensgetriebene Stile (BDD), Tags, parallele Ausführung mit Pabot und Editor-Unterstützung über Language-Server-Werkzeuge. Die Schlüsselwortebene bringt eine Indirektion mit sich, die Entwicklern, die Tests gewohnt in einer Allzwecksprache schreiben, umständlich vorkommen kann, und große Testsuiten brauchen Disziplin, um wartbar zu bleiben.",
+      "keywords": [
+        "Akzeptanztests",
+        "schlüsselwortgetriebenes Testen",
+        "Testautomatisierung",
+        "RPA",
+        "Python",
+        "BDD"
+      ],
+      "rationale": "Weit verbreitetes, schlüsselwortgetriebenes Framework für Akzeptanztests; ergänzt die codeorientierten Testwerkzeuge im Katalog um einen Stil, den auch Nicht-Entwickler lesen und schreiben können."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2014-06-27",
+      "archived": false,
+      "openIssuesCount": 341,
+      "stargazersCount": 12008,
+      "productionReadiness": "mature",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A widely used keyword-driven acceptance testing framework; it complements the catalog's code-first testing tools with a style that non-developers can read and write."
+    },
+    "flag": "ok"
+  }
+}

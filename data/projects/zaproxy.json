@@ -1,0 +1,112 @@
+{
+  "name": "ZAP",
+  "slug": "zaproxy",
+  "description": "Widely used open source web application security scanner, formerly OWASP ZAP. It works as an intercepting proxy and an automated scanner to find vulnerabilities in web apps and APIs. For developers, QA teams and penetration testers doing dynamic security testing.",
+  "repository": "https://github.com/zaproxy/zaproxy",
+  "website": "https://www.zaproxy.org",
+  "documentation": "https://www.zaproxy.org/docs/",
+  "categories": [
+    "authentication",
+    "testing"
+  ],
+  "keywords": [
+    "dast",
+    "web security",
+    "penetration testing",
+    "vulnerability scanner",
+    "intercepting proxy",
+    "appsec"
+  ],
+  "longDescription": "ZAP, the Zed Attack Proxy, is a dynamic application security testing (DAST) tool: it examines a running web application from the outside, the way an attacker would, rather than reading its source code. It sits between a browser and the target as a man-in-the-middle proxy, recording every request and response so testers can inspect, modify and replay traffic, and it can crawl a site with traditional and AJAX spiders before running passive and active scans for issues such as injection flaws, cross-site scripting and insecure headers.\n\nBeyond the desktop GUI, ZAP runs headless in Docker, exposes a REST API and supports an Automation Framework driven by YAML plans, which makes it a common security step in CI pipelines. Its marketplace of add-ons covers OpenAPI, GraphQL and SOAP imports, authentication handling, scripting and reporting. Started under OWASP, the project is now maintained as ZAP by Checkmarx under the Apache-2.0 license. Like any DAST scanner it only sees what it can reach, so results depend on good crawling and authentication setup, and findings need manual triage.",
+  "languages": [
+    "Java"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "OWASP ZAP으로 알려졌던, 널리 쓰이는 오픈소스 웹 애플리케이션 보안 스캐너입니다. 가로채기 프록시와 자동 스캐너로 동작하며 웹 앱과 API의 취약점을 찾습니다. 동적 보안 테스트를 하는 개발자, QA 팀, 침투 테스터를 위한 도구입니다.",
+      "longDescription": "ZAP(Zed Attack Proxy)은 동적 애플리케이션 보안 테스트(DAST) 도구로, 소스 코드를 읽는 대신 공격자처럼 외부에서 실행 중인 웹 애플리케이션을 검사합니다. 브라우저와 대상 사이에서 중간자 프록시로 동작하며 모든 요청과 응답을 기록하므로 테스터가 트래픽을 살펴보고 수정하고 재전송할 수 있습니다. 일반 스파이더와 AJAX 스파이더로 사이트를 크롤링한 뒤 패시브·액티브 스캔으로 인젝션 결함, 크로스 사이트 스크립팅, 안전하지 않은 헤더 같은 문제를 찾아냅니다.\n\n데스크톱 GUI 외에도 Docker에서 헤드리스로 실행할 수 있고, REST API와 YAML 계획으로 구동되는 Automation Framework를 제공해 CI 파이프라인의 보안 단계로 자주 쓰입니다. 애드온 마켓플레이스는 OpenAPI, GraphQL, SOAP 가져오기, 인증 처리, 스크립팅, 리포팅을 다룹니다. OWASP에서 시작된 이 프로젝트는 현재 Apache-2.0 라이선스로 ZAP by Checkmarx라는 이름 아래 유지되고 있습니다. 모든 DAST 스캐너가 그렇듯 도달할 수 있는 부분만 볼 수 있으므로 결과는 크롤링과 인증 설정에 크게 좌우되며, 발견 사항은 사람이 직접 분류해야 합니다.",
+      "keywords": [
+        "dast",
+        "웹 보안",
+        "침투 테스트",
+        "취약점 스캐너",
+        "가로채기 프록시",
+        "애플리케이션 보안"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 DAST 스캐너로, 카탈로그에서 실행 중인 웹 앱의 보안 테스트를 대표하는 도구입니다. 같은 일을 하는 다른 항목은 없습니다."
+    },
+    "ja": {
+      "description": "かつて OWASP ZAP と呼ばれていた、広く使われているオープンソースの Web アプリケーションセキュリティスキャナーです。インターセプトプロキシと自動スキャナーとして動作し、Web アプリや API の脆弱性を見つけます。動的なセキュリティテストを行う開発者、QA チーム、ペネトレーションテスター向けです。",
+      "longDescription": "ZAP（Zed Attack Proxy）は動的アプリケーションセキュリティテスト（DAST）のツールで、ソースコードを読むのではなく、攻撃者と同じように外側から稼働中の Web アプリケーションを調べます。ブラウザーと対象のあいだに中間者プロキシとして入り、すべてのリクエストとレスポンスを記録するので、テスターはトラフィックを確認・改変・再送できます。従来型と AJAX のスパイダーでサイトをクロールしたうえで、パッシブスキャンとアクティブスキャンを実行し、インジェクションの欠陥、クロスサイトスクリプティング、安全でないヘッダーなどの問題を探します。\n\nデスクトップ GUI のほか、Docker 上でのヘッドレス実行、REST API、YAML のプランで動かす Automation Framework にも対応しており、CI パイプラインのセキュリティステップとしてよく使われます。アドオンのマーケットプレイスでは、OpenAPI、GraphQL、SOAP の取り込み、認証の扱い、スクリプティング、レポート作成などが提供されています。OWASP のもとで始まったプロジェクトで、現在は Apache-2.0 ライセンスのまま ZAP by Checkmarx としてメンテナンスされています。あらゆる DAST スキャナーと同様に到達できる範囲しか見えないため、結果はクロールと認証の設定しだいで、検出結果は人手でのトリアージが必要です。",
+      "keywords": [
+        "dast",
+        "Web セキュリティ",
+        "ペネトレーションテスト",
+        "脆弱性スキャナー",
+        "インターセプトプロキシ",
+        "アプリケーションセキュリティ"
+      ],
+      "rationale": "最も広く使われているオープンソースの DAST スキャナーで、カタログにおいて稼働中の Web アプリのセキュリティテストを代表するツールです。同じ役割の項目は他にありません。"
+    },
+    "zh-CN": {
+      "description": "广泛使用的开源 Web 应用安全扫描器，前身是 OWASP ZAP。它既是拦截代理，也是自动化扫描器，可发现 Web 应用和 API 中的漏洞，适合进行动态安全测试的开发者、QA 团队和渗透测试人员。",
+      "longDescription": "ZAP（Zed Attack Proxy）是一款动态应用安全测试（DAST）工具：它不读取源代码，而是像攻击者一样从外部检查正在运行的 Web 应用。它作为中间人代理位于浏览器和目标之间，记录每一个请求和响应，测试人员可以查看、修改和重放流量；还能用传统爬虫和 AJAX 爬虫抓取站点，再通过被动扫描和主动扫描查找注入漏洞、跨站脚本、不安全的响应头等问题。\n\n除了桌面 GUI，ZAP 还可以在 Docker 中无头运行，提供 REST API，并支持由 YAML 计划驱动的 Automation Framework，因此常被用作 CI 流水线中的安全环节。其插件市场涵盖 OpenAPI、GraphQL 和 SOAP 导入、认证处理、脚本和报告等功能。项目起源于 OWASP，如今以 ZAP by Checkmarx 的名义继续维护，仍采用 Apache-2.0 许可证。与所有 DAST 扫描器一样，它只能看到自己能访问到的部分，因此结果取决于爬取和认证配置是否到位，发现的问题也需要人工甄别。",
+      "keywords": [
+        "dast",
+        "Web 安全",
+        "渗透测试",
+        "漏洞扫描器",
+        "拦截代理",
+        "应用安全"
+      ],
+      "rationale": "最广泛使用的开源 DAST 扫描器，是目录中针对运行中 Web 应用进行安全测试的代表性工具，没有其他条目承担同样的角色。"
+    },
+    "es": {
+      "description": "Escáner de seguridad web de código abierto muy extendido, antes llamado OWASP ZAP. Funciona como proxy de interceptación y escáner automático para hallar vulnerabilidades en aplicaciones web y APIs. Para desarrolladores, equipos de QA y pentesters.",
+      "longDescription": "ZAP, el Zed Attack Proxy, es una herramienta de pruebas dinámicas de seguridad de aplicaciones (DAST): examina una aplicación web en ejecución desde fuera, como lo haría un atacante, en lugar de leer su código fuente. Se coloca entre el navegador y el objetivo como proxy intermediario y registra cada petición y respuesta, de modo que se puede inspeccionar, modificar y reenviar el tráfico; además rastrea el sitio con arañas tradicionales y AJAX antes de lanzar escaneos pasivos y activos en busca de fallos de inyección, cross-site scripting o cabeceras inseguras.\n\nAdemás de la interfaz de escritorio, ZAP se ejecuta sin interfaz en Docker, ofrece una API REST y admite un Automation Framework guiado por planes YAML, lo que lo convierte en un paso de seguridad habitual en los pipelines de CI. Su catálogo de complementos cubre la importación de OpenAPI, GraphQL y SOAP, la gestión de la autenticación, scripting e informes. Nació bajo OWASP y hoy se mantiene como ZAP by Checkmarx con licencia Apache-2.0. Como cualquier escáner DAST, solo ve lo que alcanza, así que los resultados dependen de un buen rastreo y de configurar bien la autenticación, y los hallazgos requieren revisión manual.",
+      "keywords": [
+        "dast",
+        "seguridad web",
+        "pruebas de penetración",
+        "escáner de vulnerabilidades",
+        "proxy de interceptación",
+        "appsec"
+      ],
+      "rationale": "El escáner DAST de código abierto más utilizado; representa en el catálogo las pruebas de seguridad sobre aplicaciones web en ejecución y ningún otro proyecto cumple ese papel."
+    },
+    "de": {
+      "description": "Weit verbreiteter, quelloffener Sicherheitsscanner für Webanwendungen, früher OWASP ZAP. Er arbeitet als abfangender Proxy und automatischer Scanner und findet Schwachstellen in Web-Apps und APIs. Für Entwickler, QA-Teams und Pentester.",
+      "longDescription": "ZAP, der Zed Attack Proxy, ist ein Werkzeug für dynamische Anwendungssicherheitstests (DAST): Es prüft eine laufende Webanwendung von außen, so wie ein Angreifer es tun würde, statt ihren Quellcode zu lesen. Als Man-in-the-Middle-Proxy zwischen Browser und Ziel zeichnet es jede Anfrage und Antwort auf, sodass Tester den Verkehr untersuchen, verändern und erneut senden können. Mit klassischen und AJAX-Spidern durchsucht es eine Website und führt anschließend passive und aktive Scans nach Problemen wie Injection-Lücken, Cross-Site-Scripting und unsicheren Headern durch.\n\nNeben der Desktop-Oberfläche läuft ZAP headless in Docker, bietet eine REST-API und ein über YAML-Pläne gesteuertes Automation Framework, weshalb es oft als Sicherheitsschritt in CI-Pipelines dient. Der Add-on-Marktplatz deckt OpenAPI-, GraphQL- und SOAP-Importe, Authentifizierung, Skripting und Berichte ab. Das unter OWASP gestartete Projekt wird heute als ZAP by Checkmarx unter der Apache-2.0-Lizenz gepflegt. Wie jeder DAST-Scanner sieht es nur, was es erreicht: Die Ergebnisse hängen von gutem Crawling und sauber eingerichteter Authentifizierung ab, und Funde müssen manuell bewertet werden.",
+      "keywords": [
+        "dast",
+        "Web-Sicherheit",
+        "Penetrationstest",
+        "Schwachstellenscanner",
+        "Abfang-Proxy",
+        "AppSec"
+      ],
+      "rationale": "Der meistgenutzte quelloffene DAST-Scanner; er vertritt im Katalog das Sicherheitstesten laufender Webanwendungen, eine Rolle, die kein anderer Eintrag übernimmt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2015-06-03",
+      "archived": false,
+      "openIssuesCount": 893,
+      "stargazersCount": 16384,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used open source DAST scanner; it represents security testing of running web apps in the catalog, a role no other entry fills."
+    },
+    "flag": "ok"
+  }
+}

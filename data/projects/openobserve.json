@@ -1,0 +1,113 @@
+{
+  "name": "OpenObserve",
+  "slug": "openobserve",
+  "description": "Observability platform written in Rust that stores logs, metrics, traces and frontend monitoring data as Parquet on object storage and runs as a single binary. For teams seeking a lower-cost, self-hosted alternative to Elasticsearch, Splunk or Datadog.",
+  "repository": "https://github.com/openobserve/openobserve",
+  "website": "https://openobserve.ai",
+  "documentation": "https://openobserve.ai/docs/",
+  "categories": [
+    "monitoring",
+    "search"
+  ],
+  "keywords": [
+    "observability",
+    "log management",
+    "opentelemetry",
+    "object storage",
+    "sql",
+    "datadog alternative"
+  ],
+  "longDescription": "OpenObserve, also called O2, is an observability backend and web interface built in Rust. It ingests logs, metrics and traces, including OpenTelemetry data, and keeps them in a columnar Parquet format that can live on S3-compatible object storage instead of index-heavy local disks. That design targets the large storage bills and operational effort of running Elasticsearch clusters for log search. A single binary can be started in minutes for small setups, and a distributed mode spreads ingestion and querying across nodes for larger volumes.\n\nLogs and traces are queried with SQL and metrics with SQL or PromQL, and the built-in interface provides full-text log search, dashboards, alerts, ingest pipelines for transforming data, real user monitoring with session replay, and LLM observability. It fits teams that need log analytics at volume without a proprietary query language. The open source edition is AGPL-3.0, which matters for anyone modifying it and offering it as a service, and features such as SSO, advanced RBAC, audit trails and federated search belong to a separately licensed commercial Enterprise edition.",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "로그, 메트릭, 트레이스, 프런트엔드 모니터링 데이터를 오브젝트 스토리지에 Parquet로 저장하고 단일 바이너리로 실행되는 Rust 기반 관측성 플랫폼입니다. Elasticsearch, Splunk, Datadog을 대신할 저렴한 셀프 호스팅 대안을 찾는 팀을 위한 도구입니다.",
+      "longDescription": "O2라고도 불리는 OpenObserve는 Rust로 만든 관측성 백엔드이자 웹 인터페이스입니다. OpenTelemetry 데이터를 포함한 로그, 메트릭, 트레이스를 수집해 컬럼형 Parquet 형식으로 보관하며, 이 데이터는 인덱스가 무거운 로컬 디스크 대신 S3 호환 오브젝트 스토리지에 둘 수 있습니다. 로그 검색을 위해 Elasticsearch 클러스터를 운영할 때 생기는 큰 저장 비용과 운영 부담을 줄이는 것이 이 설계의 목표입니다. 작은 환경에서는 단일 바이너리로 몇 분 만에 시작할 수 있고, 데이터가 많아지면 분산 모드로 수집과 쿼리를 여러 노드에 나눌 수 있습니다.\n\n로그와 트레이스는 SQL로, 메트릭은 SQL 또는 PromQL로 조회하며, 내장 인터페이스에서 전문 로그 검색, 대시보드, 알림, 데이터를 변환하는 수집 파이프라인, 세션 리플레이를 포함한 실사용자 모니터링, LLM 관측성을 제공합니다. 독자적인 쿼리 언어 없이 대용량 로그 분석이 필요한 팀에 잘 맞습니다. 오픈소스 에디션은 AGPL-3.0이므로 수정해서 서비스로 제공하려는 경우 주의가 필요하며, SSO, 고급 RBAC, 감사 로그, 연합 검색 같은 기능은 별도 라이선스의 상용 Enterprise 에디션에 포함됩니다.",
+      "keywords": [
+        "관측성",
+        "로그 관리",
+        "opentelemetry",
+        "오브젝트 스토리지",
+        "sql",
+        "datadog 대안"
+      ],
+      "rationale": "오브젝트 스토리지 기반으로 비용 절감에 초점을 둔 Rust 관측성 플랫폼입니다. SigNoz, Loki와 겹치지만 단일 바이너리이자 Elasticsearch 대안이 되는 로그 검색이라는 점에서 다양성을 더합니다."
+    },
+    "ja": {
+      "description": "ログ、メトリクス、トレース、フロントエンド監視データをオブジェクトストレージ上の Parquet に保存し、単一バイナリで動く Rust 製のオブザーバビリティ基盤です。Elasticsearch、Splunk、Datadog の低コストなセルフホスト代替を探すチーム向けです。",
+      "longDescription": "OpenObserve（O2 とも呼ばれます）は、Rust で作られたオブザーバビリティのバックエンド兼 Web インターフェースです。OpenTelemetry のデータを含むログ、メトリクス、トレースを取り込み、カラム型の Parquet 形式で保持します。保存先にはインデックスの重いローカルディスクではなく S3 互換のオブジェクトストレージを使えます。ログ検索のために Elasticsearch クラスターを運用するときの大きなストレージ費用と運用負荷を減らすことが、この設計の狙いです。小規模な環境なら単一バイナリで数分で起動でき、データ量が増えれば分散モードで取り込みと検索を複数ノードに分散できます。\n\nログとトレースは SQL、メトリクスは SQL または PromQL で検索し、組み込みの画面では全文ログ検索、ダッシュボード、アラート、データを加工する取り込みパイプライン、セッションリプレイ付きのリアルユーザーモニタリング、LLM のオブザーバビリティを利用できます。独自のクエリ言語なしで大量のログ分析を行いたいチームに向いています。オープンソース版は AGPL-3.0 のため、改変してサービスとして提供する場合は注意が必要です。また SSO、高度な RBAC、監査ログ、フェデレーション検索などの機能は、別ライセンスの商用 Enterprise 版に含まれます。",
+      "keywords": [
+        "オブザーバビリティ",
+        "ログ管理",
+        "opentelemetry",
+        "オブジェクトストレージ",
+        "sql",
+        "datadog 代替"
+      ],
+      "rationale": "オブジェクトストレージを活用してコストを抑える Rust 製のオブザーバビリティ基盤です。SigNoz や Loki と重なりますが、単一バイナリで Elasticsearch の代わりになるログ検索という切り口で多様性を加えます。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的可观测性平台，以 Parquet 格式把日志、指标、链路和前端监控数据存放在对象存储上，并以单个二进制文件运行。适合寻找低成本、可自托管的 Elasticsearch、Splunk 或 Datadog 替代方案的团队。",
+      "longDescription": "OpenObserve（也称 O2）是一个用 Rust 构建的可观测性后端和 Web 界面。它接收日志、指标和链路数据（包括 OpenTelemetry 数据），并以列式 Parquet 格式保存，这些数据可以放在兼容 S3 的对象存储上，而不是依赖重索引的本地磁盘。这一设计旨在解决为日志搜索运行 Elasticsearch 集群所带来的高昂存储费用和运维负担。小规模场景下只需一个二进制文件即可在几分钟内启动，数据量增大后可通过分布式模式把写入和查询分散到多个节点。\n\n日志和链路用 SQL 查询，指标可用 SQL 或 PromQL 查询；内置界面提供全文日志搜索、仪表盘、告警、用于转换数据的采集管道、带会话回放的真实用户监控以及 LLM 可观测性。它适合需要大规模日志分析、又不想学习专有查询语言的团队。开源版采用 AGPL-3.0 许可，修改后以服务形式提供时需要留意；SSO、高级 RBAC、审计日志和联邦搜索等功能属于单独授权的商业 Enterprise 版。",
+      "keywords": [
+        "可观测性",
+        "日志管理",
+        "opentelemetry",
+        "对象存储",
+        "sql",
+        "datadog 替代"
+      ],
+      "rationale": "注重成本、基于对象存储的 Rust 可观测性平台；与 SigNoz、Loki 有重叠，但单二进制部署、可替代 Elasticsearch 的日志搜索定位为目录增添了多样性。"
+    },
+    "es": {
+      "description": "Plataforma de observabilidad escrita en Rust que guarda logs, métricas, trazas y datos de monitorización frontend como Parquet en almacenamiento de objetos y se ejecuta como un único binario. Para equipos que buscan una alternativa autoalojada y barata a Elasticsearch o Datadog.",
+      "longDescription": "OpenObserve, también llamado O2, es un backend de observabilidad con interfaz web construido en Rust. Ingiere logs, métricas y trazas, incluidos datos de OpenTelemetry, y los conserva en formato columnar Parquet, que puede residir en almacenamiento de objetos compatible con S3 en lugar de en discos locales cargados de índices. Ese diseño apunta a las grandes facturas de almacenamiento y al esfuerzo operativo de mantener clústeres de Elasticsearch para buscar en logs. Para instalaciones pequeñas basta un único binario que arranca en minutos, y un modo distribuido reparte la ingesta y las consultas entre nodos cuando el volumen crece.\n\nLos logs y las trazas se consultan con SQL y las métricas con SQL o PromQL, y la interfaz integrada ofrece búsqueda de texto completo en logs, paneles, alertas, pipelines de ingesta para transformar datos, monitorización de usuarios reales con reproducción de sesiones y observabilidad de LLM. Encaja con equipos que necesitan analítica de logs a gran escala sin un lenguaje de consulta propietario. La edición de código abierto es AGPL-3.0, algo relevante si se modifica y se ofrece como servicio, y funciones como SSO, RBAC avanzado, registros de auditoría y búsqueda federada pertenecen a una edición comercial Enterprise con licencia aparte.",
+      "keywords": [
+        "observabilidad",
+        "gestión de logs",
+        "opentelemetry",
+        "almacenamiento de objetos",
+        "sql",
+        "alternativa a datadog"
+      ],
+      "rationale": "Plataforma de observabilidad en Rust centrada en el coste y basada en almacenamiento de objetos; se solapa con SigNoz y Loki, pero su enfoque de binario único y búsqueda de logs alternativa a Elasticsearch aporta diversidad."
+    },
+    "de": {
+      "description": "In Rust geschriebene Observability-Plattform, die Logs, Metriken, Traces und Frontend-Monitoring-Daten als Parquet im Objektspeicher ablegt und als einzelnes Binary läuft. Für Teams, die eine günstigere, selbst gehostete Alternative zu Elasticsearch, Splunk oder Datadog suchen.",
+      "longDescription": "OpenObserve, auch O2 genannt, ist ein in Rust gebautes Observability-Backend mit Weboberfläche. Es nimmt Logs, Metriken und Traces auf, auch im OpenTelemetry-Format, und speichert sie spaltenorientiert als Parquet, das in S3-kompatiblem Objektspeicher statt auf indexlastigen lokalen Festplatten liegen kann. Dieses Design zielt auf die hohen Speicherkosten und den Betriebsaufwand, die Elasticsearch-Cluster für die Logsuche verursachen. Für kleine Umgebungen startet ein einzelnes Binary in wenigen Minuten, bei größeren Datenmengen verteilt ein verteilter Modus Ingestion und Abfragen auf mehrere Knoten.\n\nLogs und Traces werden mit SQL abgefragt, Metriken mit SQL oder PromQL. Die eingebaute Oberfläche bietet Volltextsuche in Logs, Dashboards, Alerts, Ingest-Pipelines zur Datenumwandlung, Real User Monitoring mit Session Replay und LLM-Observability. Sie passt zu Teams, die Loganalysen in großem Umfang ohne proprietäre Abfragesprache brauchen. Die Open-Source-Edition steht unter AGPL-3.0, was wichtig ist, wenn man sie verändert und als Dienst anbietet, und Funktionen wie SSO, erweitertes RBAC, Audit-Trails und föderierte Suche gehören zu einer separat lizenzierten kommerziellen Enterprise-Edition.",
+      "keywords": [
+        "Observability",
+        "Log-Management",
+        "opentelemetry",
+        "Objektspeicher",
+        "sql",
+        "Datadog-Alternative"
+      ],
+      "rationale": "Kostenorientierte Observability-Plattform in Rust auf Basis von Objektspeicher; überschneidet sich mit SigNoz und Loki, bringt aber mit Single-Binary-Betrieb und Logsuche als Elasticsearch-Alternative zusätzliche Vielfalt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-02-02",
+      "archived": false,
+      "openIssuesCount": 330,
+      "stargazersCount": 23312,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Cost-focused Rust observability platform built on object storage; overlaps SigNoz and Loki, but its single-binary, Elasticsearch-alternative log search angle adds real diversity."
+    },
+    "flag": "ok"
+  }
+}

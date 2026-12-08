@@ -1,0 +1,111 @@
+{
+  "name": "Audacity",
+  "slug": "audacity",
+  "description": "Free, cross-platform audio editor and recorder for Windows, macOS and Linux, used to record, cut, mix, clean up and export sound. Suited to podcasters, musicians, educators and anyone who needs straightforward multitrack audio editing without a paid DAW.",
+  "repository": "https://github.com/audacity/audacity",
+  "website": "https://www.audacityteam.org",
+  "documentation": "https://manual.audacityteam.org",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "audio editor",
+    "audio recording",
+    "podcasting",
+    "sound editing",
+    "multitrack",
+    "desktop app"
+  ],
+  "longDescription": "Audacity is a long-running open source audio editor for recording from microphones or line inputs, importing existing files and editing them on a multitrack timeline. Because it is free on all three major desktop platforms and needs no subscription, it has long been a common first tool for podcast editing, digitizing old recordings, preparing voice-overs and classroom audio work. Since 2021 the project has been maintained by Muse Group, which also develops MuseScore.\n\nIt offers cut, copy and splice editing, clip-based volume and envelope control, noise reduction, equalization, compression and other built-in effects with real-time preview, spectrogram views, label tracks and batch processing through macros. It can host VST3, LV2, LADSPA, Audio Unit and Nyquist plug-ins and exports to WAV, MP3, FLAC, Ogg and other formats. MIDI support is limited and it is not a full digital audio workstation, so music production projects often outgrow it.",
+  "languages": [
+    "C++"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Windows, macOS, Linux에서 쓸 수 있는 무료 크로스플랫폼 오디오 편집 및 녹음 프로그램으로, 소리를 녹음하고 자르고 믹스하고 다듬어 내보낼 수 있습니다. 유료 DAW 없이 간단한 멀티트랙 오디오 편집이 필요한 팟캐스터, 음악가, 교육자 등에게 적합합니다.",
+      "longDescription": "Audacity는 마이크나 라인 입력으로 녹음하고, 기존 파일을 불러와 멀티트랙 타임라인에서 편집할 수 있는 오랜 역사의 오픈소스 오디오 편집기입니다. 주요 데스크톱 플랫폼 세 곳 모두에서 무료이고 구독이 필요 없어서, 팟캐스트 편집, 오래된 녹음의 디지털화, 내레이션 준비, 수업용 오디오 작업에 처음 쓰는 도구로 오래 사랑받아 왔습니다. 2021년부터는 MuseScore를 개발하는 Muse Group이 프로젝트를 관리하고 있습니다.\n\n잘라내기·복사·붙이기 편집, 클립 단위 볼륨과 엔벨로프 조절, 노이즈 제거, 이퀄라이저, 컴프레서 등 실시간 미리듣기가 가능한 내장 효과, 스펙트로그램 보기, 레이블 트랙, 매크로를 이용한 일괄 처리를 제공합니다. VST3, LV2, LADSPA, Audio Unit, Nyquist 플러그인을 사용할 수 있고 WAV, MP3, FLAC, Ogg 등으로 내보낼 수 있습니다. MIDI 지원은 제한적이고 완전한 디지털 오디오 워크스테이션은 아니므로, 본격적인 음악 제작에서는 결국 다른 도구로 옮겨가는 경우가 많습니다.",
+      "keywords": [
+        "오디오 편집기",
+        "오디오 녹음",
+        "팟캐스트",
+        "사운드 편집",
+        "멀티트랙",
+        "데스크톱 앱"
+      ],
+      "rationale": "가장 잘 알려진 무료 오디오 편집기입니다. 카탈로그에 다른 데스크톱 오디오 편집 도구가 없어 미디어 카테고리에 큰 보탬이 됩니다."
+    },
+    "ja": {
+      "description": "Windows、macOS、Linux で使える無料のクロスプラットフォーム音声編集・録音ソフトで、音の録音、カット、ミックス、クリーンアップ、書き出しができます。有料の DAW を使わずに手軽なマルチトラック編集をしたいポッドキャスター、ミュージシャン、教育者などに向いています。",
+      "longDescription": "Audacity は、マイクやライン入力からの録音、既存ファイルの読み込み、マルチトラックのタイムライン上での編集ができる、長い歴史を持つオープンソースの音声編集ソフトです。主要な 3 つのデスクトップ環境すべてで無料かつサブスクリプション不要なため、ポッドキャスト編集、古い録音のデジタル化、ナレーションの準備、授業用の音声作成などで最初に使うツールとして長く親しまれてきました。2021 年からは MuseScore も手がける Muse Group がプロジェクトを維持しています。\n\nカット・コピー・貼り付けによる編集、クリップ単位の音量とエンベロープの調整、ノイズ除去、イコライザー、コンプレッサーなどリアルタイムでプレビューできる内蔵エフェクト、スペクトログラム表示、ラベルトラック、マクロによる一括処理を備えています。VST3、LV2、LADSPA、Audio Unit、Nyquist のプラグインを利用でき、WAV、MP3、FLAC、Ogg などの形式で書き出せます。MIDI 対応は限定的で本格的な DAW ではないため、音楽制作が本格化すると別のツールへ移ることも少なくありません。",
+      "keywords": [
+        "音声編集",
+        "録音",
+        "ポッドキャスト",
+        "サウンド編集",
+        "マルチトラック",
+        "デスクトップアプリ"
+      ],
+      "rationale": "最もよく知られた無料の音声編集ソフトです。カタログには他にデスクトップ向けの音声編集ツールがなく、メディアカテゴリーを大きく補強します。"
+    },
+    "zh-CN": {
+      "description": "一款适用于 Windows、macOS 和 Linux 的免费跨平台音频编辑与录音软件，可用来录制、剪辑、混音、清理和导出声音。适合播客主、音乐人、教育工作者，以及任何不想购买付费 DAW 却需要简单多轨音频编辑的人。",
+      "longDescription": "Audacity 是一款历史悠久的开源音频编辑器，可以从麦克风或线路输入录音，导入已有文件，并在多轨时间线上编辑。由于它在三大桌面平台上都免费且无需订阅，长期以来一直是播客剪辑、旧录音数字化、配音准备和课堂音频制作的常用入门工具。自 2021 年起，该项目由同时开发 MuseScore 的 Muse Group 维护。\n\n它提供剪切、复制、拼接编辑，基于片段的音量与包络控制，以及降噪、均衡器、压缩器等支持实时预览的内置效果，还有频谱图视图、标签轨道和通过宏进行的批处理。它可以加载 VST3、LV2、LADSPA、Audio Unit 和 Nyquist 插件，并导出为 WAV、MP3、FLAC、Ogg 等格式。它对 MIDI 的支持有限，也不是完整的数字音频工作站，因此专业音乐制作往往会转向其他工具。",
+      "keywords": [
+        "音频编辑",
+        "录音",
+        "播客",
+        "声音编辑",
+        "多轨",
+        "桌面应用"
+      ],
+      "rationale": "最知名的免费音频编辑器；目录中没有其他桌面音频编辑工具，因此它是媒体类别的有力补充。"
+    },
+    "es": {
+      "description": "Editor y grabador de audio gratuito y multiplataforma para Windows, macOS y Linux, con el que se graba, corta, mezcla, limpia y exporta sonido. Ideal para podcasters, músicos, docentes y cualquiera que necesite edición multipista sencilla sin pagar un DAW.",
+      "longDescription": "Audacity es un veterano editor de audio de código abierto para grabar desde micrófonos o entradas de línea, importar archivos existentes y editarlos en una línea de tiempo multipista. Al ser gratuito en las tres grandes plataformas de escritorio y no requerir suscripción, lleva años siendo la primera herramienta habitual para editar podcasts, digitalizar grabaciones antiguas, preparar locuciones y trabajar audio en clase. Desde 2021 lo mantiene Muse Group, que también desarrolla MuseScore.\n\nOfrece edición de cortar, copiar y empalmar, control de volumen y envolventes por clip, reducción de ruido, ecualización, compresión y otros efectos integrados con previsualización en tiempo real, vistas de espectrograma, pistas de etiquetas y procesamiento por lotes mediante macros. Admite plugins VST3, LV2, LADSPA, Audio Unit y Nyquist y exporta a WAV, MP3, FLAC, Ogg y otros formatos. Su soporte MIDI es limitado y no es una estación de trabajo de audio digital completa, por lo que la producción musical seria suele acabar necesitando otra herramienta.",
+      "keywords": [
+        "editor de audio",
+        "grabación de audio",
+        "podcasting",
+        "edición de sonido",
+        "multipista",
+        "aplicación de escritorio"
+      ],
+      "rationale": "El editor de audio gratuito más conocido; el catálogo no tiene ninguna otra herramienta de edición de audio de escritorio, así que es una incorporación sólida a la categoría de multimedia."
+    },
+    "de": {
+      "description": "Kostenloser Audioeditor und Rekorder für Windows, macOS und Linux zum Aufnehmen, Schneiden, Mischen, Bereinigen und Exportieren von Audio. Geeignet für Podcaster, Musiker, Lehrkräfte und alle, die einfache Mehrspurbearbeitung ohne kostenpflichtige DAW brauchen.",
+      "longDescription": "Audacity ist ein langjähriger Open-Source-Audioeditor, mit dem man über Mikrofon oder Line-Eingang aufnimmt, vorhandene Dateien importiert und sie auf einer Mehrspur-Zeitleiste bearbeitet. Weil er auf allen drei großen Desktop-Plattformen kostenlos ist und kein Abo braucht, ist er seit Langem ein typisches Einstiegswerkzeug für Podcast-Schnitt, die Digitalisierung alter Aufnahmen, Sprachaufnahmen und Audioarbeit im Unterricht. Seit 2021 wird das Projekt von der Muse Group betreut, die auch MuseScore entwickelt.\n\nEr bietet Schneiden, Kopieren und Einfügen, clipbasierte Lautstärke- und Hüllkurvensteuerung, Rauschunterdrückung, Equalizer, Kompressor und weitere eingebaute Effekte mit Echtzeitvorschau, Spektrogrammansichten, Textspuren und Stapelverarbeitung über Makros. Plug-ins in den Formaten VST3, LV2, LADSPA, Audio Unit und Nyquist werden unterstützt, exportiert wird unter anderem nach WAV, MP3, FLAC und Ogg. Die MIDI-Unterstützung ist begrenzt und es ist keine vollwertige Digital Audio Workstation, weshalb ernsthafte Musikproduktion oft zu anderen Werkzeugen wechselt.",
+      "keywords": [
+        "Audioeditor",
+        "Audioaufnahme",
+        "Podcasting",
+        "Tonbearbeitung",
+        "Mehrspur",
+        "Desktop-App"
+      ],
+      "rationale": "Der bekannteste kostenlose Audioeditor; im Katalog gibt es kein anderes Desktop-Werkzeug für Audiobearbeitung, daher eine starke Ergänzung der Medienkategorie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-03-26",
+      "archived": false,
+      "openIssuesCount": 1981,
+      "stargazersCount": 19268,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The best-known free audio editor; the catalog has no other desktop audio editing tool, making it a strong addition to the media category."
+    },
+    "flag": "ok"
+  }
+}

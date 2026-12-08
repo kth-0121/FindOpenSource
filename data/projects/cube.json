@@ -1,0 +1,119 @@
+{
+  "name": "Cube",
+  "slug": "cube",
+  "description": "Headless semantic layer that defines metrics, dimensions, joins and access rules once in code and serves them through SQL, REST and GraphQL APIs with built-in caching. For teams powering BI tools, embedded analytics and AI agents from consistent data.",
+  "repository": "https://github.com/cube-js/cube",
+  "website": "https://cube.dev",
+  "documentation": "https://docs.cube.dev",
+  "categories": [
+    "analytics",
+    "api"
+  ],
+  "keywords": [
+    "semantic layer",
+    "embedded analytics",
+    "metrics",
+    "sql api",
+    "graphql",
+    "caching"
+  ],
+  "longDescription": "Cube Core is an open-source semantic layer that sits between data sources and the applications that consume them. Teams model their metrics, dimensions, joins and access-control rules in code, and Cube exposes that model through a Postgres-compatible SQL API, REST and GraphQL, so BI tools, custom front ends and AI agents all get the same definitions instead of re-implementing business logic in each place.\n\nIt connects to cloud warehouses such as Snowflake, Databricks and BigQuery, query engines like Presto and Athena, and application databases such as PostgreSQL. Cube Store, a caching engine written in Rust, builds pre-aggregations that deliver low-latency responses at high concurrency, which makes Cube a common choice for customer-facing embedded analytics. Cube Core is headless and ships no end-user dashboards, so a visualization layer has to be built or plugged in; the company's commercial Cube platform adds hosted BI, AI chat and managed deployment on the same data model. Most of the repository is Apache-2.0, with some packages under MIT.",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@cubejs-backend/server",
+      "@cubejs-client/core"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "지표, 디멘션, 조인, 접근 규칙을 코드로 한 번 정의하고 내장 캐싱과 함께 SQL, REST, GraphQL API로 제공하는 헤드리스 시맨틱 레이어입니다. 일관된 데이터로 BI 도구, 임베디드 분석, AI 에이전트를 구동하려는 팀을 위한 도구입니다.",
+      "longDescription": "Cube Core는 데이터 소스와 이를 사용하는 애플리케이션 사이에 위치하는 오픈소스 시맨틱 레이어입니다. 팀은 지표, 디멘션, 조인, 접근 제어 규칙을 코드로 모델링하고, Cube는 이 모델을 Postgres 호환 SQL API, REST, GraphQL로 제공합니다. 덕분에 BI 도구, 자체 프런트엔드, AI 에이전트가 각자 비즈니스 로직을 다시 구현하지 않고 모두 같은 정의를 사용합니다.\n\nSnowflake, Databricks, BigQuery 같은 클라우드 웨어하우스, Presto와 Athena 같은 쿼리 엔진, PostgreSQL 같은 애플리케이션 데이터베이스에 연결됩니다. Rust로 작성된 캐싱 엔진 Cube Store가 사전 집계를 만들어 높은 동시성에서도 짧은 지연 시간으로 응답하므로, 고객용 임베디드 분석에 자주 선택됩니다. Cube Core는 헤드리스라 최종 사용자용 대시보드가 없으므로 시각화 계층을 직접 만들거나 연결해야 하며, 회사의 상용 Cube 플랫폼은 같은 데이터 모델 위에 호스팅형 BI, AI 채팅, 관리형 배포를 더합니다. 저장소 대부분은 Apache-2.0이고 일부 패키지는 MIT 라이선스입니다.",
+      "keywords": [
+        "시맨틱 레이어",
+        "임베디드 분석",
+        "지표",
+        "sql api",
+        "graphql",
+        "캐싱"
+      ],
+      "rationale": "SQL, REST, GraphQL API를 갖춘 대표적인 오픈소스 시맨틱 레이어로, 웨어하우스와 BI 도구 사이의 고유한 틈새를 채웁니다."
+    },
+    "ja": {
+      "description": "メトリクス、ディメンション、結合、アクセスルールをコードで一度定義し、組み込みキャッシュとともに SQL、REST、GraphQL API で提供するヘッドレスなセマンティックレイヤーです。一貫したデータで BI ツール、組み込み分析、AI エージェントを動かしたいチーム向けです。",
+      "longDescription": "Cube Core は、データソースとそれを利用するアプリケーションの間に位置するオープンソースのセマンティックレイヤーです。チームはメトリクス、ディメンション、結合、アクセス制御ルールをコードでモデル化し、Cube はそのモデルを Postgres 互換の SQL API、REST、GraphQL で公開します。これにより、BI ツール、独自のフロントエンド、AI エージェントがそれぞれビジネスロジックを再実装することなく、同じ定義を利用できます。\n\nSnowflake、Databricks、BigQuery などのクラウドウェアハウス、Presto や Athena などのクエリエンジン、PostgreSQL などのアプリケーションデータベースに接続できます。Rust で書かれたキャッシュエンジン Cube Store が事前集計を作成し、高い同時実行性でも低レイテンシーで応答するため、顧客向けの組み込み分析でよく採用されています。Cube Core はヘッドレスでエンドユーザー向けのダッシュボードを持たないため、可視化レイヤーは自作するか別途組み合わせる必要があります。開発元の商用 Cube プラットフォームは、同じデータモデルの上にホスト型 BI、AI チャット、マネージドなデプロイを追加しています。リポジトリの大部分は Apache-2.0 で、一部のパッケージは MIT です。",
+      "keywords": [
+        "セマンティックレイヤー",
+        "組み込み分析",
+        "メトリクス",
+        "sql api",
+        "graphql",
+        "キャッシュ"
+      ],
+      "rationale": "SQL、REST、GraphQL API を備えた代表的なオープンソースのセマンティックレイヤーで、ウェアハウスと BI ツールの間の独自のニッチを埋めます。"
+    },
+    "zh-CN": {
+      "description": "无界面的语义层：在代码中一次性定义指标、维度、连接和访问规则，并通过内置缓存的 SQL、REST 和 GraphQL API 对外提供。适合希望用一致的数据驱动 BI 工具、嵌入式分析和 AI 智能体的团队。",
+      "longDescription": "Cube Core 是一个开源语义层，位于数据源和使用数据的应用之间。团队用代码为指标、维度、连接和访问控制规则建模，Cube 再通过兼容 Postgres 的 SQL API、REST 和 GraphQL 暴露该模型。这样，BI 工具、自研前端和 AI 智能体都使用同一套定义，而不必在各处重复实现业务逻辑。\n\n它可以连接 Snowflake、Databricks、BigQuery 等云数据仓库，Presto、Athena 等查询引擎，以及 PostgreSQL 等应用数据库。用 Rust 编写的缓存引擎 Cube Store 会构建预聚合，在高并发下依然保持低延迟响应，因此 Cube 常被用于面向客户的嵌入式分析。Cube Core 没有界面，也不提供面向最终用户的仪表盘，需要自行构建或接入可视化层；公司的商业版 Cube 平台则在同一数据模型之上提供托管 BI、AI 对话和托管部署。仓库大部分代码采用 Apache-2.0 许可，部分包采用 MIT 许可。",
+      "keywords": [
+        "语义层",
+        "嵌入式分析",
+        "指标",
+        "sql api",
+        "graphql",
+        "缓存"
+      ],
+      "rationale": "领先的开源语义层，提供 SQL、REST 和 GraphQL API，填补了数据仓库与 BI 工具之间的独特空白。"
+    },
+    "es": {
+      "description": "Capa semántica headless que define métricas, dimensiones, joins y reglas de acceso una sola vez en código y las sirve mediante APIs SQL, REST y GraphQL con caché integrada. Para equipos que alimentan herramientas de BI, analítica embebida y agentes de IA con datos coherentes.",
+      "longDescription": "Cube Core es una capa semántica de código abierto situada entre las fuentes de datos y las aplicaciones que las consumen. Los equipos modelan en código sus métricas, dimensiones, joins y reglas de control de acceso, y Cube expone ese modelo mediante una API SQL compatible con Postgres, REST y GraphQL, de modo que herramientas de BI, front-ends propios y agentes de IA usan las mismas definiciones en lugar de reimplementar la lógica de negocio en cada sitio.\n\nSe conecta a warehouses en la nube como Snowflake, Databricks y BigQuery, a motores de consulta como Presto y Athena y a bases de datos de aplicación como PostgreSQL. Cube Store, un motor de caché escrito en Rust, construye preagregaciones que ofrecen respuestas de baja latencia con alta concurrencia, lo que convierte a Cube en una opción habitual para analítica embebida de cara al cliente. Cube Core es headless y no incluye dashboards para el usuario final, así que hay que construir o integrar una capa de visualización; la plataforma comercial Cube de la empresa añade BI alojado, chat con IA y despliegue gestionado sobre el mismo modelo de datos. La mayor parte del repositorio es Apache-2.0, con algunos paquetes bajo MIT.",
+      "keywords": [
+        "capa semántica",
+        "analítica embebida",
+        "métricas",
+        "api sql",
+        "graphql",
+        "caché"
+      ],
+      "rationale": "Capa semántica de código abierto de referencia con APIs SQL, REST y GraphQL; ocupa un nicho propio entre los warehouses y las herramientas de BI."
+    },
+    "de": {
+      "description": "Headless Semantic Layer, der Metriken, Dimensionen, Joins und Zugriffsregeln einmal im Code definiert und über SQL-, REST- und GraphQL-APIs mit eingebautem Caching bereitstellt. Für Teams, die BI-Werkzeuge, Embedded Analytics und KI-Agenten mit konsistenten Daten versorgen.",
+      "longDescription": "Cube Core ist ein Open-Source-Semantic-Layer zwischen Datenquellen und den Anwendungen, die sie nutzen. Teams modellieren Metriken, Dimensionen, Joins und Zugriffsregeln im Code, und Cube stellt dieses Modell über eine Postgres-kompatible SQL-API, REST und GraphQL bereit. So greifen BI-Werkzeuge, eigene Frontends und KI-Agenten auf dieselben Definitionen zu, statt Geschäftslogik an jeder Stelle neu zu implementieren.\n\nCube verbindet sich mit Cloud-Warehouses wie Snowflake, Databricks und BigQuery, Query-Engines wie Presto und Athena sowie Anwendungsdatenbanken wie PostgreSQL. Cube Store, eine in Rust geschriebene Caching-Engine, erstellt Voraggregationen, die auch bei hoher Parallelität Antworten mit geringer Latenz liefern; deshalb ist Cube eine häufige Wahl für kundenseitige Embedded Analytics. Cube Core ist headless und bringt keine Dashboards für Endnutzer mit, eine Visualisierungsschicht muss also selbst gebaut oder angebunden werden; die kommerzielle Cube-Plattform des Herstellers ergänzt gehostete BI, KI-Chat und verwaltetes Deployment auf demselben Datenmodell. Der Großteil des Repositorys steht unter Apache-2.0, einige Pakete unter MIT.",
+      "keywords": [
+        "semantischer Layer",
+        "Embedded Analytics",
+        "Metriken",
+        "sql api",
+        "graphql",
+        "Caching"
+      ],
+      "rationale": "Führender Open-Source-Semantic-Layer mit SQL-, REST- und GraphQL-APIs; besetzt eine eigenständige Nische zwischen Warehouses und BI-Werkzeugen."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2018-09-16",
+      "archived": false,
+      "openIssuesCount": 1273,
+      "stargazersCount": 21345,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading open-source semantic layer with SQL, REST and GraphQL APIs; fills a distinct niche between warehouses and BI tools."
+    },
+    "flag": "ok"
+  }
+}

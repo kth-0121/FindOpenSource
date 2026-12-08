@@ -1,0 +1,116 @@
+{
+  "name": "DSPy",
+  "slug": "dspy",
+  "description": "Python framework for programming language models with declarative signatures and modules instead of hand-written prompts, plus optimizers that tune prompts and weights against a metric. For developers building LLM pipelines, RAG systems and agents.",
+  "repository": "https://github.com/stanfordnlp/dspy",
+  "website": "https://dspy.ai",
+  "documentation": "https://dspy.ai/current/learn/",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "llm",
+    "prompt optimization",
+    "python",
+    "declarative programming",
+    "rag",
+    "ai agents"
+  ],
+  "longDescription": "DSPy, short for Declarative Self-improving Python, treats calls to a language model as composable program components rather than strings of prompt text. You describe what each step takes in and returns with a signature, combine steps into modules such as chain-of-thought reasoning or tool-using agents, and write ordinary Python control flow around them. The framework grew out of Stanford NLP research and is backed by a series of published papers.\n\nIts distinguishing feature is the optimizers: given a handful of examples and a metric, they search for better instructions and few-shot demonstrations, and some can fine-tune model weights, so a pipeline can be re-tuned when the model or task changes instead of being re-prompted by hand. It is used for classifiers, RAG pipelines, information extraction and multi-step agents. Getting value from optimization requires a meaningful metric and some example data, and the abstractions take time to learn compared with calling a model API directly.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "dspy"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "직접 작성한 프롬프트 대신 선언적 시그니처와 모듈로 언어 모델을 프로그래밍하고, 지표에 맞춰 프롬프트와 가중치를 조정하는 옵티마이저를 제공하는 Python 프레임워크입니다. LLM 파이프라인, RAG 시스템, 에이전트를 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "DSPy(Declarative Self-improving Python)는 언어 모델 호출을 프롬프트 문자열이 아니라 조합 가능한 프로그램 구성 요소로 다룹니다. 각 단계가 무엇을 입력받고 무엇을 반환하는지 시그니처로 기술하고, 이 단계들을 사고의 연쇄(chain-of-thought) 추론이나 도구를 쓰는 에이전트 같은 모듈로 엮은 뒤, 그 주변을 평범한 Python 제어 흐름으로 작성합니다. Stanford NLP 연구에서 출발했으며 여러 편의 논문이 뒷받침하고 있습니다.\n\n가장 큰 특징은 옵티마이저입니다. 몇 개의 예시와 평가 지표만 주면 더 나은 지시문과 퓨샷 예시를 탐색하고, 일부 옵티마이저는 모델 가중치까지 파인튜닝합니다. 그래서 모델이나 작업이 바뀌어도 프롬프트를 손으로 다시 쓰는 대신 파이프라인을 다시 튜닝하면 됩니다. 분류기, RAG 파이프라인, 정보 추출, 다단계 에이전트에 쓰입니다. 최적화의 효과를 보려면 의미 있는 지표와 약간의 예시 데이터가 필요하고, 모델 API를 직접 호출하는 것에 비해 추상화를 익히는 데 시간이 걸립니다.",
+      "keywords": [
+        "llm",
+        "프롬프트 최적화",
+        "python",
+        "선언적 프로그래밍",
+        "rag",
+        "ai 에이전트"
+      ],
+      "rationale": "프롬프트와 가중치를 자동으로 최적화하며 LLM 프로그램을 만드는 독특한 접근 방식으로, 카탈로그에 비슷한 도구가 없고 연구와 실무 모두에서 널리 인용됩니다."
+    },
+    "ja": {
+      "description": "手書きのプロンプトの代わりに宣言的なシグネチャとモジュールで言語モデルをプログラミングし、指標に合わせてプロンプトや重みを調整するオプティマイザーを備えた Python フレームワークです。LLM パイプライン、RAG システム、エージェントを作る開発者向けです。",
+      "longDescription": "DSPy（Declarative Self-improving Python）は、言語モデルの呼び出しをプロンプト文字列ではなく、組み合わせ可能なプログラム部品として扱います。各ステップが何を受け取り何を返すかをシグネチャで記述し、それらを Chain-of-Thought 推論やツールを使うエージェントといったモジュールにまとめ、その周りを普通の Python の制御フローで書きます。Stanford NLP の研究から生まれ、一連の論文に裏付けられています。\n\n最大の特徴はオプティマイザーです。少数の例と評価指標を与えると、より良い指示文や few-shot の例を探索し、一部はモデルの重みのファインチューニングも行います。そのため、モデルやタスクが変わってもプロンプトを手で書き直すのではなく、パイプラインを再チューニングすれば済みます。分類器、RAG パイプライン、情報抽出、多段階のエージェントなどに使われます。最適化の効果を得るには意味のある指標と多少の例データが必要で、モデル API を直接呼ぶのに比べて抽象化を習得するのに時間がかかります。",
+      "keywords": [
+        "llm",
+        "プロンプト最適化",
+        "python",
+        "宣言的プログラミング",
+        "rag",
+        "ai エージェント"
+      ],
+      "rationale": "プロンプトと重みの自動最適化で LLM プログラムを構築する独自のアプローチで、カタログに類似のものがなく、研究と実務の両方で広く引用されています。"
+    },
+    "zh-CN": {
+      "description": "一个 Python 框架，用声明式签名和模块而不是手写提示词来编程语言模型，并提供可按指标调优提示词和权重的优化器，适合构建 LLM 流水线、RAG 系统和智能体的开发者。",
+      "longDescription": "DSPy（Declarative Self-improving Python）把对语言模型的调用当作可组合的程序组件，而不是一段段提示词文本。你用签名描述每一步的输入和输出，把这些步骤组合成思维链推理、使用工具的智能体等模块，再在外围用普通的 Python 控制流把它们串起来。该框架源自斯坦福 NLP 的研究，并有一系列已发表的论文作为支撑。\n\n它最突出的特点是优化器：只要提供少量示例和一个评估指标，优化器就会搜索更好的指令和少样本示例，部分优化器还能微调模型权重。这样在模型或任务变化时，只需重新调优流水线，而不必手工重写提示词。常见用途包括分类器、RAG 流水线、信息抽取和多步智能体。要从优化中获益，需要一个有意义的指标和一些示例数据；与直接调用模型 API 相比，学习这些抽象也需要时间。",
+      "keywords": [
+        "llm",
+        "提示词优化",
+        "python",
+        "声明式编程",
+        "rag",
+        "ai 智能体"
+      ],
+      "rationale": "以自动优化提示词和权重来构建 LLM 程序的独特方法，目录中没有可比的工具，并在研究和实践中被广泛引用。"
+    },
+    "es": {
+      "description": "Framework de Python para programar modelos de lenguaje con firmas y módulos declarativos en lugar de prompts escritos a mano, con optimizadores que ajustan prompts y pesos según una métrica. Para quienes crean pipelines de LLM, sistemas RAG y agentes.",
+      "longDescription": "DSPy, siglas de Declarative Self-improving Python, trata las llamadas a un modelo de lenguaje como componentes de programa combinables en lugar de cadenas de texto de prompt. Describes con una firma qué recibe y qué devuelve cada paso, combinas los pasos en módulos como razonamiento chain-of-thought o agentes que usan herramientas, y escribes alrededor un flujo de control normal de Python. El framework nació de la investigación de Stanford NLP y lo respalda una serie de artículos publicados.\n\nSu rasgo distintivo son los optimizadores: con unos pocos ejemplos y una métrica, buscan mejores instrucciones y demostraciones few-shot, y algunos pueden ajustar los pesos del modelo, de modo que un pipeline se puede reajustar cuando cambian el modelo o la tarea en lugar de reescribir prompts a mano. Se usa para clasificadores, pipelines RAG, extracción de información y agentes de varios pasos. Para sacar partido de la optimización hace falta una métrica con sentido y algunos datos de ejemplo, y sus abstracciones requieren más tiempo de aprendizaje que llamar directamente a la API de un modelo.",
+      "keywords": [
+        "llm",
+        "optimización de prompts",
+        "python",
+        "programación declarativa",
+        "rag",
+        "agentes de ia"
+      ],
+      "rationale": "Enfoque distintivo para construir programas con LLM mediante optimización automática de prompts y pesos; no hay nada comparable en el catálogo y es muy citado tanto en investigación como en la práctica."
+    },
+    "de": {
+      "description": "Python-Framework, mit dem man Sprachmodelle über deklarative Signaturen und Module statt handgeschriebener Prompts programmiert, inklusive Optimierern, die Prompts und Gewichte an einer Metrik ausrichten. Für Entwickler von LLM-Pipelines, RAG-Systemen und Agenten.",
+      "longDescription": "DSPy, kurz für Declarative Self-improving Python, behandelt Aufrufe eines Sprachmodells als zusammensetzbare Programmbausteine statt als Prompt-Strings. Man beschreibt mit einer Signatur, was ein Schritt entgegennimmt und zurückgibt, kombiniert Schritte zu Modulen wie Chain-of-Thought-Reasoning oder werkzeugnutzenden Agenten und schreibt drumherum gewöhnlichen Python-Kontrollfluss. Das Framework stammt aus der Forschung von Stanford NLP und wird von einer Reihe veröffentlichter Arbeiten gestützt.\n\nSein Alleinstellungsmerkmal sind die Optimierer: Mit wenigen Beispielen und einer Metrik suchen sie nach besseren Anweisungen und Few-Shot-Demonstrationen, und manche können auch Modellgewichte feinjustieren. So lässt sich eine Pipeline neu abstimmen, wenn sich Modell oder Aufgabe ändern, statt Prompts von Hand umzuschreiben. Eingesetzt wird DSPy für Klassifikatoren, RAG-Pipelines, Informationsextraktion und mehrstufige Agenten. Damit sich die Optimierung lohnt, braucht es eine aussagekräftige Metrik und etwas Beispieldaten, und die Abstraktionen erfordern mehr Einarbeitung als der direkte Aufruf einer Modell-API.",
+      "keywords": [
+        "llm",
+        "Prompt-Optimierung",
+        "python",
+        "deklarative Programmierung",
+        "rag",
+        "KI-Agenten"
+      ],
+      "rationale": "Eigenständiger Ansatz, LLM-Programme mit automatischer Optimierung von Prompts und Gewichten zu bauen; nichts Vergleichbares im Katalog und in Forschung wie Praxis vielfach zitiert."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2023-01-09",
+      "archived": false,
+      "openIssuesCount": 892,
+      "stargazersCount": 39400,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Distinctive approach to building LLM programs with automatic prompt and weight optimization; nothing comparable in the catalog, and widely cited in research and practice."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Turborepo",
+  "slug": "turborepo",
+  "description": "High-performance build system and task runner for JavaScript and TypeScript monorepos, written in Rust, that schedules tasks in parallel and caches their results locally or remotely. For teams that want faster builds, tests and CI without rewriting their tooling.",
+  "repository": "https://github.com/vercel/turborepo",
+  "website": "https://turborepo.dev",
+  "documentation": "https://turborepo.dev/docs",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "monorepo",
+    "build system",
+    "task runner",
+    "remote caching",
+    "javascript",
+    "typescript"
+  ],
+  "longDescription": "Turborepo is a build system maintained by Vercel for JavaScript and TypeScript repositories, especially monorepos with many packages and apps. It sits on top of the workspaces of npm, pnpm, Yarn or Bun and the scripts already defined in each package.json, so adopting it mostly means adding a turbo.json file that describes how tasks such as build, test and lint depend on each other and which files they produce. Vercel now positions it as a build system for coding agents, since cached, incremental runs also shorten the feedback loop for automated tools.\n\nFrom that task graph it runs work in parallel across packages, skips anything whose inputs have not changed by restoring outputs and logs from a content-hashed cache, and can share that cache between machines and CI through Remote Caching, either on Vercel or a self-hosted server implementing the open API. Further features include filtering runs to affected packages, pruning a monorepo down to what one app needs for Docker builds, code generators and a terminal UI. It orchestrates existing tools rather than replacing compilers or bundlers, and it collects anonymous telemetry unless you opt out.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "npm": [
+      "turbo"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성된 JavaScript·TypeScript 모노레포용 고성능 빌드 시스템이자 작업 실행기로, 작업을 병렬로 실행하고 결과를 로컬이나 원격에 캐시합니다. 기존 도구를 바꾸지 않고 빌드, 테스트, CI를 빠르게 하고 싶은 팀을 위한 도구입니다.",
+      "longDescription": "Turborepo는 Vercel이 관리하는 JavaScript·TypeScript 저장소용 빌드 시스템으로, 특히 여러 패키지와 앱이 들어 있는 모노레포를 위해 만들어졌습니다. npm, pnpm, Yarn, Bun의 워크스페이스와 각 package.json에 이미 정의된 스크립트 위에서 동작하므로, 도입은 주로 build, test, lint 같은 작업이 서로 어떻게 의존하고 어떤 파일을 만드는지 설명하는 turbo.json 파일을 추가하는 것으로 끝납니다. Vercel은 캐시되고 점진적인 실행이 자동화 도구의 피드백 주기도 줄여 준다는 점에서 이제 Turborepo를 코딩 에이전트를 위한 빌드 시스템으로 소개합니다.\n\n이 작업 그래프를 바탕으로 패키지 전반의 작업을 병렬로 실행하고, 입력이 바뀌지 않은 작업은 콘텐츠 해시 기반 캐시에서 출력과 로그를 복원해 건너뛰며, 원격 캐싱을 통해 그 캐시를 여러 컴퓨터와 CI가 공유할 수 있습니다. 원격 캐시는 Vercel이나 공개 API를 구현한 자체 호스팅 서버를 쓸 수 있습니다. 그 밖에 영향을 받은 패키지만 골라 실행하는 필터링, Docker 빌드를 위해 앱 하나에 필요한 부분만 남기는 모노레포 정리, 코드 생성기, 터미널 UI도 제공합니다. 컴파일러나 번들러를 대체하는 것이 아니라 기존 도구를 조율하는 역할이며, 옵트아웃하지 않으면 익명 사용 통계를 수집합니다.",
+      "keywords": [
+        "모노레포",
+        "빌드 시스템",
+        "작업 실행기",
+        "원격 캐싱",
+        "javascript",
+        "typescript"
+      ],
+      "rationale": "JavaScript 모노레포를 위한 대표적인 빌드 시스템 중 하나로, 카탈로그에 비슷한 도구가 없어 큰 웹 저장소를 다루는 팀에게 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "Rust で書かれた JavaScript・TypeScript モノレポ向けの高性能ビルドシステム兼タスクランナーで、タスクを並列に実行し、結果をローカルやリモートにキャッシュします。既存のツールを書き換えずにビルド、テスト、CI を速くしたいチーム向けです。",
+      "longDescription": "Turborepo は Vercel がメンテナンスする JavaScript・TypeScript リポジトリ向けのビルドシステムで、特に多数のパッケージやアプリを抱えるモノレポを対象としています。npm、pnpm、Yarn、Bun のワークスペースと、各 package.json に既に定義されているスクリプトの上で動作するため、導入作業は主に、build、test、lint などのタスクの依存関係と生成ファイルを記述する turbo.json を追加することだけです。キャッシュされた増分実行は自動化ツールのフィードバックループも短くするとして、Vercel は現在これをコーディングエージェントのためのビルドシステムと位置づけています。\n\nこのタスクグラフをもとに、パッケージをまたいで処理を並列実行し、入力が変わっていないタスクはコンテンツハッシュに基づくキャッシュから出力とログを復元してスキップします。リモートキャッシュを使えば、そのキャッシュを複数のマシンや CI で共有でき、保存先には Vercel か、公開 API を実装したセルフホストのサーバーを選べます。ほかにも、影響を受けたパッケージだけに絞った実行、Docker ビルド向けにひとつのアプリに必要な部分だけを切り出すモノレポの刈り込み、コードジェネレーター、ターミナル UI を備えています。コンパイラやバンドラーを置き換えるのではなく既存ツールを統括する役割で、オプトアウトしない限り匿名のテレメトリーを収集します。",
+      "keywords": [
+        "モノレポ",
+        "ビルドシステム",
+        "タスクランナー",
+        "リモートキャッシュ",
+        "javascript",
+        "typescript"
+      ],
+      "rationale": "JavaScript モノレポ向けの代表的なビルドシステムのひとつで、カタログに類似ツールがなく、大規模な Web リポジトリを扱うチームにとって有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写、面向 JavaScript 和 TypeScript monorepo 的高性能构建系统和任务运行器，能并行调度任务并在本地或远程缓存结果。适合希望在不重写现有工具链的情况下加快构建、测试和 CI 的团队。",
+      "longDescription": "Turborepo 是由 Vercel 维护的 JavaScript 和 TypeScript 仓库构建系统，尤其适用于包含大量包和应用的 monorepo。它建立在 npm、pnpm、Yarn 或 Bun 的 workspaces 以及各个 package.json 中已有的脚本之上，因此引入它主要只需添加一个 turbo.json 文件，描述 build、test、lint 等任务之间的依赖关系以及它们产出的文件。Vercel 现在将其定位为面向编码智能体的构建系统，因为缓存和增量执行同样能缩短自动化工具的反馈周期。\n\n基于这张任务图，它会跨包并行执行任务，对输入没有变化的任务直接从基于内容哈希的缓存中恢复输出和日志并跳过执行，还可以通过远程缓存在多台机器和 CI 之间共享缓存，缓存可以放在 Vercel 上，也可以使用实现了公开 API 的自托管服务器。其他功能包括只运行受影响的包的过滤、为 Docker 构建把 monorepo 裁剪到单个应用所需的部分、代码生成器以及终端 UI。它负责编排现有工具，而不是取代编译器或打包器；除非主动退出，它会收集匿名遥测数据。",
+      "keywords": [
+        "monorepo",
+        "构建系统",
+        "任务运行器",
+        "远程缓存",
+        "javascript",
+        "typescript"
+      ],
+      "rationale": "JavaScript monorepo 领域代表性的构建系统之一，目录中没有类似工具，对管理大型 Web 仓库的团队来说是很有力的选择。"
+    },
+    "es": {
+      "description": "Sistema de build y ejecutor de tareas de alto rendimiento para monorepos de JavaScript y TypeScript, escrito en Rust, que programa tareas en paralelo y guarda sus resultados en caché local o remota. Para equipos que quieren builds, tests y CI más rápidos.",
+      "longDescription": "Turborepo es un sistema de build mantenido por Vercel para repositorios de JavaScript y TypeScript, sobre todo monorepos con muchos paquetes y aplicaciones. Funciona sobre los workspaces de npm, pnpm, Yarn o Bun y los scripts ya definidos en cada package.json, así que adoptarlo consiste sobre todo en añadir un archivo turbo.json que describe cómo dependen entre sí tareas como build, test y lint y qué archivos generan. Vercel lo presenta ahora como un sistema de build para agentes de programación, ya que las ejecuciones incrementales y en caché también acortan el ciclo de feedback de las herramientas automatizadas.\n\nA partir de ese grafo de tareas ejecuta el trabajo en paralelo entre paquetes, omite todo aquello cuyas entradas no han cambiado restaurando salidas y logs desde una caché basada en hashes de contenido, y puede compartir esa caché entre máquinas y CI mediante Remote Caching, ya sea en Vercel o en un servidor propio que implemente la API abierta. Además permite filtrar ejecuciones a los paquetes afectados, recortar un monorepo a lo que necesita una sola aplicación para builds de Docker, generar código y usar una interfaz de terminal. Orquesta herramientas existentes en lugar de sustituir compiladores o bundlers, y recopila telemetría anónima salvo que se desactive.",
+      "keywords": [
+        "monorepo",
+        "sistema de build",
+        "ejecutor de tareas",
+        "caché remota",
+        "javascript",
+        "typescript"
+      ],
+      "rationale": "Uno de los sistemas de build de referencia para monorepos de JavaScript; no hay nada similar en el catálogo y es una opción sólida para equipos con repositorios web grandes."
+    },
+    "de": {
+      "description": "Leistungsstarkes Build-System und Task-Runner für JavaScript- und TypeScript-Monorepos in Rust, das Tasks parallel plant und Ergebnisse lokal oder remote cacht. Für Teams, die Builds, Tests und CI beschleunigen wollen, ohne ihre Werkzeuge umzubauen.",
+      "longDescription": "Turborepo ist ein von Vercel gepflegtes Build-System für JavaScript- und TypeScript-Repositories, vor allem für Monorepos mit vielen Paketen und Apps. Es setzt auf den Workspaces von npm, pnpm, Yarn oder Bun und den Skripten auf, die bereits in jeder package.json stehen. Die Einführung besteht daher meist nur darin, eine turbo.json anzulegen, die beschreibt, wie Tasks wie build, test und lint voneinander abhängen und welche Dateien sie erzeugen. Vercel positioniert es inzwischen als Build-System für Coding-Agents, da gecachte, inkrementelle Läufe auch die Feedbackschleife automatisierter Werkzeuge verkürzen.\n\nAnhand dieses Task-Graphen führt es Arbeit paketübergreifend parallel aus, überspringt alles, dessen Eingaben sich nicht geändert haben, indem es Ausgaben und Logs aus einem inhaltsbasierten Cache wiederherstellt, und kann diesen Cache per Remote Caching zwischen Rechnern und CI teilen, entweder auf Vercel oder auf einem selbst gehosteten Server, der die offene API implementiert. Hinzu kommen das Filtern auf betroffene Pakete, das Zurechtstutzen eines Monorepos auf das, was eine App für Docker-Builds braucht, Codegeneratoren und eine Terminal-UI. Es orchestriert vorhandene Werkzeuge, statt Compiler oder Bundler zu ersetzen, und sammelt anonyme Telemetrie, sofern man nicht widerspricht.",
+      "keywords": [
+        "Monorepo",
+        "Build-System",
+        "Task-Runner",
+        "Remote Caching",
+        "javascript",
+        "typescript"
+      ],
+      "rationale": "Eines der maßgeblichen Build-Systeme für JavaScript-Monorepos; im Katalog gibt es nichts Vergleichbares, und für Teams mit großen Web-Repositories ist es eine starke Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2021-10-05",
+      "archived": false,
+      "openIssuesCount": 40,
+      "stargazersCount": 31434,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the leading build systems for JavaScript monorepos; nothing similar is in the catalog, and it is a strong pick for teams with large web repositories."
+    },
+    "flag": "ok"
+  }
+}

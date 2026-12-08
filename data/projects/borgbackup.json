@@ -1,0 +1,116 @@
+{
+  "name": "BorgBackup",
+  "slug": "borgbackup",
+  "description": "Deduplicating backup program with compression and authenticated encryption that stores only changed chunks, making daily backups to local disks or remote SSH servers fast and compact. For Linux and Unix admins who want space-efficient, trustworthy backups from the command line.",
+  "repository": "https://github.com/borgbackup/borg",
+  "website": "https://www.borgbackup.org/",
+  "documentation": "https://borgbackup.readthedocs.io/en/stable/",
+  "categories": [
+    "storage"
+  ],
+  "keywords": [
+    "backup",
+    "deduplication",
+    "encryption",
+    "compression",
+    "ssh",
+    "archiver"
+  ],
+  "longDescription": "BorgBackup, usually just called Borg, is a backup archiver built around content-defined chunking. Each file is split into variable-length chunks identified by a cryptographic hash, and only chunks the repository has never seen are stored, regardless of file names, positions or which machine they came from. That makes daily backups of large and slowly changing data, such as home directories, database dumps or virtual machine images, quick and small, and lets one repository keep a long history of archives cheaply.\n\nArchives can be compressed with lz4, zstd, zlib or lzma and protected with authenticated encryption, so backups can be sent to targets that are not fully trusted. Repositories live on a local path or on a remote host reached over SSH, where an append-only mode can guard against a compromised client deleting history. Archives can be listed, diffed, extracted or mounted as a filesystem, and prune rules thin out old ones. Borg is a command-line tool for Unix-like systems; schedules and GUIs come from wrappers such as borgmatic or Vorta. The stable line is 1.4, while the master branch holds Borg 2, a beta with a new repository format that is not yet meant for production.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "borgbackup"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "압축과 인증된 암호화를 지원하는 중복 제거 백업 프로그램으로, 바뀐 청크만 저장해 로컬 디스크나 원격 SSH 서버로의 일일 백업을 빠르고 작게 만듭니다. 명령줄에서 공간 효율적이고 믿을 수 있는 백업을 원하는 Linux·Unix 관리자에게 적합합니다.",
+      "longDescription": "BorgBackup(흔히 Borg)은 내용 기반 청크 분할을 중심으로 만든 백업 아카이버입니다. 각 파일은 암호학적 해시로 식별되는 가변 길이 청크로 나뉘고, 파일 이름이나 위치, 어느 기기에서 왔는지와 상관없이 저장소가 처음 보는 청크만 저장됩니다. 그래서 홈 디렉터리, 데이터베이스 덤프, 가상 머신 이미지처럼 크고 조금씩 바뀌는 데이터를 매일 백업해도 빠르고 작으며, 하나의 저장소에 긴 아카이브 이력을 적은 비용으로 보관할 수 있습니다.\n\n아카이브는 lz4, zstd, zlib, lzma로 압축하고 인증된 암호화로 보호할 수 있어, 완전히 신뢰할 수 없는 대상으로도 백업을 보낼 수 있습니다. 저장소는 로컬 경로나 SSH로 접속하는 원격 호스트에 둘 수 있으며, 원격에서는 추가 전용(append-only) 모드로 클라이언트가 침해되더라도 이력이 삭제되지 않도록 막을 수 있습니다. 아카이브는 목록 보기, 비교, 추출, 파일 시스템으로 마운트가 가능하고, prune 규칙으로 오래된 아카이브를 정리합니다. Borg는 Unix 계열용 명령줄 도구이며, 예약 실행과 GUI는 borgmatic이나 Vorta 같은 래퍼가 제공합니다. 안정 버전은 1.4이고, master 브랜치에는 새 저장소 형식을 쓰는 베타 버전 Borg 2가 있어 아직 운영 환경용이 아닙니다.",
+      "keywords": [
+        "백업",
+        "중복 제거",
+        "암호화",
+        "압축",
+        "ssh",
+        "아카이버"
+      ],
+      "rationale": "오랫동안 신뢰받아 온 중복 제거 백업 도구입니다. 카탈로그에서 restic, Kopia와 겹치지만, SSH 기반 저장소와 추가 전용 모드를 쓰는 Linux 서버 백업에서는 여전히 표준적인 선택입니다."
+    },
+    "ja": {
+      "description": "圧縮と認証付き暗号化に対応した重複排除型のバックアップツールで、変更のあったチャンクだけを保存するため、ローカルディスクやリモートの SSH サーバーへの日次バックアップを高速かつコンパクトにできます。コマンドラインで省容量かつ信頼できるバックアップを求める Linux・Unix 管理者向けです。",
+      "longDescription": "BorgBackup（通称 Borg）は、コンテンツ定義チャンキングを中心に作られたバックアップアーカイバーです。各ファイルは暗号学的ハッシュで識別される可変長のチャンクに分割され、ファイル名や位置、どのマシンから来たかに関係なく、リポジトリーにまだないチャンクだけが保存されます。そのため、ホームディレクトリー、データベースのダンプ、仮想マシンのイメージのように大きく少しずつ変わるデータを毎日バックアップしても速く小さく済み、1 つのリポジトリーに長いアーカイブ履歴を低コストで残せます。\n\nアーカイブは lz4、zstd、zlib、lzma で圧縮し、認証付き暗号化で保護できるため、完全には信頼できない保存先にもバックアップを送れます。リポジトリーはローカルのパスか SSH で接続するリモートホストに置け、リモートでは追記専用（append-only）モードにより、クライアントが侵害されても履歴を消されないようにできます。アーカイブは一覧、差分表示、展開、ファイルシステムとしてのマウントができ、prune ルールで古いものを間引きます。Borg は Unix 系向けのコマンドラインツールで、スケジュール実行や GUI は borgmatic や Vorta などのラッパーが提供します。安定版は 1.4 系で、master ブランチには新しいリポジトリー形式を採用したベータ版 Borg 2 があり、まだ本番利用向けではありません。",
+      "keywords": [
+        "バックアップ",
+        "重複排除",
+        "暗号化",
+        "圧縮",
+        "ssh",
+        "アーカイバー"
+      ],
+      "rationale": "長年信頼されてきた重複排除型バックアップツールです。カタログでは restic や Kopia と重なりますが、SSH ベースのリポジトリーと追記専用モードを使う Linux サーバーのバックアップでは今も定番の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款支持压缩和认证加密的去重备份程序，只保存发生变化的数据块，让备份到本地磁盘或远程 SSH 服务器的日常备份既快又省空间。适合希望在命令行中获得节省空间且值得信赖的备份的 Linux 和 Unix 管理员。",
+      "longDescription": "BorgBackup（通常简称 Borg）是一个围绕内容定义分块构建的备份归档工具。每个文件都会被切分成由加密哈希标识的可变长度数据块，仓库只保存从未见过的数据块，与文件名、位置或来自哪台机器无关。因此，对主目录、数据库导出或虚拟机镜像这类体积大、变化缓慢的数据进行每日备份，既快又小，同一个仓库也能以很低的成本保留很长的归档历史。\n\n归档可以使用 lz4、zstd、zlib 或 lzma 压缩，并通过认证加密保护，因此可以把备份发送到不完全可信的目标上。仓库可以放在本地路径，也可以放在通过 SSH 访问的远程主机上，远程仓库还能启用仅追加（append-only）模式，防止被入侵的客户端删除历史。归档可以列出、比较、解压，或作为文件系统挂载，prune 规则则用于清理旧归档。Borg 是面向类 Unix 系统的命令行工具，定时执行和图形界面由 borgmatic、Vorta 等封装工具提供。稳定版本是 1.4 系列，master 分支上的 Borg 2 仍是采用新仓库格式的测试版，尚不适合生产环境。",
+      "keywords": [
+        "备份",
+        "去重",
+        "加密",
+        "压缩",
+        "ssh",
+        "归档工具"
+      ],
+      "rationale": "久经考验的去重备份工具。在目录中与 restic、Kopia 有重叠，但对于使用 SSH 仓库和仅追加模式的 Linux 服务器备份来说，它仍然是标准选择。"
+    },
+    "es": {
+      "description": "Programa de copias de seguridad con deduplicación, compresión y cifrado autenticado que solo guarda los fragmentos modificados, de modo que las copias diarias a discos locales o servidores SSH son rápidas y compactas. Para administradores de Linux y Unix en línea de comandos.",
+      "longDescription": "BorgBackup, conocido normalmente como Borg, es un archivador de copias de seguridad basado en la fragmentación definida por contenido. Cada archivo se divide en fragmentos de longitud variable identificados por un hash criptográfico, y solo se guardan los que el repositorio no ha visto nunca, sin importar el nombre del archivo, su posición o la máquina de origen. Así, las copias diarias de datos grandes que cambian poco, como directorios personales, volcados de bases de datos o imágenes de máquinas virtuales, son rápidas y pequeñas, y un mismo repositorio puede guardar un largo historial de archivos a bajo coste.\n\nLos archivos pueden comprimirse con lz4, zstd, zlib o lzma y protegerse con cifrado autenticado, de modo que las copias pueden enviarse a destinos que no son del todo fiables. Los repositorios residen en una ruta local o en un host remoto accesible por SSH, donde un modo de solo anexado impide que un cliente comprometido borre el historial. Los archivos se pueden listar, comparar, extraer o montar como sistema de ficheros, y las reglas de prune eliminan los antiguos. Borg es una herramienta de línea de comandos para sistemas tipo Unix; la programación y las interfaces gráficas vienen de envoltorios como borgmatic o Vorta. La rama estable es la 1.4, mientras que la rama master contiene Borg 2, una beta con un nuevo formato de repositorio que aún no está pensada para producción.",
+      "keywords": [
+        "copias de seguridad",
+        "deduplicación",
+        "cifrado",
+        "compresión",
+        "ssh",
+        "archivador"
+      ],
+      "rationale": "Herramienta de copias con deduplicación veterana y de confianza; se solapa con restic y Kopia en el catálogo, pero sigue siendo la opción estándar para copias de servidores Linux con repositorios SSH y modo de solo anexado."
+    },
+    "de": {
+      "description": "Deduplizierendes Backup-Programm mit Kompression und authentifizierter Verschlüsselung, das nur geänderte Blöcke speichert und so tägliche Backups auf lokale Platten oder entfernte SSH-Server schnell und kompakt macht. Für Linux- und Unix-Admins auf der Kommandozeile.",
+      "longDescription": "BorgBackup, meist kurz Borg genannt, ist ein Backup-Archivierer, der auf inhaltsdefinierter Blockbildung beruht. Jede Datei wird in Blöcke variabler Länge zerlegt, die über einen kryptografischen Hash identifiziert werden, und gespeichert werden nur Blöcke, die das Repository noch nicht kennt, unabhängig von Dateinamen, Positionen oder Herkunftsrechner. Tägliche Backups großer, sich langsam ändernder Daten wie Home-Verzeichnisse, Datenbank-Dumps oder VM-Images sind dadurch schnell und klein, und ein Repository kann eine lange Archivhistorie günstig vorhalten.\n\nArchive lassen sich mit lz4, zstd, zlib oder lzma komprimieren und mit authentifizierter Verschlüsselung schützen, sodass Backups auch an nicht vollständig vertrauenswürdige Ziele gehen können. Repositorys liegen in einem lokalen Pfad oder auf einem entfernten Host, der per SSH erreichbar ist; dort verhindert ein Append-only-Modus, dass ein kompromittierter Client die Historie löscht. Archive können aufgelistet, verglichen, entpackt oder als Dateisystem eingehängt werden, und Prune-Regeln dünnen alte Archive aus. Borg ist ein Kommandozeilenwerkzeug für Unix-artige Systeme; Zeitsteuerung und grafische Oberflächen liefern Wrapper wie borgmatic oder Vorta. Die stabile Linie ist 1.4, im master-Branch liegt Borg 2, eine Beta mit neuem Repository-Format, die noch nicht für den Produktivbetrieb gedacht ist.",
+      "keywords": [
+        "Backup",
+        "Deduplizierung",
+        "Verschlüsselung",
+        "Kompression",
+        "ssh",
+        "Archivierer"
+      ],
+      "rationale": "Bewährtes, vertrauenswürdiges deduplizierendes Backup-Werkzeug; überschneidet sich im Katalog mit restic und Kopia, bleibt aber die Standardwahl für Linux-Server-Backups mit SSH-Repositorys und Append-only-Modus."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2015-05-12",
+      "archived": false,
+      "openIssuesCount": 195,
+      "stargazersCount": 13994,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Long-trusted deduplicating backup tool; it overlaps with restic and Kopia in the catalog, but remains the standard choice for Linux server backups over SSH with append-only repositories."
+    },
+    "flag": "ok"
+  }
+}

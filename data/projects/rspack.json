@@ -1,0 +1,118 @@
+{
+  "name": "Rspack",
+  "slug": "rspack",
+  "description": "High-performance JavaScript bundler written in Rust that keeps webpack's configuration format and works with most of its loaders and plugins. For teams with webpack-based projects who want much faster builds without a full migration.",
+  "repository": "https://github.com/web-infra-dev/rspack",
+  "website": "https://rspack.rs",
+  "documentation": "https://rspack.rs/guide/start/introduction",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "bundler",
+    "rust",
+    "webpack compatible",
+    "javascript",
+    "build tool",
+    "module federation"
+  ],
+  "longDescription": "Rspack is a JavaScript bundler implemented in Rust by ByteDance's web infrastructure team. Its main idea is compatibility: it exposes an API and configuration model closely modeled on webpack's, so many existing webpack setups, loaders and plugins can be moved over with modest changes while gaining the speed of a multithreaded native core. That makes it a practical path for large applications whose builds have become slow but whose tooling is deeply tied to webpack.\n\nIt includes built-in TypeScript and JSX transformation via SWC, CSS handling, code splitting, tree shaking, persistent caching, hot module replacement and Module Federation. A family of related tools, including Rsbuild for application builds, sits on top of it for teams that prefer less configuration. Compatibility is broad but not total: plugins that depend on webpack internals may not work, so migrations of complex setups still need testing.",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@rspack/core",
+      "@rspack/cli"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "webpack의 설정 형식을 유지하고 대부분의 로더와 플러그인과 함께 동작하는, Rust로 작성된 고성능 JavaScript 번들러입니다. 전면 이전 없이 훨씬 빠른 빌드를 원하는 webpack 기반 프로젝트 팀을 위한 도구입니다.",
+      "longDescription": "Rspack은 ByteDance의 웹 인프라 팀이 Rust로 구현한 JavaScript 번들러입니다. 핵심 아이디어는 호환성으로, webpack을 충실히 따르는 API와 설정 모델을 제공하기 때문에 기존 webpack 설정, 로더, 플러그인의 상당수를 약간의 수정만으로 옮기면서 멀티스레드 네이티브 코어의 속도를 얻을 수 있습니다. 빌드는 느려졌지만 도구 체인이 webpack에 깊이 묶여 있는 대규모 애플리케이션에 현실적인 대안이 됩니다.\n\nSWC 기반의 TypeScript·JSX 변환, CSS 처리, 코드 분할, 트리 셰이킹, 영구 캐시, 핫 모듈 교체, Module Federation을 기본으로 제공합니다. 설정을 줄이고 싶은 팀을 위해 애플리케이션 빌드 도구인 Rsbuild 등 관련 도구들이 그 위에 구축되어 있습니다. 호환 범위는 넓지만 완전하지는 않아서 webpack 내부 구조에 의존하는 플러그인은 동작하지 않을 수 있으므로, 복잡한 설정을 이전할 때는 충분한 검증이 필요합니다.",
+      "keywords": [
+        "번들러",
+        "rust",
+        "webpack 호환",
+        "javascript",
+        "빌드 도구",
+        "module federation"
+      ],
+      "rationale": "webpack 호환성을 갖춘 빠른 Rust 기반 번들러로, 기존 webpack 프로젝트의 현실적인 업그레이드 경로입니다. 카탈로그의 webpack과 겹치므로 대표 도구라기보다 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "webpack の設定形式を維持し、そのローダーやプラグインの多くと連携できる、Rust 製の高性能 JavaScript バンドラーです。全面的な移行をせずにビルドを大幅に速くしたい、webpack ベースのプロジェクトを持つチーム向けです。",
+      "longDescription": "Rspack は ByteDance の Web インフラチームが Rust で実装した JavaScript バンドラーです。中心にある考え方は互換性で、webpack に忠実な API と設定モデルを提供するため、既存の webpack 設定、ローダー、プラグインの多くを小さな修正で移行しつつ、マルチスレッドのネイティブコアによる速度を得られます。ビルドが遅くなったものの、ツールチェーンが webpack に深く結びついている大規模アプリケーションにとって現実的な選択肢です。\n\nSWC による TypeScript と JSX の変換、CSS の処理、コード分割、ツリーシェイキング、永続キャッシュ、ホットモジュールリプレースメント、Module Federation を標準で備えています。設定を減らしたいチーム向けに、アプリケーションビルド用の Rsbuild などの関連ツールがその上に作られています。互換性は広いものの完全ではなく、webpack の内部に依存するプラグインは動かないことがあるため、複雑な構成の移行には検証が欠かせません。",
+      "keywords": [
+        "バンドラー",
+        "rust",
+        "webpack 互換",
+        "javascript",
+        "ビルドツール",
+        "module federation"
+      ],
+      "rationale": "webpack 互換の高速な Rust 製バンドラーで、既存の webpack プロジェクトにとって現実的なアップグレード手段です。カタログ内の webpack と重なるため、代表格というより有力な追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "用 Rust 编写的高性能 JavaScript 打包器，沿用 webpack 的配置格式，并兼容其大部分 loader 和插件。适合已有 webpack 项目、希望在不全面迁移的情况下大幅提升构建速度的团队。",
+      "longDescription": "Rspack 是字节跳动 Web Infra 团队用 Rust 实现的 JavaScript 打包器。它的核心思路是兼容：提供与 webpack 高度一致的 API 和配置模型，因此许多现有的 webpack 配置、loader 和插件只需少量修改就能迁移过来，同时获得多线程原生内核带来的速度。对于构建已经变慢、但工具链又与 webpack 深度绑定的大型应用来说，这是一条务实的升级路径。\n\n它内置基于 SWC 的 TypeScript 与 JSX 转换、CSS 处理、代码拆分、tree shaking、持久化缓存、热模块替换和 Module Federation。对于希望少写配置的团队，还有构建在它之上的应用构建工具 Rsbuild 等配套工具。兼容范围很广但并不完全，依赖 webpack 内部实现的插件可能无法使用，因此迁移复杂配置时仍需充分测试。",
+      "keywords": [
+        "打包器",
+        "rust",
+        "兼容 webpack",
+        "javascript",
+        "构建工具",
+        "module federation"
+      ],
+      "rationale": "兼容 webpack 的高速 Rust 打包器，是现有 webpack 项目务实的升级路径；与目录中的 webpack 有重叠，更适合作为有力的补充选择而非代表性项目。"
+    },
+    "es": {
+      "description": "Bundler de JavaScript de alto rendimiento escrito en Rust que mantiene el formato de configuración de webpack y funciona con la mayoría de sus loaders y plugins. Para equipos con proyectos en webpack que quieren builds mucho más rápidos sin migrar del todo.",
+      "longDescription": "Rspack es un bundler de JavaScript implementado en Rust por el equipo de infraestructura web de ByteDance. Su idea central es la compatibilidad: ofrece una API y un modelo de configuración muy cercanos a los de webpack, de modo que muchas configuraciones, loaders y plugins existentes pueden trasladarse con cambios modestos y ganar la velocidad de un núcleo nativo multihilo. Eso lo convierte en una vía práctica para aplicaciones grandes cuyos builds se han vuelto lentos pero cuyas herramientas dependen mucho de webpack.\n\nIncluye de serie transformación de TypeScript y JSX mediante SWC, manejo de CSS, división de código, tree shaking, caché persistente, hot module replacement y Module Federation. Sobre él se apoya una familia de herramientas relacionadas, como Rsbuild para construir aplicaciones, pensada para quienes prefieren menos configuración. La compatibilidad es amplia pero no total: los plugins que dependen de detalles internos de webpack pueden no funcionar, así que migrar configuraciones complejas sigue exigiendo pruebas.",
+      "keywords": [
+        "bundler",
+        "rust",
+        "compatible con webpack",
+        "javascript",
+        "herramienta de build",
+        "module federation"
+      ],
+      "rationale": "Bundler rápido en Rust compatible con webpack y una vía práctica para actualizar proyectos webpack existentes; se solapa con webpack en el catálogo, así que es una buena opción adicional más que un referente."
+    },
+    "de": {
+      "description": "Leistungsstarker JavaScript-Bundler in Rust, der das Konfigurationsformat von webpack beibehält und mit den meisten seiner Loader und Plugins funktioniert. Für Teams mit webpack-Projekten, die deutlich schnellere Builds ohne komplette Migration wollen.",
+      "longDescription": "Rspack ist ein JavaScript-Bundler, den das Web-Infrastruktur-Team von ByteDance in Rust implementiert hat. Der Kerngedanke ist Kompatibilität: API und Konfigurationsmodell orientieren sich eng an webpack, sodass sich viele bestehende webpack-Setups, Loader und Plugins mit überschaubaren Änderungen übernehmen lassen und dabei vom Tempo eines mehrthreadigen nativen Kerns profitieren. Damit ist es ein praktikabler Weg für große Anwendungen, deren Builds langsam geworden sind, deren Tooling aber eng an webpack hängt.\n\nEingebaut sind TypeScript- und JSX-Transformation über SWC, CSS-Verarbeitung, Code Splitting, Tree Shaking, persistentes Caching, Hot Module Replacement und Module Federation. Darauf setzt eine Familie verwandter Werkzeuge auf, etwa Rsbuild für Anwendungs-Builds, für Teams, die weniger konfigurieren möchten. Die Kompatibilität ist breit, aber nicht vollständig: Plugins, die auf webpack-Interna angewiesen sind, funktionieren unter Umständen nicht, daher müssen Migrationen komplexer Setups weiterhin getestet werden.",
+      "keywords": [
+        "Bundler",
+        "rust",
+        "webpack-kompatibel",
+        "javascript",
+        "Build-Tool",
+        "module federation"
+      ],
+      "rationale": "Schneller, webpack-kompatibler Bundler in Rust und ein praktikabler Upgrade-Pfad für bestehende webpack-Projekte; überschneidet sich mit webpack im Katalog und ist daher eher eine gute Zusatzoption als ein Leitprojekt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-04-01",
+      "archived": false,
+      "openIssuesCount": 273,
+      "stargazersCount": 13016,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Fast, webpack-compatible Rust bundler and a practical upgrade path for existing webpack projects; overlaps with webpack in the catalog, so it is a strong additional option rather than a category anchor."
+    },
+    "flag": "ok"
+  }
+}

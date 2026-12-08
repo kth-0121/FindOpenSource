@@ -1,0 +1,112 @@
+{
+  "name": "ComfyUI",
+  "slug": "comfyui",
+  "description": "Node-based visual engine for generative AI that builds and runs image, video, audio and 3D workflows locally, with broad support for open diffusion models and careful GPU memory management. For artists, studios and developers who want full control.",
+  "repository": "https://github.com/Comfy-Org/ComfyUI",
+  "website": "https://www.comfy.org",
+  "documentation": "https://docs.comfy.org",
+  "categories": [
+    "ai",
+    "media"
+  ],
+  "keywords": [
+    "stable diffusion",
+    "image generation",
+    "node editor",
+    "generative ai",
+    "video generation",
+    "workflow"
+  ],
+  "longDescription": "ComfyUI lets you assemble generative AI pipelines as a graph of nodes: model loaders, text encoders, samplers, ControlNets, LoRAs, upscalers and post-processing steps wired together on a canvas rather than hidden behind a fixed form. It runs locally on Windows, Linux and macOS, natively supports a long list of open image, video, audio and 3D models, and is engineered to fit large models onto modest consumer GPUs through offloading, weight streaming and quantized formats. Core runs fully offline unless you ask it to download something.\n\nWorkflows are saved as JSON and embedded in the media they produce, so dropping a generated file back onto the canvas restores the exact graph and seeds. Only the changed parts of a graph are re-executed, subgraphs and templates make complex setups reusable, App Mode exposes a workflow through a simple interface, and a local HTTP API lets other applications queue jobs. A large ecosystem of community custom nodes, installed through ComfyUI-Manager, extends it further. The node approach has a steep learning curve for casual users, and third-party custom nodes run arbitrary code and vary widely in quality.",
+  "languages": [
+    "Python"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "이미지, 영상, 오디오, 3D 워크플로를 로컬에서 만들고 실행하는 노드 기반 생성형 AI 비주얼 엔진으로, 오픈 확산 모델을 폭넓게 지원하고 GPU 메모리를 세심하게 관리합니다. 모든 과정을 직접 제어하고 싶은 아티스트, 스튜디오, 개발자를 위한 도구입니다.",
+      "longDescription": "ComfyUI에서는 생성형 AI 파이프라인을 노드 그래프로 조립합니다. 모델 로더, 텍스트 인코더, 샘플러, ControlNet, LoRA, 업스케일러, 후처리 단계를 고정된 입력 양식 뒤에 숨기지 않고 캔버스 위에서 직접 연결합니다. Windows, Linux, macOS에서 로컬로 실행되고, 이미지·영상·오디오·3D용 오픈 모델을 폭넓게 기본 지원하며, 오프로딩, 가중치 스트리밍, 양자화 포맷을 통해 큰 모델도 평범한 소비자용 GPU에 올릴 수 있도록 설계되었습니다. 코어는 사용자가 요청하지 않는 한 아무것도 내려받지 않고 완전히 오프라인으로 동작합니다.\n\n워크플로는 JSON으로 저장되고 생성된 미디어 안에도 함께 담기므로, 결과 파일을 캔버스에 끌어다 놓으면 그래프와 시드가 그대로 복원됩니다. 그래프에서 바뀐 부분만 다시 실행되고, 서브그래프와 템플릿으로 복잡한 구성을 재사용할 수 있으며, App Mode로 워크플로를 간단한 화면으로 노출하고, 로컬 HTTP API로 다른 애플리케이션이 작업을 대기열에 넣을 수 있습니다. ComfyUI-Manager로 설치하는 방대한 커뮤니티 커스텀 노드 생태계가 기능을 더 넓혀 줍니다. 다만 노드 방식은 가볍게 쓰려는 사용자에게 진입 장벽이 높고, 서드파티 커스텀 노드는 임의의 코드를 실행하며 품질 편차도 큽니다.",
+      "keywords": [
+        "stable diffusion",
+        "이미지 생성",
+        "노드 에디터",
+        "생성형 ai",
+        "영상 생성",
+        "워크플로"
+      ],
+      "rationale": "로컬 확산 모델과 생성형 미디어 워크플로를 위한 대표적인 오픈소스 도구입니다. 카탈로그에 다른 이미지·영상 생성 도구가 없어 분명한 공백을 메웁니다."
+    },
+    "ja": {
+      "description": "画像、動画、音声、3D のワークフローをローカルで構築・実行するノードベースの生成 AI ビジュアルエンジンで、オープンな拡散モデルを幅広くサポートし、GPU メモリを効率よく管理します。すべてを自分で制御したいアーティスト、スタジオ、開発者向けです。",
+      "longDescription": "ComfyUI では、生成 AI のパイプラインをノードのグラフとして組み立てます。モデルローダー、テキストエンコーダー、サンプラー、ControlNet、LoRA、アップスケーラー、後処理ステップを、固定の入力フォームの裏に隠すのではなくキャンバス上で直接つなぎます。Windows、Linux、macOS でローカルに動作し、画像・動画・音声・3D のオープンモデルを幅広くネイティブサポートします。オフロード、重みのストリーミング、量子化フォーマットにより、大きなモデルでも一般的なコンシューマー GPU に載るよう設計されています。コアは、ユーザーが求めない限り何もダウンロードせず完全にオフラインで動きます。\n\nワークフローは JSON として保存され、生成されたメディアにも埋め込まれるため、出力ファイルをキャンバスにドロップすればグラフとシードがそのまま復元されます。グラフの変更部分だけが再実行され、サブグラフやテンプレートで複雑な構成を再利用でき、App Mode ではワークフローをシンプルな UI として公開でき、ローカルの HTTP API から他のアプリケーションがジョブをキューに入れられます。ComfyUI-Manager で導入する大規模なコミュニティ製カスタムノードのエコシステムが機能をさらに広げます。ただし、ノード方式は気軽に使いたい人には習得のハードルが高く、サードパーティのカスタムノードは任意のコードを実行し、品質にも大きなばらつきがあります。",
+      "keywords": [
+        "stable diffusion",
+        "画像生成",
+        "ノードエディター",
+        "生成 ai",
+        "動画生成",
+        "ワークフロー"
+      ],
+      "rationale": "ローカルでの拡散モデルや生成メディアのワークフローで圧倒的な存在感を持つオープンソースツールです。カタログには他に画像・動画生成ツールがなく、明確な空白を埋めます。"
+    },
+    "zh-CN": {
+      "description": "基于节点的生成式 AI 可视化引擎，可在本地构建并运行图像、视频、音频和 3D 工作流，广泛支持开源扩散模型，并精细管理 GPU 显存，适合希望完全掌控生成过程的艺术家、工作室和开发者。",
+      "longDescription": "ComfyUI 让你把生成式 AI 流水线搭建成一张节点图：模型加载器、文本编码器、采样器、ControlNet、LoRA、放大器和后处理步骤都在画布上直接连线，而不是藏在固定的表单后面。它可在 Windows、Linux 和 macOS 上本地运行，原生支持大量开源图像、视频、音频和 3D 模型，并通过卸载、权重流式加载和量化格式，让大模型也能跑在普通消费级显卡上。除非你主动要求，核心程序不会下载任何内容，可以完全离线运行。\n\n工作流以 JSON 保存，并嵌入到生成的媒体文件中，把生成的文件拖回画布即可还原完整的节点图和种子。图中只有发生变化的部分会被重新执行；子图和模板让复杂配置可以复用；App Mode 可以把工作流包装成简单界面；本地 HTTP API 则允许其他应用提交任务。通过 ComfyUI-Manager 安装的大量社区自定义节点进一步扩展了它的能力。不过，节点式操作对轻度用户来说学习曲线较陡，第三方自定义节点会执行任意代码，质量也参差不齐。",
+      "keywords": [
+        "stable diffusion",
+        "图像生成",
+        "节点编辑器",
+        "生成式 ai",
+        "视频生成",
+        "工作流"
+      ],
+      "rationale": "本地扩散模型和生成式媒体工作流领域占主导地位的开源工具；目录中没有其他图像或视频生成工具，因此填补了明显的空白。"
+    },
+    "es": {
+      "description": "Motor visual de IA generativa basado en nodos que crea y ejecuta en local flujos de imagen, vídeo, audio y 3D, con amplio soporte de modelos de difusión abiertos y una gestión cuidadosa de la memoria de la GPU. Para artistas, estudios y desarrolladores que quieren control total.",
+      "longDescription": "ComfyUI permite montar pipelines de IA generativa como un grafo de nodos: cargadores de modelos, codificadores de texto, samplers, ControlNets, LoRAs, escaladores y pasos de posprocesado conectados en un lienzo, en lugar de quedar ocultos tras un formulario fijo. Se ejecuta en local en Windows, Linux y macOS, admite de forma nativa una larga lista de modelos abiertos de imagen, vídeo, audio y 3D, y está pensado para que modelos grandes quepan en GPU domésticas modestas mediante offloading, streaming de pesos y formatos cuantizados. El núcleo funciona totalmente sin conexión salvo que le pidas descargar algo.\n\nLos flujos se guardan como JSON y se incrustan en los archivos que generan, así que basta con soltar un resultado en el lienzo para recuperar el grafo y las semillas exactos. Solo se vuelven a ejecutar las partes del grafo que cambian, los subgrafos y plantillas hacen reutilizables las configuraciones complejas, el App Mode expone un flujo mediante una interfaz sencilla y una API HTTP local permite que otras aplicaciones encolen trabajos. Un gran ecosistema de nodos personalizados de la comunidad, instalados con ComfyUI-Manager, lo amplía aún más. El enfoque por nodos tiene una curva de aprendizaje pronunciada para usuarios ocasionales, y los nodos de terceros ejecutan código arbitrario y varían mucho en calidad.",
+      "keywords": [
+        "stable diffusion",
+        "generación de imágenes",
+        "editor de nodos",
+        "ia generativa",
+        "generación de vídeo",
+        "flujo de trabajo"
+      ],
+      "rationale": "La herramienta de código abierto dominante para flujos locales de difusión y medios generativos; el catálogo no tiene otra herramienta de generación de imagen o vídeo, así que cubre un hueco evidente."
+    },
+    "de": {
+      "description": "Knotenbasierte visuelle Engine für generative KI, die Bild-, Video-, Audio- und 3D-Workflows lokal aufbaut und ausführt, mit breiter Unterstützung offener Diffusionsmodelle und sorgfältigem GPU-Speichermanagement. Für Künstler, Studios und Entwickler, die volle Kontrolle wollen.",
+      "longDescription": "Mit ComfyUI baut man Pipelines für generative KI als Graph aus Knoten: Modell-Loader, Text-Encoder, Sampler, ControlNets, LoRAs, Upscaler und Nachbearbeitungsschritte werden auf einer Arbeitsfläche verbunden, statt hinter einem festen Formular zu verschwinden. Es läuft lokal unter Windows, Linux und macOS, unterstützt nativ eine lange Liste offener Bild-, Video-, Audio- und 3D-Modelle und ist darauf ausgelegt, große Modelle per Offloading, Weight-Streaming und quantisierten Formaten auch auf bescheidenen Consumer-GPUs unterzubringen. Der Kern arbeitet vollständig offline, sofern man ihn nicht ausdrücklich etwas herunterladen lässt.\n\nWorkflows werden als JSON gespeichert und in die erzeugten Medien eingebettet; zieht man eine erzeugte Datei zurück auf die Arbeitsfläche, sind Graph und Seeds exakt wiederhergestellt. Nur geänderte Teile eines Graphen werden neu ausgeführt, Subgraphen und Vorlagen machen komplexe Setups wiederverwendbar, der App Mode stellt einen Workflow über eine schlichte Oberfläche bereit, und eine lokale HTTP-API lässt andere Anwendungen Aufträge einreihen. Ein großes Ökosystem an Community-Custom-Nodes, installiert über den ComfyUI-Manager, erweitert es zusätzlich. Der Knotenansatz hat für Gelegenheitsnutzer eine steile Lernkurve, und Custom Nodes von Dritten führen beliebigen Code aus und schwanken stark in der Qualität.",
+      "keywords": [
+        "stable diffusion",
+        "Bildgenerierung",
+        "Node-Editor",
+        "generative KI",
+        "Videogenerierung",
+        "Workflow"
+      ],
+      "rationale": "Das dominierende Open-Source-Werkzeug für lokale Diffusions- und generative Medien-Workflows; der Katalog hat kein anderes Werkzeug zur Bild- oder Videogenerierung, daher schließt es eine klare Lücke."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-01-17",
+      "archived": false,
+      "openIssuesCount": 5780,
+      "stargazersCount": 150278,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The dominant open source tool for local diffusion and generative media workflows; the catalog has no other image or video generation tool, so it fills a clear gap."
+    },
+    "flag": "ok"
+  }
+}

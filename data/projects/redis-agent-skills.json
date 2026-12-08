@@ -1,0 +1,111 @@
+{
+  "name": "Redis Agent Skills",
+  "slug": "redis-agent-skills",
+  "description": "Official Redis Agent Skills covering data modeling, connections, search and vector search, security and observability, plus Redis Iris for AI agents.",
+  "longDescription": "Redis's official pack has two halves. Eight skills cover Redis itself: redis-core for choosing data structures and naming keys, redis-connections for pooling, pipelining and avoiding slow commands, redis-search for index schemas, vector similarity and hybrid retrieval, plus redis-clustering, redis-security, redis-observability, redis-semantic-cache for LangCache, and redis-docs-mcp for reading the bundled docs server. The other six add Redis Iris to an existing AI agent: add-redis-iris detects the framework and routes to add-agent-memory, add-agent-playbooks, add-context-gateway, add-intent-router or add-lens for tracing.\n\nThe core skills help any team running Redis, whatever the language. The Iris skills only matter if you adopt that product, and redis-semantic-cache targets LangCache on Redis Cloud. Plugin installs also bundle the public redis.io docs MCP server, which sends your query text to redis.io.",
+  "repository": "https://github.com/redis/agent-skills",
+  "website": "https://skills.sh/redis/agent-skills",
+  "categories": [
+    "database",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "redis",
+    "caching",
+    "vector-search",
+    "agent-memory"
+  ],
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "데이터 모델링, 연결, 검색과 벡터 검색, 보안, 관측성을 다루는 공식 Redis Agent Skills. AI 에이전트용 Redis Iris 스킬도 포함합니다.",
+      "longDescription": "Redis의 공식 팩은 두 부분으로 나뉩니다. 8개 스킬은 Redis 자체를 다룹니다. redis-core는 데이터 구조 선택과 키 이름 규칙을, redis-connections는 커넥션 풀링, 파이프라이닝, 느린 명령 피하기를, redis-search는 인덱스 스키마, 벡터 유사도, 하이브리드 검색을 맡습니다. 그 밖에 redis-clustering, redis-security, redis-observability, LangCache용 redis-semantic-cache, 함께 제공되는 문서 서버의 결과를 읽는 법을 다루는 redis-docs-mcp가 있습니다. 나머지 6개는 기존 AI 에이전트에 Redis Iris를 붙입니다. add-redis-iris가 프레임워크를 감지해 add-agent-memory, add-agent-playbooks, add-context-gateway, add-intent-router, 추적용 add-lens로 넘깁니다.\n\n핵심 스킬은 언어와 관계없이 Redis를 운영하는 모든 팀에 도움이 됩니다. Iris 스킬은 그 제품을 도입할 때만 의미가 있고, redis-semantic-cache는 Redis Cloud의 LangCache를 대상으로 합니다. 플러그인으로 설치하면 공개 redis.io 문서 MCP 서버도 함께 들어오며, 이 서버는 질의 텍스트를 redis.io로 보냅니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "Redis",
+        "캐싱",
+        "벡터 검색",
+        "에이전트 메모리"
+      ],
+      "rationale": "Redis 공식 스킬로, 데이터 모델링, 연결, 검색에 대한 실용적인 지침을 담고 있습니다. 절반 가까이는 Redis Iris 제품을 위한 스킬입니다."
+    },
+    "ja": {
+      "description": "データモデリング、接続、検索とベクトル検索、セキュリティ、オブザーバビリティを扱う公式 Redis Agent Skills。AI エージェント向けの Redis Iris スキルも収録。",
+      "longDescription": "Redis の公式パックは二つに分かれています。8 つのスキルは Redis そのものを扱います。redis-core はデータ構造の選び方とキーの命名を、redis-connections はコネクションプール、パイプライン、遅いコマンドの回避を、redis-search はインデックスのスキーマ、ベクトル類似度、ハイブリッド検索を担当します。ほかに redis-clustering、redis-security、redis-observability、LangCache 向けの redis-semantic-cache、同梱のドキュメントサーバーの結果の読み方を扱う redis-docs-mcp があります。残りの 6 つは既存の AI エージェントに Redis Iris を組み込むもので、add-redis-iris がフレームワークを検出し、add-agent-memory、add-agent-playbooks、add-context-gateway、add-intent-router、トレース用の add-lens に振り分けます。\n\nコアのスキルは、言語を問わず Redis を運用するすべてのチームに役立ちます。Iris のスキルはその製品を導入する場合にだけ意味があり、redis-semantic-cache は Redis Cloud の LangCache が対象です。プラグインで入れると公開の redis.io ドキュメント MCP サーバーも同梱され、問い合わせのテキストが redis.io に送られます。",
+      "keywords": [
+        "エージェントスキル",
+        "Redis",
+        "キャッシュ",
+        "ベクトル検索",
+        "エージェントメモリ"
+      ],
+      "rationale": "Redis の公式スキルで、データモデリング、接続、検索について実践的な指針を示します。半分近くは Redis Iris 製品向けのスキルです。"
+    },
+    "zh-CN": {
+      "description": "涵盖数据建模、连接、搜索与向量搜索、安全和可观测性的官方 Redis Agent Skills，另含面向 AI 智能体的 Redis Iris 技能。",
+      "longDescription": "Redis 的官方技能包分为两部分。其中 8 个技能针对 Redis 本身：redis-core 讲如何选择数据结构和命名键，redis-connections 讲连接池、管道以及避开慢命令，redis-search 讲索引结构、向量相似度和混合检索，另外还有 redis-clustering、redis-security、redis-observability、面向 LangCache 的 redis-semantic-cache，以及教你解读随附文档服务器返回结果的 redis-docs-mcp。另外 6 个技能用于给现有 AI 智能体接入 Redis Iris：add-redis-iris 会识别所用框架，再转到 add-agent-memory、add-agent-playbooks、add-context-gateway、add-intent-router 或用于追踪的 add-lens。\n\n核心技能对所有在用 Redis 的团队都有帮助，与编程语言无关。Iris 技能只有在采用该产品时才有意义，redis-semantic-cache 针对的是 Redis Cloud 上的 LangCache。以插件方式安装时还会附带公开的 redis.io 文档 MCP 服务器，它会把你的查询文本发送到 redis.io。",
+      "keywords": [
+        "智能体技能",
+        "Redis",
+        "缓存",
+        "向量搜索",
+        "智能体记忆"
+      ],
+      "rationale": "Redis 官方技能，在数据建模、连接和搜索方面提供实用指导；将近一半技能是为 Redis Iris 产品准备的。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de Redis sobre modelado de datos, conexiones, búsqueda y búsqueda vectorial, seguridad y observabilidad, además de Redis Iris para agentes de IA.",
+      "longDescription": "El paquete oficial de Redis tiene dos mitades. Ocho skills tratan Redis en sí: redis-core para elegir estructuras de datos y nombrar claves, redis-connections para pools de conexiones, pipelining y evitar comandos lentos, redis-search para esquemas de índices, similitud vectorial y recuperación híbrida, además de redis-clustering, redis-security, redis-observability, redis-semantic-cache para LangCache y redis-docs-mcp para interpretar lo que devuelve el servidor de documentación incluido. Las otras seis añaden Redis Iris a un agente de IA existente: add-redis-iris detecta el framework y deriva a add-agent-memory, add-agent-playbooks, add-context-gateway, add-intent-router o add-lens para el trazado.\n\nLas skills principales sirven a cualquier equipo que use Redis, sea cual sea el lenguaje. Las de Iris solo importan si adoptas ese producto, y redis-semantic-cache está pensada para LangCache en Redis Cloud. La instalación como plugin incluye además el servidor MCP público de documentación de redis.io, que envía el texto de tus consultas a redis.io.",
+      "keywords": [
+        "skills de agentes",
+        "Redis",
+        "caché",
+        "búsqueda vectorial",
+        "memoria de agentes"
+      ],
+      "rationale": "Skills oficiales de Redis con pautas prácticas de modelado de datos, conexiones y búsqueda; casi la mitad del paquete está dedicada al producto Redis Iris."
+    },
+    "de": {
+      "description": "Offizielle Redis Agent Skills zu Datenmodellierung, Verbindungen, Suche und Vektorsuche, Sicherheit und Observability, dazu Redis Iris für KI-Agenten.",
+      "longDescription": "Redis' offizielles Paket hat zwei Hälften. Acht Skills behandeln Redis selbst: redis-core für die Wahl der Datenstrukturen und die Benennung von Keys, redis-connections für Connection-Pooling, Pipelining und das Vermeiden langsamer Befehle, redis-search für Index-Schemas, Vektorähnlichkeit und hybride Suche, dazu redis-clustering, redis-security, redis-observability, redis-semantic-cache für LangCache und redis-docs-mcp zum Lesen der Ergebnisse des mitgelieferten Doku-Servers. Die anderen sechs binden Redis Iris an einen bestehenden KI-Agenten an: add-redis-iris erkennt das Framework und leitet an add-agent-memory, add-agent-playbooks, add-context-gateway, add-intent-router oder add-lens fürs Tracing weiter.\n\nDie Kern-Skills helfen jedem Team, das Redis betreibt, unabhängig von der Sprache. Die Iris-Skills sind nur relevant, wenn du dieses Produkt einsetzt, und redis-semantic-cache zielt auf LangCache in Redis Cloud. Plugin-Installationen bringen außerdem den öffentlichen MCP-Server der redis.io-Doku mit, der den Text deiner Anfragen an redis.io schickt.",
+      "keywords": [
+        "Agenten-Skills",
+        "Redis",
+        "Caching",
+        "Vektorsuche",
+        "Agenten-Gedächtnis"
+      ],
+      "rationale": "Offizielle Redis-Skills mit praxisnahen Regeln zu Datenmodellierung, Verbindungen und Suche; fast die Hälfte des Pakets dient dem Produkt Redis Iris."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-05",
+      "repoCreatedAt": "2026-01-29",
+      "archived": false,
+      "openIssuesCount": 14,
+      "stargazersCount": 178,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 64,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official Redis skills with practical guidance on data modeling, connections and search; nearly half the pack serves the Redis Iris product."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

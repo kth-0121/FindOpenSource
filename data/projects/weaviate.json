@@ -1,0 +1,121 @@
+{
+  "name": "Weaviate",
+  "slug": "weaviate",
+  "description": "Open source vector database that stores objects alongside their embeddings and combines semantic, keyword and hybrid search with structured filtering, built-in vectorizer modules and RAG. For developers building search and AI retrieval features.",
+  "repository": "https://github.com/weaviate/weaviate",
+  "website": "https://weaviate.io",
+  "documentation": "https://docs.weaviate.io/weaviate",
+  "categories": [
+    "database",
+    "ai",
+    "search"
+  ],
+  "keywords": [
+    "vector database",
+    "semantic search",
+    "hybrid search",
+    "embeddings",
+    "rag",
+    "go"
+  ],
+  "longDescription": "Weaviate is a database written in Go that keeps JSON-like objects and their vector embeddings together, so a single query can rank results by semantic similarity while also filtering on regular properties. Vectors can come from your own pipeline or be generated at import and query time through integrated model-provider modules for services such as OpenAI, Cohere and Hugging Face, which removes a separate embedding step from many applications.\n\nQueries can combine vector search with BM25 keyword search in hybrid mode, apply reranking and pass results to a generative model for retrieval-augmented generation. It exposes REST, GraphQL and gRPC interfaces with official Python, TypeScript, Java and Go clients, supports multi-tenancy, replication and horizontal scaling, and runs in Docker, on Kubernetes or as the managed Weaviate Cloud. The core is BSD-3-Clause, while code in the repository's wl directory provides enterprise features under a separate commercial license enabled by a license key.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "npm": [
+      "weaviate-client"
+    ],
+    "pypi": [
+      "weaviate-client"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "객체와 임베딩을 함께 저장하고 시맨틱·키워드·하이브리드 검색에 정형 필터링, 내장 벡터화 모듈, RAG를 결합한 오픈소스 벡터 데이터베이스입니다. 검색과 AI 검색 기능을 만드는 개발자를 위한 도구입니다.",
+      "longDescription": "Weaviate는 Go로 작성된 데이터베이스로, JSON 형태의 객체와 그 벡터 임베딩을 함께 보관합니다. 그래서 하나의 쿼리로 의미 유사도에 따라 결과 순위를 매기면서 일반 속성으로 필터링까지 할 수 있습니다. 벡터는 직접 만든 파이프라인에서 넣을 수도 있고, OpenAI, Cohere, Hugging Face 같은 서비스와 연동되는 모델 제공자 모듈을 통해 데이터를 넣거나 조회할 때 자동으로 생성할 수도 있어, 많은 애플리케이션에서 별도의 임베딩 단계를 없애 줍니다.\n\n쿼리에서는 벡터 검색과 BM25 키워드 검색을 하이브리드 모드로 결합하고, 재순위화를 적용하고, 결과를 생성형 모델에 넘겨 검색 증강 생성을 수행할 수 있습니다. REST, GraphQL, gRPC 인터페이스와 Python, TypeScript, Java, Go 공식 클라이언트를 제공하고, 멀티테넌시, 복제, 수평 확장을 지원하며, Docker나 Kubernetes에서 실행하거나 관리형 Weaviate Cloud로 쓸 수 있습니다. 핵심은 BSD-3-Clause 라이선스이지만, 저장소의 wl 디렉터리에 있는 코드는 라이선스 키로 활성화되는 엔터프라이즈 기능으로 별도의 상용 라이선스를 따릅니다.",
+      "keywords": [
+        "벡터 데이터베이스",
+        "시맨틱 검색",
+        "하이브리드 검색",
+        "임베딩",
+        "rag",
+        "go"
+      ],
+      "rationale": "강력한 하이브리드 검색과 내장 벡터화를 갖춘 검증된 벡터 데이터베이스입니다. 이미 있는 Qdrant, Milvus, Chroma와 겹치지만 문서화가 잘 된 대중적인 대안입니다."
+    },
+    "ja": {
+      "description": "オブジェクトと埋め込みを一緒に保存し、セマンティック・キーワード・ハイブリッド検索を構造化フィルタリング、組み込みのベクトル化モジュール、RAG と組み合わせるオープンソースのベクトルデータベースです。検索や AI の検索機能を作る開発者向けです。",
+      "longDescription": "Weaviate は Go で書かれたデータベースで、JSON 風のオブジェクトとそのベクトル埋め込みをまとめて保持します。そのため 1 つのクエリで意味的な類似度による順位付けと、通常のプロパティでの絞り込みを同時に行えます。ベクトルは自前のパイプラインから渡すことも、OpenAI、Cohere、Hugging Face などと連携するモデルプロバイダーモジュールを使ってインポート時やクエリ時に自動生成することもでき、多くのアプリケーションで埋め込み処理の工程を別に用意する必要がなくなります。\n\nクエリではベクトル検索と BM25 キーワード検索をハイブリッドモードで組み合わせ、リランキングを適用し、結果を生成モデルに渡して検索拡張生成を行えます。REST、GraphQL、gRPC のインターフェースと、Python、TypeScript、Java、Go の公式クライアントを提供し、マルチテナンシー、レプリケーション、水平スケーリングに対応します。Docker や Kubernetes で動かすほか、マネージドの Weaviate Cloud も利用できます。コアは BSD-3-Clause ですが、リポジトリの wl ディレクトリにあるコードはライセンスキーで有効化されるエンタープライズ機能で、別の商用ライセンスが適用されます。",
+      "keywords": [
+        "ベクトルデータベース",
+        "セマンティック検索",
+        "ハイブリッド検索",
+        "埋め込み",
+        "rag",
+        "go"
+      ],
+      "rationale": "強力なハイブリッド検索と組み込みのベクトル化を備えた定評あるベクトルデータベースです。既存の Qdrant、Milvus、Chroma と重なりますが、ドキュメントの充実した一般的な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "开源向量数据库，将对象与其嵌入向量一起存储，把语义、关键词和混合搜索与结构化过滤、内置向量化模块和 RAG 结合起来，适合构建搜索和 AI 检索功能的开发者。",
+      "longDescription": "Weaviate 是一个用 Go 编写的数据库，把类 JSON 对象和它们的向量嵌入存放在一起，因此一次查询就能按语义相似度排序，同时按普通属性过滤。向量既可以由你自己的流水线提供，也可以通过与 OpenAI、Cohere、Hugging Face 等服务集成的模型提供商模块，在导入和查询时自动生成，从而让许多应用省去单独的嵌入步骤。\n\n查询可以在混合模式下把向量搜索与 BM25 关键词搜索结合起来，应用重排序，并把结果交给生成模型完成检索增强生成。它提供 REST、GraphQL 和 gRPC 接口，以及 Python、TypeScript、Java 和 Go 官方客户端，支持多租户、副本和水平扩展，可以运行在 Docker、Kubernetes 上，也可以使用托管的 Weaviate Cloud。核心代码采用 BSD-3-Clause 许可，而仓库中 wl 目录下的代码提供需许可证密钥启用的企业功能，采用单独的商业许可。",
+      "keywords": [
+        "向量数据库",
+        "语义搜索",
+        "混合搜索",
+        "嵌入",
+        "rag",
+        "go"
+      ],
+      "rationale": "成熟的向量数据库，混合搜索和内置向量化能力突出；与目录中已有的 Qdrant、Milvus 和 Chroma 有重叠，但仍是常用且文档完善的替代选择。"
+    },
+    "es": {
+      "description": "Base de datos vectorial de código abierto que guarda los objetos junto a sus embeddings y combina búsqueda semántica, por palabras clave e híbrida con filtrado estructurado, módulos de vectorización integrados y RAG. Para quienes crean funciones de búsqueda y recuperación con IA.",
+      "longDescription": "Weaviate es una base de datos escrita en Go que guarda juntos objetos de tipo JSON y sus embeddings vectoriales, de modo que una sola consulta puede ordenar resultados por similitud semántica y a la vez filtrar por propiedades normales. Los vectores pueden venir de tu propio pipeline o generarse al importar y consultar mediante módulos integrados de proveedores de modelos como OpenAI, Cohere y Hugging Face, lo que elimina un paso de embeddings independiente en muchas aplicaciones.\n\nLas consultas pueden combinar búsqueda vectorial con búsqueda por palabras clave BM25 en modo híbrido, aplicar reranking y pasar los resultados a un modelo generativo para hacer generación aumentada por recuperación. Ofrece interfaces REST, GraphQL y gRPC con clientes oficiales para Python, TypeScript, Java y Go, admite multitenencia, replicación y escalado horizontal, y se ejecuta en Docker, en Kubernetes o como servicio gestionado en Weaviate Cloud. El núcleo es BSD-3-Clause, mientras que el código del directorio wl del repositorio aporta funciones empresariales bajo una licencia comercial aparte que se activan con una clave de licencia.",
+      "keywords": [
+        "base de datos vectorial",
+        "búsqueda semántica",
+        "búsqueda híbrida",
+        "embeddings",
+        "rag",
+        "go"
+      ],
+      "rationale": "Base de datos vectorial consolidada con buena búsqueda híbrida y vectorización integrada; se solapa con Qdrant, Milvus y Chroma, ya incluidas, pero sigue siendo una alternativa habitual y bien documentada."
+    },
+    "de": {
+      "description": "Open-Source-Vektordatenbank, die Objekte zusammen mit ihren Embeddings speichert und semantische, Stichwort- und Hybridsuche mit strukturierten Filtern, eingebauten Vektorisierungsmodulen und RAG verbindet. Für Entwickler von Such- und KI-Retrieval-Funktionen.",
+      "longDescription": "Weaviate ist eine in Go geschriebene Datenbank, die JSON-artige Objekte und ihre Vektor-Embeddings gemeinsam ablegt, sodass eine einzige Abfrage nach semantischer Ähnlichkeit sortieren und zugleich nach normalen Eigenschaften filtern kann. Vektoren können aus der eigenen Pipeline stammen oder beim Import und bei Abfragen über integrierte Module für Modellanbieter wie OpenAI, Cohere und Hugging Face erzeugt werden, was in vielen Anwendungen einen separaten Embedding-Schritt überflüssig macht.\n\nAbfragen können Vektorsuche und BM25-Stichwortsuche im Hybridmodus kombinieren, Reranking anwenden und Ergebnisse an ein generatives Modell für Retrieval-Augmented Generation übergeben. Weaviate bietet REST-, GraphQL- und gRPC-Schnittstellen mit offiziellen Clients für Python, TypeScript, Java und Go, unterstützt Mandantenfähigkeit, Replikation und horizontale Skalierung und läuft in Docker, auf Kubernetes oder als verwaltete Weaviate Cloud. Der Kern steht unter BSD-3-Clause, Code im wl-Verzeichnis des Repositorys liefert dagegen Enterprise-Funktionen unter einer separaten kommerziellen Lizenz, die per Lizenzschlüssel aktiviert werden.",
+      "keywords": [
+        "Vektordatenbank",
+        "semantische Suche",
+        "Hybridsuche",
+        "Embeddings",
+        "rag",
+        "go"
+      ],
+      "rationale": "Etablierte Vektordatenbank mit starker Hybridsuche und eingebauter Vektorisierung; überschneidet sich mit den bereits gelisteten Qdrant, Milvus und Chroma, bleibt aber eine verbreitete, gut dokumentierte Alternative."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2016-03-30",
+      "archived": false,
+      "openIssuesCount": 925,
+      "stargazersCount": 16985,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Established vector database with strong hybrid search and built-in vectorization; overlaps with Qdrant, Milvus and Chroma already listed, but remains a common, well-documented alternative."
+    },
+    "flag": "ok"
+  }
+}

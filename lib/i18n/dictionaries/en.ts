@@ -47,7 +47,7 @@ const dictionary: Dictionary = {
       items: {
         skills: { title: "Skill Builder", body: "Install agent skills with one prompt" },
         search: { title: "Search", body: "Find open source by feature" },
-        categories: { title: "Categories", body: "Browse 21 categories" },
+        categories: { title: "Categories", body: "Browse 22 categories" },
         analyze: { title: "Analyze a repo", body: "See what your repo uses" },
         compare: { title: "Compare", body: "Two projects side by side" },
         contribute: { title: "Contribute", body: "Suggest a project" },
@@ -182,6 +182,10 @@ const dictionary: Dictionary = {
       name: "Mobile",
       description: "Frameworks for building cross-platform mobile applications.",
     },
+    productivity: {
+      name: "Productivity & Collaboration",
+      description: "Self-hostable notes, docs, project management, CRM, finance and other everyday team apps.",
+    },
     "ai-agents": {
       name: "AI Agents & Agent Tools",
       description:
@@ -253,11 +257,11 @@ const dictionary: Dictionary = {
       },
       ml: {
         title: "ML on Hugging Face",
-        description: "Hub operations, datasets, model training and model selection.",
+        description: "Hub operations, datasets, model training and GPU memory sizing.",
         benefits: [
           "Manage models, datasets and Spaces on the Hub with the hf CLI",
           "Explore, search and filter datasets through the Dataset Viewer API",
-          "Post-train with TRL (SFT, DPO, GRPO) and find the best model for a task by benchmark scores",
+          "Post-train with TRL (SFT, DPO, GRPO) and estimate the GPU memory a model needs",
         ],
       },
       shortform: {

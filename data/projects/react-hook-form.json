@@ -1,0 +1,116 @@
+{
+  "name": "React Hook Form",
+  "slug": "react-hook-form",
+  "description": "Performant form state management and validation library for React and React Native, built around hooks and uncontrolled inputs. For React developers who want forms with minimal re-renders, simple validation and easy integration with schema libraries such as Zod or Yup.",
+  "repository": "https://github.com/react-hook-form/react-hook-form",
+  "website": "https://react-hook-form.com",
+  "documentation": "https://react-hook-form.com/get-started",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "react",
+    "forms",
+    "validation",
+    "hooks",
+    "react native",
+    "form state"
+  ],
+  "longDescription": "React Hook Form manages form values, validation and submission through a useForm hook while letting native inputs keep their own state. Fields are registered through a ref, so typing in one input does not re-render the whole form, which keeps large or complex forms responsive. Validation can use built-in HTML-style rules, custom functions, or a resolver that plugs in schema libraries such as Zod, Yup, Valibot or Joi, and errors along with touched and dirty state are exposed through a typed formState object.\n\nFurther APIs cover controlled third-party inputs through the Controller component, dynamic field arrays, watching values, form context for deeply nested forms, and React Native. It is a common choice for sign-up flows, settings pages, multi-step wizards and admin forms. The library has no dependencies and a small footprint, but it is React-specific, and wiring controlled UI kit components or highly dynamic schemas takes some extra boilerplate.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "react-hook-form"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "훅과 비제어 입력을 중심으로 만든 React 및 React Native용 고성능 폼 상태 관리·검증 라이브러리입니다. 리렌더링을 최소화하고, 검증을 간단히 처리하며, Zod나 Yup 같은 스키마 라이브러리와 쉽게 연동되는 폼을 원하는 React 개발자를 위한 도구입니다.",
+      "longDescription": "React Hook Form은 useForm 훅으로 폼 값, 검증, 제출을 관리하면서도 네이티브 입력 요소가 자체 상태를 유지하도록 둡니다. 필드는 ref로 등록되므로 한 입력란에 타이핑해도 폼 전체가 다시 렌더링되지 않아, 크거나 복잡한 폼도 빠르게 반응합니다. 검증에는 HTML 스타일의 내장 규칙, 사용자 정의 함수, 또는 Zod, Yup, Valibot, Joi 같은 스키마 라이브러리를 연결하는 리졸버를 쓸 수 있고, 오류와 touched·dirty 상태는 타입이 지정된 formState 객체로 제공됩니다.\n\n그 밖에 Controller 컴포넌트를 통한 서드파티 제어 입력 연동, 동적 필드 배열, 값 감시, 깊이 중첩된 폼을 위한 폼 컨텍스트, React Native 지원 등의 API가 있습니다. 회원가입 흐름, 설정 페이지, 다단계 마법사, 관리자 폼에 흔히 쓰입니다. 의존성이 없고 용량도 작지만 React 전용이며, 제어 방식의 UI 키트 컴포넌트나 매우 동적인 스키마를 연결하려면 보일러플레이트가 조금 더 필요합니다.",
+      "keywords": [
+        "react",
+        "폼",
+        "유효성 검사",
+        "훅",
+        "react native",
+        "폼 상태"
+      ],
+      "rationale": "React에서 가장 인기 있는 폼 라이브러리로, 카탈로그의 다른 항목이 다루지 않는 폼 처리 역할을 채우며 스키마 검증 라이브러리와도 자연스럽게 어울립니다."
+    },
+    "ja": {
+      "description": "フックと非制御入力を軸にした、React と React Native 向けの高性能なフォーム状態管理・バリデーションライブラリです。再レンダリングを最小限に抑え、シンプルなバリデーションと Zod や Yup などのスキーマライブラリとの連携を求める React 開発者向けです。",
+      "longDescription": "React Hook Form は useForm フックでフォームの値、バリデーション、送信を管理しつつ、ネイティブの入力要素には自身の状態を持たせたままにします。フィールドは ref で登録されるため、ひとつの入力欄でタイプしてもフォーム全体が再レンダリングされず、大きく複雑なフォームでも軽快に動きます。バリデーションには HTML 風の組み込みルール、独自関数、あるいは Zod、Yup、Valibot、Joi などのスキーマライブラリをつなぐリゾルバーを使え、エラーや touched・dirty の状態は型付きの formState オブジェクトから参照できます。\n\nほかにも、Controller コンポーネントによるサードパーティの制御コンポーネントとの連携、動的なフィールド配列、値の監視、深くネストしたフォーム向けのフォームコンテキスト、React Native 対応などの API があります。サインアップフロー、設定画面、マルチステップのウィザード、管理画面のフォームでよく使われています。依存関係がなく軽量ですが React 専用であり、制御型の UI キットコンポーネントや非常に動的なスキーマをつなぐには多少の定型コードが必要です。",
+      "keywords": [
+        "react",
+        "フォーム",
+        "バリデーション",
+        "フック",
+        "react native",
+        "フォーム状態"
+      ],
+      "rationale": "React で最も人気のあるフォームライブラリです。カタログ内の他のエントリーが担っていないフォーム処理の役割を埋め、スキーマバリデーションライブラリとも自然に組み合わせられます。"
+    },
+    "zh-CN": {
+      "description": "面向 React 和 React Native 的高性能表单状态管理与校验库，围绕 Hooks 和非受控输入构建。适合希望表单重渲染最少、校验简单，并能轻松集成 Zod、Yup 等 schema 库的 React 开发者。",
+      "longDescription": "React Hook Form 通过 useForm Hook 管理表单值、校验和提交，同时让原生输入元素保留各自的状态。字段通过 ref 注册，因此在某个输入框中打字不会让整个表单重新渲染，大型或复杂表单也能保持流畅。校验可以使用内置的 HTML 风格规则、自定义函数，或通过 resolver 接入 Zod、Yup、Valibot、Joi 等 schema 库；错误以及 touched、dirty 等状态通过带类型的 formState 对象暴露。\n\n其他 API 还包括通过 Controller 组件接入第三方受控输入、动态字段数组、监听字段值、用于深层嵌套表单的表单上下文，以及对 React Native 的支持。它常用于注册流程、设置页面、多步骤向导和后台表单。该库没有依赖、体积小巧，但只适用于 React；接入受控的 UI 组件库组件或高度动态的 schema 时，需要多写一些样板代码。",
+      "keywords": [
+        "react",
+        "表单",
+        "校验",
+        "hooks",
+        "react native",
+        "表单状态"
+      ],
+      "rationale": "React 生态中最受欢迎的表单库；填补了目录中尚无项目覆盖的表单处理角色，并能与 schema 校验库自然搭配。"
+    },
+    "es": {
+      "description": "Librería eficiente de gestión de estado y validación de formularios para React y React Native, basada en hooks e inputs no controlados. Para quienes quieren formularios con pocos re-renderizados, validación sencilla e integración con librerías de esquemas como Zod o Yup.",
+      "longDescription": "React Hook Form gestiona los valores, la validación y el envío de formularios mediante el hook useForm, dejando que los inputs nativos mantengan su propio estado. Los campos se registran con una ref, de modo que escribir en uno no vuelve a renderizar todo el formulario, lo que mantiene ágiles los formularios grandes o complejos. La validación puede usar reglas integradas de estilo HTML, funciones propias o un resolver que conecta librerías de esquemas como Zod, Yup, Valibot o Joi, y los errores y los estados touched y dirty se exponen en un objeto formState tipado.\n\nOtras APIs cubren inputs controlados de terceros mediante el componente Controller, arrays dinámicos de campos, la observación de valores, un contexto de formulario para formularios muy anidados y React Native. Es una elección habitual para flujos de registro, páginas de ajustes, asistentes de varios pasos y formularios de administración. No tiene dependencias y ocupa poco, pero es exclusiva de React, y conectar componentes controlados de kits de UI o esquemas muy dinámicos exige algo más de código repetitivo.",
+      "keywords": [
+        "react",
+        "formularios",
+        "validación",
+        "hooks",
+        "react native",
+        "estado del formulario"
+      ],
+      "rationale": "La librería de formularios más popular para React; cubre un papel de gestión de formularios que ninguna otra entrada del catálogo ocupa y combina de forma natural con validadores de esquemas."
+    },
+    "de": {
+      "description": "Performante Bibliothek für Formularzustand und Validierung in React und React Native, aufgebaut auf Hooks und unkontrollierten Inputs. Für React-Entwickler, die Formulare mit wenigen Re-Renders, einfacher Validierung und Anbindung an Zod oder Yup wollen.",
+      "longDescription": "React Hook Form verwaltet Formularwerte, Validierung und Absenden über einen useForm-Hook und lässt native Eingabefelder dabei ihren eigenen Zustand behalten. Felder werden über eine Ref registriert, sodass Tippen in einem Feld nicht das gesamte Formular neu rendert und auch große oder komplexe Formulare reaktionsschnell bleiben. Zur Validierung dienen eingebaute Regeln im HTML-Stil, eigene Funktionen oder ein Resolver, der Schema-Bibliotheken wie Zod, Yup, Valibot oder Joi anbindet; Fehler sowie touched- und dirty-Zustände stehen in einem typisierten formState-Objekt bereit.\n\nWeitere APIs decken kontrollierte Inputs von Drittanbietern über die Controller-Komponente, dynamische Feld-Arrays, das Beobachten von Werten, Formular-Context für tief verschachtelte Formulare sowie React Native ab. Häufig genutzt wird es für Registrierungsabläufe, Einstellungsseiten, mehrstufige Assistenten und Admin-Formulare. Die Bibliothek hat keine Abhängigkeiten und ist klein, aber auf React beschränkt, und die Anbindung kontrollierter UI-Kit-Komponenten oder sehr dynamischer Schemas erfordert etwas zusätzlichen Boilerplate-Code.",
+      "keywords": [
+        "react",
+        "Formulare",
+        "Validierung",
+        "Hooks",
+        "react native",
+        "Formularzustand"
+      ],
+      "rationale": "Die beliebteste Formularbibliothek für React; übernimmt eine Rolle bei der Formularverarbeitung, die kein anderer Katalogeintrag abdeckt, und passt natürlich zu Schema-Validatoren."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2019-03-05",
+      "archived": false,
+      "openIssuesCount": 4,
+      "stargazersCount": 44935,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most popular form library for React; fills a form-handling role nothing else in the catalog covers and pairs naturally with schema validators."
+    },
+    "flag": "ok"
+  }
+}

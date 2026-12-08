@@ -1,0 +1,116 @@
+{
+  "name": "Nx",
+  "slug": "nx",
+  "description": "Build system and monorepo toolkit that understands the project graph of a workspace, caches task results and runs only what a change affects. For teams keeping many JavaScript, TypeScript or JVM projects in one repository.",
+  "repository": "https://github.com/nrwl/nx",
+  "website": "https://nx.dev",
+  "documentation": "https://nx.dev/docs/getting-started/intro",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "monorepo",
+    "build system",
+    "task runner",
+    "build cache",
+    "typescript",
+    "ci"
+  ],
+  "longDescription": "Nx is a build system and set of tools for managing monorepos. It analyzes a workspace to build a graph of projects and their dependencies, then uses that graph to run tasks such as build, test and lint in the right order, in parallel, and only for the projects a given change actually touches. Task outputs are cached locally, so repeating work that has already been done is skipped, which is the main reason large repositories adopt it.\n\nA plugin system adds support for frameworks and stacks including React, Angular, Node.js, Gradle and Maven, with code generators for scaffolding and migration commands that update configuration when dependencies change. It also provides a visual project graph and editor integration. Nx can be adopted incrementally in an existing package-manager workspace. Remote caching and distributed task execution across CI machines are offered mainly through Nx Cloud, a hosted commercial service from the company behind Nx, and the tool's breadth brings a learning curve for small repositories.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "nx"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "워크스페이스의 프로젝트 그래프를 파악해 작업 결과를 캐시하고 변경의 영향을 받는 부분만 실행하는 빌드 시스템이자 모노레포 도구입니다. 여러 JavaScript, TypeScript, JVM 프로젝트를 하나의 저장소에서 관리하는 팀을 위한 도구입니다.",
+      "longDescription": "Nx는 모노레포를 관리하기 위한 빌드 시스템이자 도구 모음입니다. 워크스페이스를 분석해 프로젝트와 그 의존 관계를 그래프로 만들고, 이 그래프를 바탕으로 빌드, 테스트, 린트 같은 작업을 올바른 순서로 병렬 실행하되 해당 변경이 실제로 영향을 주는 프로젝트에 대해서만 실행합니다. 작업 결과는 로컬에 캐시되어 이미 끝난 작업은 건너뛰므로, 대규모 저장소가 Nx를 도입하는 가장 큰 이유가 됩니다.\n\n플러그인 시스템을 통해 React, Angular, Node.js, Gradle, Maven 등 다양한 프레임워크와 스택을 지원하며, 스캐폴딩용 코드 생성기와 의존성이 바뀔 때 설정을 갱신해 주는 마이그레이션 명령도 제공합니다. 프로젝트 그래프 시각화와 에디터 통합도 갖추고 있습니다. 기존 패키지 매니저 워크스페이스에 점진적으로 도입할 수 있습니다. 원격 캐시와 여러 CI 머신에 걸친 분산 작업 실행은 주로 Nx를 만든 회사의 상용 호스팅 서비스인 Nx Cloud를 통해 제공되며, 기능 범위가 넓은 만큼 작은 저장소에서는 학습 부담이 있을 수 있습니다.",
+      "keywords": [
+        "모노레포",
+        "빌드 시스템",
+        "태스크 러너",
+        "빌드 캐시",
+        "typescript",
+        "ci"
+      ],
+      "rationale": "대표적인 JavaScript 모노레포 빌드 시스템으로, 작업 캐싱과 변경 영향 분석으로 대규모 저장소를 관리합니다. 카탈로그에 비슷한 모노레포 도구가 없습니다."
+    },
+    "ja": {
+      "description": "ワークスペースのプロジェクトグラフを把握し、タスク結果をキャッシュして変更の影響を受ける部分だけを実行するビルドシステム兼モノレポツールです。多数の JavaScript、TypeScript、JVM プロジェクトをひとつのリポジトリで管理するチーム向けです。",
+      "longDescription": "Nx はモノレポを管理するためのビルドシステムとツール群です。ワークスペースを解析してプロジェクトとその依存関係をグラフにし、そのグラフをもとにビルド、テスト、リントといったタスクを正しい順序で並列に、しかも変更が実際に影響するプロジェクトに限って実行します。タスクの出力はローカルにキャッシュされ、すでに済んだ処理は省略されるため、大規模リポジトリが Nx を導入する最大の理由になっています。\n\nプラグインの仕組みにより React、Angular、Node.js、Gradle、Maven などのフレームワークやスタックに対応し、雛形を作るコードジェネレーターや、依存関係の更新に合わせて設定を書き換えるマイグレーションコマンドも備えています。プロジェクトグラフの可視化やエディター連携もあります。既存のパッケージマネージャーのワークスペースに段階的に導入できます。リモートキャッシュや複数の CI マシンにまたがる分散タスク実行は、主に Nx の開発元による商用ホスティングサービス Nx Cloud を通じて提供されます。機能が幅広いぶん、小さなリポジトリでは学習コストが割に合わないこともあります。",
+      "keywords": [
+        "モノレポ",
+        "ビルドシステム",
+        "タスクランナー",
+        "ビルドキャッシュ",
+        "typescript",
+        "ci"
+      ],
+      "rationale": "代表的な JavaScript モノレポ向けビルドシステムで、タスクのキャッシュと影響範囲の分析により大規模リポジトリを管理できます。カタログには同種のモノレポツールがありません。"
+    },
+    "zh-CN": {
+      "description": "一个构建系统和 monorepo 工具，能理解工作区的项目依赖图、缓存任务结果，并只运行受改动影响的部分。适合在同一仓库中维护大量 JavaScript、TypeScript 或 JVM 项目的团队。",
+      "longDescription": "Nx 是用于管理 monorepo 的构建系统和工具集。它会分析工作区，生成项目及其依赖关系的图，再依据这张图按正确顺序并行执行构建、测试、lint 等任务，而且只针对某次改动真正影响到的项目。任务输出会在本地缓存，已经完成的工作会被直接跳过，这也是大型仓库采用它的主要原因。\n\n通过插件体系，Nx 支持 React、Angular、Node.js、Gradle、Maven 等框架和技术栈，并提供用于搭建脚手架的代码生成器，以及在依赖升级时自动更新配置的迁移命令。它还带有可视化的项目依赖图和编辑器集成，可以逐步引入到现有的包管理器工作区中。远程缓存和跨多台 CI 机器的分布式任务执行主要通过 Nx Cloud 提供，这是 Nx 背后公司运营的商业托管服务；此外，功能面较广，对小型仓库来说学习成本可能偏高。",
+      "keywords": [
+        "monorepo",
+        "构建系统",
+        "任务运行器",
+        "构建缓存",
+        "typescript",
+        "ci"
+      ],
+      "rationale": "主流的 JavaScript monorepo 构建系统，凭借任务缓存和受影响范围分析管理大型仓库；目录中还没有同类的 monorepo 工具。"
+    },
+    "es": {
+      "description": "Sistema de build y kit para monorepos que entiende el grafo de proyectos del espacio de trabajo, cachea resultados de tareas y ejecuta solo lo afectado por un cambio. Para equipos con muchos proyectos JavaScript, TypeScript o JVM en un repositorio.",
+      "longDescription": "Nx es un sistema de build y un conjunto de herramientas para gestionar monorepos. Analiza el espacio de trabajo para construir un grafo de proyectos y sus dependencias, y con ese grafo ejecuta tareas como build, test y lint en el orden correcto, en paralelo y solo para los proyectos que un cambio afecta realmente. Los resultados de las tareas se guardan en caché local, de modo que el trabajo ya hecho no se repite, y ese es el motivo principal por el que lo adoptan los repositorios grandes.\n\nSu sistema de plugins añade soporte para frameworks y stacks como React, Angular, Node.js, Gradle y Maven, con generadores de código para crear estructuras y comandos de migración que actualizan la configuración cuando cambian las dependencias. También ofrece un grafo visual de proyectos e integración con editores, y puede adoptarse de forma gradual en un workspace existente de un gestor de paquetes. La caché remota y la ejecución distribuida de tareas entre máquinas de CI se ofrecen sobre todo a través de Nx Cloud, un servicio comercial alojado de la empresa detrás de Nx, y su amplitud implica una curva de aprendizaje que en repositorios pequeños puede no compensar.",
+      "keywords": [
+        "monorepo",
+        "sistema de build",
+        "ejecutor de tareas",
+        "caché de build",
+        "typescript",
+        "ci"
+      ],
+      "rationale": "Sistema de build de referencia para monorepos JavaScript, con caché de tareas y análisis de lo afectado por cada cambio para repositorios grandes; el catálogo no tiene otra herramienta de monorepo comparable."
+    },
+    "de": {
+      "description": "Build-System und Monorepo-Toolkit, das den Projektgraphen eines Workspace kennt, Task-Ergebnisse cacht und nur ausführt, was eine Änderung betrifft. Für Teams mit vielen JavaScript-, TypeScript- oder JVM-Projekten in einem Repository.",
+      "longDescription": "Nx ist ein Build-System und eine Werkzeugsammlung für Monorepos. Es analysiert einen Workspace, erstellt daraus einen Graphen aus Projekten und ihren Abhängigkeiten und führt anhand dieses Graphen Tasks wie Build, Test und Lint in der richtigen Reihenfolge, parallel und nur für die Projekte aus, die eine Änderung tatsächlich betrifft. Task-Ergebnisse werden lokal gecacht, sodass bereits erledigte Arbeit übersprungen wird – der Hauptgrund, warum große Repositories Nx einsetzen.\n\nÜber ein Plugin-System unterstützt es Frameworks und Stacks wie React, Angular, Node.js, Gradle und Maven, mit Codegeneratoren für das Scaffolding und Migrationsbefehlen, die die Konfiguration bei Abhängigkeits-Updates anpassen. Dazu kommen ein visueller Projektgraph und Editor-Integration. Nx lässt sich schrittweise in einen bestehenden Paketmanager-Workspace einführen. Remote-Caching und verteilte Task-Ausführung über mehrere CI-Maschinen werden vor allem über Nx Cloud angeboten, einen kommerziellen gehosteten Dienst der Firma hinter Nx, und der große Funktionsumfang bringt für kleine Repositories eine spürbare Lernkurve mit sich.",
+      "keywords": [
+        "Monorepo",
+        "Build-System",
+        "Task-Runner",
+        "Build-Cache",
+        "typescript",
+        "ci"
+      ],
+      "rationale": "Führendes Build-System für JavaScript-Monorepos, das große Repositories mit Task-Caching und Affected-Analyse beherrschbar macht; im Katalog gibt es kein vergleichbares Monorepo-Werkzeug."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2017-08-11",
+      "archived": false,
+      "openIssuesCount": 400,
+      "stargazersCount": 29511,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading JavaScript monorepo build system that keeps large repositories manageable with task caching and affected-only runs; the catalog has no comparable monorepo tool."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "name": "TypeScript",
+  "slug": "typescript",
+  "description": "Typed superset of JavaScript from Microsoft that adds static types, compiles to plain JavaScript and powers editor tooling through its language service. For teams building JavaScript applications and libraries that need to scale safely.",
+  "repository": "https://github.com/microsoft/TypeScript",
+  "website": "https://www.typescriptlang.org",
+  "documentation": "https://www.typescriptlang.org/docs/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "programming language",
+    "javascript",
+    "static typing",
+    "compiler",
+    "type checker",
+    "language server"
+  ],
+  "longDescription": "TypeScript is a programming language that layers optional static types on top of JavaScript. Developers annotate variables, functions and data shapes, the compiler checks them before anything runs, and the output is ordinary JavaScript for any browser or runtime. Its structural type system, type inference, generics and union types catch whole classes of mistakes early, and the same analysis drives autocompletion, navigation and refactoring in editors such as VS Code.\n\nThis repository contains the compiler (tsc) and language server. Starting with TypeScript 7, the compiler has been rewritten natively in Go, which is why the repository is now mostly Go code; the port is aimed at much faster type checking and editor responsiveness on large codebases, while the npm package remains the usual way to install it. TypeScript is used for front-end apps, Node.js and Deno backends, and published libraries alike. Types are erased at compile time, so it provides no runtime validation, and its type system is deliberately not fully sound.",
+  "languages": [
+    "Go",
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "typescript"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Microsoft가 만든 JavaScript의 타입 상위 집합으로, 정적 타입을 더하고 일반 JavaScript로 컴파일되며 언어 서비스를 통해 에디터 도구를 구동합니다. 규모가 커져도 안전하게 JavaScript 애플리케이션과 라이브러리를 만들려는 팀을 위한 언어입니다.",
+      "longDescription": "TypeScript는 JavaScript 위에 선택적인 정적 타입을 얹은 프로그래밍 언어입니다. 개발자가 변수, 함수, 데이터 구조에 타입을 표기하면 컴파일러가 실행 전에 이를 검사하고, 결과물은 어떤 브라우저나 런타임에서도 돌아가는 평범한 JavaScript입니다. 구조적 타입 시스템, 타입 추론, 제네릭, 유니언 타입은 여러 부류의 실수를 일찍 잡아 주며, 같은 분석이 VS Code 같은 에디터의 자동 완성, 탐색, 리팩터링을 구동합니다.\n\n이 저장소에는 컴파일러(tsc)와 언어 서버가 들어 있습니다. TypeScript 7부터 컴파일러가 Go로 네이티브하게 다시 작성되었기 때문에 현재 저장소의 코드는 대부분 Go입니다. 이 이식은 대규모 코드베이스에서 타입 검사와 에디터 응답 속도를 크게 높이는 것을 목표로 하며, 설치는 여전히 npm 패키지로 하는 것이 일반적입니다. 프런트엔드 앱, Node.js와 Deno 백엔드, 배포용 라이브러리 모두에 쓰입니다. 타입은 컴파일 시점에 지워지므로 런타임 검증은 제공하지 않으며, 타입 시스템은 의도적으로 완전히 건전(sound)하지 않게 설계되어 있습니다.",
+      "keywords": [
+        "프로그래밍 언어",
+        "javascript",
+        "정적 타입",
+        "컴파일러",
+        "타입 검사기",
+        "언어 서버"
+      ],
+      "rationale": "현대 JavaScript 개발의 사실상 표준 타입 언어로, 카탈로그에 있는 수많은 프로젝트가 이를 기반으로 합니다. 개발자 도구 카테고리의 핵심 항목입니다."
+    },
+    "ja": {
+      "description": "Microsoft による JavaScript の型付きスーパーセットで、静的型を追加し、素の JavaScript にコンパイルされ、言語サービスを通じてエディターの機能を支えます。安全にスケールする JavaScript アプリやライブラリを作るチーム向けの言語です。",
+      "longDescription": "TypeScript は、JavaScript の上にオプションの静的型を重ねたプログラミング言語です。変数や関数、データの形に型を付けると、コンパイラが実行前にそれを検査し、どのブラウザーやランタイムでも動く普通の JavaScript を出力します。構造的型システム、型推論、ジェネリクス、ユニオン型によって多くの種類のミスを早期に発見でき、同じ解析結果が VS Code などのエディターでの補完、ナビゲーション、リファクタリングを支えています。\n\nこのリポジトリにはコンパイラ（tsc）と言語サーバーが含まれています。TypeScript 7 からコンパイラが Go でネイティブに書き直されたため、現在のリポジトリのコードは大半が Go です。この移植は大規模なコードベースでの型チェックとエディターの応答性を大幅に高めることを狙ったもので、インストールは引き続き npm パッケージで行うのが一般的です。フロントエンドアプリ、Node.js や Deno のバックエンド、公開ライブラリなど幅広く使われています。型はコンパイル時に消去されるため実行時の検証は行わず、型システムも意図的に完全な健全性を持たない設計になっています。",
+      "keywords": [
+        "プログラミング言語",
+        "javascript",
+        "静的型付け",
+        "コンパイラ",
+        "型チェッカー",
+        "言語サーバー"
+      ],
+      "rationale": "現代の JavaScript 開発における事実上の標準の型付き言語で、カタログ内の多くのプロジェクトがその上に作られています。開発者ツールカテゴリの中核となる項目です。"
+    },
+    "zh-CN": {
+      "description": "Microsoft 推出的 JavaScript 类型化超集，为其加入静态类型，编译为普通 JavaScript，并通过语言服务驱动编辑器工具。适合需要安全扩展规模的 JavaScript 应用和库开发团队。",
+      "longDescription": "TypeScript 是一种在 JavaScript 之上叠加可选静态类型的编程语言。开发者为变量、函数和数据结构标注类型，编译器在代码运行前完成检查，输出的则是可在任意浏览器或运行时中执行的普通 JavaScript。结构化类型系统、类型推断、泛型和联合类型能够提前发现许多类错误，同样的分析结果也驱动着 VS Code 等编辑器中的自动补全、跳转和重构。\n\n本仓库包含编译器（tsc）和语言服务器。从 TypeScript 7 开始，编译器已用 Go 原生重写，因此仓库现在以 Go 代码为主；这次移植旨在大幅提升大型代码库中的类型检查速度和编辑器响应能力，而通常的安装方式仍然是 npm 包。TypeScript 被广泛用于前端应用、Node.js 与 Deno 后端以及公开发布的库。类型会在编译时被擦除，因此不提供运行时校验，其类型系统也有意设计为并非完全可靠（sound）。",
+      "keywords": [
+        "编程语言",
+        "javascript",
+        "静态类型",
+        "编译器",
+        "类型检查器",
+        "语言服务器"
+      ],
+      "rationale": "现代 JavaScript 开发事实上的标准类型化语言，目录中大量项目都基于它构建，是开发者工具分类的核心条目。"
+    },
+    "es": {
+      "description": "Superconjunto tipado de JavaScript creado por Microsoft que añade tipos estáticos, compila a JavaScript estándar y alimenta las herramientas del editor mediante su servicio de lenguaje. Para equipos que crean aplicaciones y librerías JavaScript que deben escalar con seguridad.",
+      "longDescription": "TypeScript es un lenguaje de programación que añade tipos estáticos opcionales sobre JavaScript. Los desarrolladores anotan variables, funciones y estructuras de datos, el compilador las comprueba antes de ejecutar nada y el resultado es JavaScript normal para cualquier navegador o entorno de ejecución. Su sistema de tipos estructural, la inferencia de tipos, los genéricos y los tipos unión detectan pronto categorías enteras de errores, y ese mismo análisis impulsa el autocompletado, la navegación y la refactorización en editores como VS Code.\n\nEste repositorio contiene el compilador (tsc) y el servidor de lenguaje. A partir de TypeScript 7 el compilador se ha reescrito de forma nativa en Go, por eso el repositorio es ahora mayoritariamente código Go; la migración busca una comprobación de tipos y una respuesta del editor mucho más rápidas en bases de código grandes, mientras que el paquete de npm sigue siendo la forma habitual de instalarlo. Se usa tanto en aplicaciones front-end como en backends con Node.js y Deno y en librerías publicadas. Los tipos se eliminan al compilar, así que no ofrece validación en tiempo de ejecución, y su sistema de tipos no es completamente sólido por diseño.",
+      "keywords": [
+        "lenguaje de programación",
+        "javascript",
+        "tipado estático",
+        "compilador",
+        "verificador de tipos",
+        "servidor de lenguaje"
+      ],
+      "rationale": "El lenguaje tipado de referencia en el desarrollo JavaScript moderno, base de muchísimos proyectos del catálogo; una entrada central de herramientas para desarrolladores."
+    },
+    "de": {
+      "description": "Typisierte Obermenge von JavaScript von Microsoft, die statische Typen ergänzt, zu reinem JavaScript kompiliert und über ihren Language Service Editor-Werkzeuge antreibt. Für Teams, deren JavaScript-Anwendungen und -Bibliotheken sicher wachsen sollen.",
+      "longDescription": "TypeScript ist eine Programmiersprache, die JavaScript um optionale statische Typen erweitert. Entwickler annotieren Variablen, Funktionen und Datenstrukturen, der Compiler prüft sie, bevor irgendetwas läuft, und heraus kommt gewöhnliches JavaScript für jeden Browser und jede Runtime. Strukturelles Typsystem, Typinferenz, Generics und Union-Typen fangen ganze Fehlerklassen früh ab, und dieselbe Analyse treibt Autovervollständigung, Navigation und Refactoring in Editoren wie VS Code an.\n\nDieses Repository enthält den Compiler (tsc) und den Language Server. Seit TypeScript 7 ist der Compiler nativ in Go neu geschrieben, weshalb das Repository inzwischen überwiegend aus Go-Code besteht; die Portierung zielt auf deutlich schnellere Typprüfung und Editor-Reaktionszeiten in großen Codebasen, installiert wird aber weiterhin meist über das npm-Paket. TypeScript kommt in Frontend-Apps, Node.js- und Deno-Backends sowie veröffentlichten Bibliotheken zum Einsatz. Typen werden beim Kompilieren entfernt, es gibt also keine Laufzeitvalidierung, und das Typsystem ist bewusst nicht vollständig sound.",
+      "keywords": [
+        "Programmiersprache",
+        "javascript",
+        "statische Typisierung",
+        "Compiler",
+        "Typprüfer",
+        "Language Server"
+      ],
+      "rationale": "Die de-facto-Standardsprache für typisiertes JavaScript, auf der unzählige Projekte im Katalog aufbauen; ein zentraler Eintrag der Entwicklerwerkzeuge."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2014-06-17",
+      "archived": false,
+      "openIssuesCount": 5302,
+      "stargazersCount": 112013,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The de facto typed language of modern JavaScript development, underpinning a large share of projects in this catalog; a core developer-tools entry."
+    },
+    "flag": "ok"
+  }
+}

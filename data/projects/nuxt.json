@@ -1,0 +1,117 @@
+{
+  "name": "Nuxt",
+  "slug": "nuxt",
+  "description": "Full-stack framework for Vue that adds file-based routing, server-side rendering, static generation and a built-in server engine. For Vue developers building production web apps, content sites and APIs who want sensible conventions instead of wiring everything together by hand.",
+  "repository": "https://github.com/nuxt/nuxt",
+  "website": "https://nuxt.com",
+  "documentation": "https://nuxt.com/docs",
+  "categories": [
+    "ui",
+    "backend"
+  ],
+  "keywords": [
+    "vue",
+    "ssr",
+    "full-stack framework",
+    "static site generation",
+    "file-based routing",
+    "nitro"
+  ],
+  "longDescription": "Nuxt is to Vue roughly what Next.js is to React: an opinionated framework that turns a tree of Vue components into a complete application. It provides file-based routing, auto-imported components and composables, layouts, route middleware and data-fetching helpers, and it can render pages on the server, at build time or in the browser, with hybrid rules per route. The server side runs on the Nitro engine, so the same project can expose API routes and deploy to Node.js, serverless platforms or edge runtimes.\n\nA large module ecosystem covers content, images, authentication, internationalization, UI kits and more, and Nuxt DevTools help inspect components, routes and payloads during development. Teams use it for marketing and content sites, dashboards, e-commerce storefronts and full-stack apps. Nuxt follows Vue's conventions closely, so it is only an option for Vue projects, and its auto-imports and convention-heavy style can feel opaque to developers who prefer explicit configuration.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "nuxt"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "파일 기반 라우팅, 서버 사이드 렌더링, 정적 생성, 내장 서버 엔진을 더해 주는 Vue용 풀스택 프레임워크입니다. 모든 것을 직접 연결하는 대신 합리적인 관례를 따르며 프로덕션 웹 앱, 콘텐츠 사이트, API를 만들고 싶은 Vue 개발자를 위한 도구입니다.",
+      "longDescription": "Nuxt와 Vue의 관계는 대략 Next.js와 React의 관계와 같습니다. Vue 컴포넌트 트리를 완전한 애플리케이션으로 만들어 주는, 방향성이 뚜렷한 프레임워크입니다. 파일 기반 라우팅, 자동으로 임포트되는 컴포넌트와 컴포저블, 레이아웃, 라우트 미들웨어, 데이터 페칭 헬퍼를 제공하며, 페이지를 서버에서, 빌드 시점에, 또는 브라우저에서 렌더링할 수 있고 라우트별로 하이브리드 규칙을 지정할 수도 있습니다. 서버 측은 Nitro 엔진 위에서 동작하므로 같은 프로젝트에서 API 라우트를 노출하고 Node.js, 서버리스 플랫폼, 엣지 런타임에 배포할 수 있습니다.\n\n콘텐츠, 이미지, 인증, 국제화, UI 키트 등을 다루는 방대한 모듈 생태계가 있고, Nuxt DevTools로 개발 중 컴포넌트, 라우트, 페이로드를 살펴볼 수 있습니다. 마케팅·콘텐츠 사이트, 대시보드, 이커머스 스토어프런트, 풀스택 앱에 널리 쓰입니다. Vue의 관례를 충실히 따르므로 Vue 프로젝트에서만 선택할 수 있고, 자동 임포트와 관례 중심 스타일은 명시적인 설정을 선호하는 개발자에게 다소 불투명하게 느껴질 수 있습니다.",
+      "keywords": [
+        "vue",
+        "ssr",
+        "풀스택 프레임워크",
+        "정적 사이트 생성",
+        "파일 기반 라우팅",
+        "nitro"
+      ],
+      "rationale": "Vue를 위한 대표적인 풀스택 프레임워크이자 Next.js에 대응하는 존재로, 카탈로그의 Vue 사용자에게 완전한 애플리케이션 프레임워크를 제공하는 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "ファイルベースのルーティング、サーバーサイドレンダリング、静的生成、組み込みのサーバーエンジンを備えた Vue 向けフルスタックフレームワークです。すべてを手作業でつなぐのではなく、妥当な規約に沿って本番 Web アプリやコンテンツサイト、API を作りたい Vue 開発者向けです。",
+      "longDescription": "Nuxt と Vue の関係は、おおむね Next.js と React の関係に相当します。Vue コンポーネントのツリーを完成したアプリケーションに仕立てる、方針のはっきりしたフレームワークです。ファイルベースのルーティング、自動インポートされるコンポーネントとコンポーザブル、レイアウト、ルートミドルウェア、データ取得ヘルパーを備え、ページをサーバー、ビルド時、ブラウザのいずれでもレンダリングでき、ルートごとにハイブリッドなルールも指定できます。サーバー側は Nitro エンジンで動くため、同じプロジェクトで API ルートを公開し、Node.js、サーバーレス基盤、エッジランタイムへデプロイできます。\n\nコンテンツ、画像、認証、国際化、UI キットなどを扱う大きなモジュールエコシステムがあり、Nuxt DevTools で開発中のコンポーネント、ルート、ペイロードを確認できます。マーケティングサイトやコンテンツサイト、ダッシュボード、EC ストアフロント、フルスタックアプリなどに使われています。Vue の規約に忠実なため Vue プロジェクト専用であり、自動インポートや規約重視のスタイルは、明示的な設定を好む開発者には見通しが悪く感じられることがあります。",
+      "keywords": [
+        "vue",
+        "ssr",
+        "フルスタックフレームワーク",
+        "静的サイト生成",
+        "ファイルベースルーティング",
+        "nitro"
+      ],
+      "rationale": "Vue 向けの代表的なフルスタックフレームワークで Next.js に相当する存在です。カタログの Vue ユーザーに本格的なアプリケーションフレームワークを提供する有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "面向 Vue 的全栈框架，提供基于文件的路由、服务端渲染、静态生成以及内置服务器引擎。适合希望遵循合理约定、而不是手动拼装一切，来构建生产级 Web 应用、内容网站和 API 的 Vue 开发者。",
+      "longDescription": "Nuxt 之于 Vue，大致相当于 Next.js 之于 React：一个有明确主张的框架，把 Vue 组件树变成完整的应用。它提供基于文件的路由、自动导入的组件和组合式函数、布局、路由中间件以及数据获取辅助工具，页面既可以在服务器端、构建时渲染，也可以在浏览器中渲染，还能按路由设置混合渲染规则。服务端运行在 Nitro 引擎之上，因此同一个项目可以暴露 API 路由，并部署到 Node.js、无服务器平台或边缘运行时。\n\n庞大的模块生态覆盖内容、图片、身份认证、国际化、UI 组件库等方面，Nuxt DevTools 可在开发时查看组件、路由和数据载荷。团队常用它来构建营销与内容网站、仪表盘、电商店面和全栈应用。Nuxt 紧密遵循 Vue 的约定，因此只适用于 Vue 项目；它的自动导入和重约定风格，对偏好显式配置的开发者来说可能显得不够透明。",
+      "keywords": [
+        "vue",
+        "ssr",
+        "全栈框架",
+        "静态站点生成",
+        "文件路由",
+        "nitro"
+      ],
+      "rationale": "Vue 领域领先的全栈框架，与 Next.js 相对应；为目录中的 Vue 用户提供完整的应用框架，是很有力的选择。"
+    },
+    "es": {
+      "description": "Framework full-stack para Vue que añade enrutamiento basado en archivos, renderizado en servidor, generación estática y un motor de servidor integrado. Para desarrolladores Vue que crean apps web, sitios de contenido y APIs siguiendo convenciones en vez de montarlo todo a mano.",
+      "longDescription": "Nuxt es para Vue más o menos lo que Next.js es para React: un framework con opiniones claras que convierte un árbol de componentes Vue en una aplicación completa. Ofrece enrutamiento basado en archivos, componentes y composables importados automáticamente, layouts, middleware de rutas y utilidades para obtener datos, y puede renderizar páginas en el servidor, en tiempo de build o en el navegador, con reglas híbridas por ruta. La parte de servidor se ejecuta sobre el motor Nitro, así que un mismo proyecto puede exponer rutas de API y desplegarse en Node.js, plataformas serverless o entornos edge.\n\nUn amplio ecosistema de módulos cubre contenido, imágenes, autenticación, internacionalización, kits de UI y mucho más, y Nuxt DevTools permite inspeccionar componentes, rutas y payloads durante el desarrollo. Se usa para sitios de marketing y contenido, paneles, tiendas de e-commerce y apps full-stack. Nuxt sigue de cerca las convenciones de Vue, por lo que solo es una opción en proyectos Vue, y sus importaciones automáticas y su estilo basado en convenciones pueden resultar opacos para quienes prefieren la configuración explícita.",
+      "keywords": [
+        "vue",
+        "ssr",
+        "framework full-stack",
+        "generación de sitios estáticos",
+        "enrutamiento por archivos",
+        "nitro"
+      ],
+      "rationale": "El framework full-stack de referencia para Vue y la contraparte de Next.js; una opción sólida que da a los usuarios de Vue del catálogo un framework de aplicaciones completo."
+    },
+    "de": {
+      "description": "Full-Stack-Framework für Vue mit dateibasiertem Routing, serverseitigem Rendering, statischer Generierung und integrierter Server-Engine. Für Vue-Entwickler, die Web-Apps, Content-Sites und APIs mit sinnvollen Konventionen bauen wollen, statt alles von Hand zu verdrahten.",
+      "longDescription": "Nuxt ist für Vue in etwa das, was Next.js für React ist: ein meinungsstarkes Framework, das aus einem Baum von Vue-Komponenten eine vollständige Anwendung macht. Es bietet dateibasiertes Routing, automatisch importierte Komponenten und Composables, Layouts, Routen-Middleware und Helfer zum Datenabruf und kann Seiten auf dem Server, zur Build-Zeit oder im Browser rendern, mit hybriden Regeln pro Route. Die Serverseite läuft auf der Nitro-Engine, sodass dasselbe Projekt API-Routen bereitstellen und auf Node.js, Serverless-Plattformen oder Edge-Runtimes deployt werden kann.\n\nEin großes Modul-Ökosystem deckt Inhalte, Bilder, Authentifizierung, Internationalisierung, UI-Kits und mehr ab, und die Nuxt DevTools helfen, Komponenten, Routen und Payloads während der Entwicklung zu untersuchen. Eingesetzt wird es für Marketing- und Content-Sites, Dashboards, E-Commerce-Storefronts und Full-Stack-Apps. Nuxt folgt eng den Vue-Konventionen und kommt daher nur für Vue-Projekte infrage; Auto-Imports und der konventionslastige Stil können auf Entwickler, die explizite Konfiguration bevorzugen, undurchsichtig wirken.",
+      "keywords": [
+        "vue",
+        "ssr",
+        "Full-Stack-Framework",
+        "statische Seitengenerierung",
+        "dateibasiertes Routing",
+        "nitro"
+      ],
+      "rationale": "Das führende Full-Stack-Framework für Vue und Gegenstück zu Next.js; eine starke Wahl, die Vue-Nutzern im Katalog ein vollständiges Anwendungsframework bietet."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2016-10-26",
+      "archived": false,
+      "openIssuesCount": 509,
+      "stargazersCount": 61204,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading full-stack framework for Vue and the counterpart to Next.js; a strong pick that gives Vue users in the catalog a complete application framework."
+    },
+    "flag": "ok"
+  }
+}

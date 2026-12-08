@@ -1,0 +1,116 @@
+{
+  "name": "Documenso",
+  "slug": "documenso",
+  "description": "Open source document signing platform and DocuSign alternative for sending PDFs to recipients, collecting signatures and sealing the result with a digital certificate. For teams that want transparent, self-hostable signing infrastructure.",
+  "repository": "https://github.com/documenso/documenso",
+  "website": "https://documenso.com",
+  "documentation": "https://docs.documenso.com",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "e-signature",
+    "docusign alternative",
+    "document signing",
+    "pdf",
+    "self-hosted",
+    "typescript"
+  ],
+  "longDescription": "Documenso is a document signing application whose stated goal is to make the signing layer of business agreements open and auditable instead of relying on a closed provider. Users upload a PDF, add recipients and signature or form fields, set signing order, and send it out; recipients sign in the browser, and the finished document is sealed with a digital signature and an audit log. It can be used on the hosted service or self-hosted with Docker and PostgreSQL, supplying your own signing certificate.\n\nBeyond one-off documents it supports reusable templates, teams and organisations, direct signing links, email notifications, and a public API with webhooks for integrating signing into other products. The stack is TypeScript with React Router, Hono, Prisma and tRPC. Most of the code is AGPL-3.0, while the packages/ee directory holds enterprise features under a separate commercial license that requires a paid subscription in production. The maintainers have also paused external pull requests except from invited contributors, so outside involvement happens mainly through issues.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@documenso/embed-react"
+    ]
+  },
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "PDF를 수신자에게 보내 서명을 받고, 결과물을 디지털 인증서로 봉인하는 오픈소스 문서 서명 플랫폼이자 DocuSign 대안입니다. 투명하고 셀프 호스팅 가능한 서명 인프라를 원하는 팀을 위한 도구입니다.",
+      "longDescription": "Documenso는 비즈니스 계약의 서명 단계를 폐쇄적인 업체에 맡기지 않고 개방적이고 감사 가능한 형태로 만들겠다는 목표를 내건 문서 서명 애플리케이션입니다. 사용자는 PDF를 올리고 수신자와 서명·양식 필드를 추가한 뒤 서명 순서를 정해 발송합니다. 수신자는 브라우저에서 서명하고, 완료된 문서는 디지털 서명과 감사 로그로 봉인됩니다. 호스팅 서비스를 이용하거나, 자체 서명 인증서를 준비해 Docker와 PostgreSQL로 직접 호스팅할 수 있습니다.\n\n일회성 문서 외에도 재사용 가능한 템플릿, 팀과 조직, 직접 서명 링크, 이메일 알림, 그리고 다른 제품에 서명 기능을 통합할 수 있는 공개 API와 웹훅을 지원합니다. 기술 스택은 TypeScript 기반으로 React Router, Hono, Prisma, tRPC를 사용합니다. 코드 대부분은 AGPL-3.0이지만, packages/ee 디렉터리에는 운영 환경에서 유료 구독이 필요한 별도 상용 라이선스의 엔터프라이즈 기능이 들어 있습니다. 또한 메인테이너들은 초대한 기여자 외의 외부 풀 리퀘스트를 받지 않고 있어, 외부 참여는 주로 이슈를 통해 이루어집니다.",
+      "keywords": [
+        "전자서명",
+        "docusign 대안",
+        "문서 서명",
+        "pdf",
+        "셀프 호스팅",
+        "typescript"
+      ],
+      "rationale": "DocuSeal과 겹치는 인기 오픈소스 DocuSign 대안이지만, TypeScript 스택과 공개 API 덕분에 서명 기능을 자체 제품에 넣으려는 개발자에게 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "PDF を受信者に送って署名を集め、その結果をデジタル証明書で封印するオープンソースの文書署名プラットフォームで、DocuSign の代替です。透明性がありセルフホストできる署名基盤を求めるチーム向けです。",
+      "longDescription": "Documenso は、ビジネス契約の署名部分を閉じた事業者に頼るのではなく、オープンで監査可能なものにすることを掲げた文書署名アプリケーションです。PDF をアップロードし、受信者と署名欄・フォーム項目を追加して署名順を決めて送信すると、受信者はブラウザ上で署名し、完了した文書はデジタル署名と監査ログで封印されます。ホスト型サービスとして使うことも、独自の署名用証明書を用意して Docker と PostgreSQL でセルフホストすることもできます。\n\n単発の文書だけでなく、再利用できるテンプレート、チームと組織、ダイレクト署名リンク、メール通知、そして署名機能を他の製品に組み込むための公開 API と Webhook にも対応しています。技術スタックは TypeScript で、React Router、Hono、Prisma、tRPC を使っています。コードの大部分は AGPL-3.0 ですが、packages/ee ディレクトリには本番利用に有料サブスクリプションが必要な別の商用ライセンスのエンタープライズ機能が含まれます。また、メンテナーは招待したコントリビューター以外からの外部プルリクエストの受け付けを停止しているため、外部からの参加は主に Issue を通じて行われます。",
+      "keywords": [
+        "電子署名",
+        "docusign 代替",
+        "文書署名",
+        "pdf",
+        "セルフホスト",
+        "typescript"
+      ],
+      "rationale": "DocuSeal と重なる人気のオープンソース DocuSign 代替ですが、TypeScript スタックと公開 API により、署名機能を自社製品に組み込みたい開発者にとって有用な追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "开源的文档签署平台和 DocuSign 替代品，可以把 PDF 发送给收件人收集签名，并用数字证书对结果进行封存。适合希望拥有透明、可自托管的签署基础设施的团队。",
+      "longDescription": "Documenso 是一个文档签署应用，它明确的目标是让商业协议中的签署环节变得开放、可审计，而不是依赖封闭的服务商。用户上传 PDF，添加收件人以及签名或表单字段，设置签署顺序后发出；收件人在浏览器中完成签署，最终文档会以数字签名和审计日志进行封存。既可以使用官方托管服务，也可以自备签名证书，用 Docker 和 PostgreSQL 自行部署。\n\n除单份文档外，它还支持可复用的模板、团队与组织、直接签署链接、邮件通知，以及可将签署功能集成到其他产品中的公开 API 和 Webhook。技术栈为 TypeScript，使用 React Router、Hono、Prisma 和 tRPC。大部分代码采用 AGPL-3.0，但 packages/ee 目录中的企业功能适用单独的商业许可，在生产环境中使用需要付费订阅。此外，维护者已暂停接受受邀贡献者以外的外部 Pull Request，外部参与主要通过 Issue 进行。",
+      "keywords": [
+        "电子签名",
+        "docusign 替代",
+        "文档签署",
+        "pdf",
+        "自托管",
+        "typescript"
+      ],
+      "rationale": "与 DocuSeal 有重叠的热门开源 DocuSign 替代品，但其 TypeScript 技术栈和公开 API 让它成为想在自家产品中集成签署功能的开发者的好补充。"
+    },
+    "es": {
+      "description": "Plataforma de firma de documentos de código abierto y alternativa a DocuSign para enviar PDF a destinatarios, recoger firmas y sellar el resultado con un certificado digital. Para equipos que quieren una infraestructura de firma transparente y autoalojable.",
+      "longDescription": "Documenso es una aplicación de firma de documentos cuyo objetivo declarado es que la capa de firma de los acuerdos comerciales sea abierta y auditable, en lugar de depender de un proveedor cerrado. El usuario sube un PDF, añade destinatarios y campos de firma o de formulario, define el orden de firma y lo envía; los destinatarios firman en el navegador y el documento final queda sellado con una firma digital y un registro de auditoría. Puede usarse como servicio alojado o autoalojarse con Docker y PostgreSQL aportando un certificado de firma propio.\n\nAdemás de documentos sueltos, admite plantillas reutilizables, equipos y organizaciones, enlaces de firma directa, notificaciones por correo y una API pública con webhooks para integrar la firma en otros productos. El stack es TypeScript con React Router, Hono, Prisma y tRPC. La mayor parte del código es AGPL-3.0, mientras que el directorio packages/ee contiene funciones empresariales con una licencia comercial aparte que exige una suscripción de pago en producción. Los mantenedores también han dejado de aceptar pull requests externas salvo de colaboradores invitados, así que la participación externa se canaliza sobre todo mediante issues.",
+      "keywords": [
+        "firma electrónica",
+        "alternativa a docusign",
+        "firma de documentos",
+        "pdf",
+        "autoalojado",
+        "typescript"
+      ],
+      "rationale": "Popular alternativa abierta a DocuSign que se solapa con DocuSeal, pero su stack TypeScript y su API pública la convierten en una buena opción adicional para integrar la firma en productos propios."
+    },
+    "de": {
+      "description": "Open-Source-Plattform für Dokumentensignaturen und DocuSign-Alternative, um PDFs an Empfänger zu senden, Unterschriften einzuholen und das Ergebnis mit einem digitalen Zertifikat zu versiegeln. Für Teams, die eine transparente, selbst hostbare Signatur-Infrastruktur wollen.",
+      "longDescription": "Documenso ist eine Anwendung für Dokumentensignaturen mit dem erklärten Ziel, die Signaturschicht geschäftlicher Vereinbarungen offen und prüfbar zu machen, statt sich auf einen geschlossenen Anbieter zu verlassen. Nutzer laden ein PDF hoch, fügen Empfänger sowie Signatur- oder Formularfelder hinzu, legen die Reihenfolge fest und versenden es; die Empfänger unterschreiben im Browser, und das fertige Dokument wird mit einer digitalen Signatur und einem Prüfprotokoll versiegelt. Documenso lässt sich als gehosteter Dienst nutzen oder mit Docker und PostgreSQL selbst betreiben, wobei man ein eigenes Signaturzertifikat bereitstellt.\n\nÜber Einzeldokumente hinaus unterstützt es wiederverwendbare Vorlagen, Teams und Organisationen, direkte Signaturlinks, E-Mail-Benachrichtigungen sowie eine öffentliche API mit Webhooks, um Signaturen in andere Produkte einzubinden. Der Stack ist TypeScript mit React Router, Hono, Prisma und tRPC. Der Großteil des Codes steht unter AGPL-3.0, das Verzeichnis packages/ee enthält jedoch Enterprise-Funktionen unter einer separaten kommerziellen Lizenz, die im Produktivbetrieb ein kostenpflichtiges Abo voraussetzt. Zudem nehmen die Maintainer derzeit keine externen Pull Requests an, außer von eingeladenen Mitwirkenden; Beteiligung von außen läuft daher vor allem über Issues.",
+      "keywords": [
+        "E-Signatur",
+        "DocuSign-Alternative",
+        "Dokumentensignatur",
+        "pdf",
+        "Self-Hosting",
+        "typescript"
+      ],
+      "rationale": "Beliebte offene DocuSign-Alternative mit Überschneidungen zu DocuSeal; dank TypeScript-Stack und öffentlicher API eine gute zusätzliche Option, um Signaturen in eigene Produkte zu integrieren."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2023-03-12",
+      "archived": false,
+      "openIssuesCount": 267,
+      "stargazersCount": 16024,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 82,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular open source DocuSign alternative that overlaps with DocuSeal, but its TypeScript stack and public API make it a good additional option for developers embedding signing into their own products."
+    },
+    "flag": "ok"
+  }
+}

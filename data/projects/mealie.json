@@ -1,0 +1,111 @@
+{
+  "name": "Mealie",
+  "slug": "mealie",
+  "description": "Self-hosted recipe manager and meal planner that imports recipes from a web page URL, organises them into cookbooks and turns weekly plans into shopping lists. For families and home cooks who want their recipe collection on their own server.",
+  "repository": "https://github.com/mealie-recipes/mealie",
+  "website": "https://mealie.io",
+  "documentation": "https://mealie.io/documentation/getting-started/introduction/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "recipe manager",
+    "meal planner",
+    "shopping list",
+    "self-hosted",
+    "cooking",
+    "recipe import"
+  ],
+  "longDescription": "Mealie is a web application for keeping a household's recipes in one place. Pasting the URL of a recipe page lets it scrape the title, ingredients, instructions, timings and image automatically, so collecting recipes from blogs and cooking sites takes seconds instead of manual copying, and family recipes can be typed in through an editor. Recipes can be tagged, categorised, rated, scaled and grouped into cookbooks.\n\nOn top of the recipe library it provides a meal planner for the coming days and shopping lists that pull in ingredients and sort them by supermarket section. Multiple users can share data within households and groups, the interface is translated into dozens of languages, and a REST API plus webhooks allow integrations such as home automation dashboards. The backend is written in Python with a Vue-based frontend, and it is usually deployed as a single Docker container backed by SQLite or PostgreSQL. It is aimed at home use; nutrition tracking and pantry inventory are basic compared with dedicated apps.",
+  "languages": [
+    "Python"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "웹 페이지 URL만으로 레시피를 가져오고, 요리책으로 정리하며, 주간 식단을 장보기 목록으로 바꿔 주는 셀프 호스팅 레시피 관리 및 식단 계획 도구입니다. 레시피 모음을 자기 서버에 두고 싶은 가족과 홈쿡을 위한 앱입니다.",
+      "longDescription": "Mealie는 집안의 레시피를 한곳에 모아 두는 웹 애플리케이션입니다. 레시피 페이지의 URL을 붙여 넣으면 제목, 재료, 조리 순서, 소요 시간, 이미지를 자동으로 가져오므로 블로그나 요리 사이트의 레시피를 일일이 옮겨 적지 않고 몇 초 만에 모을 수 있고, 집안 레시피는 편집기로 직접 입력할 수 있습니다. 레시피에는 태그와 분류, 평점을 달 수 있고 분량을 조절하거나 요리책으로 묶을 수도 있습니다.\n\n레시피 라이브러리 외에도 앞으로 며칠간의 식단을 짜는 식단 플래너와, 재료를 모아 마트 코너별로 정리해 주는 장보기 목록을 제공합니다. 여러 사용자가 가구와 그룹 단위로 데이터를 공유할 수 있고, 인터페이스는 수십 개 언어로 번역되어 있으며, REST API와 웹훅으로 홈 오토메이션 대시보드 같은 도구와 연동할 수 있습니다. 백엔드는 Python, 프런트엔드는 Vue 기반이며 보통 SQLite나 PostgreSQL을 쓰는 단일 Docker 컨테이너로 배포합니다. 가정용으로 만들어졌기 때문에 영양 정보 추적이나 식재료 재고 관리는 전용 앱에 비해 단순합니다.",
+      "keywords": [
+        "레시피 관리",
+        "식단 계획",
+        "장보기 목록",
+        "셀프 호스팅",
+        "요리",
+        "레시피 가져오기"
+      ],
+      "rationale": "가장 널리 쓰이는 셀프 호스팅 레시피 관리 도구로, 카탈로그에 비슷한 항목이 없습니다. 다만 개발자 도구보다는 가정용 앱에 가까워 대상층이 좁습니다."
+    },
+    "ja": {
+      "description": "Web ページの URL からレシピを取り込み、クックブックに整理し、週ごとの献立を買い物リストに変えるセルフホスト型のレシピ管理・献立計画アプリです。レシピのコレクションを自分のサーバーに置きたい家族や料理好き向けです。",
+      "longDescription": "Mealie は、家庭のレシピを一か所にまとめておくための Web アプリケーションです。レシピページの URL を貼り付けると、タイトル、材料、手順、調理時間、画像を自動で取り込むため、ブログや料理サイトのレシピを手で書き写さずに数秒で集められます。家庭のレシピはエディターから入力できます。レシピにはタグやカテゴリ、評価を付けられ、分量の調整やクックブックへのまとめも可能です。\n\nレシピライブラリに加えて、数日先までの献立を立てる献立プランナーと、材料を集めてスーパーの売り場ごとに並べる買い物リストを備えています。複数のユーザーが世帯やグループ単位でデータを共有でき、インターフェースは数十の言語に翻訳され、REST API と Webhook によってホームオートメーションのダッシュボードなどと連携できます。バックエンドは Python、フロントエンドは Vue ベースで、通常は SQLite または PostgreSQL を使う単一の Docker コンテナとしてデプロイします。家庭での利用を想定しているため、栄養管理や食品在庫の機能は専用アプリに比べると簡素です。",
+      "keywords": [
+        "レシピ管理",
+        "献立プランナー",
+        "買い物リスト",
+        "セルフホスト",
+        "料理",
+        "レシピ取り込み"
+      ],
+      "rationale": "最も広く使われているセルフホスト型のレシピ管理ツールで、カタログに類似の項目はありません。ただし開発者向けツールというより家庭向けアプリなので、対象は限られます。"
+    },
+    "zh-CN": {
+      "description": "一款自托管的菜谱管理与膳食规划工具，只需网页 URL 即可导入菜谱，可整理成食谱集，并把每周的餐单变成购物清单。适合希望把菜谱收藏放在自己服务器上的家庭和下厨爱好者。",
+      "longDescription": "Mealie 是一个把家里的菜谱集中管理的 Web 应用。粘贴菜谱页面的 URL，它就会自动抓取标题、食材、步骤、时长和图片，因此从博客和美食网站收集菜谱只需几秒，无需手动抄写；家传菜谱也可以通过编辑器录入。菜谱可以打标签、分类、评分、按份量缩放，并归入不同的食谱集。\n\n除了菜谱库，它还提供规划未来几天饭菜的膳食计划器，以及自动汇总食材并按超市区域排序的购物清单。多个用户可以在家庭和群组内共享数据，界面已翻译成数十种语言，REST API 和 Webhook 便于与家庭自动化面板等工具集成。后端使用 Python，前端基于 Vue，通常以单个 Docker 容器部署，并使用 SQLite 或 PostgreSQL。它面向家庭使用，营养追踪和食材库存功能与专门的应用相比较为基础。",
+      "keywords": [
+        "菜谱管理",
+        "膳食规划",
+        "购物清单",
+        "自托管",
+        "烹饪",
+        "菜谱导入"
+      ],
+      "rationale": "使用最广泛的自托管菜谱管理工具，目录中没有类似项目；不过它更偏向家庭应用而非开发者工具，受众相对较窄。"
+    },
+    "es": {
+      "description": "Gestor de recetas y planificador de comidas autoalojado que importa recetas desde la URL de una página, las organiza en recetarios y convierte el menú semanal en listas de la compra. Para familias y cocineros caseros que quieren su recetario en su propio servidor.",
+      "longDescription": "Mealie es una aplicación web para reunir en un solo lugar las recetas de un hogar. Al pegar la URL de una página de recetas extrae automáticamente el título, los ingredientes, los pasos, los tiempos y la imagen, así que recopilar recetas de blogs y webs de cocina lleva segundos en lugar de copiarlas a mano, y las recetas familiares se pueden escribir con un editor. Las recetas admiten etiquetas, categorías, valoraciones, ajuste de raciones y agrupación en recetarios.\n\nAdemás de la biblioteca de recetas, ofrece un planificador de comidas para los próximos días y listas de la compra que recogen los ingredientes y los ordenan por sección del supermercado. Varios usuarios pueden compartir datos dentro de hogares y grupos, la interfaz está traducida a decenas de idiomas y una API REST con webhooks permite integraciones como paneles de domótica. El backend está escrito en Python con un frontend basado en Vue, y suele desplegarse como un único contenedor Docker con SQLite o PostgreSQL. Está pensado para uso doméstico; el seguimiento nutricional y el inventario de despensa son básicos frente a apps especializadas.",
+      "keywords": [
+        "gestor de recetas",
+        "planificador de comidas",
+        "lista de la compra",
+        "autoalojado",
+        "cocina",
+        "importar recetas"
+      ],
+      "rationale": "El gestor de recetas autoalojado más usado, sin equivalente en el catálogo; eso sí, es más una app doméstica que una herramienta para desarrolladores, por lo que su público es más reducido."
+    },
+    "de": {
+      "description": "Selbst gehostete Rezeptverwaltung und Essensplanung, die Rezepte per URL von Webseiten importiert, in Kochbüchern ordnet und Wochenpläne in Einkaufslisten verwandelt. Für Familien und Hobbyköche, die ihre Rezeptsammlung auf dem eigenen Server haben wollen.",
+      "longDescription": "Mealie ist eine Webanwendung, die die Rezepte eines Haushalts an einem Ort bündelt. Fügt man die URL einer Rezeptseite ein, übernimmt Mealie Titel, Zutaten, Arbeitsschritte, Zeiten und Bild automatisch, sodass sich Rezepte aus Blogs und Kochportalen in Sekunden statt per Abtippen sammeln lassen; Familienrezepte gibt man über einen Editor ein. Rezepte lassen sich verschlagworten, kategorisieren, bewerten, in der Portionszahl skalieren und zu Kochbüchern zusammenfassen.\n\nNeben der Rezeptbibliothek gibt es einen Essensplaner für die kommenden Tage und Einkaufslisten, die Zutaten übernehmen und nach Supermarktbereichen sortieren. Mehrere Nutzer teilen Daten innerhalb von Haushalten und Gruppen, die Oberfläche ist in Dutzende Sprachen übersetzt, und eine REST-API mit Webhooks ermöglicht Integrationen etwa in Smart-Home-Dashboards. Das Backend ist in Python geschrieben, das Frontend basiert auf Vue; bereitgestellt wird es meist als einzelner Docker-Container mit SQLite oder PostgreSQL. Gedacht ist es für den Hausgebrauch; Nährwerterfassung und Vorratsverwaltung sind im Vergleich zu spezialisierten Apps einfach gehalten.",
+      "keywords": [
+        "Rezeptverwaltung",
+        "Essensplaner",
+        "Einkaufsliste",
+        "selbst gehostet",
+        "Kochen",
+        "Rezeptimport"
+      ],
+      "rationale": "Die meistgenutzte selbst gehostete Rezeptverwaltung ohne Gegenstück im Katalog; allerdings eher eine Haushalts-App als ein Entwicklerwerkzeug, daher mit kleinerer Zielgruppe."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-12-07",
+      "archived": false,
+      "openIssuesCount": 105,
+      "stargazersCount": 14095,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The most widely used self-hosted recipe manager, with no counterpart in the catalog; it is a household app rather than a developer tool, though, so its audience is narrower."
+    },
+    "flag": "ok"
+  }
+}

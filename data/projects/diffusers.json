@@ -1,0 +1,116 @@
+{
+  "name": "Diffusers",
+  "slug": "diffusers",
+  "description": "Hugging Face's PyTorch library of pretrained diffusion pipelines, models and schedulers for generating and editing images, video and audio, with training and memory-optimization tooling. For ML engineers and researchers working with diffusion models in code.",
+  "repository": "https://github.com/huggingface/diffusers",
+  "website": "https://huggingface.co/docs/diffusers",
+  "documentation": "https://huggingface.co/docs/diffusers",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "diffusion models",
+    "image generation",
+    "pytorch",
+    "stable diffusion",
+    "generative ai",
+    "machine learning"
+  ],
+  "longDescription": "Diffusers is the reference Python library for working with diffusion models programmatically. It packages ready-to-run pipelines that load checkpoints from the Hugging Face Hub with a single from_pretrained call, so text-to-image, image-to-image, inpainting, video and audio generation take only a few lines, while the underlying models and noise schedulers remain available as separate building blocks for anyone assembling a custom system.\n\nSchedulers are interchangeable, trading speed against output quality, and the library supports adapters such as LoRA and ControlNet, memory optimizations including half precision, offloading and quantization, and example scripts for training and fine-tuning. Modular Diffusers lets pipelines be composed from reusable blocks. It is commonly used for research prototypes, generation backends in applications and fine-tuning experiments. It is a code-first library rather than an end-user application, and running modern models still needs a capable GPU or careful use of its memory-saving options.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "diffusers"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "이미지, 영상, 오디오를 생성하고 편집하기 위한 사전 학습된 확산 파이프라인, 모델, 스케줄러를 담은 Hugging Face의 PyTorch 라이브러리로, 학습과 메모리 최적화 도구도 제공합니다. 코드로 확산 모델을 다루는 ML 엔지니어와 연구자를 위한 도구입니다.",
+      "longDescription": "Diffusers는 확산 모델을 코드로 다룰 때 기준이 되는 Python 라이브러리입니다. from_pretrained 한 번으로 Hugging Face Hub의 체크포인트를 불러오는 즉시 실행 가능한 파이프라인을 제공하므로, 텍스트-이미지, 이미지-이미지, 인페인팅, 영상과 오디오 생성을 몇 줄의 코드로 처리할 수 있습니다. 동시에 그 밑의 모델과 노이즈 스케줄러를 독립된 구성 요소로 쓸 수 있어 직접 시스템을 조립하려는 사람에게도 유용합니다.\n\n스케줄러는 서로 바꿔 끼울 수 있어 속도와 출력 품질 사이에서 균형을 고를 수 있고, LoRA와 ControlNet 같은 어댑터, 반정밀도·오프로딩·양자화 같은 메모리 최적화, 학습과 파인튜닝용 예제 스크립트를 지원합니다. Modular Diffusers를 쓰면 재사용 가능한 블록으로 파이프라인을 구성할 수 있습니다. 연구 프로토타입, 애플리케이션의 생성 백엔드, 파인튜닝 실험에 주로 쓰입니다. 최종 사용자용 애플리케이션이 아니라 코드 중심 라이브러리이며, 최신 모델을 돌리려면 여전히 성능 좋은 GPU가 필요하거나 메모리 절약 옵션을 세심하게 써야 합니다.",
+      "keywords": [
+        "확산 모델",
+        "이미지 생성",
+        "pytorch",
+        "stable diffusion",
+        "생성형 ai",
+        "머신러닝"
+      ],
+      "rationale": "Hugging Face가 만든 확산 모델용 표준 코드 라이브러리로, 카탈로그에 부족한 이미지·영상 생성 영역을 채우고 Transformers를 보완합니다."
+    },
+    "ja": {
+      "description": "画像・動画・音声の生成や編集のための学習済み拡散パイプライン、モデル、スケジューラーを集めた Hugging Face の PyTorch ライブラリで、学習やメモリ最適化のツールも備えます。コードで拡散モデルを扱う ML エンジニアや研究者向けです。",
+      "longDescription": "Diffusers は、拡散モデルをプログラムから扱うための定番の Python ライブラリです。from_pretrained を 1 回呼ぶだけで Hugging Face Hub のチェックポイントを読み込める、すぐに使えるパイプラインを提供しており、テキストからの画像生成、画像変換、インペインティング、動画や音声の生成を数行で実行できます。一方で、その下にあるモデルやノイズスケジューラーも個別の部品として使えるため、独自のシステムを組み立てたい人にも向いています。\n\nスケジューラーは差し替え可能で、速度と出力品質のバランスを選べます。LoRA や ControlNet などのアダプター、半精度・オフロード・量子化といったメモリ最適化、学習やファインチューニング用のサンプルスクリプトにも対応しています。Modular Diffusers を使えば、再利用可能なブロックからパイプラインを組み立てられます。研究のプロトタイプ、アプリケーションの生成バックエンド、ファインチューニングの実験によく使われます。エンドユーザー向けアプリではなくコード中心のライブラリであり、最新のモデルを動かすには十分な性能の GPU か、メモリ節約オプションの慎重な活用が必要です。",
+      "keywords": [
+        "拡散モデル",
+        "画像生成",
+        "pytorch",
+        "stable diffusion",
+        "生成 ai",
+        "機械学習"
+      ],
+      "rationale": "Hugging Face による拡散モデルの標準的なコードライブラリで、カタログに不足している画像・動画生成の領域を補い、Transformers を補完します。"
+    },
+    "zh-CN": {
+      "description": "Hugging Face 推出的 PyTorch 库，提供用于生成和编辑图像、视频与音频的预训练扩散流水线、模型和调度器，并附带训练和显存优化工具，适合用代码处理扩散模型的机器学习工程师和研究人员。",
+      "longDescription": "Diffusers 是以编程方式使用扩散模型的标杆 Python 库。它提供开箱即用的流水线，只需一次 from_pretrained 调用就能从 Hugging Face Hub 加载检查点，几行代码即可完成文生图、图生图、局部重绘以及视频和音频生成；同时，底层的模型和噪声调度器也可以作为独立组件使用，方便自行搭建定制系统。\n\n调度器可以互换，在速度和输出质量之间取舍。该库支持 LoRA、ControlNet 等适配器，半精度、卸载和量化等显存优化手段，以及用于训练和微调的示例脚本。Modular Diffusers 允许用可复用的模块组合流水线。它常用于研究原型、应用中的生成后端和微调实验。它是以代码为中心的库，而不是面向最终用户的应用；运行新一代模型仍然需要性能足够的 GPU，或者仔细使用其节省显存的选项。",
+      "keywords": [
+        "扩散模型",
+        "图像生成",
+        "pytorch",
+        "stable diffusion",
+        "生成式 ai",
+        "机器学习"
+      ],
+      "rationale": "Hugging Face 出品的扩散模型标准代码库，补足了目录中缺少的图像和视频生成领域，并与 Transformers 形成互补。"
+    },
+    "es": {
+      "description": "Biblioteca de PyTorch de Hugging Face con pipelines, modelos y schedulers de difusión preentrenados para generar y editar imágenes, vídeo y audio, con herramientas de entrenamiento y optimización de memoria. Para ingenieros de ML e investigadores que programan con difusión.",
+      "longDescription": "Diffusers es la biblioteca de Python de referencia para trabajar con modelos de difusión desde código. Ofrece pipelines listos para usar que cargan checkpoints del Hugging Face Hub con una sola llamada a from_pretrained, de modo que texto a imagen, imagen a imagen, inpainting y generación de vídeo y audio se resuelven en unas pocas líneas, mientras que los modelos y schedulers de ruido subyacentes siguen disponibles como piezas independientes para quien quiera montar un sistema a medida.\n\nLos schedulers son intercambiables y permiten equilibrar velocidad y calidad, y la biblioteca admite adaptadores como LoRA y ControlNet, optimizaciones de memoria como media precisión, offloading y cuantización, y scripts de ejemplo para entrenamiento y ajuste fino. Modular Diffusers permite componer pipelines a partir de bloques reutilizables. Se usa a menudo en prototipos de investigación, backends de generación de aplicaciones y experimentos de ajuste fino. Es una biblioteca para programar, no una aplicación para usuarios finales, y los modelos actuales siguen necesitando una GPU capaz o un uso cuidadoso de sus opciones de ahorro de memoria.",
+      "keywords": [
+        "modelos de difusión",
+        "generación de imágenes",
+        "pytorch",
+        "stable diffusion",
+        "ia generativa",
+        "aprendizaje automático"
+      ],
+      "rationale": "La biblioteca estándar de Hugging Face para modelos de difusión en código; aporta al catálogo la generación de imagen y vídeo que le faltaba y complementa a Transformers."
+    },
+    "de": {
+      "description": "PyTorch-Bibliothek von Hugging Face mit vortrainierten Diffusions-Pipelines, Modellen und Schedulern zum Erzeugen und Bearbeiten von Bildern, Video und Audio, samt Werkzeugen für Training und Speicheroptimierung. Für ML-Ingenieure und Forschende mit Diffusionsmodellen.",
+      "longDescription": "Diffusers ist die maßgebliche Python-Bibliothek, um Diffusionsmodelle programmatisch zu nutzen. Sie bietet sofort lauffähige Pipelines, die Checkpoints mit einem einzigen from_pretrained-Aufruf vom Hugging Face Hub laden, sodass Text-zu-Bild, Bild-zu-Bild, Inpainting sowie Video- und Audiogenerierung nur wenige Zeilen erfordern. Die zugrunde liegenden Modelle und Noise-Scheduler bleiben zugleich als einzelne Bausteine verfügbar, wenn man ein eigenes System zusammensetzen will.\n\nScheduler sind austauschbar und erlauben einen Abgleich zwischen Geschwindigkeit und Ausgabequalität; dazu kommen Adapter wie LoRA und ControlNet, Speicheroptimierungen wie halbe Genauigkeit, Offloading und Quantisierung sowie Beispielskripte für Training und Feinabstimmung. Mit Modular Diffusers lassen sich Pipelines aus wiederverwendbaren Blöcken zusammensetzen. Typische Einsätze sind Forschungsprototypen, Generierungs-Backends in Anwendungen und Fine-Tuning-Experimente. Es ist eine Bibliothek für Code, keine Endanwender-Anwendung, und aktuelle Modelle brauchen weiterhin eine leistungsfähige GPU oder einen umsichtigen Einsatz der Speicherspar-Optionen.",
+      "keywords": [
+        "Diffusionsmodelle",
+        "Bildgenerierung",
+        "pytorch",
+        "stable diffusion",
+        "generative KI",
+        "maschinelles Lernen"
+      ],
+      "rationale": "Die Standardbibliothek von Hugging Face für Diffusionsmodelle im Code; ergänzt den Katalog um die bisher fehlende Bild- und Videogenerierung und passt zu Transformers."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-05-30",
+      "archived": false,
+      "openIssuesCount": 1699,
+      "stargazersCount": 35049,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The standard code-level library for diffusion models from Hugging Face; adds image and video generation coverage the catalog otherwise lacks and complements Transformers."
+    },
+    "flag": "ok"
+  }
+}

@@ -18,8 +18,8 @@ Search "authentication", "chat", "CMS", "vector database" or "web scraping" and 
 list of open source projects that solve that problem — with enough information (license,
 language, links) to quickly evaluate them.
 
-The catalog lists **340+ curated projects** across 21 categories, plus **450+ agent skills**
-from 18 skill packs you can mix into one install command.
+The catalog lists **500+ curated projects** across 22 categories, plus **600+ agent skills**
+from 25 skill packs you can mix into one install command.
 
 FindOpenSource is a fully static, community-maintained directory. There is no login, no
 database, and no backend service. Every project is a plain JSON file, reviewed and merged
@@ -45,14 +45,14 @@ through GitHub pull requests.
 - **Catalog Value ratings** — every project carries a 0–5 rating with a written rationale for why
   it's worth including, plus maturity/governance tags. See
   [`docs/project-evaluation.md`](docs/project-evaluation.md).
-- **Agent skill builder** — pick skills from 18 packs (Anthropic, Vercel, Superpowers, ...),
+- **Agent skill builder** — pick skills from 25 packs (Anthropic, Vercel, Superpowers, ...),
   pick your agent (Claude Code, Codex, Cursor, ...) and copy one install command or a prompt.
   Selections are shareable links (`/en/skills?skills=superpowers/brainstorming`).
 - **Skill pack guides** — one page per pack: who it's for, which skills to start with, what to
   check before installing, and every skill it ships (`/en/skills/superpowers`).
 - **Developer setups** — whole Claude Code setups that well-known developers open-sourced, each
   with its own official installer (`/en/setups`).
-- **Category browsing** — 21 curated categories from AI and AI agents to DevOps.
+- **Category browsing** — 22 curated categories from AI and AI agents to DevOps.
 - **Static & fast** — built with the Next.js App Router; every localized project, category and
   comparison page is statically generated at build time.
 - **SEO-friendly** — locale-aware metadata, OpenGraph, hreflang alternates, JSON-LD, sitemap and
@@ -148,7 +148,7 @@ existing one) — no changes to the search algorithm itself are needed.
    BCP 47 tag, OpenGraph locale).
 2. Add a new dictionary file in `lib/i18n/dictionaries/` implementing the `Dictionary` interface
    (TypeScript will flag any missing key) and register it in `get-dictionary.ts`.
-3. Add category translations for all 21 slugs inside the new dictionary's `categories` field.
+3. Add category translations for all 22 slugs inside the new dictionary's `categories` field.
 4. Optionally add synonyms for the new locale to `keyword-taxonomy.ts`.
 5. Run `npm run build` — the new locale's static routes are generated automatically from
    `locales`, `data/projects/`, and `data/categories.json`; nothing else needs to change.

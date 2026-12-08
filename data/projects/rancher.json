@@ -1,0 +1,111 @@
+{
+  "name": "Rancher",
+  "slug": "rancher",
+  "description": "Kubernetes management platform for provisioning, importing and operating many clusters across clouds, data centers and the edge from one interface, with centralized authentication and access control. For platform teams running Kubernetes at organizational scale.",
+  "repository": "https://github.com/rancher/rancher",
+  "website": "https://www.rancher.com",
+  "documentation": "https://ranchermanager.docs.rancher.com/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "kubernetes",
+    "multi-cluster management",
+    "container management",
+    "rbac",
+    "gitops",
+    "platform engineering"
+  ],
+  "longDescription": "Rancher is an open source container management platform from SUSE that sits above individual Kubernetes clusters. It can create clusters with its own RKE2 and K3s distributions, provision hosted clusters such as Amazon EKS, Azure AKS and Google GKE, or import any existing conformant cluster, and then manage all of them from a single web UI and API. Centralizing authentication against providers like Active Directory, LDAP, SAML or GitHub, together with role-based access control across clusters and projects, is a main reason organizations adopt it.\n\nIts features include cluster lifecycle operations such as upgrades and node pool management, an app catalog built on Helm charts, Fleet for GitOps-style deployment to large numbers of clusters, and integrations for monitoring, logging, backup and CIS security scanning. Rancher itself is installed with Helm onto a Kubernetes cluster, or run as a single Docker container for evaluation. It suits enterprises and platform teams managing several clusters; for a single small cluster it adds considerable components and operational overhead, and commercial support is sold by SUSE as Rancher Prime.",
+  "languages": [
+    "Go"
+  ],
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "여러 클라우드, 데이터센터, 엣지에 걸친 다수의 클러스터를 하나의 화면에서 생성, 가져오기, 운영할 수 있고 인증과 접근 제어를 중앙화하는 Kubernetes 관리 플랫폼입니다. 조직 규모로 Kubernetes를 운영하는 플랫폼 팀을 위한 도구입니다.",
+      "longDescription": "Rancher는 SUSE가 만든 오픈소스 컨테이너 관리 플랫폼으로, 개별 Kubernetes 클러스터 위에서 동작합니다. 자체 배포판인 RKE2와 K3s로 클러스터를 만들거나, Amazon EKS, Azure AKS, Google GKE 같은 관리형 클러스터를 프로비저닝하거나, 이미 있는 적합성 인증 클러스터를 가져온 뒤 하나의 웹 UI와 API로 모두 관리할 수 있습니다. Active Directory, LDAP, SAML, GitHub 같은 인증 공급자를 중앙에서 연동하고 클러스터와 프로젝트 전반에 역할 기반 접근 제어를 적용할 수 있다는 점이 조직들이 Rancher를 도입하는 주된 이유입니다.\n\n업그레이드와 노드 풀 관리 같은 클러스터 수명 주기 작업, Helm 차트 기반 앱 카탈로그, 대량의 클러스터에 GitOps 방식으로 배포하는 Fleet, 그리고 모니터링, 로깅, 백업, CIS 보안 점검 연동 기능을 제공합니다. Rancher 자체는 Helm으로 Kubernetes 클러스터에 설치하거나, 평가용으로 단일 Docker 컨테이너로 실행합니다. 여러 클러스터를 관리하는 기업과 플랫폼 팀에 적합하며, 작은 클러스터 하나에는 구성 요소와 운영 부담이 상당히 늘어납니다. 상용 지원은 SUSE가 Rancher Prime으로 판매합니다.",
+      "keywords": [
+        "kubernetes",
+        "멀티 클러스터 관리",
+        "컨테이너 관리",
+        "rbac",
+        "gitops",
+        "플랫폼 엔지니어링"
+      ],
+      "rationale": "자리 잡은 멀티 클러스터 Kubernetes 관리 플랫폼입니다. 컨테이너 관리라는 점에서 Portainer와 겹치지만, 엔터프라이즈 규모의 클러스터 군을 대상으로 합니다."
+    },
+    "ja": {
+      "description": "複数のクラウド、データセンター、エッジにまたがる多数のクラスターを、ひとつの画面から作成、インポート、運用できる Kubernetes 管理プラットフォームで、認証とアクセス制御も一元化します。組織規模で Kubernetes を運用するプラットフォームチーム向けです。",
+      "longDescription": "Rancher は SUSE が開発するオープンソースのコンテナ管理プラットフォームで、個々の Kubernetes クラスターの上位に位置します。独自のディストリビューションである RKE2 や K3s でクラスターを作成したり、Amazon EKS、Azure AKS、Google GKE などのマネージドクラスターをプロビジョニングしたり、既存の準拠クラスターをインポートしたりしたうえで、すべてをひとつの Web UI と API から管理できます。Active Directory、LDAP、SAML、GitHub などの認証プロバイダーを一元的に連携し、クラスターやプロジェクトをまたいでロールベースのアクセス制御を適用できることが、組織が導入する大きな理由です。\n\nアップグレードやノードプール管理といったクラスターのライフサイクル操作、Helm チャートを基にしたアプリカタログ、大量のクラスターへ GitOps 方式でデプロイする Fleet、さらに監視、ロギング、バックアップ、CIS セキュリティスキャンとの連携を備えています。Rancher 自体は Helm で Kubernetes クラスターにインストールするか、評価用に単一の Docker コンテナとして動かします。複数のクラスターを管理する企業やプラットフォームチームに向いており、小さなクラスターひとつに対してはコンポーネントと運用負荷がかなり増えます。商用サポートは SUSE が Rancher Prime として提供しています。",
+      "keywords": [
+        "kubernetes",
+        "マルチクラスター管理",
+        "コンテナ管理",
+        "rbac",
+        "gitops",
+        "プラットフォームエンジニアリング"
+      ],
+      "rationale": "定評のあるマルチクラスター対応の Kubernetes 管理プラットフォームです。コンテナ管理という点で Portainer と重なりますが、エンタープライズ規模のクラスター群を対象にしています。"
+    },
+    "zh-CN": {
+      "description": "Kubernetes 管理平台，可在一个界面中创建、导入和运维横跨多云、数据中心和边缘的大量集群，并集中管理身份认证与访问控制。适合在组织规模上运行 Kubernetes 的平台团队。",
+      "longDescription": "Rancher 是 SUSE 推出的开源容器管理平台，位于各个 Kubernetes 集群之上。它可以用自家的 RKE2 和 K3s 发行版创建集群，也可以创建 Amazon EKS、Azure AKS、Google GKE 等托管集群，或导入任何现有的合规集群，然后通过统一的 Web 界面和 API 管理所有集群。集中对接 Active Directory、LDAP、SAML、GitHub 等身份提供方，并在集群和项目间实施基于角色的访问控制，是各组织采用它的主要原因。\n\n它的功能包括升级、节点池管理等集群生命周期操作，基于 Helm Chart 的应用目录，可向大量集群以 GitOps 方式部署的 Fleet，以及与监控、日志、备份和 CIS 安全扫描的集成。Rancher 本身通过 Helm 安装到某个 Kubernetes 集群上，也可以为评估而以单个 Docker 容器运行。它适合管理多个集群的企业和平台团队；对于单个小集群而言，会带来相当多的组件和运维负担。商业支持由 SUSE 以 Rancher Prime 的形式提供。",
+      "keywords": [
+        "kubernetes",
+        "多集群管理",
+        "容器管理",
+        "rbac",
+        "gitops",
+        "平台工程"
+      ],
+      "rationale": "成熟的多集群 Kubernetes 管理平台；在容器管理方面与 Portainer 有所重叠，但面向的是企业级规模的集群群组。"
+    },
+    "es": {
+      "description": "Plataforma de gestión de Kubernetes para aprovisionar, importar y operar muchos clústeres en nubes, centros de datos y el edge desde una sola interfaz, con autenticación y control de acceso centralizados. Para equipos de plataforma que ejecutan Kubernetes a escala.",
+      "longDescription": "Rancher es una plataforma de gestión de contenedores de código abierto de SUSE que se sitúa por encima de cada clúster de Kubernetes. Puede crear clústeres con sus propias distribuciones RKE2 y K3s, aprovisionar clústeres gestionados como Amazon EKS, Azure AKS y Google GKE o importar cualquier clúster conforme existente, y después administrarlos todos desde una única interfaz web y una API. Centralizar la autenticación con proveedores como Active Directory, LDAP, SAML o GitHub, junto con el control de acceso basado en roles entre clústeres y proyectos, es una de las principales razones por las que las organizaciones lo adoptan.\n\nEntre sus funciones están las operaciones del ciclo de vida del clúster, como actualizaciones y gestión de grupos de nodos, un catálogo de aplicaciones basado en charts de Helm, Fleet para desplegar al estilo GitOps en gran número de clústeres e integraciones de monitorización, logs, copias de seguridad y análisis de seguridad CIS. El propio Rancher se instala con Helm en un clúster de Kubernetes o se ejecuta como un único contenedor Docker para evaluarlo. Encaja con empresas y equipos de plataforma que gestionan varios clústeres; para un solo clúster pequeño añade bastantes componentes y carga operativa, y SUSE vende el soporte comercial como Rancher Prime.",
+      "keywords": [
+        "kubernetes",
+        "gestión multiclúster",
+        "gestión de contenedores",
+        "rbac",
+        "gitops",
+        "ingeniería de plataformas"
+      ],
+      "rationale": "Plataforma consolidada de gestión multiclúster de Kubernetes; se solapa con Portainer en la gestión de contenedores, pero está orientada a flotas de clústeres a escala empresarial."
+    },
+    "de": {
+      "description": "Kubernetes-Management-Plattform, mit der sich viele Cluster über Clouds, Rechenzentren und Edge hinweg aus einer Oberfläche anlegen, importieren und betreiben lassen, mit zentraler Authentifizierung und Zugriffskontrolle. Für Plattformteams mit Kubernetes im großen Stil.",
+      "longDescription": "Rancher ist eine Open-Source-Plattform für Container-Management von SUSE, die oberhalb einzelner Kubernetes-Cluster angesiedelt ist. Sie kann Cluster mit den eigenen Distributionen RKE2 und K3s erstellen, gehostete Cluster wie Amazon EKS, Azure AKS und Google GKE bereitstellen oder beliebige bestehende konforme Cluster importieren und alle anschließend über eine einzige Weboberfläche und API verwalten. Die zentrale Anbindung von Identitätsanbietern wie Active Directory, LDAP, SAML oder GitHub zusammen mit rollenbasierter Zugriffskontrolle über Cluster und Projekte hinweg ist ein Hauptgrund, warum Organisationen Rancher einsetzen.\n\nZu den Funktionen gehören Lebenszyklus-Operationen wie Upgrades und Node-Pool-Verwaltung, ein App-Katalog auf Basis von Helm-Charts, Fleet für GitOps-artige Deployments auf sehr viele Cluster sowie Integrationen für Monitoring, Logging, Backup und CIS-Sicherheitsscans. Rancher selbst wird per Helm auf einem Kubernetes-Cluster installiert oder zum Ausprobieren als einzelner Docker-Container gestartet. Es eignet sich für Unternehmen und Plattformteams mit mehreren Clustern; für einen einzelnen kleinen Cluster bringt es viele Komponenten und Betriebsaufwand mit, und kommerziellen Support verkauft SUSE als Rancher Prime.",
+      "keywords": [
+        "kubernetes",
+        "Multi-Cluster-Management",
+        "Container-Management",
+        "rbac",
+        "gitops",
+        "Platform Engineering"
+      ],
+      "rationale": "Etablierte Plattform für das Management mehrerer Kubernetes-Cluster; überschneidet sich beim Container-Management mit Portainer, zielt aber auf Cluster-Flotten im Unternehmensmaßstab."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2014-11-07",
+      "archived": false,
+      "openIssuesCount": 3415,
+      "stargazersCount": 26115,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Established multi-cluster Kubernetes management platform; overlaps Portainer's container-management niche but targets enterprise-scale fleets of clusters."
+    },
+    "flag": "ok"
+  }
+}

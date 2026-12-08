@@ -1,0 +1,111 @@
+{
+  "name": "Helix",
+  "slug": "helix",
+  "description": "Modal terminal text editor written in Rust, inspired by Kakoune and Neovim, with multiple selections, tree-sitter syntax awareness and built-in language server support. For developers who want a capable keyboard-driven editor without assembling plugins.",
+  "repository": "https://github.com/helix-editor/helix",
+  "website": "https://helix-editor.com",
+  "documentation": "https://docs.helix-editor.com/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "text editor",
+    "modal editing",
+    "terminal",
+    "tree-sitter",
+    "language server",
+    "rust"
+  ],
+  "longDescription": "Helix is a modal text editor that runs in the terminal and borrows its editing model from Kakoune rather than Vim: you select first and then act, so the effect of a command is visible before it is applied. Multiple selections are a core feature rather than an add-on, which makes many repetitive edits possible without macros. The editor's main pitch is that it works well immediately, without the plugin hunting and configuration that Vim and Neovim setups often involve.\n\nOut of the box it includes tree-sitter based highlighting, indentation and syntax-aware selection and navigation, Language Server Protocol support for completion, diagnostics, go-to-definition and code actions, fuzzy pickers for files, symbols and buffers, project-wide search and a large set of themes, all configured through TOML. The trade-offs are real: its keybindings are not Vim-compatible, there is no stable plugin system yet, and a few language features depend on query files that are still incomplete for some languages.",
+  "languages": [
+    "Rust"
+  ],
+  "license": "MPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Kakoune과 Neovim에서 영감을 받아 Rust로 작성된 터미널용 모달 텍스트 에디터로, 다중 선택, tree-sitter 기반 문법 인식, 내장 언어 서버 지원을 갖췄습니다. 플러그인을 일일이 조립하지 않고도 쓸 만한 키보드 중심 에디터를 원하는 개발자를 위한 도구입니다.",
+      "longDescription": "Helix는 터미널에서 동작하는 모달 텍스트 에디터로, 편집 모델을 Vim이 아닌 Kakoune에서 가져왔습니다. 먼저 선택하고 그다음 동작을 실행하는 방식이라 명령이 적용되기 전에 그 결과를 눈으로 확인할 수 있습니다. 다중 선택은 덧붙인 기능이 아니라 핵심 기능이어서 매크로 없이도 반복적인 편집을 많이 처리할 수 있습니다. 가장 큰 장점은 Vim이나 Neovim 환경에서 흔히 필요한 플러그인 탐색과 설정 없이도 바로 잘 동작한다는 점입니다.\n\n기본으로 tree-sitter 기반 구문 강조와 들여쓰기, 문법을 인식하는 선택과 이동, 자동 완성, 진단, 정의로 이동, 코드 액션을 위한 Language Server Protocol 지원, 파일·심볼·버퍼용 퍼지 선택기, 프로젝트 전체 검색, 다양한 테마를 갖추고 있으며 모두 TOML로 설정합니다. 분명한 한계도 있습니다. 단축키는 Vim과 호환되지 않고, 아직 안정적인 플러그인 시스템이 없으며, 일부 언어 기능은 언어에 따라 아직 완성되지 않은 쿼리 파일에 의존합니다.",
+      "keywords": [
+        "텍스트 에디터",
+        "모달 편집",
+        "터미널",
+        "tree-sitter",
+        "언어 서버",
+        "rust"
+      ],
+      "rationale": "설정 없이 바로 쓰기 좋은 인기 모달 에디터로 분명한 대안이 되지만, 카탈로그에 이미 있는 Neovim과 쓰임새가 상당 부분 겹칩니다."
+    },
+    "ja": {
+      "description": "Kakoune と Neovim に影響を受け、Rust で書かれたターミナル向けのモーダルテキストエディタで、複数選択、tree-sitter による構文認識、言語サーバーの組み込みサポートを備えます。プラグインを組み合わせずに実用的なキーボード中心のエディタを使いたい開発者向けです。",
+      "longDescription": "Helix はターミナルで動くモーダルテキストエディタで、編集モデルを Vim ではなく Kakoune から取り入れています。先に選択してから操作するため、コマンドを適用する前にその影響を目で確認できます。複数選択は後付けではなく中核機能なので、多くの繰り返し編集をマクロなしでこなせます。最大の売りは、Vim や Neovim の環境でよくあるプラグイン探しや設定作業なしに、すぐ快適に使えることです。\n\ntree-sitter による構文ハイライト、インデント、構文を理解した選択と移動、補完・診断・定義へのジャンプ・コードアクションのための Language Server Protocol 対応、ファイル・シンボル・バッファのファジーピッカー、プロジェクト全体の検索、豊富なテーマを標準で備え、設定はすべて TOML で行います。トレードオフもはっきりしています。キー操作は Vim 互換ではなく、安定したプラグインシステムはまだなく、一部の言語機能は言語によっては未完成のクエリファイルに依存しています。",
+      "keywords": [
+        "テキストエディタ",
+        "モーダル編集",
+        "ターミナル",
+        "tree-sitter",
+        "言語サーバー",
+        "rust"
+      ],
+      "rationale": "設定なしですぐ使える人気のモーダルエディタで明確な選択肢になりますが、カタログに既にある Neovim と用途がかなり重なります。"
+    },
+    "zh-CN": {
+      "description": "受 Kakoune 和 Neovim 启发、用 Rust 编写的终端模态文本编辑器，支持多重选区、基于 tree-sitter 的语法感知和内置语言服务器。适合想要一个无需拼装插件就足够好用的键盘驱动编辑器的开发者。",
+      "longDescription": "Helix 是一款运行在终端中的模态文本编辑器，它的编辑模型借鉴自 Kakoune 而不是 Vim：先选择、再操作，因此在命令生效之前就能看到它将影响的范围。多重选区是核心功能而非附加功能，很多重复性的编辑无需宏就能完成。它最大的卖点是开箱即用，不需要像 Vim 和 Neovim 那样经常要四处寻找插件、反复配置。\n\n它默认提供基于 tree-sitter 的语法高亮、缩进以及语法感知的选择与跳转，支持 Language Server Protocol 以实现补全、诊断、跳转到定义和代码操作，还有文件、符号和缓冲区的模糊选择器、项目级搜索和大量主题，全部通过 TOML 配置。它的取舍也很明显：快捷键与 Vim 不兼容，目前还没有稳定的插件系统，部分语言功能依赖的查询文件对某些语言来说仍不完整。",
+      "keywords": [
+        "文本编辑器",
+        "模态编辑",
+        "终端",
+        "tree-sitter",
+        "语言服务器",
+        "rust"
+      ],
+      "rationale": "开箱即用的热门模态编辑器，是一个明确的替代选择，但与目录中已有的 Neovim 在用途上有相当多的重叠。"
+    },
+    "es": {
+      "description": "Editor de texto modal para terminal escrito en Rust e inspirado en Kakoune y Neovim, con selecciones múltiples, reconocimiento de sintaxis con tree-sitter y soporte integrado para servidores de lenguaje. Para quien quiere un editor de teclado completo sin montar plugins.",
+      "longDescription": "Helix es un editor de texto modal que se ejecuta en la terminal y toma su modelo de edición de Kakoune en lugar de Vim: primero se selecciona y después se actúa, así que el efecto de un comando se ve antes de aplicarlo. Las selecciones múltiples son una función central y no un añadido, lo que permite muchas ediciones repetitivas sin macros. Su principal argumento es que funciona bien desde el primer momento, sin la búsqueda de plugins y la configuración que suelen requerir Vim y Neovim.\n\nDe serie incluye resaltado, sangrado y selección y navegación conscientes de la sintaxis basados en tree-sitter, soporte del Language Server Protocol para autocompletado, diagnósticos, ir a la definición y acciones de código, selectores difusos de archivos, símbolos y buffers, búsqueda en todo el proyecto y muchos temas, todo configurado con TOML. Las contrapartidas son reales: sus atajos no son compatibles con Vim, todavía no hay un sistema de plugins estable y algunas funciones dependen de archivos de consultas que aún están incompletos para ciertos lenguajes.",
+      "keywords": [
+        "editor de texto",
+        "edición modal",
+        "terminal",
+        "tree-sitter",
+        "servidor de lenguaje",
+        "rust"
+      ],
+      "rationale": "Editor modal popular que funciona bien sin configurar nada y es una alternativa clara, aunque se solapa bastante con Neovim, que ya está en el catálogo."
+    },
+    "de": {
+      "description": "Modaler Texteditor fürs Terminal in Rust, inspiriert von Kakoune und Neovim, mit Mehrfachauswahl, Syntaxverständnis über tree-sitter und eingebauter Language-Server-Unterstützung. Für Entwickler, die einen leistungsfähigen Tastatureditor ohne Plugin-Bastelei wollen.",
+      "longDescription": "Helix ist ein modaler Texteditor für das Terminal, der sein Bearbeitungsmodell von Kakoune statt von Vim übernimmt: Erst wird ausgewählt, dann gehandelt, sodass die Wirkung eines Befehls sichtbar ist, bevor er ausgeführt wird. Mehrfachauswahlen sind eine Kernfunktion und kein Zusatz, wodurch sich viele wiederkehrende Änderungen ohne Makros erledigen lassen. Das wichtigste Argument ist, dass er sofort gut funktioniert, ohne die Plugin-Suche und Konfiguration, die Vim- und Neovim-Setups oft mit sich bringen.\n\nVon Haus aus bietet er tree-sitter-basiertes Highlighting, Einrückung sowie syntaxbewusstes Auswählen und Navigieren, Unterstützung des Language Server Protocol für Vervollständigung, Diagnosen, Sprung zur Definition und Code-Actions, Fuzzy-Picker für Dateien, Symbole und Buffer, projektweite Suche und viele Themes; konfiguriert wird alles per TOML. Die Kompromisse sind real: Die Tastenbelegung ist nicht Vim-kompatibel, ein stabiles Pluginsystem gibt es noch nicht, und manche Sprachfunktionen hängen von Query-Dateien ab, die für einige Sprachen noch unvollständig sind.",
+      "keywords": [
+        "Texteditor",
+        "modales Editieren",
+        "Terminal",
+        "tree-sitter",
+        "Language Server",
+        "rust"
+      ],
+      "rationale": "Beliebter modaler Editor, der ohne Konfiguration gut funktioniert und eine klare Alternative ist, sich aber deutlich mit dem bereits katalogisierten Neovim überschneidet."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-30",
+      "repoCreatedAt": "2020-06-01",
+      "archived": false,
+      "openIssuesCount": 1790,
+      "stargazersCount": 47307,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular modal editor that works well with no configuration and is a clear alternative, but it overlaps substantially with Neovim, which is already in the catalog."
+    },
+    "flag": "ok"
+  }
+}

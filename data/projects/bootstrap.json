@@ -1,0 +1,117 @@
+{
+  "name": "Bootstrap",
+  "slug": "bootstrap",
+  "description": "Widely used HTML, CSS and JavaScript framework for building responsive, mobile-first websites, with a grid system, ready-made components and Sass-based theming. For developers who want consistent layouts and UI components without designing everything from scratch.",
+  "repository": "https://github.com/twbs/bootstrap",
+  "website": "https://getbootstrap.com",
+  "documentation": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "css framework",
+    "responsive design",
+    "sass",
+    "ui components",
+    "grid system",
+    "mobile first"
+  ],
+  "longDescription": "Bootstrap is one of the most widely used front-end toolkits on the web. It provides a flexbox-based responsive grid, a large set of utility classes, and styled components such as navbars, modals, dropdowns, cards, forms, alerts and carousels that work by adding class names to plain HTML. Interactive components run on a small vanilla JavaScript bundle, with no jQuery dependency since version 5, and the whole system can be themed through Sass variables and maps as well as CSS custom properties, including built-in color modes for dark themes.\n\nIt suits admin dashboards, internal tools, prototypes and marketing sites where a consistent look and fast delivery matter more than a bespoke visual identity, and it works with any back end or framework. Its documentation is extensive and familiar to most web developers. The trade-offs are a recognizable default look and heavier CSS than utility-first or headless approaches unless unused Sass modules are trimmed, and using its JavaScript inside component frameworks often relies on third-party wrappers.",
+  "languages": [
+    "JavaScript",
+    "SCSS"
+  ],
+  "packages": {
+    "npm": [
+      "bootstrap"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "그리드 시스템, 기성 컴포넌트, Sass 기반 테마 기능을 갖추고 반응형·모바일 우선 웹사이트를 만드는 널리 쓰이는 HTML, CSS, JavaScript 프레임워크입니다. 모든 것을 처음부터 디자인하지 않고도 일관된 레이아웃과 UI 컴포넌트를 원하는 개발자를 위한 도구입니다.",
+      "longDescription": "Bootstrap은 웹에서 가장 널리 쓰이는 프런트엔드 툴킷 중 하나입니다. Flexbox 기반의 반응형 그리드, 방대한 유틸리티 클래스, 그리고 내비게이션 바, 모달, 드롭다운, 카드, 폼, 알림, 캐러셀처럼 일반 HTML에 클래스 이름만 붙이면 동작하는 스타일 컴포넌트를 제공합니다. 인터랙티브 컴포넌트는 작은 순수 JavaScript 번들로 동작하며 버전 5부터는 jQuery에 의존하지 않습니다. 전체 시스템은 Sass 변수와 맵, CSS 사용자 정의 속성으로 테마를 바꿀 수 있고 다크 테마를 위한 컬러 모드도 내장되어 있습니다.\n\n독자적인 시각 정체성보다 일관된 모습과 빠른 개발이 중요한 관리자 대시보드, 사내 도구, 프로토타입, 마케팅 사이트에 잘 맞으며, 어떤 백엔드나 프레임워크와도 함께 쓸 수 있습니다. 문서가 방대하고 대부분의 웹 개발자에게 익숙합니다. 반면 기본 디자인이 쉽게 알아볼 수 있을 만큼 정형화되어 있고, 쓰지 않는 Sass 모듈을 덜어내지 않으면 유틸리티 우선이나 헤드리스 방식보다 CSS가 무거우며, 컴포넌트 프레임워크 안에서 JavaScript를 쓰려면 서드파티 래퍼에 기대는 경우가 많습니다.",
+      "keywords": [
+        "css 프레임워크",
+        "반응형 디자인",
+        "sass",
+        "ui 컴포넌트",
+        "그리드 시스템",
+        "모바일 우선"
+      ],
+      "rationale": "가장 고전적이면서 가장 널리 배포된 CSS 컴포넌트 프레임워크로, 기성 컴포넌트 중심 접근법으로 Tailwind CSS를 보완하며 ui 카테고리를 대표하는 선택지입니다."
+    },
+    "ja": {
+      "description": "グリッドシステム、既製コンポーネント、Sass ベースのテーマ機能を備え、レスポンシブでモバイルファーストな Web サイトを作るための広く使われている HTML・CSS・JavaScript フレームワークです。すべてをゼロからデザインせずに一貫したレイアウトと UI を求める開発者向けです。",
+      "longDescription": "Bootstrap は Web で最も広く使われているフロントエンドツールキットのひとつです。Flexbox ベースのレスポンシブグリッド、豊富なユーティリティクラス、そしてナビゲーションバー、モーダル、ドロップダウン、カード、フォーム、アラート、カルーセルなど、素の HTML にクラス名を付けるだけで使えるスタイル付きコンポーネントを提供します。インタラクティブなコンポーネントは小さな素の JavaScript バンドルで動き、バージョン 5 以降は jQuery に依存しません。システム全体は Sass の変数とマップ、CSS カスタムプロパティでテーマを変えられ、ダークテーマ向けのカラーモードも組み込まれています。\n\n独自のビジュアルよりも一貫した見た目と素早い開発が重視される管理画面、社内ツール、プロトタイプ、マーケティングサイトに向いており、どのバックエンドやフレームワークとも組み合わせられます。ドキュメントは充実しており、多くの Web 開発者にとってなじみがあります。一方で、デフォルトの見た目が一目でそれとわかるほど定番化していること、使わない Sass モジュールを削らなければユーティリティファーストやヘッドレスな手法より CSS が重くなること、コンポーネントフレームワーク内で JavaScript を使うにはサードパーティのラッパーに頼ることが多い点がトレードオフです。",
+      "keywords": [
+        "css フレームワーク",
+        "レスポンシブデザイン",
+        "sass",
+        "ui コンポーネント",
+        "グリッドシステム",
+        "モバイルファースト"
+      ],
+      "rationale": "最も古典的で、最も広く使われている CSS コンポーネントフレームワークです。既製コンポーネント型のアプローチで Tailwind CSS を補完し、ui カテゴリを代表する選択肢になります。"
+    },
+    "zh-CN": {
+      "description": "一个广泛使用的 HTML、CSS 和 JavaScript 框架，用于构建响应式、移动优先的网站，提供栅格系统、现成组件和基于 Sass 的主题定制。适合希望获得一致布局和 UI 组件、又不想一切从零设计的开发者。",
+      "longDescription": "Bootstrap 是 Web 上使用最广泛的前端工具包之一。它提供基于 Flexbox 的响应式栅格、大量工具类，以及导航栏、模态框、下拉菜单、卡片、表单、警告框、轮播等样式组件，只需给普通 HTML 加上类名即可使用。交互组件由一个小巧的原生 JavaScript 包驱动，自第 5 版起不再依赖 jQuery；整个系统可以通过 Sass 变量和映射以及 CSS 自定义属性进行主题定制，并内置了支持深色主题的颜色模式。\n\n它适合管理后台、内部工具、原型和营销网站这类更看重统一外观和快速交付、而非独特视觉风格的场景，并且可以与任何后端或框架搭配。它的文档详尽，大多数 Web 开发者都很熟悉。代价是默认外观辨识度过高；若不裁剪未使用的 Sass 模块，CSS 体积会比实用优先或无头方案更大；在组件化框架中使用其 JavaScript 时，往往需要依赖第三方封装。",
+      "keywords": [
+        "css 框架",
+        "响应式设计",
+        "sass",
+        "ui 组件",
+        "栅格系统",
+        "移动优先"
+      ],
+      "rationale": "最经典、部署最广的 CSS 组件框架；以现成组件的方式与 Tailwind CSS 形成互补，是 ui 分类的代表性选择。"
+    },
+    "es": {
+      "description": "Framework HTML, CSS y JavaScript muy extendido para crear sitios web responsive y mobile-first, con sistema de rejilla, componentes listos para usar y temas basados en Sass. Para quienes quieren layouts y componentes de UI coherentes sin diseñarlo todo desde cero.",
+      "longDescription": "Bootstrap es uno de los kits de herramientas front-end más usados de la web. Ofrece una rejilla responsive basada en flexbox, un gran conjunto de clases utilitarias y componentes con estilo como barras de navegación, modales, desplegables, tarjetas, formularios, alertas y carruseles, que funcionan con solo añadir nombres de clase al HTML. Los componentes interactivos se apoyan en un pequeño paquete de JavaScript puro, sin dependencia de jQuery desde la versión 5, y todo el sistema se puede personalizar mediante variables y mapas de Sass y propiedades personalizadas de CSS, incluidos modos de color integrados para temas oscuros.\n\nEncaja en paneles de administración, herramientas internas, prototipos y sitios de marketing donde importan más un aspecto coherente y una entrega rápida que una identidad visual propia, y funciona con cualquier backend o framework. Su documentación es amplia y conocida por la mayoría de los desarrolladores web. Como contrapartida, tiene un aspecto por defecto muy reconocible, genera más CSS que los enfoques utility-first o headless si no se recortan los módulos de Sass sin usar, y usar su JavaScript dentro de frameworks de componentes suele depender de envoltorios de terceros.",
+      "keywords": [
+        "framework css",
+        "diseño responsive",
+        "sass",
+        "componentes de ui",
+        "sistema de rejilla",
+        "mobile first"
+      ],
+      "rationale": "El framework de componentes CSS clásico y más desplegado; complementa a Tailwind CSS con un enfoque de componentes listos para usar y es una elección representativa para la categoría ui."
+    },
+    "de": {
+      "description": "Weit verbreitetes HTML-, CSS- und JavaScript-Framework für responsive, Mobile-First-Websites mit Grid-System, fertigen Komponenten und Sass-basiertem Theming. Für Entwickler, die konsistente Layouts und UI-Komponenten wollen, ohne alles von Grund auf zu gestalten.",
+      "longDescription": "Bootstrap ist eines der meistgenutzten Frontend-Toolkits im Web. Es bietet ein responsives Grid auf Flexbox-Basis, eine große Auswahl an Utility-Klassen und gestaltete Komponenten wie Navbars, Modals, Dropdowns, Cards, Formulare, Alerts und Karussells, die schlicht über Klassennamen in normalem HTML funktionieren. Interaktive Komponenten laufen auf einem kleinen Vanilla-JavaScript-Bundle, seit Version 5 ohne jQuery-Abhängigkeit, und das gesamte System lässt sich über Sass-Variablen und -Maps sowie CSS Custom Properties anpassen, einschließlich eingebauter Farbmodi für dunkle Themes.\n\nEs eignet sich für Admin-Dashboards, interne Tools, Prototypen und Marketing-Sites, bei denen ein einheitliches Erscheinungsbild und schnelle Umsetzung wichtiger sind als eine eigenständige visuelle Identität, und funktioniert mit jedem Backend oder Framework. Die Dokumentation ist umfangreich und den meisten Webentwicklern vertraut. Die Kehrseite sind ein leicht wiedererkennbarer Standard-Look, mehr CSS als bei Utility-First- oder Headless-Ansätzen, sofern ungenutzte Sass-Module nicht entfernt werden, und dass die Nutzung des JavaScripts in Komponenten-Frameworks oft auf Wrapper von Drittanbietern angewiesen ist.",
+      "keywords": [
+        "CSS-Framework",
+        "Responsive Design",
+        "sass",
+        "UI-Komponenten",
+        "Grid-System",
+        "Mobile First"
+      ],
+      "rationale": "Das klassische und am weitesten verbreitete CSS-Komponenten-Framework; ergänzt Tailwind CSS um einen Ansatz mit fertigen Komponenten und ist eine repräsentative Wahl für die Kategorie ui."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2011-07-29",
+      "archived": false,
+      "openIssuesCount": 294,
+      "stargazersCount": 175147,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The classic and most widely deployed CSS component framework; complements Tailwind CSS with a ready-made component approach and is a representative pick for the ui category."
+    },
+    "flag": "ok"
+  }
+}

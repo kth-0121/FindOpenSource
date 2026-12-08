@@ -1,0 +1,117 @@
+{
+  "name": "Syft",
+  "slug": "syft",
+  "description": "CLI tool and Go library that generates a Software Bill of Materials (SBOM) from container images, filesystems and archives in CycloneDX, SPDX or Syft JSON. From Anchore, for teams that need an inventory of what ships in their software for security and compliance.",
+  "repository": "https://github.com/anchore/syft",
+  "website": "https://oss.anchore.com",
+  "documentation": "https://oss.anchore.com/docs/guides/sbom/",
+  "categories": [
+    "authentication",
+    "devops"
+  ],
+  "keywords": [
+    "sbom",
+    "software bill of materials",
+    "cyclonedx",
+    "spdx",
+    "supply chain security",
+    "container images"
+  ],
+  "longDescription": "Syft builds an inventory of everything inside a piece of software. Point it at a container image, a directory or an archive and it detects packages from OS package managers such as apk, dpkg and RPM and from dozens of language ecosystems including Go, Python, Java, JavaScript, Ruby, Rust, PHP and .NET, then records names, versions, licenses and locations as a Software Bill of Materials. SBOMs are increasingly requested by customers and regulators, and they let later vulnerability checks run against a saved inventory instead of rescanning the artifact.\n\nIt writes CycloneDX, SPDX and its own Syft JSON format, can convert between SBOM formats, and can produce signed SBOM attestations following the in-toto specification. Besides the CLI it is usable as a Go library, which is how several other tools embed it. Syft only catalogs contents and does not judge them; it is designed to pair with Grype, its sibling scanner, for vulnerability matching. Trivy in this catalog can also emit SBOMs, but Syft is a dedicated, widely adopted generator focused on that one job.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/anchore/syft"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "컨테이너 이미지, 파일시스템, 아카이브로부터 CycloneDX, SPDX, Syft JSON 형식의 소프트웨어 자재 명세서(SBOM)를 생성하는 CLI 도구이자 Go 라이브러리입니다. Anchore가 만들었으며, 보안과 컴플라이언스를 위해 배포 소프트웨어의 구성 목록이 필요한 팀을 위한 도구입니다.",
+      "longDescription": "Syft는 소프트웨어 안에 들어 있는 모든 것의 목록을 만듭니다. 컨테이너 이미지, 디렉터리, 아카이브를 지정하면 apk, dpkg, RPM 같은 OS 패키지 관리자와 Go, Python, Java, JavaScript, Ruby, Rust, PHP, .NET 등 수십 가지 언어 생태계의 패키지를 찾아 이름, 버전, 라이선스, 위치를 소프트웨어 자재 명세서로 기록합니다. 고객과 규제 기관이 SBOM을 요구하는 경우가 늘고 있으며, SBOM이 있으면 이후 취약점 점검을 아티팩트를 다시 스캔하는 대신 저장된 목록에 대해 실행할 수 있습니다.\n\nCycloneDX, SPDX, 자체 Syft JSON 형식으로 출력하고 SBOM 형식 간 변환도 할 수 있으며, in-toto 명세에 따른 서명된 SBOM 증명(attestation)도 생성합니다. CLI 외에 Go 라이브러리로도 쓸 수 있어 여러 다른 도구가 이를 내장하고 있습니다. Syft는 내용을 목록화할 뿐 판단하지는 않으며, 취약점 매칭은 자매 스캐너인 Grype와 짝을 이루도록 설계되었습니다. 카탈로그의 Trivy도 SBOM을 출력할 수 있지만, Syft는 그 한 가지 일에 집중한 널리 쓰이는 전용 생성기입니다.",
+      "keywords": [
+        "sbom",
+        "소프트웨어 자재 명세서",
+        "cyclonedx",
+        "spdx",
+        "공급망 보안",
+        "컨테이너 이미지"
+      ],
+      "rationale": "널리 쓰이는 전용 SBOM 생성기로 공급망 보안 측면에서 의미 있는 다양성을 더해 줍니다. 다만 Trivy도 SBOM을 출력할 수 있어 대체 불가능한 수준은 아닙니다."
+    },
+    "ja": {
+      "description": "コンテナイメージ、ファイルシステム、アーカイブから、CycloneDX、SPDX、Syft JSON 形式のソフトウェア部品表（SBOM）を生成する CLI ツール兼 Go ライブラリです。Anchore 製で、セキュリティやコンプライアンスのために出荷するソフトウェアの中身を把握する必要があるチーム向けです。",
+      "longDescription": "Syft は、ソフトウェアに含まれるあらゆるものの一覧を作ります。コンテナイメージ、ディレクトリ、アーカイブを指定すると、apk、dpkg、RPM といった OS のパッケージマネージャーや、Go、Python、Java、JavaScript、Ruby、Rust、PHP、.NET など数十の言語エコシステムのパッケージを検出し、名前、バージョン、ライセンス、場所をソフトウェア部品表として記録します。顧客や規制当局から SBOM を求められる場面は増えており、SBOM があれば後の脆弱性チェックを、成果物を再スキャンする代わりに保存済みの一覧に対して実行できます。\n\nCycloneDX、SPDX、独自の Syft JSON 形式で出力でき、SBOM 形式間の変換や、in-toto 仕様に沿った署名付き SBOM アテステーションの生成にも対応しています。CLI のほか Go ライブラリとしても使え、実際にいくつものツールが組み込んでいます。Syft は中身を一覧にするだけで評価はしません。脆弱性の照合は兄弟プロジェクトのスキャナー Grype と組み合わせる設計です。カタログにある Trivy も SBOM を出力できますが、Syft はその一つの仕事に特化し、広く採用されている専用ジェネレーターです。",
+      "keywords": [
+        "sbom",
+        "ソフトウェア部品表",
+        "cyclonedx",
+        "spdx",
+        "サプライチェーンセキュリティ",
+        "コンテナイメージ"
+      ],
+      "rationale": "広く採用されている専用の SBOM ジェネレーターで、サプライチェーンセキュリティの面で実質的な多様性を加えます。ただし Trivy も SBOM を出力できるため、代替不能というほどではありません。"
+    },
+    "zh-CN": {
+      "description": "一款 CLI 工具和 Go 库，可从容器镜像、文件系统和归档文件生成 CycloneDX、SPDX 或 Syft JSON 格式的软件物料清单（SBOM）。由 Anchore 开发，适合出于安全与合规需要掌握所交付软件组成的团队。",
+      "longDescription": "Syft 会为一个软件里的所有组成部分建立清单。把它指向容器镜像、目录或归档文件，它就能识别 apk、dpkg、RPM 等操作系统包管理器中的软件包，以及 Go、Python、Java、JavaScript、Ruby、Rust、PHP、.NET 等数十种语言生态的依赖，并把名称、版本、许可证和位置记录为软件物料清单。越来越多的客户和监管机构要求提供 SBOM，而有了 SBOM，后续的漏洞检查就可以直接针对保存下来的清单进行，无需重新扫描制品。\n\n它可以输出 CycloneDX、SPDX 和自有的 Syft JSON 格式，支持在不同 SBOM 格式之间转换，还能按照 in-toto 规范生成带签名的 SBOM 证明。除了 CLI，它也可以作为 Go 库使用，不少其他工具正是这样把它嵌入进去的。Syft 只负责列出内容而不做评判，漏洞匹配需要与同门扫描器 Grype 搭配。目录中的 Trivy 也能输出 SBOM，但 Syft 是专注于这一件事、被广泛采用的专用生成器。",
+      "keywords": [
+        "sbom",
+        "软件物料清单",
+        "cyclonedx",
+        "spdx",
+        "供应链安全",
+        "容器镜像"
+      ],
+      "rationale": "被广泛采用的专用 SBOM 生成器，为供应链安全带来实实在在的多样性；不过 Trivy 也能输出 SBOM，因此并非不可替代。"
+    },
+    "es": {
+      "description": "CLI y biblioteca Go que genera una lista de materiales de software (SBOM) a partir de imágenes de contenedor, sistemas de archivos y archivos comprimidos en CycloneDX, SPDX o Syft JSON. De Anchore, para equipos que inventarían lo que distribuyen por seguridad y cumplimiento.",
+      "longDescription": "Syft elabora un inventario de todo lo que hay dentro de un software. Basta con apuntarlo a una imagen de contenedor, un directorio o un archivo comprimido para que detecte paquetes de gestores del sistema como apk, dpkg y RPM y de decenas de ecosistemas de lenguajes, entre ellos Go, Python, Java, JavaScript, Ruby, Rust, PHP y .NET, y registre nombres, versiones, licencias y ubicaciones como una lista de materiales de software. Clientes y reguladores piden cada vez más SBOM, y tenerlos permite que las comprobaciones de vulnerabilidades posteriores se hagan sobre un inventario guardado en lugar de volver a escanear el artefacto.\n\nGenera CycloneDX, SPDX y su propio formato Syft JSON, convierte entre formatos de SBOM y puede producir atestaciones firmadas de SBOM según la especificación in-toto. Además de la CLI, se puede usar como biblioteca Go, que es como lo integran otras herramientas. Syft solo cataloga el contenido y no lo evalúa; está pensado para combinarse con Grype, su escáner hermano, para el cruce con vulnerabilidades. Trivy, presente en este catálogo, también puede emitir SBOM, pero Syft es un generador dedicado y muy adoptado que se centra en esa única tarea.",
+      "keywords": [
+        "sbom",
+        "lista de materiales de software",
+        "cyclonedx",
+        "spdx",
+        "seguridad de la cadena de suministro",
+        "imágenes de contenedor"
+      ],
+      "rationale": "Generador de SBOM dedicado y muy adoptado que aporta diversidad real en seguridad de la cadena de suministro, aunque Trivy también puede emitir SBOM, por lo que no es insustituible."
+    },
+    "de": {
+      "description": "CLI-Werkzeug und Go-Bibliothek, das aus Container-Images, Dateisystemen und Archiven eine Software-Stückliste (SBOM) im Format CycloneDX, SPDX oder Syft JSON erzeugt. Von Anchore, für Teams, die aus Sicherheits- und Compliance-Gründen wissen müssen, was in ihrer Software steckt.",
+      "longDescription": "Syft erstellt ein Inventar von allem, was in einer Software steckt. Man richtet es auf ein Container-Image, ein Verzeichnis oder ein Archiv, und es erkennt Pakete aus Betriebssystem-Paketmanagern wie apk, dpkg und RPM sowie aus Dutzenden Sprach-Ökosystemen, darunter Go, Python, Java, JavaScript, Ruby, Rust, PHP und .NET. Namen, Versionen, Lizenzen und Fundorte hält es als Software-Stückliste fest. Kunden und Regulierer verlangen zunehmend SBOMs, und mit einer gespeicherten Stückliste lassen sich spätere Schwachstellenprüfungen ausführen, ohne das Artefakt erneut zu scannen.\n\nEs schreibt CycloneDX, SPDX und das eigene Syft-JSON-Format, kann zwischen SBOM-Formaten konvertieren und signierte SBOM-Attestierungen nach der in-toto-Spezifikation erzeugen. Neben der CLI lässt es sich als Go-Bibliothek nutzen, so binden es auch mehrere andere Werkzeuge ein. Syft katalogisiert nur und bewertet nicht; für den Abgleich mit Schwachstellen ist es auf das Schwesterprojekt Grype ausgelegt. Auch Trivy aus diesem Katalog kann SBOMs ausgeben, Syft ist jedoch ein weit verbreiteter, spezialisierter Generator für genau diese eine Aufgabe.",
+      "keywords": [
+        "sbom",
+        "Software-Stückliste",
+        "cyclonedx",
+        "spdx",
+        "Lieferkettensicherheit",
+        "Container-Images"
+      ],
+      "rationale": "Weit verbreiteter, spezialisierter SBOM-Generator, der der Lieferkettensicherheit echte Vielfalt hinzufügt; da Trivy ebenfalls SBOMs ausgeben kann, ist er aber nicht unersetzlich."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2020-05-07",
+      "archived": false,
+      "openIssuesCount": 792,
+      "stargazersCount": 10033,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Widely adopted dedicated SBOM generator that adds real supply-chain security diversity, though Trivy can also emit SBOMs, so it is not irreplaceable."
+    },
+    "flag": "ok"
+  }
+}

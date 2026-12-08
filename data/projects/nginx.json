@@ -1,0 +1,112 @@
+{
+  "name": "NGINX",
+  "slug": "nginx",
+  "description": "High-performance HTTP server, reverse proxy, load balancer and TCP/UDP and mail proxy known for its event-driven architecture and low memory use. For operators serving static content, terminating TLS and fronting application servers at any scale.",
+  "repository": "https://github.com/nginx/nginx",
+  "website": "https://nginx.org/",
+  "documentation": "https://nginx.org/en/docs/",
+  "categories": [
+    "devops",
+    "backend"
+  ],
+  "keywords": [
+    "web server",
+    "reverse proxy",
+    "load balancer",
+    "http server",
+    "tls termination",
+    "caching"
+  ],
+  "longDescription": "NGINX is a web server and proxy written in C that handles very large numbers of concurrent connections with a small set of event-driven worker processes rather than a process or thread per connection. That design made it a standard front end for websites and applications: it serves static files efficiently, terminates TLS and forwards requests to application servers over HTTP, FastCGI, uwsgi, SCGI or gRPC. Its open source development now takes place in this GitHub repository, with F5 maintaining the project and offering enterprise distributions and support.\n\nCommon uses include reverse proxying and load balancing across upstream servers, response caching, rate limiting, HTTP/2 and HTTP/3, URL rewriting and TCP/UDP stream proxying. Configuration is a declarative file of nested contexts that is powerful but has a learning curve, and changes are normally applied by reloading the process rather than through an API. Dynamic modules and the njs JavaScript module extend it, while some capabilities, such as active health checks and the live monitoring and configuration API, are reserved for the commercial NGINX Plus.",
+  "languages": [
+    "C"
+  ],
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "이벤트 기반 구조와 적은 메모리 사용량으로 잘 알려진 고성능 HTTP 서버이자 리버스 프록시, 로드밸런서, TCP/UDP 및 메일 프록시입니다. 정적 콘텐츠를 서비스하고 TLS를 종료하며 애플리케이션 서버 앞단을 맡는 운영자를 위한 도구로, 규모에 상관없이 쓰입니다.",
+      "longDescription": "NGINX는 C로 작성된 웹 서버이자 프록시로, 연결마다 프로세스나 스레드를 두는 대신 소수의 이벤트 기반 워커 프로세스로 매우 많은 동시 연결을 처리합니다. 이 설계 덕분에 웹사이트와 애플리케이션의 표준 프런트엔드가 되었습니다. 정적 파일을 효율적으로 서비스하고, TLS를 종료하며, HTTP, FastCGI, uwsgi, SCGI, gRPC로 애플리케이션 서버에 요청을 전달합니다. 오픈소스 개발은 현재 이 GitHub 저장소에서 이루어지며, F5가 프로젝트를 관리하면서 엔터프라이즈 배포판과 지원을 제공합니다.\n\n업스트림 서버에 대한 리버스 프록시와 로드밸런싱, 응답 캐싱, 요청 속도 제한, HTTP/2와 HTTP/3, URL 재작성, TCP/UDP 스트림 프록시 등에 널리 쓰입니다. 설정은 중첩된 컨텍스트로 이루어진 선언적 파일로 강력하지만 익히는 데 시간이 걸리며, 변경 사항은 보통 API가 아니라 프로세스 리로드로 반영합니다. 동적 모듈과 njs JavaScript 모듈로 확장할 수 있고, 액티브 헬스 체크나 실시간 모니터링·설정 API 같은 일부 기능은 상용 NGINX Plus 전용입니다.",
+      "keywords": [
+        "웹 서버",
+        "리버스 프록시",
+        "로드밸런서",
+        "http 서버",
+        "tls 종료",
+        "캐싱"
+      ],
+      "rationale": "가장 널리 배포된 웹 서버이자 리버스 프록시 중 하나로, 카탈로그의 Caddy, Traefik, Envoy가 늘 비교 대상으로 삼는 필수 대표 프로젝트입니다."
+    },
+    "ja": {
+      "description": "イベント駆動のアーキテクチャと少ないメモリ消費で知られる、高性能な HTTP サーバー、リバースプロキシ、ロードバランサー、TCP/UDP・メールプロキシです。静的コンテンツの配信、TLS の終端、アプリケーションサーバーの前段を担う運用者向けで、規模を問わず使われています。",
+      "longDescription": "NGINX は C で書かれた Web サーバー兼プロキシで、接続ごとにプロセスやスレッドを割り当てるのではなく、少数のイベント駆動型ワーカープロセスで膨大な数の同時接続をさばきます。この設計によって、Web サイトやアプリケーションの標準的なフロントエンドになりました。静的ファイルを効率よく配信し、TLS を終端し、HTTP、FastCGI、uwsgi、SCGI、gRPC でアプリケーションサーバーへリクエストを転送します。オープンソースの開発は現在この GitHub リポジトリで行われており、F5 がプロジェクトを保守しつつエンタープライズ向けのディストリビューションとサポートを提供しています。\n\nアップストリームサーバーへのリバースプロキシと負荷分散、レスポンスのキャッシュ、レート制限、HTTP/2 と HTTP/3、URL の書き換え、TCP/UDP のストリームプロキシなどによく使われます。設定は入れ子のコンテキストで構成される宣言的なファイルで、強力ですが習得には時間がかかり、変更は通常 API ではなくプロセスのリロードで反映します。動的モジュールや JavaScript で書ける njs モジュールで拡張でき、アクティブヘルスチェックやライブ監視・設定 API などの一部機能は商用の NGINX Plus 専用です。",
+      "keywords": [
+        "Web サーバー",
+        "リバースプロキシ",
+        "ロードバランサー",
+        "http サーバー",
+        "tls 終端",
+        "キャッシュ"
+      ],
+      "rationale": "最も広く導入されている Web サーバー兼リバースプロキシのひとつで、カタログ内の Caddy、Traefik、Envoy が常に比較対象とする、欠かせない代表的プロジェクトです。"
+    },
+    "zh-CN": {
+      "description": "高性能的 HTTP 服务器、反向代理、负载均衡器以及 TCP/UDP 和邮件代理，以事件驱动架构和低内存占用著称。适合需要提供静态内容、终结 TLS、为应用服务器做前端代理的运维人员，适用于各种规模。",
+      "longDescription": "NGINX 是用 C 编写的 Web 服务器和代理，它不是为每个连接分配一个进程或线程，而是用少量事件驱动的 worker 进程处理海量并发连接。这一设计使它成为网站和应用的标准前端：它能高效地提供静态文件、终结 TLS，并通过 HTTP、FastCGI、uwsgi、SCGI 或 gRPC 把请求转发给应用服务器。其开源开发目前在这个 GitHub 仓库中进行，由 F5 维护项目并提供企业发行版和支持。\n\n常见用途包括对上游服务器做反向代理和负载均衡、响应缓存、限流、HTTP/2 与 HTTP/3、URL 重写以及 TCP/UDP 流代理。配置是由嵌套上下文组成的声明式文件，功能强大但有一定学习门槛，修改通常通过重新加载进程而不是调用 API 生效。它可以通过动态模块和 njs JavaScript 模块扩展，而主动健康检查、实时监控与配置 API 等部分功能仅在商业版 NGINX Plus 中提供。",
+      "keywords": [
+        "Web 服务器",
+        "反向代理",
+        "负载均衡",
+        "http 服务器",
+        "tls 终结",
+        "缓存"
+      ],
+      "rationale": "部署最广泛的 Web 服务器和反向代理之一，是目录中 Caddy、Traefik、Envoy 常被拿来对比的对象，属于不可或缺的代表性项目。"
+    },
+    "es": {
+      "description": "Servidor HTTP, proxy inverso, balanceador de carga y proxy TCP/UDP y de correo de alto rendimiento, conocido por su arquitectura orientada a eventos y su bajo consumo de memoria. Para quienes sirven contenido estático, terminan TLS y protegen servidores de aplicaciones.",
+      "longDescription": "NGINX es un servidor web y proxy escrito en C que atiende enormes cantidades de conexiones simultáneas con un pequeño grupo de procesos worker orientados a eventos, en lugar de un proceso o hilo por conexión. Ese diseño lo convirtió en el frontal estándar de sitios web y aplicaciones: sirve archivos estáticos con eficiencia, termina TLS y reenvía peticiones a servidores de aplicaciones mediante HTTP, FastCGI, uwsgi, SCGI o gRPC. Su desarrollo de código abierto se realiza ahora en este repositorio de GitHub, con F5 manteniendo el proyecto y ofreciendo distribuciones empresariales y soporte.\n\nSe usa habitualmente para proxy inverso y balanceo de carga entre servidores upstream, caché de respuestas, limitación de tasa, HTTP/2 y HTTP/3, reescritura de URL y proxy de flujos TCP/UDP. La configuración es un archivo declarativo de contextos anidados, potente pero con curva de aprendizaje, y los cambios suelen aplicarse recargando el proceso y no mediante una API. Los módulos dinámicos y el módulo njs de JavaScript lo amplían, mientras que algunas capacidades, como las comprobaciones de salud activas y la API de monitorización y configuración en vivo, están reservadas a la versión comercial NGINX Plus.",
+      "keywords": [
+        "servidor web",
+        "proxy inverso",
+        "balanceador de carga",
+        "servidor http",
+        "terminación tls",
+        "caché"
+      ],
+      "rationale": "Uno de los servidores web y proxies inversos más desplegados; un proyecto representativo esencial con el que se comparan constantemente Caddy, Traefik y Envoy en el catálogo."
+    },
+    "de": {
+      "description": "Leistungsstarker HTTP-Server, Reverse Proxy, Load Balancer sowie TCP/UDP- und Mail-Proxy, bekannt für seine ereignisgesteuerte Architektur und geringen Speicherbedarf. Für Betreiber, die statische Inhalte ausliefern, TLS terminieren und Anwendungsserver absichern.",
+      "longDescription": "NGINX ist ein in C geschriebener Webserver und Proxy, der sehr viele gleichzeitige Verbindungen mit wenigen ereignisgesteuerten Worker-Prozessen bewältigt, statt pro Verbindung einen Prozess oder Thread zu starten. Dieses Design hat ihn zum Standard-Frontend für Websites und Anwendungen gemacht: Er liefert statische Dateien effizient aus, terminiert TLS und leitet Anfragen per HTTP, FastCGI, uwsgi, SCGI oder gRPC an Anwendungsserver weiter. Die Open-Source-Entwicklung findet inzwischen in diesem GitHub-Repository statt; F5 pflegt das Projekt und bietet Enterprise-Distributionen und Support an.\n\nTypische Einsätze sind Reverse Proxying und Lastverteilung über Upstream-Server, Response-Caching, Rate Limiting, HTTP/2 und HTTP/3, URL-Rewriting sowie TCP/UDP-Stream-Proxying. Die Konfiguration ist eine deklarative Datei aus verschachtelten Kontexten, mächtig, aber mit Lernkurve, und Änderungen werden meist durch ein Neuladen des Prozesses statt über eine API aktiv. Dynamische Module und das JavaScript-Modul njs erweitern ihn, während einige Funktionen wie aktive Health Checks und die Live-API für Monitoring und Konfiguration dem kommerziellen NGINX Plus vorbehalten sind.",
+      "keywords": [
+        "Webserver",
+        "Reverse Proxy",
+        "Load Balancer",
+        "HTTP-Server",
+        "TLS-Terminierung",
+        "Caching"
+      ],
+      "rationale": "Einer der am weitesten verbreiteten Webserver und Reverse Proxies; ein unverzichtbares Referenzprojekt, mit dem Caddy, Traefik und Envoy im Katalog ständig verglichen werden."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-27",
+      "repoCreatedAt": "2015-06-23",
+      "archived": false,
+      "openIssuesCount": 522,
+      "stargazersCount": 34420,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "One of the most widely deployed web servers and reverse proxies; an essential representative project that the catalog's Caddy, Traefik and Envoy entries are routinely compared against."
+    },
+    "flag": "ok"
+  }
+}

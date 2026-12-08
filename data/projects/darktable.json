@@ -1,0 +1,111 @@
+{
+  "name": "darktable",
+  "slug": "darktable",
+  "description": "Open source photography workflow application and RAW developer for Linux, Windows and macOS. Lets photographers manage their collections and edit camera RAW files non-destructively, as a free alternative to Adobe Lightroom.",
+  "repository": "https://github.com/darktable-org/darktable",
+  "website": "https://www.darktable.org",
+  "documentation": "https://docs.darktable.org/usermanual/stable/en/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "raw processing",
+    "photo editing",
+    "photography",
+    "lightroom alternative",
+    "non-destructive editing",
+    "color grading"
+  ],
+  "longDescription": "darktable is a virtual lighttable and darkroom for photographers. It organizes images in a database-backed library with tags, star ratings, color labels and metadata, and develops camera RAW files through a non-destructive pipeline in which every edit is stored as a history stack while the original file stays untouched. It supports a long list of camera models and is developed and maintained by a volunteer community.\n\nIts darkroom provides scene-referred processing modules such as filmic and sigmoid tone mapping, color calibration, exposure, denoising, lens correction, retouching and masking, with optional GPU acceleration through OpenCL. It also covers tethered shooting, map-based geotagging, slideshows, printing and export to common formats, with Lua scripting for automation. The modular, technical approach offers a great deal of control but has a steeper learning curve than consumer photo apps, and it is not a pixel editor for compositing or painting.",
+  "languages": [
+    "C"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Linux, Windows, macOS용 오픈소스 사진 워크플로 애플리케이션이자 RAW 현상 도구입니다. 사진가가 사진 컬렉션을 관리하고 카메라 RAW 파일을 비파괴 방식으로 편집할 수 있게 해 주는 Adobe Lightroom의 무료 대안입니다.",
+      "longDescription": "darktable은 사진가를 위한 가상의 라이트테이블이자 암실입니다. 태그, 별점, 색상 라벨, 메타데이터를 갖춘 데이터베이스 기반 라이브러리로 이미지를 정리하고, 모든 편집을 히스토리 스택으로 저장해 원본 파일을 건드리지 않는 비파괴 파이프라인으로 카메라 RAW 파일을 현상합니다. 매우 많은 카메라 기종을 지원하며 자원봉사 커뮤니티가 개발과 유지보수를 맡고 있습니다.\n\n암실 모드에서는 filmic과 sigmoid 톤 매핑, 색 보정, 노출, 노이즈 제거, 렌즈 보정, 리터칭, 마스킹 등 장면 기준(scene-referred) 처리 모듈을 제공하며, OpenCL을 통한 GPU 가속도 선택할 수 있습니다. 테더링 촬영, 지도 기반 지오태깅, 슬라이드쇼, 인쇄, 일반 형식으로의 내보내기도 지원하고 Lua 스크립트로 자동화할 수 있습니다. 모듈식의 기술적인 접근 방식 덕분에 세밀하게 제어할 수 있지만 일반 소비자용 사진 앱보다 배우기 어렵고, 합성이나 페인팅을 위한 픽셀 편집기는 아닙니다.",
+      "keywords": [
+        "raw 현상",
+        "사진 편집",
+        "사진",
+        "lightroom 대안",
+        "비파괴 편집",
+        "색 보정"
+      ],
+      "rationale": "대표적인 오픈소스 RAW 사진 현상 도구입니다. 사진 보관(Immich)은 있지만 이미지 현상 도구가 없던 카탈로그에 사진 워크플로를 더합니다."
+    },
+    "ja": {
+      "description": "Linux、Windows、macOS 向けのオープンソースの写真ワークフローアプリ兼 RAW 現像ソフトです。写真家がコレクションを管理し、カメラの RAW ファイルを非破壊で編集できる、Adobe Lightroom の無料の代替です。",
+      "longDescription": "darktable は写真家のための仮想ライトテーブル兼暗室です。タグ、星評価、カラーラベル、メタデータを備えたデータベースベースのライブラリで画像を整理し、すべての編集を履歴スタックとして保存して元ファイルには手を加えない非破壊パイプラインで、カメラの RAW ファイルを現像します。非常に多くのカメラ機種に対応しており、ボランティアのコミュニティが開発と保守を担っています。\n\n暗室モードでは、filmic や sigmoid のトーンマッピング、カラーキャリブレーション、露出、ノイズ除去、レンズ補正、レタッチ、マスクといったシーンリファードの処理モジュールを備え、OpenCL による GPU アクセラレーションも利用できます。テザー撮影、地図を使ったジオタグ付け、スライドショー、印刷、一般的な形式への書き出しにも対応し、Lua スクリプトで自動化できます。モジュール式で技術的なアプローチは細かな制御を可能にしますが、一般向けの写真アプリより習得に時間がかかり、合成やペイントのためのピクセル編集ソフトではありません。",
+      "keywords": [
+        "raw 現像",
+        "写真編集",
+        "写真",
+        "lightroom 代替",
+        "非破壊編集",
+        "カラーグレーディング"
+      ],
+      "rationale": "代表的なオープンソースの RAW 現像ソフトです。写真の保管(Immich)はあっても画像現像ツールのなかったカタログに、写真ワークフローを加えます。"
+    },
+    "zh-CN": {
+      "description": "一款适用于 Linux、Windows 和 macOS 的开源摄影工作流应用和 RAW 冲洗软件。它让摄影师管理照片库，并以非破坏方式编辑相机 RAW 文件，是 Adobe Lightroom 的免费替代品。",
+      "longDescription": "darktable 是为摄影师打造的虚拟看片台和暗房。它用基于数据库的图库来整理照片，支持标签、星级、颜色标记和元数据，并通过非破坏性流程冲洗相机 RAW 文件：每一步编辑都作为历史记录保存，原始文件保持不变。它支持大量相机型号，由志愿者社区开发和维护。\n\n暗房模块提供基于场景参考（scene-referred）的处理工具，例如 filmic 和 sigmoid 色调映射、色彩校准、曝光、降噪、镜头校正、修饰和蒙版，并可通过 OpenCL 使用 GPU 加速。它还支持联机拍摄、基于地图的地理标记、幻灯片、打印和导出常见格式，并可用 Lua 脚本实现自动化。模块化且偏技术的设计提供了很强的控制力，但比面向大众的照片应用更难上手，而且它不是用于合成或绘画的像素编辑器。",
+      "keywords": [
+        "raw 冲洗",
+        "照片编辑",
+        "摄影",
+        "lightroom 替代",
+        "非破坏编辑",
+        "调色"
+      ],
+      "rationale": "领先的开源 RAW 照片冲洗软件；目录中已有照片存储（Immich），但缺少图像冲洗工具，它为目录补上了摄影工作流。"
+    },
+    "es": {
+      "description": "Aplicación de código abierto para el flujo de trabajo fotográfico y revelado RAW en Linux, Windows y macOS. Permite a los fotógrafos gestionar sus colecciones y editar archivos RAW de forma no destructiva; una alternativa gratuita a Adobe Lightroom.",
+      "longDescription": "darktable es una mesa de luz y un cuarto oscuro virtuales para fotógrafos. Organiza las imágenes en una biblioteca respaldada por una base de datos, con etiquetas, valoraciones por estrellas, etiquetas de color y metadatos, y revela archivos RAW mediante un proceso no destructivo en el que cada ajuste se guarda como historial y el original permanece intacto. Es compatible con una larga lista de cámaras y lo desarrolla y mantiene una comunidad de voluntarios.\n\nSu cuarto oscuro ofrece módulos de procesamiento referidos a la escena, como el mapeo de tonos filmic y sigmoid, calibración de color, exposición, reducción de ruido, corrección de lentes, retoque y máscaras, con aceleración opcional por GPU mediante OpenCL. También cubre la captura con cámara conectada, el geoetiquetado sobre mapa, presentaciones, impresión y exportación a formatos habituales, con scripts en Lua para automatizar tareas. Su enfoque modular y técnico da mucho control, pero cuesta más aprenderlo que una app de fotos de consumo, y no es un editor de píxeles para composición o pintura.",
+      "keywords": [
+        "revelado raw",
+        "edición de fotos",
+        "fotografía",
+        "alternativa a lightroom",
+        "edición no destructiva",
+        "corrección de color"
+      ],
+      "rationale": "Uno de los principales reveladores RAW de código abierto; aporta al catálogo el flujo de trabajo fotográfico, que ya cubre el almacenamiento de fotos (Immich) pero no el revelado."
+    },
+    "de": {
+      "description": "Open-Source-Anwendung für den Fotoworkflow und RAW-Entwicklung unter Linux, Windows und macOS. Fotografen verwalten damit ihre Sammlungen und bearbeiten Kamera-RAW-Dateien verlustfrei – eine kostenlose Alternative zu Adobe Lightroom.",
+      "longDescription": "darktable ist ein virtueller Leuchttisch und eine Dunkelkammer für Fotografen. Bilder werden in einer datenbankgestützten Bibliothek mit Schlagwörtern, Sternebewertungen, Farbmarkierungen und Metadaten organisiert, und Kamera-RAW-Dateien werden in einer nicht-destruktiven Pipeline entwickelt, in der jede Bearbeitung als Verlauf gespeichert wird und das Original unverändert bleibt. Unterstützt wird eine lange Liste von Kameramodellen; Entwicklung und Pflege übernimmt eine ehrenamtliche Community.\n\nDie Dunkelkammer bietet szenenbezogene Verarbeitungsmodule wie filmic- und sigmoid-Tonemapping, Farbkalibrierung, Belichtung, Entrauschen, Objektivkorrektur, Retusche und Masken, optional GPU-beschleunigt über OpenCL. Dazu kommen Tethered Shooting, kartenbasiertes Geotagging, Diashows, Druck und Export in gängige Formate sowie Lua-Skripte zur Automatisierung. Der modulare, technische Ansatz erlaubt viel Kontrolle, ist aber schwerer zu erlernen als Foto-Apps für Endverbraucher, und es ist kein Pixeleditor für Composings oder Malerei.",
+      "keywords": [
+        "RAW-Entwicklung",
+        "Fotobearbeitung",
+        "Fotografie",
+        "Lightroom-Alternative",
+        "nicht-destruktive Bearbeitung",
+        "Farbkorrektur"
+      ],
+      "rationale": "Einer der führenden Open-Source-RAW-Entwickler; bringt den Fotoworkflow in den Katalog, der zwar Fotospeicherung (Immich), aber keine Bildentwicklung abdeckt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2012-03-21",
+      "archived": false,
+      "openIssuesCount": 651,
+      "stargazersCount": 13572,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "A leading open source RAW photo developer; it brings photography workflow to the catalog, which covers photo storage (Immich) but not image development."
+    },
+    "flag": "ok"
+  }
+}

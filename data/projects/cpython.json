@@ -1,0 +1,112 @@
+{
+  "name": "CPython",
+  "slug": "cpython",
+  "description": "The reference implementation of the Python programming language, written in C, including the interpreter and the standard library. For anyone writing Python, from scripting and automation to web backends, data science and machine learning.",
+  "repository": "https://github.com/python/cpython",
+  "website": "https://www.python.org",
+  "documentation": "https://docs.python.org/3/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "python",
+    "programming language",
+    "interpreter",
+    "standard library",
+    "scripting",
+    "reference implementation"
+  ],
+  "longDescription": "CPython is the original and most widely used implementation of Python, the version you get from python.org and most operating system packages. It compiles Python source to bytecode and runs it on a virtual machine written in C, and it defines how the language behaves in practice: new syntax and features described in Python Enhancement Proposals land here first. Development is led by the Python Steering Council and core developers, with the Python Software Foundation holding the intellectual property.\n\nThe repository includes the interpreter, the extensive standard library covering file handling, networking, concurrency, testing and much more, and the C API that lets native extensions such as NumPy plug in. That combination makes Python a default choice for scripting, automation, web services, scientific computing and machine learning. Pure-Python code is slower than compiled languages, and the global interpreter lock has long limited multi-threaded CPU-bound work; recent releases add an optional free-threaded build and an experimental JIT compiler to address this. Packaging tools such as pip are maintained in separate projects.",
+  "languages": [
+    "Python",
+    "C"
+  ],
+  "license": "PSF-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "C로 작성된 Python 프로그래밍 언어의 참조 구현으로, 인터프리터와 표준 라이브러리를 포함합니다. 스크립팅과 자동화부터 웹 백엔드, 데이터 과학, 머신러닝까지 Python을 쓰는 모든 사람을 위한 프로젝트입니다.",
+      "longDescription": "CPython은 Python의 원조이자 가장 널리 쓰이는 구현체로, python.org와 대부분의 운영체제 패키지에서 받는 바로 그 Python입니다. Python 소스를 바이트코드로 컴파일해 C로 작성된 가상 머신에서 실행하며, 언어가 실제로 어떻게 동작하는지를 정의합니다. Python Enhancement Proposal에 기술된 새로운 문법과 기능도 이곳에 가장 먼저 반영됩니다. 개발은 Python Steering Council과 코어 개발자들이 이끌고, 지식재산권은 Python Software Foundation이 보유합니다.\n\n저장소에는 인터프리터, 파일 처리, 네트워킹, 동시성, 테스트 등을 아우르는 방대한 표준 라이브러리, 그리고 NumPy 같은 네이티브 확장이 연결되는 C API가 들어 있습니다. 이 조합 덕분에 Python은 스크립팅, 자동화, 웹 서비스, 과학 계산, 머신러닝의 기본 선택지가 되었습니다. 순수 Python 코드는 컴파일 언어보다 느리고, 전역 인터프리터 락(GIL)이 오랫동안 멀티스레드 CPU 작업을 제약해 왔습니다. 최근 릴리스는 이를 해결하기 위해 선택형 free-threaded 빌드와 실험적인 JIT 컴파일러를 추가했습니다. pip 같은 패키징 도구는 별도 프로젝트에서 관리됩니다.",
+      "keywords": [
+        "python",
+        "프로그래밍 언어",
+        "인터프리터",
+        "표준 라이브러리",
+        "스크립팅",
+        "참조 구현"
+      ],
+      "rationale": "가장 널리 쓰이는 언어 중 하나인 Python의 참조 구현으로, 카탈로그의 수많은 Python 프로젝트의 기반입니다. 개발자 도구 카테고리의 핵심 항목입니다."
+    },
+    "ja": {
+      "description": "C で書かれた Python プログラミング言語のリファレンス実装で、インタープリターと標準ライブラリを含みます。スクリプトや自動化から Web バックエンド、データサイエンス、機械学習まで、Python を書くすべての人のためのプロジェクトです。",
+      "longDescription": "CPython は Python のオリジナルであり最も広く使われている実装で、python.org や多くの OS パッケージから入手できるのがこの Python です。Python のソースをバイトコードにコンパイルし、C で書かれた仮想マシン上で実行します。言語が実際にどう振る舞うかを定めるのも CPython で、Python Enhancement Proposal で提案された新しい構文や機能はまずここに実装されます。開発は Python Steering Council とコア開発者が主導し、知的財産は Python Software Foundation が保有しています。\n\nリポジトリには、インタープリター、ファイル操作、ネットワーク、並行処理、テストなどを網羅する充実した標準ライブラリ、そして NumPy のようなネイティブ拡張を組み込むための C API が含まれています。この組み合わせにより、Python はスクリプト、自動化、Web サービス、科学技術計算、機械学習の定番となりました。純粋な Python コードはコンパイル言語より遅く、グローバルインタープリターロック（GIL）が長らくマルチスレッドでの CPU 処理を制約してきましたが、最近のリリースではこれに対処するため、オプションのフリースレッドビルドと実験的な JIT コンパイラが追加されています。pip などのパッケージングツールは別プロジェクトで管理されています。",
+      "keywords": [
+        "python",
+        "プログラミング言語",
+        "インタープリター",
+        "標準ライブラリ",
+        "スクリプト",
+        "リファレンス実装"
+      ],
+      "rationale": "最も広く使われている言語のひとつである Python のリファレンス実装で、カタログ内の数多くの Python プロジェクトの土台です。開発者ツールカテゴリの中核となる項目です。"
+    },
+    "zh-CN": {
+      "description": "Python 编程语言的参考实现，用 C 编写，包含解释器和标准库。适合所有使用 Python 的人，无论是脚本与自动化，还是 Web 后端、数据科学和机器学习。",
+      "longDescription": "CPython 是 Python 最初也是使用最广泛的实现，从 python.org 和大多数操作系统软件包中获得的就是它。它把 Python 源代码编译为字节码，并在用 C 编写的虚拟机上执行，实际上定义了这门语言的行为：Python 增强提案（PEP）中描述的新语法和新特性都会首先在这里落地。开发由 Python 指导委员会（Steering Council）和核心开发者主导，知识产权由 Python Software Foundation 持有。\n\n仓库包含解释器、覆盖文件处理、网络、并发、测试等众多领域的丰富标准库，以及让 NumPy 等原生扩展接入的 C API。正是这种组合让 Python 成为脚本、自动化、Web 服务、科学计算和机器学习的默认选择。纯 Python 代码比编译型语言慢，全局解释器锁（GIL）也长期限制了多线程 CPU 密集型任务；为此，近期版本加入了可选的自由线程（free-threaded）构建和实验性的 JIT 编译器。pip 等打包工具由独立项目维护。",
+      "keywords": [
+        "python",
+        "编程语言",
+        "解释器",
+        "标准库",
+        "脚本",
+        "参考实现"
+      ],
+      "rationale": "最流行的语言之一 Python 的参考实现，是目录中大量 Python 项目的基础，属于开发者工具分类的核心条目。"
+    },
+    "es": {
+      "description": "La implementación de referencia del lenguaje de programación Python, escrita en C, que incluye el intérprete y la biblioteca estándar. Para cualquiera que escriba Python, desde scripts y automatización hasta backends web, ciencia de datos y aprendizaje automático.",
+      "longDescription": "CPython es la implementación original y más utilizada de Python, la que se obtiene en python.org y en la mayoría de los paquetes de los sistemas operativos. Compila el código Python a bytecode y lo ejecuta en una máquina virtual escrita en C, y en la práctica define cómo se comporta el lenguaje: la nueva sintaxis y las funciones descritas en las Python Enhancement Proposals llegan aquí primero. El desarrollo lo dirigen el Python Steering Council y los desarrolladores del núcleo, y la propiedad intelectual pertenece a la Python Software Foundation.\n\nEl repositorio incluye el intérprete, la extensa biblioteca estándar, que abarca manejo de archivos, redes, concurrencia, pruebas y mucho más, y la API de C que permite conectar extensiones nativas como NumPy. Esa combinación convierte a Python en la opción por defecto para scripts, automatización, servicios web, computación científica y aprendizaje automático. El código Python puro es más lento que el de los lenguajes compilados, y el bloqueo global del intérprete (GIL) ha limitado durante mucho tiempo el trabajo multihilo intensivo en CPU; las versiones recientes añaden una compilación opcional sin GIL (free-threaded) y un compilador JIT experimental para abordarlo. Herramientas de empaquetado como pip se mantienen en proyectos aparte.",
+      "keywords": [
+        "python",
+        "lenguaje de programación",
+        "intérprete",
+        "biblioteca estándar",
+        "scripting",
+        "implementación de referencia"
+      ],
+      "rationale": "La implementación de referencia de Python, uno de los lenguajes más usados, y la base de innumerables proyectos Python del catálogo; una entrada central de herramientas para desarrolladores."
+    },
+    "de": {
+      "description": "Die in C geschriebene Referenzimplementierung der Programmiersprache Python mit Interpreter und Standardbibliothek. Für alle, die Python schreiben, von Skripten und Automatisierung bis zu Web-Backends, Data Science und maschinellem Lernen.",
+      "longDescription": "CPython ist die ursprüngliche und am weitesten verbreitete Implementierung von Python, also die Version, die man von python.org und aus den meisten Betriebssystem-Paketen erhält. Sie übersetzt Python-Quelltext in Bytecode und führt ihn auf einer in C geschriebenen virtuellen Maschine aus. Damit legt sie in der Praxis fest, wie sich die Sprache verhält: Neue Syntax und Features aus den Python Enhancement Proposals landen zuerst hier. Geleitet wird die Entwicklung vom Python Steering Council und den Core-Entwicklern, die Rechte am geistigen Eigentum hält die Python Software Foundation.\n\nDas Repository umfasst den Interpreter, die umfangreiche Standardbibliothek für Dateizugriff, Netzwerk, Nebenläufigkeit, Tests und vieles mehr sowie die C-API, über die sich native Erweiterungen wie NumPy einklinken. Diese Kombination macht Python zur Standardwahl für Skripte, Automatisierung, Webdienste, wissenschaftliches Rechnen und maschinelles Lernen. Reiner Python-Code ist langsamer als kompilierte Sprachen, und der Global Interpreter Lock hat CPU-lastige Arbeit mit mehreren Threads lange begrenzt; neuere Versionen ergänzen dafür einen optionalen Free-Threaded-Build und einen experimentellen JIT-Compiler. Packaging-Werkzeuge wie pip werden in eigenen Projekten gepflegt.",
+      "keywords": [
+        "python",
+        "Programmiersprache",
+        "Interpreter",
+        "Standardbibliothek",
+        "Skripting",
+        "Referenzimplementierung"
+      ],
+      "rationale": "Die Referenzimplementierung von Python, einer der meistgenutzten Sprachen, und Grundlage unzähliger Python-Projekte im Katalog; ein Kerneintrag der Entwicklerwerkzeuge."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2017-02-10",
+      "archived": false,
+      "openIssuesCount": 9305,
+      "stargazersCount": 78043,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The reference implementation of Python, one of the most used languages, and the base for countless Python projects in this catalog; a core developer-tools entry."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": "Semgrep",
+  "slug": "semgrep",
+  "description": "Fast, lightweight static analysis engine for 30+ languages that finds bugs, security issues and policy violations with rules written to look like the code they match. For developers and security teams adding code scanning to editors, pre-commit hooks and CI.",
+  "repository": "https://github.com/semgrep/semgrep",
+  "website": "https://semgrep.dev",
+  "documentation": "https://semgrep.dev/docs/",
+  "categories": [
+    "authentication",
+    "developer-tools"
+  ],
+  "keywords": [
+    "static analysis",
+    "sast",
+    "code scanning",
+    "linter",
+    "security rules",
+    "semantic grep"
+  ],
+  "longDescription": "Semgrep is often described as semantic grep. Instead of matching text, it parses source code and matches patterns against its structure, so a rule like a call to an unsafe function with any argument is written almost exactly as that code would appear, with metavariables and ellipses standing in for the parts that vary. That makes custom rules approachable for developers who would never write a classic static analyzer plugin, and lets teams encode their own security guardrails and coding conventions.\n\nThe open source Community Edition is a single command-line engine that supports more than 30 languages, runs locally without uploading code, can apply autofixes, and fits into editors, pre-commit hooks and CI jobs with SARIF and JSON output. Its analysis stays within a single function or file, so it misses many cross-file data-flow issues; Semgrep Inc. sells a proprietary Pro engine, curated Pro rules, supply-chain and secrets scanning on top of it. The community rule registry is distributed under a separate Semgrep rules license that restricts some commercial reuse, so check its terms if you plan to redistribute rules.",
+  "languages": [
+    "OCaml",
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "semgrep"
+    ]
+  },
+  "license": "LGPL-2.1",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "30개 이상의 언어를 지원하는 빠르고 가벼운 정적 분석 엔진으로, 검사 대상 코드와 비슷한 모양으로 작성한 규칙으로 버그, 보안 문제, 정책 위반을 찾습니다. 에디터, 프리커밋 훅, CI에 코드 스캔을 추가하려는 개발자와 보안 팀을 위한 도구입니다.",
+      "longDescription": "Semgrep은 흔히 '시맨틱 grep'이라고 불립니다. 텍스트를 매칭하는 대신 소스 코드를 파싱해 그 구조에 패턴을 대조하므로, '안전하지 않은 함수를 어떤 인자로든 호출하는 경우' 같은 규칙을 실제 코드와 거의 같은 모양으로 작성하고, 달라지는 부분은 메타변수와 생략 기호로 표현합니다. 그래서 전통적인 정적 분석기 플러그인을 작성해 본 적 없는 개발자도 커스텀 규칙을 쉽게 만들 수 있고, 팀은 자체 보안 가드레일과 코딩 규칙을 코드로 정의할 수 있습니다.\n\n오픈소스 Community Edition은 30개 이상의 언어를 지원하는 단일 커맨드라인 엔진으로, 코드를 업로드하지 않고 로컬에서 실행되며 자동 수정을 적용할 수 있고, SARIF와 JSON 출력으로 에디터, 프리커밋 훅, CI 작업에 녹아듭니다. 분석 범위가 단일 함수나 파일 안으로 한정되어 파일 간 데이터 흐름 문제는 상당수 놓칩니다. Semgrep Inc.는 그 위에 독점 Pro 엔진, 엄선된 Pro 규칙, 공급망·시크릿 스캔을 유료로 제공합니다. 커뮤니티 규칙 레지스트리는 일부 상업적 재사용을 제한하는 별도의 Semgrep 규칙 라이선스로 배포되므로, 규칙을 재배포하려면 조건을 확인해야 합니다.",
+      "keywords": [
+        "정적 분석",
+        "sast",
+        "코드 스캔",
+        "린터",
+        "보안 규칙",
+        "시맨틱 grep"
+      ],
+      "rationale": "커스텀 규칙을 쉽게 쓸 수 있는 대표적인 오픈소스 SAST 엔진입니다. 카탈로그의 다른 보안 스캐너는 실행 중인 앱이나 아티팩트를 검사하므로 소스 코드 분석이라는 다른 영역을 채웁니다."
+    },
+    "ja": {
+      "description": "30 以上の言語に対応した高速で軽量な静的解析エンジンで、検査対象のコードそのものに似た形で書いたルールを使って、バグ、セキュリティ上の問題、ポリシー違反を見つけます。エディター、pre-commit フック、CI にコードスキャンを組み込みたい開発者やセキュリティチーム向けです。",
+      "longDescription": "Semgrep はよく「セマンティックな grep」と呼ばれます。テキストを照合するのではなくソースコードをパースしてその構造にパターンを当てるため、「危険な関数を任意の引数で呼び出している」といったルールを実際のコードとほぼ同じ形で書け、変わる部分はメタ変数や省略記号で表します。そのため、従来の静的解析プラグインを書いたことのない開発者でもカスタムルールに取り組みやすく、チームは独自のセキュリティガードレールやコーディング規約をルールとして表現できます。\n\nオープンソースの Community Edition は 30 以上の言語に対応した単一のコマンドラインエンジンで、コードをアップロードせずローカルで動き、自動修正も適用でき、SARIF や JSON の出力でエディター、pre-commit フック、CI ジョブに組み込めます。解析は単一の関数やファイルの範囲にとどまるため、ファイルをまたぐデータフローの問題の多くは見逃します。Semgrep Inc. はその上に、プロプライエタリな Pro エンジン、厳選された Pro ルール、サプライチェーンやシークレットのスキャンを有償で提供しています。コミュニティのルールレジストリは一部の商用再利用を制限する独自の Semgrep ルールライセンスで配布されているので、ルールを再配布する場合は条件を確認してください。",
+      "keywords": [
+        "静的解析",
+        "sast",
+        "コードスキャン",
+        "リンター",
+        "セキュリティルール",
+        "セマンティック grep"
+      ],
+      "rationale": "カスタムルールを書きやすい代表的なオープンソースの SAST エンジンです。カタログの他のセキュリティスキャナーは稼働中のアプリや成果物を調べるもので、ソースコード解析という別の領域を埋めます。"
+    },
+    "zh-CN": {
+      "description": "快速、轻量的静态分析引擎，支持 30 多种语言，用写法与目标代码相似的规则查找缺陷、安全问题和规范违规。适合希望把代码扫描接入编辑器、pre-commit 钩子和 CI 的开发者与安全团队。",
+      "longDescription": "Semgrep 常被称为“语义化的 grep”。它不做文本匹配，而是先解析源代码，再按代码结构匹配模式；因此像“以任意参数调用某个不安全函数”这样的规则，几乎可以照着真实代码的样子写出来，变化的部分用元变量和省略号代替。这让从未写过传统静态分析插件的开发者也能轻松编写自定义规则，团队也可以把自己的安全护栏和编码规范固化成规则。\n\n开源的 Community Edition 是一个支持 30 多种语言的命令行引擎，在本地运行、不上传代码，可以自动修复，并能通过 SARIF 和 JSON 输出接入编辑器、pre-commit 钩子和 CI 任务。它的分析范围局限在单个函数或文件之内，因此会漏掉许多跨文件的数据流问题；Semgrep 公司在此基础上出售专有的 Pro 引擎、精选的 Pro 规则以及供应链和密钥扫描。社区规则库采用单独的 Semgrep 规则许可证发布，对部分商业再利用有所限制，如需再分发规则请先查看相关条款。",
+      "keywords": [
+        "静态分析",
+        "sast",
+        "代码扫描",
+        "代码检查",
+        "安全规则",
+        "语义 grep"
+      ],
+      "rationale": "便于编写自定义规则的代表性开源 SAST 引擎。目录中的其他安全扫描器检查的是运行中的应用或制品，它补上了源代码分析这一块。"
+    },
+    "es": {
+      "description": "Motor de análisis estático rápido y ligero para más de 30 lenguajes que detecta errores, fallos de seguridad e incumplimientos con reglas que se parecen al código que buscan. Para desarrolladores y equipos de seguridad que escanean código en editores, pre-commit y CI.",
+      "longDescription": "A Semgrep se le suele llamar grep semántico. En lugar de buscar texto, analiza el código fuente y compara patrones con su estructura, de modo que una regla como «llamada a una función insegura con cualquier argumento» se escribe casi igual que ese código, con metavariables y puntos suspensivos para las partes que cambian. Así, las reglas personalizadas resultan accesibles para desarrolladores que nunca escribirían un plugin de analizador estático clásico, y los equipos pueden plasmar sus propias barreras de seguridad y convenciones de código.\n\nLa Community Edition de código abierto es un único motor de línea de comandos compatible con más de 30 lenguajes, que se ejecuta en local sin subir el código, puede aplicar correcciones automáticas y encaja en editores, hooks de pre-commit y trabajos de CI con salida SARIF y JSON. Su análisis se limita a una sola función o archivo, por lo que se le escapan muchos problemas de flujo de datos entre archivos; Semgrep Inc. vende sobre él un motor Pro propietario, reglas Pro seleccionadas y escaneo de cadena de suministro y secretos. El registro comunitario de reglas se distribuye con una licencia de reglas propia de Semgrep que restringe parte de la reutilización comercial, así que conviene revisar sus condiciones antes de redistribuir reglas.",
+      "keywords": [
+        "análisis estático",
+        "sast",
+        "escaneo de código",
+        "linter",
+        "reglas de seguridad",
+        "grep semántico"
+      ],
+      "rationale": "Motor SAST de código abierto de referencia, con reglas personalizadas fáciles de escribir; los demás escáneres de seguridad del catálogo examinan aplicaciones en ejecución o artefactos, así que cubre el análisis de código fuente."
+    },
+    "de": {
+      "description": "Schnelle, schlanke Engine für statische Analyse in über 30 Sprachen, die Fehler, Sicherheitsprobleme und Regelverstöße mit Regeln findet, die wie der gesuchte Code aussehen. Für Entwickler und Security-Teams mit Code-Scans in Editor, Pre-Commit und CI.",
+      "longDescription": "Semgrep wird oft als semantisches grep bezeichnet. Statt Text zu vergleichen, parst es den Quellcode und gleicht Muster mit dessen Struktur ab. Eine Regel wie Aufruf einer unsicheren Funktion mit beliebigem Argument schreibt man daher fast so, wie der Code tatsächlich aussieht; Metavariablen und Auslassungspunkte stehen für die veränderlichen Teile. So werden eigene Regeln auch für Entwickler zugänglich, die nie ein klassisches Analyse-Plugin schreiben würden, und Teams können ihre eigenen Sicherheitsleitplanken und Coding-Konventionen festhalten.\n\nDie quelloffene Community Edition ist eine einzelne Kommandozeilen-Engine für mehr als 30 Sprachen. Sie läuft lokal, ohne Code hochzuladen, kann Autofixes anwenden und fügt sich mit SARIF- und JSON-Ausgabe in Editoren, Pre-Commit-Hooks und CI-Jobs ein. Ihre Analyse bleibt auf eine Funktion oder Datei beschränkt, viele dateiübergreifende Datenflussprobleme entgehen ihr daher. Semgrep Inc. verkauft darauf aufbauend eine proprietäre Pro-Engine, kuratierte Pro-Regeln sowie Supply-Chain- und Secret-Scanning. Die Community-Regelsammlung steht unter einer eigenen Semgrep-Regellizenz, die manche kommerzielle Weiterverwendung einschränkt; wer Regeln weitergeben will, sollte die Bedingungen prüfen.",
+      "keywords": [
+        "statische Analyse",
+        "sast",
+        "Code-Scanning",
+        "Linter",
+        "Sicherheitsregeln",
+        "semantisches grep"
+      ],
+      "rationale": "Maßgebliche quelloffene SAST-Engine mit leicht zu schreibenden eigenen Regeln; die übrigen Sicherheitsscanner im Katalog prüfen laufende Apps oder Artefakte, Semgrep deckt die Quellcodeanalyse ab."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2019-12-13",
+      "archived": false,
+      "openIssuesCount": 1011,
+      "stargazersCount": 18228,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Leading open source SAST engine with easy-to-write custom rules; other security scanners in the catalog inspect running apps or artifacts, so it fills the source code analysis gap."
+    },
+    "flag": "ok"
+  }
+}

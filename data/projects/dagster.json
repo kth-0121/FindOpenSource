@@ -1,0 +1,118 @@
+{
+  "name": "Dagster",
+  "slug": "dagster",
+  "description": "Data orchestration platform built around software-defined assets: you declare the tables, files and models a pipeline produces, and Dagster schedules them, tracks lineage and monitors freshness. For data engineers who want testable, asset-aware pipelines.",
+  "repository": "https://github.com/dagster-io/dagster",
+  "website": "https://dagster.io",
+  "documentation": "https://dagster.io/docs",
+  "categories": [
+    "automation",
+    "analytics"
+  ],
+  "keywords": [
+    "data orchestration",
+    "python",
+    "data assets",
+    "data lineage",
+    "data pipelines",
+    "data engineering"
+  ],
+  "longDescription": "Dagster takes an asset-centric approach to orchestration. Instead of only describing a sequence of tasks, developers declare in Python the data assets their pipelines produce, such as tables, files or machine learning models, together with their upstream dependencies. Dagster derives the execution graph from those declarations, which gives it built-in lineage, freshness tracking and a clear view of what data exists and when it was last updated.\n\nThe platform includes a web UI for launching runs, exploring asset lineage and reading logs, along with schedules, sensors, partitions and backfills, declarative automation, data quality checks, and resources that keep environment-specific configuration out of business logic. Integrations cover dbt, Spark, Snowflake, Databricks, Airbyte, Fivetran and the major clouds. It is popular for analytics engineering and ML pipelines that benefit from local testing and strong observability. Dagster is developed by Dagster Labs, which also sells the hosted Dagster+ service; self-hosting the open-source version means running its daemon, web server and metadata storage yourself.",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "packages": {
+    "pypi": [
+      "dagster"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "소프트웨어 정의 자산을 중심으로 한 데이터 오케스트레이션 플랫폼입니다. 파이프라인이 만들어 내는 테이블, 파일, 모델을 선언하면 Dagster가 실행 일정을 관리하고 리니지와 데이터 최신성을 추적합니다. 테스트 가능하고 자산을 인식하는 파이프라인을 원하는 데이터 엔지니어를 위한 도구입니다.",
+      "longDescription": "Dagster는 자산 중심의 오케스트레이션 방식을 취합니다. 태스크 순서만 기술하는 대신, 개발자는 파이프라인이 생성하는 테이블, 파일, 머신러닝 모델 같은 데이터 자산과 그 상위 의존 관계를 Python으로 선언합니다. Dagster는 이 선언으로부터 실행 그래프를 도출하므로, 리니지와 최신성 추적이 기본으로 제공되고 어떤 데이터가 존재하며 언제 마지막으로 갱신되었는지 한눈에 볼 수 있습니다.\n\n실행을 시작하고 자산 리니지를 살펴보며 로그를 확인하는 웹 UI와 함께 스케줄, 센서, 파티션과 백필, 선언적 자동화, 데이터 품질 검사, 그리고 환경별 설정을 비즈니스 로직과 분리하는 리소스 기능을 제공합니다. dbt, Spark, Snowflake, Databricks, Airbyte, Fivetran 및 주요 클라우드와 통합됩니다. 로컬 테스트와 강력한 관측성이 중요한 분석 엔지니어링과 ML 파이프라인에서 인기가 높습니다. Dagster는 호스팅형 Dagster+ 서비스도 판매하는 Dagster Labs가 개발하며, 오픈소스 버전을 직접 호스팅하려면 데몬, 웹 서버, 메타데이터 저장소를 스스로 운영해야 합니다.",
+      "keywords": [
+        "데이터 오케스트레이션",
+        "python",
+        "데이터 자산",
+        "데이터 리니지",
+        "데이터 파이프라인",
+        "데이터 엔지니어링"
+      ],
+      "rationale": "Airflow, Prefect와 겹치지만 리니지를 우선하는 고유한 모델로 모던 데이터 스택에서 선호되는 자산 중심 오케스트레이터입니다."
+    },
+    "ja": {
+      "description": "ソフトウェア定義アセットを軸にしたデータオーケストレーション基盤です。パイプラインが生成するテーブル、ファイル、モデルを宣言すると、Dagster がスケジュール実行し、リネージと鮮度を追跡します。テストしやすくアセットを意識したパイプラインを求めるデータエンジニア向けです。",
+      "longDescription": "Dagster はアセット中心のオーケストレーションを採用しています。タスクの順序だけを記述するのではなく、開発者はパイプラインが生み出すテーブル、ファイル、機械学習モデルなどのデータアセットと、その上流の依存関係を Python で宣言します。Dagster はその宣言から実行グラフを導くため、リネージや鮮度の追跡が組み込みで提供され、どのデータが存在し、いつ最後に更新されたかを明確に把握できます。\n\n実行の開始、アセットのリネージ確認、ログの閲覧ができる Web UI に加え、スケジュール、センサー、パーティションとバックフィル、宣言的な自動化、データ品質チェック、環境ごとの設定をビジネスロジックから切り離すリソース機能を備えています。dbt、Spark、Snowflake、Databricks、Airbyte、Fivetran や主要クラウドとの連携も充実しています。ローカルでのテストと高い可観測性が求められるアナリティクスエンジニアリングや ML パイプラインで人気があります。開発元の Dagster Labs はホスト型の Dagster+ も提供しており、オープンソース版をセルフホストする場合はデーモン、Web サーバー、メタデータストレージを自分で運用する必要があります。",
+      "keywords": [
+        "データオーケストレーション",
+        "python",
+        "データアセット",
+        "データリネージ",
+        "データパイプライン",
+        "データエンジニアリング"
+      ],
+      "rationale": "Airflow や Prefect と重なる部分はあるものの、リネージを重視した独自のモデルでモダンデータスタックに好まれるアセット中心のオーケストレーターです。"
+    },
+    "zh-CN": {
+      "description": "以软件定义资产为核心的数据编排平台：声明流水线产出的表、文件和模型后，Dagster 会负责调度、追踪血缘并监控数据新鲜度。适合希望流水线可测试且具备资产感知能力的数据工程师。",
+      "longDescription": "Dagster 采用以资产为中心的编排方式。开发者不只是描述任务的执行顺序，而是用 Python 声明流水线产出的数据资产（例如表、文件或机器学习模型）及其上游依赖。Dagster 根据这些声明推导出执行图，因此天然具备数据血缘和新鲜度追踪能力，能清楚地展示有哪些数据、最近一次更新是什么时候。\n\n平台提供用于启动运行、查看资产血缘和阅读日志的 Web 界面，以及调度、传感器、分区与回填、声明式自动化、数据质量检查，还有把环境相关配置与业务逻辑分离的 resource 机制。它与 dbt、Spark、Snowflake、Databricks、Airbyte、Fivetran 和主流云平台集成，在重视本地测试与可观测性的分析工程和机器学习流水线中很受欢迎。Dagster 由 Dagster Labs 开发，该公司同时销售托管的 Dagster+ 服务；自托管开源版本需要自行运维守护进程、Web 服务器和元数据存储。",
+      "keywords": [
+        "数据编排",
+        "python",
+        "数据资产",
+        "数据血缘",
+        "数据流水线",
+        "数据工程"
+      ],
+      "rationale": "以资产为中心的编排器，与 Airflow 和 Prefect 有重叠，但其血缘优先的独特模型在现代数据栈中颇受青睐。"
+    },
+    "es": {
+      "description": "Plataforma de orquestación de datos basada en activos definidos por software: declaras las tablas, archivos y modelos que produce un pipeline y Dagster los programa, rastrea su linaje y vigila su frescura. Para ingenieros de datos que buscan pipelines testeables.",
+      "longDescription": "Dagster adopta un enfoque de orquestación centrado en activos. En lugar de describir solo una secuencia de tareas, los desarrolladores declaran en Python los activos de datos que producen sus pipelines, como tablas, archivos o modelos de machine learning, junto con sus dependencias previas. Dagster deriva el grafo de ejecución a partir de esas declaraciones, lo que le da linaje integrado, seguimiento de frescura y una visión clara de qué datos existen y cuándo se actualizaron por última vez.\n\nLa plataforma incluye una interfaz web para lanzar ejecuciones, explorar el linaje de activos y leer logs, además de horarios, sensores, particiones y backfills, automatización declarativa, comprobaciones de calidad de datos y recursos que separan la configuración de cada entorno de la lógica de negocio. Se integra con dbt, Spark, Snowflake, Databricks, Airbyte, Fivetran y las principales nubes. Es popular en ingeniería analítica y pipelines de ML que se benefician de pruebas locales y buena observabilidad. Lo desarrolla Dagster Labs, que también vende el servicio alojado Dagster+; autoalojar la versión de código abierto implica operar uno mismo el daemon, el servidor web y el almacenamiento de metadatos.",
+      "keywords": [
+        "orquestación de datos",
+        "python",
+        "activos de datos",
+        "linaje de datos",
+        "pipelines de datos",
+        "ingeniería de datos"
+      ],
+      "rationale": "Orquestador centrado en activos que se solapa con Airflow y Prefect, pero aporta un modelo propio basado en el linaje, muy apreciado en los stacks de datos modernos."
+    },
+    "de": {
+      "description": "Plattform zur Datenorchestrierung rund um Software-defined Assets: Man deklariert die Tabellen, Dateien und Modelle, die eine Pipeline erzeugt, und Dagster plant sie ein, verfolgt die Lineage und überwacht die Aktualität. Für Data Engineers, die testbare Pipelines wollen.",
+      "longDescription": "Dagster verfolgt einen asset-zentrierten Ansatz der Orchestrierung. Statt nur eine Abfolge von Tasks zu beschreiben, deklarieren Entwickler in Python die Daten-Assets, die ihre Pipelines erzeugen – etwa Tabellen, Dateien oder ML-Modelle – samt ihren vorgelagerten Abhängigkeiten. Dagster leitet daraus den Ausführungsgraphen ab und bietet so eingebaute Lineage, Aktualitätsüberwachung und einen klaren Überblick darüber, welche Daten existieren und wann sie zuletzt aktualisiert wurden.\n\nDie Plattform umfasst eine Weboberfläche zum Starten von Läufen, Erkunden der Asset-Lineage und Lesen von Logs sowie Zeitpläne, Sensoren, Partitionen und Backfills, deklarative Automatisierung, Datenqualitätsprüfungen und Ressourcen, die umgebungsspezifische Konfiguration von der Geschäftslogik trennen. Integrationen gibt es für dbt, Spark, Snowflake, Databricks, Airbyte, Fivetran und die großen Clouds. Beliebt ist Dagster in Analytics Engineering und ML-Pipelines, die von lokalen Tests und guter Beobachtbarkeit profitieren. Entwickelt wird es von Dagster Labs, das auch den gehosteten Dienst Dagster+ verkauft; wer die Open-Source-Version selbst betreibt, muss Daemon, Webserver und Metadatenspeicher selbst betreiben.",
+      "keywords": [
+        "Datenorchestrierung",
+        "python",
+        "Daten-Assets",
+        "Data Lineage",
+        "Datenpipelines",
+        "Data Engineering"
+      ],
+      "rationale": "Asset-zentrierter Orchestrator, der sich mit Airflow und Prefect überschneidet, aber ein eigenständiges, Lineage-orientiertes Modell bietet, das in modernen Data Stacks geschätzt wird."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2018-04-30",
+      "archived": false,
+      "openIssuesCount": 2613,
+      "stargazersCount": 16514,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Asset-centric orchestrator that overlaps with Airflow and Prefect but offers a distinct lineage-first model favored in modern data stacks."
+    },
+    "flag": "ok"
+  }
+}

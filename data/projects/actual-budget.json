@@ -1,0 +1,116 @@
+{
+  "name": "Actual Budget",
+  "slug": "actual-budget",
+  "description": "Local-first personal finance app built around envelope budgeting, with optional self-hosted sync between devices, end-to-end encryption and bank imports. For people who want a fast, private alternative to subscription budgeting tools such as YNAB.",
+  "repository": "https://github.com/actualbudget/actual",
+  "website": "https://actualbudget.org",
+  "documentation": "https://actualbudget.org/docs/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "personal finance",
+    "budgeting",
+    "envelope budgeting",
+    "local-first",
+    "self-hosted",
+    "ynab alternative"
+  ],
+  "longDescription": "Actual is a personal finance application that follows the envelope budgeting method: every unit of income is assigned to a category, and spending is tracked against those amounts month by month. It is local-first, meaning the full budget lives in a database on your device and the app stays fast and usable offline, while an optional sync server keeps multiple devices in step and can encrypt the data end to end. It began as a commercial product and has been community-maintained under the MIT license since its source was released in 2022.\n\nTransactions can be entered by hand, imported from QIF, OFX, CAMT and CSV files, migrated from YNAB, or pulled automatically through supported bank-sync providers such as GoCardless and SimpleFIN, depending on your region. Rules clean up and categorise payees, schedules handle recurring bills, and reports show net worth, cash flow and spending trends. It ships as desktop apps for Windows, macOS and Linux, as a self-hosted web app via Docker, and offers a Node.js API package for scripting. There is no native mobile app, though the web interface works on phones.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@actual-app/api"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "봉투 예산 방식을 중심으로 만든 로컬 우선 개인 재무 앱으로, 셀프 호스팅 기기 간 동기화, 종단 간 암호화, 은행 거래 가져오기를 선택적으로 지원합니다. YNAB 같은 구독형 가계부 도구 대신 빠르고 사적인 대안을 원하는 사람을 위한 앱입니다.",
+      "longDescription": "Actual은 봉투 예산 방식을 따르는 개인 재무 애플리케이션입니다. 들어온 수입을 모두 카테고리에 배정하고, 지출을 매달 그 금액과 비교하며 관리합니다. 로컬 우선 방식이라 전체 예산 데이터가 기기 안의 데이터베이스에 저장되므로 앱이 빠르고 오프라인에서도 쓸 수 있으며, 선택적으로 동기화 서버를 두면 여러 기기를 맞춰 주고 데이터를 종단 간 암호화할 수도 있습니다. 원래 상용 제품으로 시작했으며 2022년에 소스가 공개된 이후 MIT 라이선스로 커뮤니티가 유지 관리하고 있습니다.\n\n거래는 직접 입력하거나 QIF, OFX, CAMT, CSV 파일에서 가져오거나 YNAB에서 옮겨 올 수 있고, 지역에 따라 GoCardless나 SimpleFIN 같은 은행 동기화 서비스를 통해 자동으로 불러올 수도 있습니다. 규칙으로 거래처 이름을 정리하고 분류하며, 일정 기능으로 정기 결제를 처리하고, 보고서에서 순자산, 현금 흐름, 지출 추세를 보여 줍니다. Windows, macOS, Linux용 데스크톱 앱과 Docker로 셀프 호스팅하는 웹 앱으로 제공되며, 스크립트 작성을 위한 Node.js API 패키지도 있습니다. 네이티브 모바일 앱은 없지만 웹 인터페이스를 휴대폰에서 사용할 수 있습니다.",
+      "keywords": [
+        "개인 재무",
+        "예산 관리",
+        "봉투 예산",
+        "로컬 우선",
+        "셀프 호스팅",
+        "ynab 대안"
+      ],
+      "rationale": "인기 있는 MIT 라이선스 로컬 우선 예산 앱으로, 셀프 호스팅 개인 재무 도구 중 손꼽히는 선택지입니다. 이 배치에서 Firefly III와 일부 겹치지만, 봉투 예산 방식이라는 점이 뚜렷이 다릅니다."
+    },
+    "ja": {
+      "description": "封筒予算方式を中心に作られたローカルファーストの個人向け家計管理アプリで、セルフホストによる端末間同期、エンドツーエンド暗号化、銀行明細の取り込みを任意で利用できます。YNAB のようなサブスク型家計簿の代わりに、高速でプライベートな選択肢を求める人向けです。",
+      "longDescription": "Actual は封筒予算方式に沿った個人向けの家計管理アプリケーションです。入ってきた収入をすべてカテゴリに割り当て、支出を月ごとにその金額と照らし合わせて管理します。ローカルファーストの設計で、予算データ全体が端末上のデータベースに保存されるため、アプリは高速でオフラインでも使えます。任意で同期サーバーを用意すれば複数の端末をそろえ、データをエンドツーエンドで暗号化することもできます。もとは商用製品として始まり、2022 年にソースが公開されて以来、MIT ライセンスのもとでコミュニティが保守しています。\n\n取引は手入力のほか、QIF、OFX、CAMT、CSV ファイルからの取り込み、YNAB からの移行、さらに地域によっては GoCardless や SimpleFIN などの銀行同期サービスを通じた自動取得にも対応しています。ルールで支払先名を整えて分類し、スケジュールで定期的な支払いを扱い、レポートで純資産、キャッシュフロー、支出の傾向を確認できます。Windows、macOS、Linux 向けのデスクトップアプリと、Docker でセルフホストする Web アプリとして提供され、スクリプト用の Node.js API パッケージもあります。ネイティブのモバイルアプリはありませんが、Web インターフェースはスマートフォンでも使えます。",
+      "keywords": [
+        "家計管理",
+        "予算管理",
+        "封筒予算",
+        "ローカルファースト",
+        "セルフホスト",
+        "ynab 代替"
+      ],
+      "rationale": "人気のある MIT ライセンスのローカルファースト予算アプリで、セルフホスト型の家計管理ツールとして有力な選択肢です。今回追加の Firefly III と一部重なりますが、封筒予算方式という明確な違いがあります。"
+    },
+    "zh-CN": {
+      "description": "一款以信封预算法为核心的本地优先个人理财应用，可选配自托管的多设备同步、端到端加密和银行流水导入。适合想用快速、私密的工具替代 YNAB 等订阅制记账软件的用户。",
+      "longDescription": "Actual 是一款遵循信封预算法的个人理财应用：每一笔收入都分配到某个类别，再按月把支出与这些额度进行对照。它采用本地优先设计，完整的预算数据保存在设备上的数据库中，因此应用响应迅速，离线也能使用；可选的同步服务器则能让多台设备保持一致，并支持端到端加密。它最初是一款商业产品，2022 年开源后一直以 MIT 许可证由社区维护。\n\n交易可以手动录入，也可以从 QIF、OFX、CAMT 和 CSV 文件导入、从 YNAB 迁移，或视所在地区通过 GoCardless、SimpleFIN 等银行同步服务自动获取。规则可以清理并归类收款方，计划功能处理周期性账单，报表则展示净资产、现金流和支出趋势。它提供 Windows、macOS 和 Linux 桌面应用，也可通过 Docker 以自托管 Web 应用的形式运行，并提供用于脚本的 Node.js API 包。它没有原生移动应用，不过 Web 界面可以在手机上使用。",
+      "keywords": [
+        "个人理财",
+        "预算管理",
+        "信封预算",
+        "本地优先",
+        "自托管",
+        "ynab 替代"
+      ],
+      "rationale": "热门的 MIT 许可本地优先预算应用，是自托管个人理财工具中的有力之选；与本批新增的 Firefly III 有部分重叠，但信封预算法是明显的区别。"
+    },
+    "es": {
+      "description": "App de finanzas personales local-first basada en el presupuesto por sobres, con sincronización autoalojada opcional entre dispositivos, cifrado de extremo a extremo e importación bancaria. Para quien busca una alternativa rápida y privada a herramientas de pago como YNAB.",
+      "longDescription": "Actual es una aplicación de finanzas personales que sigue el método de presupuesto por sobres: cada unidad de ingreso se asigna a una categoría y el gasto se controla frente a esas cantidades mes a mes. Es local-first, es decir, el presupuesto completo vive en una base de datos en tu dispositivo, por lo que la app es rápida y funciona sin conexión, mientras que un servidor de sincronización opcional mantiene alineados varios dispositivos y puede cifrar los datos de extremo a extremo. Nació como producto comercial y, desde que se publicó su código en 2022, la mantiene la comunidad bajo licencia MIT.\n\nLas transacciones se pueden introducir a mano, importar desde archivos QIF, OFX, CAMT y CSV, migrar desde YNAB u obtener automáticamente mediante proveedores de sincronización bancaria como GoCardless y SimpleFIN, según la región. Las reglas limpian y clasifican beneficiarios, las programaciones gestionan pagos recurrentes y los informes muestran patrimonio neto, flujo de caja y tendencias de gasto. Se distribuye como app de escritorio para Windows, macOS y Linux y como app web autoalojada con Docker, e incluye un paquete de API para Node.js. No hay app móvil nativa, aunque la interfaz web funciona en el teléfono.",
+      "keywords": [
+        "finanzas personales",
+        "presupuesto",
+        "presupuesto por sobres",
+        "local-first",
+        "autoalojado",
+        "alternativa a ynab"
+      ],
+      "rationale": "Popular app de presupuestos local-first con licencia MIT, una de las mejores opciones autoalojadas de finanzas personales; se solapa en parte con Firefly III, añadido en este lote, pero el método de sobres la diferencia claramente."
+    },
+    "de": {
+      "description": "Local-first-App für persönliche Finanzen nach dem Umschlagprinzip, mit optionaler selbst gehosteter Synchronisierung, Ende-zu-Ende-Verschlüsselung und Bankimport. Für alle, die eine schnelle, private Alternative zu Abo-Budgettools wie YNAB suchen.",
+      "longDescription": "Actual ist eine Anwendung für persönliche Finanzen nach der Umschlagmethode: Jeder Euro Einkommen wird einer Kategorie zugewiesen, und die Ausgaben werden Monat für Monat gegen diese Beträge verbucht. Die App arbeitet local-first, das gesamte Budget liegt also in einer Datenbank auf dem eigenen Gerät; dadurch ist sie schnell und offline nutzbar. Ein optionaler Sync-Server hält mehrere Geräte auf demselben Stand und kann die Daten Ende-zu-Ende verschlüsseln. Ursprünglich ein kommerzielles Produkt, wird Actual seit der Veröffentlichung des Quellcodes 2022 von der Community unter der MIT-Lizenz gepflegt.\n\nBuchungen lassen sich manuell erfassen, aus QIF-, OFX-, CAMT- und CSV-Dateien importieren, aus YNAB übernehmen oder je nach Region über Bank-Sync-Anbieter wie GoCardless und SimpleFIN automatisch abrufen. Regeln bereinigen und kategorisieren Empfänger, Zeitpläne erfassen wiederkehrende Zahlungen, und Berichte zeigen Nettovermögen, Cashflow und Ausgabentrends. Es gibt Desktop-Apps für Windows, macOS und Linux, eine selbst gehostete Web-App per Docker sowie ein Node.js-API-Paket für Skripte. Eine native Mobil-App fehlt, die Weboberfläche funktioniert aber auf dem Smartphone.",
+      "keywords": [
+        "persönliche Finanzen",
+        "Budgetplanung",
+        "Umschlagmethode",
+        "local-first",
+        "selbst gehostet",
+        "ynab-alternative"
+      ],
+      "rationale": "Beliebte MIT-lizenzierte Local-first-Budget-App und eine der stärksten selbst gehosteten Optionen für private Finanzen; sie überschneidet sich teils mit dem in dieser Runde ergänzten Firefly III, unterscheidet sich aber klar durch die Umschlagmethode."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2022-04-29",
+      "archived": false,
+      "openIssuesCount": 160,
+      "stargazersCount": 30738,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Popular MIT-licensed, local-first budgeting app and one of the strongest self-hosted personal finance options; it partly overlaps with Firefly III, added alongside it, but envelope budgeting sets it clearly apart."
+    },
+    "flag": "ok"
+  }
+}

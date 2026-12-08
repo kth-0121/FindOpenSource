@@ -1,0 +1,111 @@
+{
+  "name": "FreshRSS",
+  "slug": "freshrss",
+  "description": "Lightweight self-hosted RSS and Atom feed aggregator with multi-user support, a mobile-client API, WebSub push updates and XPath scraping for sites without feeds. For readers who want their own news reader in place of a hosted service, even on a Raspberry Pi.",
+  "repository": "https://github.com/FreshRSS/FreshRSS",
+  "website": "https://freshrss.org",
+  "documentation": "https://freshrss.github.io/FreshRSS/en/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "rss reader",
+    "feed aggregator",
+    "atom",
+    "self-hosted",
+    "news reader",
+    "opml"
+  ],
+  "longDescription": "FreshRSS is a web-based feed reader that you install on your own server to follow blogs, news sites and other sources through RSS and Atom. It has been developed since 2012, runs on modest hardware down to a Raspberry Pi, and serves several users from one installation, with an optional anonymous reading mode for a public instance. Feeds, categories and read state live in PostgreSQL, SQLite, MariaDB or MySQL, and subscriptions can be moved in and out with OPML.\n\nBeyond polling feeds, it can receive instant updates from WebSub-enabled publishers and build feeds for sites that have none by scraping HTML or JSON with XPath rules. Custom tags, saved searches that can be republished as HTML, RSS or OPML, an extension system and a command-line interface cover power use, while an API lets third-party mobile and desktop apps sync with the server. Logins can use a web form, HTTP authentication behind a proxy, or OpenID Connect. The interface is functional rather than flashy, and it requires a PHP web server stack, which is a heavier setup than single-binary readers.",
+  "languages": [
+    "PHP"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "다중 사용자, 모바일 클라이언트용 API, WebSub 푸시 업데이트, 피드가 없는 사이트를 위한 XPath 스크래핑을 지원하는 가벼운 셀프 호스팅 RSS·Atom 피드 수집기입니다. 호스팅 서비스 대신 Raspberry Pi에서도 돌아가는 자신만의 뉴스 리더를 원하는 독자에게 적합합니다.",
+      "longDescription": "FreshRSS는 자신의 서버에 설치해 RSS와 Atom으로 블로그, 뉴스 사이트 등 여러 출처를 구독하는 웹 기반 피드 리더입니다. 2012년부터 개발되어 왔으며 Raspberry Pi 같은 소박한 하드웨어에서도 돌아가고, 하나의 설치로 여러 사용자를 지원하며 공개 인스턴스를 위한 익명 읽기 모드도 선택할 수 있습니다. 피드, 카테고리, 읽음 상태는 PostgreSQL, SQLite, MariaDB, MySQL에 저장되며, 구독 목록은 OPML로 가져오고 내보낼 수 있습니다.\n\n피드를 주기적으로 가져오는 것 외에도 WebSub를 지원하는 발행처로부터 즉시 업데이트를 받을 수 있고, 피드가 없는 사이트는 XPath 규칙으로 HTML이나 JSON을 스크래핑해 피드를 만들 수 있습니다. 사용자 태그, HTML·RSS·OPML로 다시 공유할 수 있는 저장된 검색, 확장 기능, 명령줄 인터페이스가 고급 사용을 뒷받침하며, API를 통해 서드파티 모바일·데스크톱 앱과 동기화할 수 있습니다. 로그인은 웹 폼, 프록시 뒤의 HTTP 인증, OpenID Connect를 지원합니다. 인터페이스는 화려하기보다 실용적이고, PHP 웹 서버 환경이 필요해 단일 바이너리형 리더보다 설치가 무거운 편입니다.",
+      "keywords": [
+        "rss 리더",
+        "피드 수집기",
+        "atom",
+        "셀프 호스팅",
+        "뉴스 리더",
+        "opml"
+      ],
+      "rationale": "오랜 역사를 지닌 대표적인 셀프 호스팅 RSS 리더이며, 카탈로그에서 유일한 피드 수집기로 미디어 카테고리에 새로운 용도를 더합니다."
+    },
+    "ja": {
+      "description": "マルチユーザー、モバイルクライアント向け API、WebSub によるプッシュ更新、フィードのないサイト向けの XPath スクレイピングに対応した、軽量なセルフホスト型 RSS・Atom フィードアグリゲーターです。ホスティングサービスの代わりに、Raspberry Pi でも動く自分専用のニュースリーダーを持ちたい人向けです。",
+      "longDescription": "FreshRSS は、自分のサーバーにインストールして RSS や Atom でブログやニュースサイトなどを購読する Web ベースのフィードリーダーです。2012 年から開発が続いており、Raspberry Pi のような控えめなハードウェアでも動作し、1 つのインストールで複数のユーザーを扱えます。公開インスタンス向けに匿名での閲覧モードも用意されています。フィード、カテゴリー、既読状態は PostgreSQL、SQLite、MariaDB、MySQL に保存され、購読リストは OPML で取り込み・書き出しができます。\n\nフィードの定期取得に加えて、WebSub に対応した配信元からは即座に更新を受け取れ、フィードのないサイトについても XPath ルールで HTML や JSON をスクレイピングしてフィードを作れます。カスタムタグ、HTML・RSS・OPML として再共有できる保存済み検索、拡張機能、コマンドラインインターフェースがヘビーユーザーを支え、API によりサードパーティのモバイル・デスクトップアプリとも同期できます。ログインには Web フォーム、プロキシ経由の HTTP 認証、OpenID Connect が使えます。画面は派手さより実用性重視で、PHP の Web サーバー環境が必要なため、シングルバイナリのリーダーよりも構築は重めです。",
+      "keywords": [
+        "rss リーダー",
+        "フィードアグリゲーター",
+        "atom",
+        "セルフホスト",
+        "ニュースリーダー",
+        "opml"
+      ],
+      "rationale": "長い歴史を持つ定番のセルフホスト型 RSS リーダーで、カタログ唯一のフィードアグリゲーターとしてメディアカテゴリーに新しい用途を加えます。"
+    },
+    "zh-CN": {
+      "description": "一款轻量的自托管 RSS 与 Atom 订阅聚合器，支持多用户、移动客户端 API、WebSub 实时推送，以及为没有订阅源的网站进行 XPath 抓取。适合想用自己的新闻阅读器替代托管服务的读者，甚至可以跑在树莓派上。",
+      "longDescription": "FreshRSS 是一款基于 Web 的订阅阅读器，安装在你自己的服务器上，通过 RSS 和 Atom 关注博客、新闻网站等各种来源。它自 2012 年起持续开发，在树莓派这类配置不高的硬件上也能运行，一次安装即可服务多个用户，还可为公开实例开启匿名阅读模式。订阅源、分类和已读状态存放在 PostgreSQL、SQLite、MariaDB 或 MySQL 中，订阅列表可以通过 OPML 导入导出。\n\n除了定时拉取订阅源，它还能从支持 WebSub 的发布方即时接收更新，并可通过 XPath 规则抓取 HTML 或 JSON，为本身没有订阅源的网站生成订阅。自定义标签、可重新以 HTML、RSS 或 OPML 发布的保存搜索、扩展系统和命令行工具满足进阶需求，API 则让第三方移动端和桌面应用可以与服务器同步。登录方式支持网页表单、代理后的 HTTP 认证以及 OpenID Connect。界面重实用而非花哨，并且需要 PHP Web 服务器环境，部署比单文件程序形式的阅读器更重一些。",
+      "keywords": [
+        "rss 阅读器",
+        "订阅聚合",
+        "atom",
+        "自托管",
+        "新闻阅读器",
+        "opml"
+      ],
+      "rationale": "历史悠久的代表性自托管 RSS 阅读器，也是目录中唯一的订阅聚合器，为媒体分类增添了新的用途。"
+    },
+    "es": {
+      "description": "Agregador ligero y autoalojado de feeds RSS y Atom con soporte multiusuario, API para clientes móviles, actualizaciones push con WebSub y extracción por XPath para sitios sin feed. Para quien quiere su propio lector de noticias en lugar de un servicio alojado.",
+      "longDescription": "FreshRSS es un lector de feeds web que se instala en un servidor propio para seguir blogs, medios y otras fuentes mediante RSS y Atom. Se desarrolla desde 2012, funciona en hardware modesto, incluso en una Raspberry Pi, y atiende a varios usuarios desde una sola instalación, con un modo de lectura anónima opcional para instancias públicas. Los feeds, las categorías y el estado de lectura se guardan en PostgreSQL, SQLite, MariaDB o MySQL, y las suscripciones se importan y exportan con OPML.\n\nAdemás de consultar feeds periódicamente, puede recibir actualizaciones instantáneas de editores compatibles con WebSub y crear feeds para sitios que no los tienen extrayendo HTML o JSON con reglas XPath. Etiquetas propias, búsquedas guardadas que pueden republicarse como HTML, RSS u OPML, un sistema de extensiones y una interfaz de línea de comandos cubren el uso avanzado, y una API permite sincronizar apps móviles y de escritorio de terceros. El acceso puede hacerse con formulario web, autenticación HTTP tras un proxy u OpenID Connect. La interfaz es más funcional que vistosa, y requiere un servidor web con PHP, una instalación más pesada que la de los lectores de un solo binario.",
+      "keywords": [
+        "lector rss",
+        "agregador de feeds",
+        "atom",
+        "autoalojado",
+        "lector de noticias",
+        "opml"
+      ],
+      "rationale": "Lector RSS autoalojado veterano y de referencia; es el único agregador de feeds del catálogo y añade un uso nuevo a la categoría de medios."
+    },
+    "de": {
+      "description": "Schlanker, selbst gehosteter RSS- und Atom-Feedreader mit Mehrbenutzerbetrieb, API für Mobil-Clients, WebSub-Push-Updates und XPath-Scraping für Seiten ohne Feed. Für alle, die statt eines gehosteten Dienstes einen eigenen Newsreader wollen, sogar auf dem Raspberry Pi.",
+      "longDescription": "FreshRSS ist ein webbasierter Feedreader, den man auf dem eigenen Server installiert, um Blogs, Nachrichtenseiten und andere Quellen per RSS und Atom zu verfolgen. Er wird seit 2012 entwickelt, läuft auf bescheidener Hardware bis hinunter zum Raspberry Pi und bedient mehrere Nutzer aus einer Installation, auf Wunsch mit anonymem Lesemodus für öffentliche Instanzen. Feeds, Kategorien und Lesestatus liegen in PostgreSQL, SQLite, MariaDB oder MySQL, und Abonnements lassen sich per OPML importieren und exportieren.\n\nNeben dem regelmäßigen Abrufen kann er sofortige Updates von WebSub-fähigen Quellen empfangen und für Seiten ohne Feed per XPath-Regeln HTML oder JSON auslesen. Eigene Tags, gespeicherte Suchen, die sich als HTML, RSS oder OPML weiterveröffentlichen lassen, ein Erweiterungssystem und eine Kommandozeilenschnittstelle bedienen Power-User, und über eine API synchronisieren sich Mobil- und Desktop-Apps von Drittanbietern. Die Anmeldung erfolgt per Webformular, HTTP-Authentifizierung hinter einem Proxy oder OpenID Connect. Die Oberfläche ist eher zweckmäßig als schick, und der Betrieb erfordert einen PHP-Webserver-Stack, was aufwendiger ist als bei Readern, die aus einem einzelnen Binary bestehen.",
+      "keywords": [
+        "RSS-Reader",
+        "Feed-Aggregator",
+        "atom",
+        "Self-Hosting",
+        "Newsreader",
+        "opml"
+      ],
+      "rationale": "Bewährter, langjähriger RSS-Reader zum Selbsthosten; der einzige Feed-Aggregator im Katalog, der der Medienkategorie einen neuen Anwendungsfall hinzufügt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2012-10-21",
+      "archived": false,
+      "openIssuesCount": 706,
+      "stargazersCount": 16731,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Long-established, reference self-hosted RSS reader; it is the catalog's only feed aggregator and adds a distinct use case to the media category."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Docmost",
+  "slug": "docmost",
+  "description": "Self-hostable collaborative wiki and documentation platform with real-time editing, spaces, permissions, diagrams and page history. For teams that want an open source alternative to Confluence or Notion for internal knowledge bases.",
+  "repository": "https://github.com/docmost/docmost",
+  "website": "https://docmost.com",
+  "documentation": "https://docmost.com/docs",
+  "categories": [
+    "productivity",
+    "cms"
+  ],
+  "keywords": [
+    "wiki",
+    "documentation",
+    "knowledge base",
+    "confluence alternative",
+    "real-time collaboration",
+    "self-hosted"
+  ],
+  "longDescription": "Docmost is a web application for writing and organising a team's internal documentation, such as runbooks, onboarding guides, policies and meeting notes. Several people can edit the same page at once, content is arranged as nested pages within spaces that can be reordered by drag and drop, and groups and permissions control who can read or edit each space. It targets the same job as Confluence, with a cleaner block editor and the option to run it on your own servers.\n\nThe editor supports tables, callouts, toggle blocks, synced blocks, math, embeds from services such as Loom and Miro, and diagrams drawn with Draw.io, Excalidraw or Mermaid. Pages have comments with resolvable threads, labels, version history, search and public sharing links, and content can be imported from Markdown, HTML or Notion and exported back out. It is built with NestJS and React on PostgreSQL and Redis and is usually deployed with Docker. The core is AGPL-3.0, while features such as SSO, LDAP, SCIM, MFA, AI, the REST API and database-style bases live in enterprise directories under a separate commercial license.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "실시간 편집, 스페이스, 권한 관리, 다이어그램, 페이지 기록을 갖춘 셀프 호스팅 가능한 협업 위키이자 문서화 플랫폼입니다. 사내 지식 베이스를 위해 Confluence나 Notion의 오픈소스 대안을 원하는 팀을 위한 도구입니다.",
+      "longDescription": "Docmost는 런북, 온보딩 가이드, 정책, 회의록 같은 팀의 내부 문서를 작성하고 정리하는 웹 애플리케이션입니다. 여러 사람이 같은 페이지를 동시에 편집할 수 있고, 콘텐츠는 스페이스 안의 중첩된 페이지로 구성되어 끌어서 놓기로 순서를 바꿀 수 있으며, 그룹과 권한으로 각 스페이스를 누가 읽고 편집할 수 있는지 관리합니다. Confluence와 같은 역할을 목표로 하면서 더 깔끔한 블록 편집기를 제공하고 자체 서버에서 운영할 수 있습니다.\n\n편집기는 표, 콜아웃, 토글 블록, 동기화 블록, 수식, Loom이나 Miro 같은 서비스의 임베드, 그리고 Draw.io, Excalidraw, Mermaid로 그린 다이어그램을 지원합니다. 페이지에는 해결 처리할 수 있는 댓글 스레드, 라벨, 버전 기록, 검색, 공개 공유 링크가 있으며, Markdown, HTML, Notion에서 콘텐츠를 가져오고 다시 내보낼 수 있습니다. PostgreSQL과 Redis 위에서 NestJS와 React로 만들어졌고 보통 Docker로 배포합니다. 핵심은 AGPL-3.0이지만 SSO, LDAP, SCIM, MFA, AI, REST API, 데이터베이스형 Bases 같은 기능은 별도 상용 라이선스가 적용되는 엔터프라이즈 디렉터리에 있습니다.",
+      "keywords": [
+        "위키",
+        "문서화",
+        "지식 베이스",
+        "confluence 대안",
+        "실시간 협업",
+        "셀프 호스팅"
+      ],
+      "rationale": "빠르게 성장하는 셀프 호스팅 팀 위키로, 실시간 협업 측면에서 이미 카탈로그에 있는 Wiki.js를 보완합니다. 다만 같은 수요를 일부 공유하고 주요 기업용 기능은 유료입니다."
+    },
+    "ja": {
+      "description": "リアルタイム編集、スペース、権限管理、図、ページ履歴を備えた、セルフホスト可能な共同編集型 Wiki・ドキュメントプラットフォームです。社内ナレッジベースのために Confluence や Notion のオープンソース代替を求めるチーム向けです。",
+      "longDescription": "Docmost は、ランブック、オンボーディングガイド、社内規程、議事録など、チームの社内ドキュメントを書いて整理するための Web アプリケーションです。複数人が同じページを同時に編集でき、コンテンツはスペースの中に入れ子になったページとして構成され、ドラッグ＆ドロップで並べ替えられます。グループと権限によって、各スペースを誰が閲覧・編集できるかを管理します。Confluence と同じ役割を狙いつつ、よりすっきりしたブロックエディターを備え、自社のサーバーで運用できます。\n\nエディターは表、コールアウト、トグルブロック、同期ブロック、数式、Loom や Miro などのサービスの埋め込み、そして Draw.io、Excalidraw、Mermaid で描いた図に対応しています。ページには解決済みにできるコメントスレッド、ラベル、バージョン履歴、検索、公開共有リンクがあり、Markdown、HTML、Notion からの取り込みと書き出しも可能です。PostgreSQL と Redis の上に NestJS と React で構築され、通常は Docker でデプロイします。中核部分は AGPL-3.0 ですが、SSO、LDAP、SCIM、MFA、AI、REST API、データベース型の Bases などの機能は、別の商用ライセンスが適用されるエンタープライズ用ディレクトリにあります。",
+      "keywords": [
+        "wiki",
+        "ドキュメント管理",
+        "ナレッジベース",
+        "confluence 代替",
+        "リアルタイム共同編集",
+        "セルフホスト"
+      ],
+      "rationale": "急成長しているセルフホスト型のチーム Wiki で、リアルタイム共同編集の面でカタログ既存の Wiki.js を補完します。ただし需要は一部重なり、主要な企業向け機能は有料です。"
+    },
+    "zh-CN": {
+      "description": "一款可自托管的协作式 Wiki 与文档平台，支持实时编辑、空间、权限管理、图表和页面历史。适合想为内部知识库寻找 Confluence 或 Notion 开源替代品的团队。",
+      "longDescription": "Docmost 是一个用于撰写和整理团队内部文档的 Web 应用，例如运维手册、入职指南、制度规范和会议记录。多人可以同时编辑同一页面，内容以空间内嵌套页面的形式组织，可通过拖放调整顺序，并通过用户组和权限控制谁能阅读或编辑各个空间。它瞄准的是与 Confluence 相同的用途，但提供更简洁的块编辑器，并且可以部署在自己的服务器上。\n\n编辑器支持表格、标注框、折叠块、同步块、数学公式、Loom 和 Miro 等服务的嵌入，以及用 Draw.io、Excalidraw 或 Mermaid 绘制的图表。页面提供可标记为已解决的评论线程、标签、版本历史、搜索和公开分享链接，内容可以从 Markdown、HTML 或 Notion 导入，也可以再导出。它基于 NestJS 和 React 构建，使用 PostgreSQL 和 Redis，通常通过 Docker 部署。核心采用 AGPL-3.0，而 SSO、LDAP、SCIM、MFA、AI、REST API 以及数据库式的 Bases 等功能位于适用单独商业许可的企业版目录中。",
+      "keywords": [
+        "wiki",
+        "文档协作",
+        "知识库",
+        "confluence 替代",
+        "实时协作",
+        "自托管"
+      ],
+      "rationale": "快速成长的自托管团队 Wiki，在实时协作方面补充了目录中已有的 Wiki.js；不过两者需求有部分重叠，主要的企业级功能也需要付费。"
+    },
+    "es": {
+      "description": "Wiki colaborativa y plataforma de documentación autoalojable con edición en tiempo real, espacios, permisos, diagramas e historial de páginas. Para equipos que buscan una alternativa de código abierto a Confluence o Notion para su base de conocimiento interna.",
+      "longDescription": "Docmost es una aplicación web para redactar y organizar la documentación interna de un equipo, como runbooks, guías de incorporación, políticas y actas de reuniones. Varias personas pueden editar la misma página a la vez, el contenido se organiza en páginas anidadas dentro de espacios que se reordenan arrastrando y soltando, y los grupos y permisos controlan quién puede leer o editar cada espacio. Cubre el mismo papel que Confluence, con un editor de bloques más limpio y la opción de ejecutarlo en tus propios servidores.\n\nEl editor admite tablas, avisos destacados, bloques desplegables, bloques sincronizados, fórmulas, contenido incrustado de servicios como Loom y Miro, y diagramas hechos con Draw.io, Excalidraw o Mermaid. Las páginas tienen comentarios con hilos que se pueden resolver, etiquetas, historial de versiones, búsqueda y enlaces públicos, y el contenido se puede importar desde Markdown, HTML o Notion y volver a exportar. Está construido con NestJS y React sobre PostgreSQL y Redis y suele desplegarse con Docker. El núcleo es AGPL-3.0, mientras que funciones como SSO, LDAP, SCIM, MFA, IA, la API REST y las bases de datos tipo Bases están en directorios empresariales con una licencia comercial aparte.",
+      "keywords": [
+        "wiki",
+        "documentación",
+        "base de conocimiento",
+        "alternativa a confluence",
+        "colaboración en tiempo real",
+        "autoalojado"
+      ],
+      "rationale": "Wiki de equipo autoalojada en rápido crecimiento que complementa a Wiki.js, ya en el catálogo, con su colaboración en tiempo real; aun así comparten parte de la necesidad y las funciones empresariales clave son de pago."
+    },
+    "de": {
+      "description": "Selbst hostbare, kollaborative Wiki- und Dokumentationsplattform mit Echtzeitbearbeitung, Bereichen, Berechtigungen, Diagrammen und Seitenhistorie. Für Teams, die für ihre interne Wissensdatenbank eine Open-Source-Alternative zu Confluence oder Notion suchen.",
+      "longDescription": "Docmost ist eine Webanwendung zum Schreiben und Ordnen der internen Dokumentation eines Teams, etwa Runbooks, Onboarding-Leitfäden, Richtlinien und Besprechungsnotizen. Mehrere Personen können dieselbe Seite gleichzeitig bearbeiten, Inhalte sind als verschachtelte Seiten in Bereichen organisiert, die sich per Drag-and-drop umsortieren lassen, und Gruppen und Berechtigungen regeln, wer welchen Bereich lesen oder bearbeiten darf. Docmost erfüllt dieselbe Aufgabe wie Confluence, mit einem aufgeräumteren Block-Editor und der Möglichkeit, es auf eigenen Servern zu betreiben.\n\nDer Editor unterstützt Tabellen, Hinweisboxen, Aufklappblöcke, synchronisierte Blöcke, Formeln, Einbettungen aus Diensten wie Loom und Miro sowie Diagramme mit Draw.io, Excalidraw oder Mermaid. Seiten bieten Kommentare mit abschließbaren Threads, Labels, Versionsverlauf, Suche und öffentliche Freigabelinks; Inhalte lassen sich aus Markdown, HTML oder Notion importieren und wieder exportieren. Gebaut ist Docmost mit NestJS und React auf PostgreSQL und Redis, bereitgestellt meist per Docker. Der Kern steht unter AGPL-3.0, während Funktionen wie SSO, LDAP, SCIM, MFA, KI, die REST-API und datenbankartige Bases in Enterprise-Verzeichnissen unter einer separaten kommerziellen Lizenz liegen.",
+      "keywords": [
+        "Wiki",
+        "Dokumentation",
+        "Wissensdatenbank",
+        "confluence-alternative",
+        "Echtzeit-Zusammenarbeit",
+        "selbst gehostet"
+      ],
+      "rationale": "Schnell wachsendes selbst gehostetes Team-Wiki, das das bereits gelistete Wiki.js um Echtzeit-Zusammenarbeit ergänzt; beide teilen jedoch teilweise denselben Bedarf, und zentrale Unternehmensfunktionen sind kostenpflichtig."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2023-08-03",
+      "archived": false,
+      "openIssuesCount": 229,
+      "stargazersCount": 22564,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 76,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Fast-growing self-hosted team wiki that complements Wiki.js, already in the catalog, with real-time collaboration; the two still share part of the same need, and key enterprise features are paid."
+    },
+    "flag": "ok"
+  }
+}

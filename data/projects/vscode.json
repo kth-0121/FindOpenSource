@@ -1,0 +1,111 @@
+{
+  "name": "Visual Studio Code",
+  "slug": "vscode",
+  "description": "Open source code editor from Microsoft with IntelliSense, debugging, built-in Git, an integrated terminal and a large extension ecosystem. Runs on Windows, macOS, Linux and in the browser, for developers working in almost any language.",
+  "repository": "https://github.com/microsoft/vscode",
+  "website": "https://code.visualstudio.com",
+  "documentation": "https://code.visualstudio.com/docs",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "code editor",
+    "ide",
+    "extensions",
+    "debugging",
+    "electron",
+    "typescript"
+  ],
+  "longDescription": "This repository, known as Code - OSS, holds the source of Visual Studio Code, the desktop editor Microsoft develops in the open with its community. It is built on Electron and written mostly in TypeScript, and it aims to sit between a lightweight text editor and a full IDE: fast to open for a single file, yet capable of handling large multi-language projects through language servers and debug adapters.\n\nOut of the box it offers syntax-aware editing, IntelliSense completion, code navigation and refactoring, a debugger, source control integration, an integrated terminal and multi-root workspaces. Most language support and tooling comes from extensions, which makes the editor useful for web, Python, Go, Rust, C++, data science and much more. The source is MIT-licensed, but the branded Visual Studio Code download is a Microsoft distribution under a separate product license that adds telemetry and access to the Marketplace; some popular extensions, such as the Remote Development pack, are proprietary. Community builds like VSCodium package the open code without those additions.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Microsoft가 만든 오픈소스 코드 에디터로, IntelliSense, 디버깅, 내장 Git, 통합 터미널, 방대한 확장 생태계를 갖추고 있습니다. Windows, macOS, Linux와 브라우저에서 동작하며 거의 모든 언어로 작업하는 개발자를 위한 도구입니다.",
+      "longDescription": "Code - OSS라고 불리는 이 저장소에는 Microsoft가 커뮤니티와 함께 공개적으로 개발하는 데스크톱 에디터 Visual Studio Code의 소스가 담겨 있습니다. Electron 위에서 동작하고 대부분 TypeScript로 작성되었으며, 가벼운 텍스트 에디터와 완전한 IDE의 중간 지점을 지향합니다. 파일 하나를 열 때는 빠르면서도, 언어 서버와 디버그 어댑터를 통해 여러 언어가 섞인 대규모 프로젝트도 다룰 수 있습니다.\n\n기본으로 문법을 이해하는 편집, IntelliSense 자동 완성, 코드 탐색과 리팩터링, 디버거, 소스 제어 통합, 통합 터미널, 멀티 루트 워크스페이스를 제공합니다. 대부분의 언어 지원과 도구는 확장으로 제공되기 때문에 웹, Python, Go, Rust, C++, 데이터 과학 등 폭넓은 작업에 쓸 수 있습니다. 소스 코드는 MIT 라이선스지만, 브랜드가 붙은 Visual Studio Code 배포판은 별도의 제품 라이선스를 따르는 Microsoft 배포본으로 텔레메트리와 Marketplace 접근이 추가되어 있습니다. Remote Development 팩처럼 인기 있는 일부 확장은 독점 소프트웨어입니다. VSCodium 같은 커뮤니티 빌드는 이런 추가 요소 없이 공개 코드만 패키징합니다.",
+      "keywords": [
+        "코드 에디터",
+        "ide",
+        "확장 기능",
+        "디버깅",
+        "electron",
+        "typescript"
+      ],
+      "rationale": "가장 널리 쓰이는 코드 에디터이자 카탈로그의 대표적인 개발자 도구로, Neovim과는 성격이 전혀 다른 GUI 중심의 확장 가능한 편집 환경을 제공합니다."
+    },
+    "ja": {
+      "description": "Microsoft が開発するオープンソースのコードエディターで、IntelliSense、デバッグ、組み込みの Git、統合ターミナル、豊富な拡張機能を備えています。Windows、macOS、Linux、ブラウザーで動作し、ほぼあらゆる言語の開発者に使われています。",
+      "longDescription": "Code - OSS と呼ばれるこのリポジトリには、Microsoft がコミュニティとともにオープンに開発しているデスクトップエディター Visual Studio Code のソースが収められています。Electron 上で動作し、大部分が TypeScript で書かれています。軽量なテキストエディターと本格的な IDE の中間を狙った設計で、ファイルひとつなら素早く開けつつ、言語サーバーやデバッグアダプターを通じて複数言語が混在する大規模プロジェクトにも対応できます。\n\n標準で構文を理解した編集、IntelliSense による補完、コードナビゲーションとリファクタリング、デバッガー、ソース管理との統合、統合ターミナル、マルチルートワークスペースを提供します。言語サポートやツールの多くは拡張機能として提供されるため、Web、Python、Go、Rust、C++、データサイエンスなど幅広い用途に使えます。ソースコードは MIT ライセンスですが、ブランド付きの Visual Studio Code は別の製品ライセンスで配布される Microsoft のディストリビューションで、テレメトリーや Marketplace へのアクセスが加わっています。Remote Development パックなど人気の拡張機能の一部はプロプライエタリです。VSCodium などのコミュニティビルドは、こうした追加要素を除いたオープンなコードだけをパッケージしています。",
+      "keywords": [
+        "コードエディター",
+        "ide",
+        "拡張機能",
+        "デバッグ",
+        "electron",
+        "typescript"
+      ],
+      "rationale": "最も広く使われているコードエディターで、カタログを代表する開発者ツールです。Neovim とはまったく異なる、GUI 中心で拡張可能な編集環境を提供します。"
+    },
+    "zh-CN": {
+      "description": "Microsoft 出品的开源代码编辑器，内置 IntelliSense、调试、Git 集成和终端，并拥有庞大的扩展生态。可在 Windows、macOS、Linux 和浏览器中运行，适合使用几乎任何语言的开发者。",
+      "longDescription": "这个仓库被称为 Code - OSS，存放着 Visual Studio Code 的源代码，Microsoft 在这里与社区一起公开开发这款桌面编辑器。它基于 Electron，主要用 TypeScript 编写，定位介于轻量文本编辑器和完整 IDE 之间：打开单个文件时很快，同时又能借助语言服务器和调试适配器处理多语言的大型项目。\n\n开箱即用的功能包括语法感知编辑、IntelliSense 补全、代码导航与重构、调试器、源代码管理集成、集成终端以及多根工作区。大部分语言支持和工具都来自扩展，因此它适用于 Web、Python、Go、Rust、C++、数据科学等各种场景。源代码采用 MIT 许可证，但带品牌的 Visual Studio Code 安装包是 Microsoft 依据单独产品许可证发布的版本，加入了遥测和 Marketplace 访问；一些热门扩展（如 Remote Development 套件）是专有软件。VSCodium 等社区构建则只打包开源代码，不包含这些附加内容。",
+      "keywords": [
+        "代码编辑器",
+        "ide",
+        "扩展",
+        "调试",
+        "electron",
+        "typescript"
+      ],
+      "rationale": "使用最广泛的代码编辑器，也是目录中具有代表性的开发者工具；它提供以图形界面为中心、可扩展的编辑环境，与 Neovim 定位完全不同。"
+    },
+    "es": {
+      "description": "Editor de código abierto de Microsoft con IntelliSense, depuración, Git integrado, terminal incorporada y un enorme ecosistema de extensiones. Funciona en Windows, macOS, Linux y en el navegador, para desarrolladores de casi cualquier lenguaje.",
+      "longDescription": "Este repositorio, conocido como Code - OSS, contiene el código fuente de Visual Studio Code, el editor de escritorio que Microsoft desarrolla en abierto junto a su comunidad. Está construido sobre Electron y escrito principalmente en TypeScript, y busca un punto intermedio entre un editor de texto ligero y un IDE completo: abre un archivo suelto con rapidez, pero puede manejar proyectos grandes y multilenguaje gracias a los servidores de lenguaje y los adaptadores de depuración.\n\nDe serie ofrece edición consciente de la sintaxis, autocompletado IntelliSense, navegación y refactorización de código, depurador, integración con control de versiones, terminal integrada y espacios de trabajo con varias raíces. La mayor parte del soporte de lenguajes y herramientas llega mediante extensiones, lo que lo hace útil para web, Python, Go, Rust, C++, ciencia de datos y mucho más. El código fuente tiene licencia MIT, pero la descarga con la marca Visual Studio Code es una distribución de Microsoft bajo una licencia de producto aparte que añade telemetría y acceso al Marketplace; algunas extensiones populares, como el paquete Remote Development, son propietarias. Compilaciones comunitarias como VSCodium empaquetan el código abierto sin esos añadidos.",
+      "keywords": [
+        "editor de código",
+        "ide",
+        "extensiones",
+        "depuración",
+        "electron",
+        "typescript"
+      ],
+      "rationale": "El editor de código más usado y un proyecto representativo de herramientas para desarrolladores en el catálogo; ofrece un entorno gráfico y extensible muy distinto de Neovim."
+    },
+    "de": {
+      "description": "Quelloffener Code-Editor von Microsoft mit IntelliSense, Debugging, integriertem Git, eingebautem Terminal und einem riesigen Erweiterungs-Ökosystem. Läuft unter Windows, macOS, Linux und im Browser, für Entwickler in nahezu jeder Sprache.",
+      "longDescription": "Dieses Repository, bekannt als Code - OSS, enthält den Quellcode von Visual Studio Code, dem Desktop-Editor, den Microsoft gemeinsam mit der Community offen entwickelt. Er basiert auf Electron, ist überwiegend in TypeScript geschrieben und positioniert sich zwischen schlankem Texteditor und vollwertiger IDE: Eine einzelne Datei ist schnell geöffnet, und über Language Server und Debug-Adapter lassen sich dennoch große, mehrsprachige Projekte bearbeiten.\n\nVon Haus aus bietet er syntaxbewusstes Editieren, IntelliSense-Vervollständigung, Codenavigation und Refactoring, einen Debugger, Versionskontroll-Integration, ein integriertes Terminal und Multi-Root-Workspaces. Der Großteil der Sprachunterstützung und Werkzeuge kommt über Erweiterungen, wodurch sich der Editor für Web, Python, Go, Rust, C++, Data Science und vieles mehr eignet. Der Quellcode steht unter MIT-Lizenz, der Download mit der Marke Visual Studio Code ist jedoch eine Microsoft-Distribution unter einer eigenen Produktlizenz, die Telemetrie und Zugang zum Marketplace ergänzt; einige beliebte Erweiterungen wie das Remote-Development-Paket sind proprietär. Community-Builds wie VSCodium verpacken den offenen Code ohne diese Zusätze.",
+      "keywords": [
+        "Code-Editor",
+        "ide",
+        "Erweiterungen",
+        "Debugging",
+        "electron",
+        "typescript"
+      ],
+      "rationale": "Der meistgenutzte Code-Editor und ein repräsentatives Entwicklerwerkzeug im Katalog; bietet eine grafische, erweiterbare Arbeitsumgebung, die sich deutlich von Neovim unterscheidet."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2015-09-03",
+      "archived": false,
+      "openIssuesCount": 21915,
+      "stargazersCount": 195752,
+      "productionReadiness": "foundational",
+      "governance": "vendor-backed",
+      "score": 96,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The most widely used code editor and a representative developer-tools project; offers a GUI-first, extensible editing environment quite different from Neovim."
+    },
+    "flag": "ok"
+  }
+}

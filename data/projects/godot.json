@@ -1,0 +1,111 @@
+{
+  "name": "Godot Engine",
+  "slug": "godot",
+  "description": "Free, community-developed engine for making 2D and 3D games, with an integrated editor, a scene and node system, GDScript and C# scripting, and export to desktop, mobile and the web. For indie developers, studios and educators who want a full engine without royalties.",
+  "repository": "https://github.com/godotengine/godot",
+  "website": "https://godotengine.org",
+  "documentation": "https://docs.godotengine.org/en/stable/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "game engine",
+    "2d games",
+    "3d games",
+    "gdscript",
+    "game development",
+    "editor"
+  ],
+  "longDescription": "Godot is a cross-platform game engine that bundles everything needed to build a game into one small download: a visual editor, rendering, physics, animation, audio, UI and an export pipeline. Games are composed from scenes, which are trees of reusable nodes that can be nested and instanced, a design that keeps both small prototypes and larger projects organized. Its MIT license means no royalties or fees, and the project is supported by the non-profit Godot Foundation and a large contributor community.\n\nDevelopers script games in GDScript, a Python-like language integrated tightly with the editor, or in C# through .NET, and can add native code in C++ or other languages via GDExtension. It has a dedicated 2D engine as well as a 3D renderer with Vulkan-based and OpenGL-compatible backends, a built-in animation system with state machines, a UI toolkit suitable for both game interfaces and tools, and exports to Windows, macOS, Linux, Android, iOS and the web. Console releases go through third-party porting partners because console SDKs cannot be published openly, and for cutting-edge photorealistic 3D the larger commercial engines still offer more out of the box.",
+  "languages": [
+    "C++"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "통합 에디터, 씬·노드 시스템, GDScript와 C# 스크립팅, 데스크톱·모바일·웹 내보내기를 갖춘 2D·3D 게임 제작용 무료 커뮤니티 엔진입니다. 로열티 없이 완전한 엔진을 원하는 인디 개발자, 스튜디오, 교육자를 위한 도구입니다.",
+      "longDescription": "Godot은 게임 제작에 필요한 모든 것을 작은 다운로드 하나에 담은 크로스플랫폼 게임 엔진입니다. 시각적 에디터, 렌더링, 물리, 애니메이션, 오디오, UI, 내보내기 파이프라인이 모두 들어 있습니다. 게임은 재사용 가능한 노드로 이루어진 트리인 씬으로 구성되며, 씬은 중첩하거나 인스턴스로 만들 수 있어 작은 프로토타입부터 큰 프로젝트까지 깔끔하게 정리할 수 있습니다. MIT 라이선스이므로 로열티나 수수료가 없고, 비영리 단체인 Godot Foundation과 대규모 기여자 커뮤니티가 프로젝트를 지원합니다.\n\n에디터와 긴밀하게 통합된 Python 비슷한 언어인 GDScript나 .NET 기반 C#으로 게임을 작성하며, GDExtension을 통해 C++ 등 다른 언어의 네이티브 코드를 추가할 수 있습니다. 전용 2D 엔진과 함께 Vulkan 기반 및 OpenGL 호환 백엔드를 갖춘 3D 렌더러, 상태 머신을 포함한 애니메이션 시스템, 게임 인터페이스와 도구 제작에 모두 쓸 수 있는 UI 툴킷을 제공하고, Windows, macOS, Linux, Android, iOS, 웹으로 내보낼 수 있습니다. 콘솔 SDK는 공개할 수 없기 때문에 콘솔 출시는 서드파티 포팅 파트너를 거쳐야 하며, 최첨단 사실적 3D 그래픽에서는 대형 상용 엔진이 기본 제공 기능 면에서 여전히 앞섭니다.",
+      "keywords": [
+        "게임 엔진",
+        "2d 게임",
+        "3d 게임",
+        "gdscript",
+        "게임 개발",
+        "에디터"
+      ],
+      "rationale": "대표적인 오픈소스 게임 엔진으로, 카탈로그에 비슷한 프로젝트가 없어 미디어 카테고리와 게임 개발 수요를 위한 핵심 선택지입니다."
+    },
+    "ja": {
+      "description": "統合エディター、シーンとノードの仕組み、GDScript と C# によるスクリプト、デスクトップ・モバイル・Web への書き出しを備えた、2D／3D ゲーム制作のための無料のコミュニティ開発エンジンです。ロイヤリティなしで本格的なエンジンを使いたいインディー開発者、スタジオ、教育者向けです。",
+      "longDescription": "Godot は、ゲーム制作に必要なものを小さなダウンロードひとつにまとめたクロスプラットフォームのゲームエンジンです。ビジュアルエディター、レンダリング、物理演算、アニメーション、オーディオ、UI、書き出しの仕組みがすべて含まれています。ゲームは再利用可能なノードのツリーである「シーン」で構成され、シーンは入れ子にしたりインスタンス化したりできるため、小さなプロトタイプから大きなプロジェクトまで整理された状態を保てます。MIT ライセンスなのでロイヤリティや料金は不要で、非営利団体の Godot Foundation と大勢のコントリビューターがプロジェクトを支えています。\n\nエディターと密接に統合された Python 風の言語 GDScript か、.NET による C# でゲームを記述し、GDExtension を使えば C++ などのネイティブコードも追加できます。専用の 2D エンジンに加え、Vulkan ベースと OpenGL 互換のバックエンドを持つ 3D レンダラー、ステートマシンを含むアニメーションシステム、ゲーム UI にもツール作りにも使える UI ツールキットを備え、Windows、macOS、Linux、Android、iOS、Web に書き出せます。コンソール向け SDK は公開できないため、コンソールでのリリースはサードパーティの移植パートナーを通す必要があり、最先端のフォトリアルな 3D では大手の商用エンジンの方が標準機能は依然として充実しています。",
+      "keywords": [
+        "ゲームエンジン",
+        "2D ゲーム",
+        "3D ゲーム",
+        "gdscript",
+        "ゲーム開発",
+        "エディター"
+      ],
+      "rationale": "オープンソースのゲームエンジンを代表する存在で、カタログに類似プロジェクトがなく、メディアカテゴリとゲーム開発ニーズにとって欠かせない選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个免费、由社区开发的 2D 和 3D 游戏引擎，提供集成编辑器、场景与节点系统、GDScript 和 C# 脚本，以及导出到桌面、移动端和 Web 的能力。适合希望使用无版税完整引擎的独立开发者、工作室和教育者。",
+      "longDescription": "Godot 是一款跨平台游戏引擎，把制作游戏所需的一切打包进一个小巧的下载包：可视化编辑器、渲染、物理、动画、音频、UI 以及导出流程。游戏由场景构成，场景是由可复用节点组成的树，可以嵌套和实例化，这种设计让小型原型和大型项目都能保持条理清晰。它采用 MIT 许可证，没有版税和费用，并由非营利组织 Godot Foundation 和庞大的贡献者社区提供支持。\n\n开发者可以用与编辑器深度集成、语法类似 Python 的 GDScript，或通过 .NET 使用 C# 编写游戏，也可以借助 GDExtension 加入 C++ 等语言的原生代码。它拥有专门的 2D 引擎，以及带有基于 Vulkan 和兼容 OpenGL 后端的 3D 渲染器、包含状态机的动画系统、既适合游戏界面也适合工具开发的 UI 工具包，并可导出到 Windows、macOS、Linux、Android、iOS 和 Web。由于主机 SDK 无法公开发布，主机平台需要通过第三方移植合作伙伴发行；在顶尖的写实 3D 画面方面，大型商业引擎的开箱即用能力仍然更强。",
+      "keywords": [
+        "游戏引擎",
+        "2D 游戏",
+        "3D 游戏",
+        "gdscript",
+        "游戏开发",
+        "编辑器"
+      ],
+      "rationale": "最具代表性的开源游戏引擎，目录中没有类似项目，对媒体类别和游戏开发需求而言是关键选择。"
+    },
+    "es": {
+      "description": "Motor gratuito y comunitario para crear juegos 2D y 3D, con editor integrado, sistema de escenas y nodos, scripts en GDScript y C# y exportación a escritorio, móvil y web. Para desarrolladores independientes, estudios y docentes que quieren un motor completo sin regalías.",
+      "longDescription": "Godot es un motor de videojuegos multiplataforma que reúne en una pequeña descarga todo lo necesario para crear un juego: editor visual, renderizado, física, animación, audio, interfaz de usuario y un sistema de exportación. Los juegos se componen de escenas, árboles de nodos reutilizables que se pueden anidar e instanciar, un diseño que mantiene organizados tanto los prototipos pequeños como los proyectos grandes. Su licencia MIT implica que no hay regalías ni tarifas, y el proyecto cuenta con el respaldo de la Godot Foundation, una organización sin ánimo de lucro, y de una gran comunidad de colaboradores.\n\nLos juegos se programan en GDScript, un lenguaje parecido a Python muy integrado con el editor, o en C# mediante .NET, y se puede añadir código nativo en C++ u otros lenguajes con GDExtension. Ofrece un motor 2D dedicado y un renderizador 3D con backends basados en Vulkan y compatibles con OpenGL, un sistema de animación con máquinas de estados, un kit de interfaz útil tanto para juegos como para herramientas, y exportación a Windows, macOS, Linux, Android, iOS y web. Las versiones para consolas pasan por socios de portabilidad externos porque los SDK de consola no pueden publicarse abiertamente, y para el 3D fotorrealista más puntero los grandes motores comerciales siguen ofreciendo más de serie.",
+      "keywords": [
+        "motor de juegos",
+        "juegos 2d",
+        "juegos 3d",
+        "gdscript",
+        "desarrollo de videojuegos",
+        "editor"
+      ],
+      "rationale": "El motor de videojuegos de código abierto más representativo, sin equivalente en el catálogo; una elección clave para la categoría de medios y para quien desarrolla juegos."
+    },
+    "de": {
+      "description": "Kostenlose, von der Community entwickelte Engine für 2D- und 3D-Spiele mit integriertem Editor, Szenen- und Node-System, GDScript und C# sowie Export für Desktop, Mobilgeräte und Web. Für Indie-Entwickler, Studios und Lehrende, die eine Engine ohne Lizenzgebühren wollen.",
+      "longDescription": "Godot ist eine plattformübergreifende Game-Engine, die alles für die Spieleentwicklung in einem kleinen Download bündelt: visuellen Editor, Rendering, Physik, Animation, Audio, UI und Export-Pipeline. Spiele bestehen aus Szenen, also Bäumen wiederverwendbarer Nodes, die sich verschachteln und instanziieren lassen. Dieses Konzept hält kleine Prototypen ebenso übersichtlich wie größere Projekte. Dank MIT-Lizenz fallen keine Lizenzgebühren an, und getragen wird das Projekt von der gemeinnützigen Godot Foundation und einer großen Community von Mitwirkenden.\n\nGeschrieben werden Spiele in GDScript, einer Python-ähnlichen, eng mit dem Editor verzahnten Sprache, oder in C# über .NET; nativer Code in C++ oder anderen Sprachen lässt sich über GDExtension einbinden. Godot bietet eine eigene 2D-Engine sowie einen 3D-Renderer mit Vulkan-basierten und OpenGL-kompatiblen Backends, ein Animationssystem mit Zustandsautomaten, ein UI-Toolkit für Spieloberflächen wie für Werkzeuge und Export nach Windows, macOS, Linux, Android, iOS und ins Web. Konsolenversionen laufen über externe Portierungspartner, weil Konsolen-SDKs nicht offen veröffentlicht werden dürfen, und für hochmoderne fotorealistische 3D-Grafik bieten die großen kommerziellen Engines ab Werk weiterhin mehr.",
+      "keywords": [
+        "Game-Engine",
+        "2D-Spiele",
+        "3D-Spiele",
+        "gdscript",
+        "Spieleentwicklung",
+        "Editor"
+      ],
+      "rationale": "Die maßgebliche Open-Source-Game-Engine ohne vergleichbares Projekt im Katalog; eine zentrale Wahl für die Medien-Kategorie und alle, die Spiele entwickeln."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-03",
+      "repoCreatedAt": "2014-01-04",
+      "archived": false,
+      "openIssuesCount": 19284,
+      "stargazersCount": 121633,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The defining open source game engine with no comparable project in the catalog; a key pick for the media category and anyone building games."
+    },
+    "flag": "ok"
+  }
+}

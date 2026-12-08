@@ -1,0 +1,111 @@
+{
+  "name": "HandBrake",
+  "slug": "handbrake",
+  "description": "Open source video transcoder that converts almost any video file or unprotected disc into modern formats such as MP4, MKV and WebM, with presets for phones, consoles and streaming. For anyone who needs to shrink, convert or archive video on Windows, macOS or Linux.",
+  "repository": "https://github.com/HandBrake/HandBrake",
+  "website": "https://handbrake.fr",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "video transcoder",
+    "video converter",
+    "h.265",
+    "av1",
+    "video encoding",
+    "desktop app"
+  ],
+  "longDescription": "HandBrake is a desktop and command-line video transcoder that takes almost any source video, from phone recordings to DVD and Blu-ray discs without copy protection, and re-encodes it into widely playable formats. It builds on FFmpeg, x264, x265 and other open source libraries, but wraps them in a graphical interface with ready-made presets, so people without encoding expertise can get good results for specific devices and platforms.\n\nIt supports H.264, H.265, AV1, VP9 and other codecs, including hardware encoders from Intel, AMD, NVIDIA and Apple, and offers a batch queue, cropping and scaling, deinterlacing and denoise filters, subtitle and chapter handling, and HandBrakeCLI for scripted workflows. It is a conversion tool, not an editor: it does not cut timelines or remove disc copy protection, and output quality depends on choosing sensible encoder settings.",
+  "languages": [
+    "C",
+    "C#"
+  ],
+  "license": "GPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "거의 모든 동영상 파일과 복제 방지가 없는 디스크를 MP4, MKV, WebM 같은 최신 형식으로 변환하는 오픈소스 동영상 트랜스코더로, 휴대폰·게임기·스트리밍용 프리셋을 제공합니다. Windows, macOS, Linux에서 동영상을 줄이거나 변환하거나 보관하려는 모든 사람을 위한 도구입니다.",
+      "longDescription": "HandBrake는 휴대폰으로 찍은 영상부터 복제 방지가 걸리지 않은 DVD와 Blu-ray 디스크까지 거의 모든 원본 동영상을 받아 널리 재생 가능한 형식으로 다시 인코딩하는 데스크톱 및 명령줄 트랜스코더입니다. FFmpeg, x264, x265 등 오픈소스 라이브러리를 기반으로 하지만, 이를 미리 준비된 프리셋이 있는 그래픽 인터페이스로 감싸 인코딩 지식이 없는 사람도 특정 기기와 플랫폼에 맞는 좋은 결과를 얻을 수 있습니다.\n\nH.264, H.265, AV1, VP9 등의 코덱과 Intel, AMD, NVIDIA, Apple의 하드웨어 인코더를 지원하며, 일괄 처리 대기열, 자르기와 크기 조정, 디인터레이스와 노이즈 제거 필터, 자막과 챕터 처리, 스크립트 작업을 위한 HandBrakeCLI를 제공합니다. 편집기가 아니라 변환 도구이므로 타임라인을 자르거나 디스크 복제 방지를 해제하지는 않으며, 출력 품질은 인코더 설정을 얼마나 적절히 고르느냐에 달려 있습니다.",
+      "keywords": [
+        "동영상 트랜스코더",
+        "동영상 변환기",
+        "h.265",
+        "av1",
+        "동영상 인코딩",
+        "데스크톱 앱"
+      ],
+      "rationale": "일반 사용자를 위한 사실상 표준 무료 동영상 트랜스코더로, 같은 인코딩 스택 위에 프리셋 중심의 데스크톱 GUI를 얹어 카탈로그의 FFmpeg를 보완합니다."
+    },
+    "ja": {
+      "description": "ほぼあらゆる動画ファイルやコピー保護のないディスクを MP4、MKV、WebM などの最新形式に変換するオープンソースの動画トランスコーダーで、スマートフォン、ゲーム機、ストリーミング向けのプリセットを備えています。Windows、macOS、Linux で動画を圧縮・変換・保存したいすべての人向けです。",
+      "longDescription": "HandBrake は、スマートフォンで撮った映像からコピー保護のない DVD や Blu-ray ディスクまで、ほぼあらゆる元動画を取り込み、幅広く再生できる形式に再エンコードするデスクトップ兼コマンドラインのトランスコーダーです。FFmpeg、x264、x265 などのオープンソースライブラリを土台にしつつ、それらを既製のプリセット付きのグラフィカルなインターフェースで包んでいるため、エンコードの専門知識がなくても特定の機器やプラットフォーム向けに良い結果を得られます。\n\nH.264、H.265、AV1、VP9 などのコーデックに加え、Intel、AMD、NVIDIA、Apple のハードウェアエンコーダーにも対応し、バッチキュー、クロップとスケーリング、インターレース解除やノイズ除去のフィルター、字幕とチャプターの処理、スクリプト向けの HandBrakeCLI を提供します。編集ソフトではなく変換ツールなので、タイムラインのカットやディスクのコピー保護の解除は行いません。また、出力品質はエンコーダー設定を適切に選べるかどうかに左右されます。",
+      "keywords": [
+        "動画トランスコーダー",
+        "動画変換",
+        "h.265",
+        "av1",
+        "動画エンコード",
+        "デスクトップアプリ"
+      ],
+      "rationale": "一般ユーザー向けの事実上標準の無料動画トランスコーダーです。同じエンコードスタックの上にプリセット中心のデスクトップ GUI を載せることで、カタログ内の FFmpeg を補完します。"
+    },
+    "zh-CN": {
+      "description": "一款开源视频转码工具，可将几乎任何视频文件或无版权保护的光盘转换为 MP4、MKV、WebM 等现代格式，并提供适用于手机、游戏机和流媒体的预设。适合需要在 Windows、macOS 或 Linux 上压缩、转换或归档视频的所有人。",
+      "longDescription": "HandBrake 是一款桌面和命令行视频转码工具，能够接收几乎任何来源的视频，从手机录像到没有版权保护的 DVD 和蓝光光盘，并将其重新编码为可广泛播放的格式。它基于 FFmpeg、x264、x265 等开源库，但用带有现成预设的图形界面把它们封装起来，让不懂编码的人也能为特定设备和平台得到不错的效果。\n\n它支持 H.264、H.265、AV1、VP9 等编解码器，以及 Intel、AMD、NVIDIA 和 Apple 的硬件编码器，并提供批量队列、裁剪与缩放、去隔行和降噪滤镜、字幕和章节处理，以及用于脚本化流程的 HandBrakeCLI。它是转换工具而非剪辑软件：不能剪辑时间线，也不会去除光盘的版权保护，输出质量取决于能否选择合适的编码器设置。",
+      "keywords": [
+        "视频转码",
+        "视频转换",
+        "h.265",
+        "av1",
+        "视频编码",
+        "桌面应用"
+      ],
+      "rationale": "面向普通用户的事实标准免费视频转码工具；它在同一编码栈之上提供以预设为核心的桌面 GUI，与目录中的 FFmpeg 形成互补。"
+    },
+    "es": {
+      "description": "Transcodificador de vídeo de código abierto que convierte casi cualquier vídeo o disco sin protección anticopia a MP4, MKV o WebM, con perfiles para móviles, consolas y streaming. Para quien necesite reducir, convertir o archivar vídeo en Windows, macOS o Linux.",
+      "longDescription": "HandBrake es un transcodificador de vídeo de escritorio y de línea de comandos que acepta casi cualquier vídeo de origen, desde grabaciones del móvil hasta discos DVD y Blu-ray sin protección anticopia, y lo vuelve a codificar en formatos ampliamente compatibles. Se apoya en FFmpeg, x264, x265 y otras bibliotecas de código abierto, pero las envuelve en una interfaz gráfica con perfiles predefinidos, de modo que personas sin conocimientos de codificación obtienen buenos resultados para dispositivos y plataformas concretos.\n\nAdmite H.264, H.265, AV1, VP9 y otros códecs, incluidos los codificadores por hardware de Intel, AMD, NVIDIA y Apple, y ofrece cola de procesamiento por lotes, recorte y escalado, filtros de desentrelazado y reducción de ruido, gestión de subtítulos y capítulos, y HandBrakeCLI para flujos automatizados. Es una herramienta de conversión, no un editor: no corta líneas de tiempo ni elimina la protección anticopia de los discos, y la calidad final depende de elegir ajustes de codificación sensatos.",
+      "keywords": [
+        "transcodificador de vídeo",
+        "conversor de vídeo",
+        "h.265",
+        "av1",
+        "codificación de vídeo",
+        "aplicación de escritorio"
+      ],
+      "rationale": "El transcodificador de vídeo gratuito de referencia para usuarios finales; complementa a FFmpeg en el catálogo al ofrecer una interfaz de escritorio basada en perfiles sobre la misma pila de codificación."
+    },
+    "de": {
+      "description": "Open-Source-Videotranscoder, der fast jedes Video oder jede ungeschützte Disc in MP4, MKV oder WebM umwandelt, mit Voreinstellungen für Smartphones, Konsolen und Streaming. Für alle, die unter Windows, macOS oder Linux Videos verkleinern, konvertieren oder archivieren.",
+      "longDescription": "HandBrake ist ein Videotranscoder für Desktop und Kommandozeile, der nahezu jedes Quellvideo – von Handyaufnahmen bis zu DVDs und Blu-rays ohne Kopierschutz – entgegennimmt und in breit abspielbare Formate neu kodiert. Er baut auf FFmpeg, x264, x265 und weiteren Open-Source-Bibliotheken auf, verpackt sie aber in eine grafische Oberfläche mit fertigen Voreinstellungen, sodass auch Menschen ohne Encoding-Kenntnisse gute Ergebnisse für bestimmte Geräte und Plattformen erzielen.\n\nUnterstützt werden H.264, H.265, AV1, VP9 und weitere Codecs, einschließlich der Hardware-Encoder von Intel, AMD, NVIDIA und Apple. Dazu kommen eine Stapelverarbeitung, Zuschneiden und Skalieren, Filter für Deinterlacing und Rauschunterdrückung, Untertitel- und Kapitelverwaltung sowie HandBrakeCLI für skriptgesteuerte Abläufe. Es ist ein Konvertierungswerkzeug, kein Schnittprogramm: Zeitleisten werden nicht geschnitten, Kopierschutz wird nicht entfernt, und die Ausgabequalität hängt von sinnvoll gewählten Encoder-Einstellungen ab.",
+      "keywords": [
+        "Videotranscoder",
+        "Videokonverter",
+        "h.265",
+        "av1",
+        "Videokodierung",
+        "Desktop-App"
+      ],
+      "rationale": "Der De-facto-Standard unter den kostenlosen Videotranscodern für Endanwender; ergänzt FFmpeg im Katalog um eine voreinstellungsbasierte Desktop-Oberfläche auf demselben Encoding-Stack."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-08-22",
+      "archived": false,
+      "openIssuesCount": 302,
+      "stargazersCount": 25266,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto free video transcoder for end users; it complements FFmpeg in the catalog by putting a preset-driven desktop GUI on top of the same encoding stack."
+    },
+    "flag": "ok"
+  }
+}

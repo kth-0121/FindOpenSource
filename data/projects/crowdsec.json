@@ -1,0 +1,112 @@
+{
+  "name": "CrowdSec",
+  "slug": "crowdsec",
+  "description": "Open source intrusion detection and prevention engine that analyzes logs and HTTP requests to spot attacks, then blocks offending IPs at the firewall, proxy or CDN. Shares signals into a crowdsourced blocklist. For sysadmins protecting servers, containers and web apps.",
+  "repository": "https://github.com/crowdsecurity/crowdsec",
+  "website": "https://www.crowdsec.net",
+  "documentation": "https://docs.crowdsec.net",
+  "categories": [
+    "authentication",
+    "monitoring"
+  ],
+  "keywords": [
+    "intrusion detection",
+    "ips",
+    "waf",
+    "ip blocklist",
+    "bot protection",
+    "fail2ban alternative"
+  ],
+  "longDescription": "CrowdSec is a security engine that reads the log files and request streams your servers already produce, parses them, and matches behavior against scenarios such as SSH brute force, port scans, web vulnerability probing or credential stuffing. When a scenario triggers, it issues a decision, and separate remediation components called bouncers enforce it in places like nftables, iptables, Nginx, Traefik, HAProxy or a CDN. Detection and enforcement are decoupled, so logs can be analyzed on one machine while blocking happens on another.\n\nAn AppSec component adds a web application firewall built on Coraza that can load SecLang rules and the OWASP Core Rule Set, plus a proof-of-work challenge for bots and scrapers. Parsers, scenarios and collections come from a public hub. Users who share their alerts receive a community blocklist of IPs seen attacking others. It runs on Linux, Windows, Docker and Kubernetes and is often adopted as a modern replacement for fail2ban; the web console and premium blocklists are commercial services from the company behind the project.",
+  "languages": [
+    "Go"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "로그와 HTTP 요청을 분석해 공격을 탐지하고, 문제 IP를 방화벽, 프록시, CDN에서 차단하는 오픈소스 침입 탐지·방지 엔진입니다. 탐지 신호를 크라우드소싱 차단 목록과 공유하며, 서버, 컨테이너, 웹 앱을 보호하는 시스템 관리자를 위한 도구입니다.",
+      "longDescription": "CrowdSec은 서버가 이미 만들어 내는 로그 파일과 요청 스트림을 읽고 파싱한 뒤, SSH 무차별 대입, 포트 스캔, 웹 취약점 탐색, 크리덴셜 스터핑 같은 시나리오에 행위를 대조하는 보안 엔진입니다. 시나리오가 발동하면 결정(decision)을 내리고, 바운서라고 부르는 별도의 대응 컴포넌트가 nftables, iptables, Nginx, Traefik, HAProxy, CDN 등에서 이를 집행합니다. 탐지와 집행이 분리되어 있어 한 기기에서 로그를 분석하고 다른 기기에서 차단할 수 있습니다.\n\nAppSec 컴포넌트는 Coraza 기반의 웹 애플리케이션 방화벽으로 SecLang 규칙과 OWASP Core Rule Set을 불러올 수 있고, 봇과 스크레이퍼를 위한 작업 증명(proof-of-work) 챌린지도 제공합니다. 파서, 시나리오, 컬렉션은 공개 허브에서 가져옵니다. 경보를 공유하는 사용자는 다른 사용자를 공격한 IP로 구성된 커뮤니티 차단 목록을 받습니다. Linux, Windows, Docker, Kubernetes에서 동작하며 fail2ban의 현대적 대체재로 많이 도입됩니다. 웹 콘솔과 프리미엄 차단 목록은 프로젝트를 운영하는 회사의 상용 서비스입니다.",
+      "keywords": [
+        "침입 탐지",
+        "ips",
+        "waf",
+        "ip 차단 목록",
+        "봇 방어",
+        "fail2ban 대안"
+      ],
+      "rationale": "카탈로그의 보안 분야는 대부분 ID 관리 도구여서, 이 대중적인 엔진이 다른 프로젝트에는 없는 로그 기반 공격 탐지와 서버 IP 차단을 더해 줍니다."
+    },
+    "ja": {
+      "description": "ログと HTTP リクエストを分析して攻撃を見つけ、問題のある IP をファイアウォール、プロキシ、CDN でブロックするオープンソースの侵入検知・防御エンジンです。検知シグナルはクラウドソースのブロックリストに共有されます。サーバー、コンテナ、Web アプリを守るシステム管理者向けです。",
+      "longDescription": "CrowdSec は、サーバーがすでに出力しているログファイルやリクエストのストリームを読み取ってパースし、SSH のブルートフォース、ポートスキャン、Web の脆弱性探索、クレデンシャルスタッフィングといったシナリオと振る舞いを照合するセキュリティエンジンです。シナリオが発火すると判定（decision）を出し、バウンサーと呼ばれる別個の対処コンポーネントが nftables、iptables、Nginx、Traefik、HAProxy、CDN などでそれを実行します。検知と実行が分離されているため、あるマシンでログを分析し、別のマシンでブロックすることもできます。\n\nAppSec コンポーネントは Coraza をベースにした Web アプリケーションファイアウォールで、SecLang ルールや OWASP Core Rule Set を読み込めるほか、ボットやスクレイパー向けのプルーフ・オブ・ワーク型チャレンジも備えています。パーサー、シナリオ、コレクションは公開ハブから入手します。アラートを共有するユーザーは、他のユーザーを攻撃した IP をまとめたコミュニティブロックリストを受け取れます。Linux、Windows、Docker、Kubernetes で動作し、fail2ban のモダンな代替としてよく採用されています。Web コンソールやプレミアムブロックリストは、プロジェクトを運営する企業の商用サービスです。",
+      "keywords": [
+        "侵入検知",
+        "ips",
+        "waf",
+        "ip ブロックリスト",
+        "ボット対策",
+        "fail2ban 代替"
+      ],
+      "rationale": "カタログのセキュリティ分野は ID 管理ツールが中心で、この広く使われているエンジンは、他のプロジェクトにはないログベースの攻撃検知とサーバーの IP ブロックを補います。"
+    },
+    "zh-CN": {
+      "description": "开源的入侵检测与防御引擎，通过分析日志和 HTTP 请求发现攻击，并在防火墙、代理或 CDN 层封禁恶意 IP，同时把检测信号汇入众包黑名单。适合保护服务器、容器和 Web 应用的系统管理员。",
+      "longDescription": "CrowdSec 是一个安全引擎：它读取服务器本就会产生的日志文件和请求流，进行解析，然后把行为与各种场景进行匹配，例如 SSH 暴力破解、端口扫描、Web 漏洞探测或撞库攻击。场景一旦触发就会产生一条决策，再由称为 bouncer 的独立处置组件在 nftables、iptables、Nginx、Traefik、HAProxy 或 CDN 等位置执行。检测与执行相互解耦，因此可以在一台机器上分析日志，在另一台机器上实施封禁。\n\nAppSec 组件提供基于 Coraza 的 Web 应用防火墙，可加载 SecLang 规则和 OWASP Core Rule Set，并为机器人和爬虫提供工作量证明式挑战。解析器、场景和集合来自公共 Hub。共享告警的用户可以获得社区黑名单，其中收录了攻击过其他用户的 IP。它可在 Linux、Windows、Docker 和 Kubernetes 上运行，常被当作 fail2ban 的现代替代品；Web 控制台和高级黑名单则是项目背后公司提供的商业服务。",
+      "keywords": [
+        "入侵检测",
+        "ips",
+        "waf",
+        "ip 黑名单",
+        "机器人防护",
+        "fail2ban 替代"
+      ],
+      "rationale": "目录中的安全类项目大多是身份管理工具，这款流行的引擎补上了其他项目都不具备的基于日志的攻击检测和服务器 IP 封禁能力。"
+    },
+    "es": {
+      "description": "Motor abierto de detección y prevención de intrusiones que analiza registros y peticiones HTTP, detecta ataques y bloquea las IP atacantes en cortafuegos, proxy o CDN, con una lista de bloqueo colaborativa. Para administradores de servidores, contenedores y apps web.",
+      "longDescription": "CrowdSec es un motor de seguridad que lee los archivos de registro y los flujos de peticiones que tus servidores ya generan, los analiza y compara el comportamiento con escenarios como fuerza bruta contra SSH, escaneos de puertos, sondeo de vulnerabilidades web o relleno de credenciales. Cuando se activa un escenario emite una decisión, y unos componentes de respuesta independientes, llamados bouncers, la aplican en lugares como nftables, iptables, Nginx, Traefik, HAProxy o una CDN. Detección y aplicación están desacopladas, de modo que los registros pueden analizarse en una máquina y el bloqueo hacerse en otra.\n\nUn componente AppSec añade un cortafuegos de aplicaciones web basado en Coraza que admite reglas SecLang y el OWASP Core Rule Set, además de un desafío de prueba de trabajo para bots y scrapers. Los analizadores, escenarios y colecciones se obtienen de un hub público. Quienes comparten sus alertas reciben una lista de bloqueo comunitaria con las IP que han atacado a otros usuarios. Funciona en Linux, Windows, Docker y Kubernetes y suele adoptarse como sustituto moderno de fail2ban; la consola web y las listas de bloqueo premium son servicios comerciales de la empresa que impulsa el proyecto.",
+      "keywords": [
+        "detección de intrusiones",
+        "ips",
+        "waf",
+        "lista de bloqueo de ip",
+        "protección contra bots",
+        "alternativa a fail2ban"
+      ],
+      "rationale": "La parte de seguridad del catálogo se centra sobre todo en identidad; este motor muy extendido aporta detección de ataques a partir de registros y bloqueo de IP en servidores, algo que ningún otro proyecto ofrece."
+    },
+    "de": {
+      "description": "Quelloffene Engine zur Erkennung und Abwehr von Angriffen, die Logs und HTTP-Anfragen auswertet und auffällige IPs an Firewall, Proxy oder CDN sperrt. Signale fließen in eine gemeinschaftlich gepflegte Blockliste. Für Admins, die Server, Container und Web-Apps schützen.",
+      "longDescription": "CrowdSec ist eine Sicherheits-Engine, die die Logdateien und Request-Streams liest, die Server ohnehin erzeugen, sie parst und das Verhalten mit Szenarien wie SSH-Brute-Force, Portscans, dem Abtasten von Web-Schwachstellen oder Credential Stuffing abgleicht. Greift ein Szenario, trifft sie eine Entscheidung, die separate Abwehrkomponenten, sogenannte Bouncer, etwa in nftables, iptables, Nginx, Traefik, HAProxy oder einem CDN durchsetzen. Erkennung und Durchsetzung sind entkoppelt: Logs können auf einem Rechner ausgewertet und Sperren auf einem anderen umgesetzt werden.\n\nEine AppSec-Komponente ergänzt eine Web Application Firewall auf Basis von Coraza, die SecLang-Regeln und das OWASP Core Rule Set laden kann, sowie eine Proof-of-Work-Challenge gegen Bots und Scraper. Parser, Szenarien und Collections stammen aus einem öffentlichen Hub. Wer seine Alarme teilt, erhält eine Community-Blockliste mit IPs, die andere Nutzer angegriffen haben. CrowdSec läuft unter Linux, Windows, Docker und Kubernetes und wird oft als moderner Ersatz für fail2ban eingesetzt; Web-Konsole und Premium-Blocklisten sind kommerzielle Dienste des Unternehmens hinter dem Projekt.",
+      "keywords": [
+        "Intrusion Detection",
+        "ips",
+        "waf",
+        "IP-Blockliste",
+        "Bot-Schutz",
+        "fail2ban-Alternative"
+      ],
+      "rationale": "Der Sicherheitsbereich des Katalogs besteht vor allem aus Identitätswerkzeugen; diese verbreitete Engine ergänzt logbasierte Angriffserkennung und IP-Sperren für Server, die sonst kein Projekt bietet."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2020-05-15",
+      "archived": false,
+      "openIssuesCount": 320,
+      "stargazersCount": 15961,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The catalog's security coverage is mostly identity tooling; this widely deployed engine adds log-driven attack detection and IP blocking for servers, which no other entry provides."
+    },
+    "flag": "ok"
+  }
+}

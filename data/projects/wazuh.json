@@ -1,0 +1,113 @@
+{
+  "name": "Wazuh",
+  "slug": "wazuh",
+  "description": "Open source security platform combining SIEM and XDR: endpoint agents collect logs and system data, and a central server detects intrusions, file changes, vulnerabilities and misconfigurations. For security and IT teams monitoring servers, endpoints and cloud workloads.",
+  "repository": "https://github.com/wazuh/wazuh",
+  "website": "https://wazuh.com",
+  "documentation": "https://documentation.wazuh.com/current/",
+  "categories": [
+    "authentication",
+    "monitoring"
+  ],
+  "keywords": [
+    "siem",
+    "xdr",
+    "intrusion detection",
+    "file integrity monitoring",
+    "compliance",
+    "endpoint security"
+  ],
+  "longDescription": "Wazuh grew out of the OSSEC host intrusion detection project into a full security monitoring platform. Lightweight agents on Linux, Windows, macOS and other systems read operating system and application logs, watch files for changes, inventory installed software and check configurations, then forward everything to a central manager. There, a rule engine analyzes events for signs of compromise, correlates software inventories with CVE feeds, and raises alerts that are stored and explored through the separate Wazuh indexer and dashboard components.\n\nTypical uses include intrusion and malware detection, file integrity monitoring, vulnerability detection, security configuration assessment against hardening benchmarks, active responses such as blocking an attacking IP, monitoring of AWS, Azure and Google Cloud APIs and Docker hosts, and reporting for standards like PCI DSS and GDPR. It is a substantial system to deploy and tune, and noisy rules need curation. This repository is GPL-2.0, except the newer analysis engine under src/engine, which is AGPL-3.0, with a few shared libraries offered under either license.",
+  "languages": [
+    "C++",
+    "C"
+  ],
+  "license": "GPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "SIEM과 XDR 기능을 결합한 오픈소스 보안 플랫폼입니다. 엔드포인트 에이전트가 로그와 시스템 데이터를 수집하고, 중앙 서버가 침입, 파일 변경, 취약점, 잘못된 설정을 탐지합니다. 서버, 엔드포인트, 클라우드 워크로드를 모니터링하는 보안·IT 팀을 위한 도구입니다.",
+      "longDescription": "Wazuh는 OSSEC 호스트 침입 탐지 프로젝트에서 출발해 완전한 보안 모니터링 플랫폼으로 성장했습니다. Linux, Windows, macOS 등에 설치하는 가벼운 에이전트가 운영체제와 애플리케이션 로그를 읽고, 파일 변경을 감시하고, 설치된 소프트웨어 목록을 만들고, 설정을 점검한 뒤 모든 정보를 중앙 매니저로 보냅니다. 매니저에서는 규칙 엔진이 침해 징후를 찾아 이벤트를 분석하고, 소프트웨어 목록을 CVE 피드와 대조하며, 경보를 발생시킵니다. 경보는 별도 컴포넌트인 Wazuh 인덱서와 대시보드에 저장되고 그곳에서 탐색합니다.\n\n대표적인 용도는 침입·악성코드 탐지, 파일 무결성 모니터링, 취약점 탐지, 하드닝 벤치마크 기준의 보안 설정 평가, 공격 IP 차단 같은 액티브 대응, AWS·Azure·Google Cloud API와 Docker 호스트 모니터링, PCI DSS나 GDPR 같은 표준 대응 리포팅입니다. 배포와 튜닝에 상당한 노력이 드는 시스템이고, 시끄러운 규칙은 따로 정리해야 합니다. 이 저장소는 GPL-2.0이며, 예외로 src/engine 아래의 새로운 분석 엔진은 AGPL-3.0이고 일부 공유 라이브러리는 두 라이선스 중 하나를 선택할 수 있습니다.",
+      "keywords": [
+        "siem",
+        "xdr",
+        "침입 탐지",
+        "파일 무결성 모니터링",
+        "컴플라이언스",
+        "엔드포인트 보안"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 SIEM·XDR 플랫폼으로, 카탈로그에 이와 같은 호스트 보안 모니터링 도구가 없어 보안 분야에서 큰 공백을 채웁니다."
+    },
+    "ja": {
+      "description": "SIEM と XDR の機能を組み合わせたオープンソースのセキュリティプラットフォームです。エンドポイントのエージェントがログやシステムデータを集め、中央のサーバーが侵入、ファイルの変更、脆弱性、設定ミスを検知します。サーバー、エンドポイント、クラウドのワークロードを監視するセキュリティチームや IT チーム向けです。",
+      "longDescription": "Wazuh は、ホスト型侵入検知プロジェクト OSSEC から出発し、本格的なセキュリティ監視プラットフォームへと成長しました。Linux、Windows、macOS などに入れる軽量なエージェントが、OS やアプリケーションのログを読み、ファイルの変更を監視し、インストール済みソフトウェアを棚卸しし、設定をチェックしたうえで、すべてを中央のマネージャーに送ります。マネージャーではルールエンジンがイベントを分析して侵害の兆候を探し、ソフトウェアの一覧を CVE フィードと照合してアラートを出します。アラートは別コンポーネントの Wazuh インデクサーとダッシュボードに保存され、そこで調べられます。\n\n主な用途は、侵入やマルウェアの検知、ファイル整合性監視、脆弱性検出、ハードニングのベンチマークに沿ったセキュリティ設定評価、攻撃元 IP のブロックといったアクティブレスポンス、AWS、Azure、Google Cloud の API や Docker ホストの監視、PCI DSS や GDPR といった基準向けのレポートです。導入とチューニングにはそれなりの手間がかかり、ノイズの多いルールは整理が必要です。このリポジトリは GPL-2.0 ですが、src/engine 配下の新しい解析エンジンは AGPL-3.0 で、一部の共有ライブラリはどちらかのライセンスを選べます。",
+      "keywords": [
+        "siem",
+        "xdr",
+        "侵入検知",
+        "ファイル整合性監視",
+        "コンプライアンス",
+        "エンドポイントセキュリティ"
+      ],
+      "rationale": "最も広く使われているオープンソースの SIEM/XDR プラットフォームで、カタログに同様のホストセキュリティ監視ツールがないため、セキュリティ分野の大きな空白を埋めます。"
+    },
+    "zh-CN": {
+      "description": "融合 SIEM 与 XDR 能力的开源安全平台：终端代理收集日志和系统数据，中心服务器负责检测入侵、文件变更、漏洞和错误配置。适合监控服务器、终端和云上工作负载的安全与 IT 团队。",
+      "longDescription": "Wazuh 由 OSSEC 主机入侵检测项目发展而来，现已成为一套完整的安全监控平台。部署在 Linux、Windows、macOS 等系统上的轻量级代理会读取操作系统和应用日志、监视文件变化、盘点已安装软件并检查配置，再把所有数据转发给中心管理器。管理器上的规则引擎会分析事件、寻找入侵迹象，把软件清单与 CVE 数据源进行关联，并生成告警；告警存储在独立的 Wazuh indexer 和仪表盘组件中，供后续检索分析。\n\n典型用途包括入侵和恶意软件检测、文件完整性监控、漏洞检测、对照加固基线进行安全配置评估、封禁攻击 IP 等主动响应、监控 AWS、Azure 和 Google Cloud 的 API 以及 Docker 主机，以及面向 PCI DSS、GDPR 等标准的合规报告。它的部署和调优工作量不小，噪声较大的规则也需要专门梳理。本仓库采用 GPL-2.0，但 src/engine 下较新的分析引擎采用 AGPL-3.0，另有少数共享库可在两种许可证中任选其一。",
+      "keywords": [
+        "siem",
+        "xdr",
+        "入侵检测",
+        "文件完整性监控",
+        "合规",
+        "终端安全"
+      ],
+      "rationale": "最广泛使用的开源 SIEM/XDR 平台，目录中没有同类的主机安全监控工具，填补了安全领域的一大空白。"
+    },
+    "es": {
+      "description": "Plataforma de seguridad abierta que combina SIEM y XDR: agentes en los equipos recogen registros y datos del sistema, y un servidor central detecta intrusiones, cambios en archivos, vulnerabilidades y malas configuraciones. Para equipos de seguridad y TI.",
+      "longDescription": "Wazuh nació a partir del proyecto de detección de intrusiones en host OSSEC y se ha convertido en una plataforma completa de monitorización de seguridad. Agentes ligeros en Linux, Windows, macOS y otros sistemas leen los registros del sistema operativo y de las aplicaciones, vigilan cambios en archivos, inventarían el software instalado y revisan configuraciones, y lo envían todo a un gestor central. Allí, un motor de reglas analiza los eventos en busca de indicios de compromiso, cruza los inventarios de software con fuentes de CVE y genera alertas, que se almacenan y exploran mediante los componentes independientes Wazuh indexer y dashboard.\n\nSus usos habituales incluyen detección de intrusiones y malware, monitorización de integridad de archivos, detección de vulnerabilidades, evaluación de la configuración de seguridad frente a guías de bastionado, respuestas activas como bloquear una IP atacante, vigilancia de las APIs de AWS, Azure y Google Cloud y de hosts Docker, e informes para normas como PCI DSS y GDPR. Es un sistema exigente de desplegar y ajustar, y las reglas ruidosas requieren depuración. Este repositorio es GPL-2.0, salvo el motor de análisis más reciente en src/engine, que es AGPL-3.0, y algunas bibliotecas compartidas que se ofrecen bajo cualquiera de las dos licencias.",
+      "keywords": [
+        "siem",
+        "xdr",
+        "detección de intrusiones",
+        "monitorización de integridad de archivos",
+        "cumplimiento normativo",
+        "seguridad de endpoints"
+      ],
+      "rationale": "La plataforma SIEM/XDR de código abierto más extendida; el catálogo no tiene ninguna herramienta comparable de monitorización de seguridad en hosts, así que cubre un gran hueco en el área de seguridad."
+    },
+    "de": {
+      "description": "Quelloffene Sicherheitsplattform mit SIEM- und XDR-Funktionen: Agenten sammeln Logs und Systemdaten, ein zentraler Server erkennt Angriffe, Dateiänderungen, Schwachstellen und Fehlkonfigurationen. Für Security- und IT-Teams, die Server, Endgeräte und Cloud überwachen.",
+      "longDescription": "Wazuh ist aus dem Host-Intrusion-Detection-Projekt OSSEC hervorgegangen und zu einer vollständigen Plattform für Sicherheitsüberwachung gewachsen. Schlanke Agenten unter Linux, Windows, macOS und weiteren Systemen lesen Betriebssystem- und Anwendungslogs, überwachen Dateien auf Änderungen, inventarisieren installierte Software und prüfen Konfigurationen; alles geht an einen zentralen Manager. Dort analysiert eine Regel-Engine die Ereignisse auf Anzeichen einer Kompromittierung, gleicht Softwareinventare mit CVE-Feeds ab und erzeugt Alarme, die in den separaten Komponenten Wazuh Indexer und Dashboard gespeichert und ausgewertet werden.\n\nTypische Einsätze sind Erkennung von Angriffen und Malware, Dateiintegritätsüberwachung, Schwachstellenerkennung, Bewertung der Sicherheitskonfiguration anhand von Härtungs-Benchmarks, aktive Gegenmaßnahmen wie das Sperren einer angreifenden IP, Überwachung der APIs von AWS, Azure und Google Cloud sowie von Docker-Hosts und Berichte für Standards wie PCI DSS und DSGVO. Aufbau und Feinabstimmung sind aufwendig, und laute Regeln müssen gepflegt werden. Dieses Repository steht unter GPL-2.0, ausgenommen die neuere Analyse-Engine unter src/engine, die AGPL-3.0 ist; einige gemeinsame Bibliotheken sind wahlweise unter einer der beiden Lizenzen erhältlich.",
+      "keywords": [
+        "siem",
+        "xdr",
+        "Intrusion Detection",
+        "Dateiintegritätsüberwachung",
+        "Compliance",
+        "Endpoint-Sicherheit"
+      ],
+      "rationale": "Die verbreitetste quelloffene SIEM/XDR-Plattform; der Katalog hat kein vergleichbares Werkzeug für die Sicherheitsüberwachung von Hosts, sie schließt also eine große Lücke im Sicherheitsbereich."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-08-11",
+      "archived": false,
+      "openIssuesCount": 2826,
+      "stargazersCount": 18114,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely deployed open source SIEM/XDR platform; the catalog has no comparable host security monitoring tool, so it fills a major gap in the security category."
+    },
+    "flag": "ok"
+  }
+}

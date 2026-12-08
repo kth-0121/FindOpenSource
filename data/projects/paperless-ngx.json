@@ -1,0 +1,112 @@
+{
+  "name": "Paperless-ngx",
+  "slug": "paperless-ngx",
+  "description": "Self-hosted document management system that turns scanned paper and PDFs into a searchable, OCR-indexed archive with automatic tagging. For households and small offices that want to go paperless without handing their records to a cloud service.",
+  "repository": "https://github.com/paperless-ngx/paperless-ngx",
+  "website": "https://docs.paperless-ngx.com/",
+  "categories": [
+    "productivity",
+    "storage"
+  ],
+  "keywords": [
+    "document management",
+    "ocr",
+    "self-hosted",
+    "paperless",
+    "pdf archive",
+    "auto-tagging"
+  ],
+  "longDescription": "Paperless-ngx is a web application for scanning, indexing and archiving documents such as letters, invoices, contracts and receipts. Files dropped into a watched folder, uploaded through the browser or mobile apps, or fetched from an email inbox are run through OCR, converted to archival PDF/A and stored with their full text, so a pile of paper becomes something you can search in seconds. It is the community-maintained successor to the original Paperless and Paperless-ng projects.\n\nDocuments are organised with tags, correspondents, document types, storage paths and custom fields, and a machine learning classifier learns from earlier assignments to suggest them for new uploads. Workflows can apply rules on ingestion, saved views act as dashboards, and a REST API supports scripts and third-party apps. It runs as a Django backend with an Angular frontend, normally via Docker Compose with PostgreSQL or MariaDB and Redis. It is a personal and small-team archive rather than an enterprise records system, so retention policies and approval processes are limited.",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "스캔한 종이 문서와 PDF를 OCR로 색인하고 자동으로 태그를 붙여 검색 가능한 보관소로 만들어 주는 셀프 호스팅 문서 관리 시스템입니다. 기록을 클라우드 서비스에 맡기지 않고 종이 없는 환경을 만들고 싶은 가정과 소규모 사무실에 적합합니다.",
+      "longDescription": "Paperless-ngx는 편지, 청구서, 계약서, 영수증 같은 문서를 스캔하고 색인해 보관하는 웹 애플리케이션입니다. 감시 폴더에 넣거나 브라우저나 모바일 앱으로 올리거나 이메일 받은편지함에서 가져온 파일은 OCR을 거쳐 보관용 PDF/A로 변환되고 전체 텍스트와 함께 저장됩니다. 그래서 쌓여 있던 종이 더미를 몇 초 만에 검색할 수 있는 자료로 바꿔 줍니다. 원래의 Paperless와 Paperless-ng를 잇는, 커뮤니티가 유지 관리하는 후속 프로젝트입니다.\n\n문서는 태그, 거래 상대, 문서 유형, 저장 경로, 사용자 정의 필드로 정리하며, 머신러닝 분류기가 이전 지정 내역을 학습해 새로 올린 문서에 알맞은 값을 제안합니다. 워크플로로 수집 시점에 규칙을 적용할 수 있고, 저장된 보기는 대시보드 역할을 하며, REST API로 스크립트나 서드파티 앱과 연동할 수 있습니다. Django 백엔드와 Angular 프런트엔드로 이루어져 있으며 보통 PostgreSQL 또는 MariaDB, Redis와 함께 Docker Compose로 실행합니다. 개인과 소규모 팀을 위한 보관소이지 기업용 기록 관리 시스템은 아니므로 보존 정책이나 승인 절차 같은 기능은 제한적입니다.",
+      "keywords": [
+        "문서 관리",
+        "ocr",
+        "셀프 호스팅",
+        "페이퍼리스",
+        "pdf 보관",
+        "자동 태깅"
+      ],
+      "rationale": "셀프 호스팅 문서 보관 분야에서 사실상 표준으로 쓰이는 도구로, OCR과 자동 분류를 갖춘 성숙한 프로젝트이며 카탈로그에 이와 겹치는 항목이 없습니다."
+    },
+    "ja": {
+      "description": "スキャンした紙の書類や PDF を OCR で索引付けし、自動でタグを付けて検索可能なアーカイブにするセルフホスト型の文書管理システムです。記録をクラウドサービスに預けずにペーパーレス化したい家庭や小規模オフィス向けです。",
+      "longDescription": "Paperless-ngx は、手紙、請求書、契約書、領収書などの文書をスキャンして索引を付け、保管するための Web アプリケーションです。監視フォルダーに置いたファイル、ブラウザーやモバイルアプリからアップロードしたファイル、メールの受信箱から取り込んだファイルは OCR にかけられ、長期保存用の PDF/A に変換されて全文テキストとともに保存されます。山積みの紙が数秒で検索できる資料に変わるわけです。元祖 Paperless と Paperless-ng を引き継ぐ、コミュニティによって保守されている後継プロジェクトです。\n\n文書はタグ、取引先、文書タイプ、保存パス、カスタムフィールドで整理でき、機械学習の分類器が過去の割り当てを学習して新しい文書に候補を提案します。ワークフローで取り込み時にルールを適用でき、保存済みビューはダッシュボードとして使え、REST API を通じてスクリプトやサードパーティ製アプリと連携できます。Django のバックエンドと Angular のフロントエンドで構成され、通常は PostgreSQL または MariaDB と Redis を組み合わせて Docker Compose で動かします。個人や小規模チーム向けのアーカイブであり、企業向けの記録管理システムではないため、保存期間ポリシーや承認プロセスといった機能は限られています。",
+      "keywords": [
+        "文書管理",
+        "ocr",
+        "セルフホスト",
+        "ペーパーレス",
+        "pdf アーカイブ",
+        "自動タグ付け"
+      ],
+      "rationale": "セルフホスト型の文書アーカイブとして事実上の定番となっている成熟したツールで、OCR と自動分類を備え、カタログ内に重複する項目もありません。"
+    },
+    "zh-CN": {
+      "description": "一款自托管的文档管理系统，可将扫描的纸质文件和 PDF 通过 OCR 建立索引并自动打标签，变成可搜索的档案库。适合希望实现无纸化、又不想把资料交给云服务的家庭和小型办公室。",
+      "longDescription": "Paperless-ngx 是一个用于扫描、索引和归档信件、账单、合同、收据等文档的 Web 应用。放入监视文件夹、通过浏览器或移动应用上传、或从邮箱收件箱抓取的文件都会经过 OCR 处理，转换为适合长期保存的 PDF/A，并连同全文一起存储，让一堆纸质文件在几秒内即可检索。它是最初的 Paperless 和 Paperless-ng 项目的继任者，由社区共同维护。\n\n文档可以通过标签、往来方、文档类型、存储路径和自定义字段来组织，机器学习分类器会从以往的分配中学习，为新上传的文档给出建议。工作流可以在导入时套用规则，保存的视图可充当仪表盘，REST API 则方便接入脚本和第三方应用。它由 Django 后端和 Angular 前端组成，通常通过 Docker Compose 搭配 PostgreSQL 或 MariaDB 以及 Redis 运行。它定位于个人和小团队的档案库，而非企业级记录管理系统，因此保留策略和审批流程等功能比较有限。",
+      "keywords": [
+        "文档管理",
+        "ocr",
+        "自托管",
+        "无纸化",
+        "pdf 归档",
+        "自动标签"
+      ],
+      "rationale": "自托管文档归档领域事实上的标准工具，成熟稳定，具备 OCR 和自动分类能力，目录中没有与之重叠的项目。"
+    },
+    "es": {
+      "description": "Sistema de gestión documental autoalojado que convierte papeles escaneados y PDF en un archivo indexado por OCR, con búsqueda y etiquetado automático. Para hogares y pequeñas oficinas que quieren eliminar el papel sin ceder sus documentos a un servicio en la nube.",
+      "longDescription": "Paperless-ngx es una aplicación web para escanear, indexar y archivar documentos como cartas, facturas, contratos y recibos. Los archivos que se dejan en una carpeta vigilada, se suben desde el navegador o las apps móviles o se recogen de un buzón de correo pasan por OCR, se convierten a PDF/A de archivo y se guardan junto con su texto completo, de modo que un montón de papel se vuelve algo que se puede buscar en segundos. Es el sucesor mantenido por la comunidad de los proyectos originales Paperless y Paperless-ng.\n\nLos documentos se organizan con etiquetas, interlocutores, tipos de documento, rutas de almacenamiento y campos personalizados, y un clasificador de aprendizaje automático aprende de asignaciones anteriores para sugerirlas en los nuevos documentos. Los flujos de trabajo aplican reglas al importar, las vistas guardadas funcionan como paneles y una API REST permite integrar scripts y aplicaciones de terceros. Está formado por un backend en Django y un frontend en Angular, y normalmente se ejecuta con Docker Compose junto a PostgreSQL o MariaDB y Redis. Es un archivo para uso personal y equipos pequeños, no un sistema de gestión de registros empresarial, así que las políticas de retención y los procesos de aprobación son limitados.",
+      "keywords": [
+        "gestión documental",
+        "ocr",
+        "autoalojado",
+        "sin papel",
+        "archivo pdf",
+        "etiquetado automático"
+      ],
+      "rationale": "La herramienta de referencia para archivar documentos en servidor propio: madura, con OCR y clasificación automática, y sin solapamiento con otros proyectos del catálogo."
+    },
+    "de": {
+      "description": "Selbst gehostetes Dokumentenmanagement, das gescannte Papiere und PDFs per OCR indexiert, automatisch verschlagwortet und durchsuchbar archiviert. Für Haushalte und kleine Büros, die papierlos werden wollen, ohne ihre Unterlagen einem Cloud-Dienst zu überlassen.",
+      "longDescription": "Paperless-ngx ist eine Webanwendung zum Scannen, Indexieren und Archivieren von Dokumenten wie Briefen, Rechnungen, Verträgen und Belegen. Dateien, die in einem überwachten Ordner landen, über den Browser oder mobile Apps hochgeladen oder aus einem E-Mail-Postfach abgeholt werden, durchlaufen eine Texterkennung, werden in archivtaugliches PDF/A umgewandelt und mitsamt Volltext gespeichert. So wird aus einem Papierstapel ein Bestand, der sich in Sekunden durchsuchen lässt. Das Projekt ist der von der Community gepflegte Nachfolger der ursprünglichen Projekte Paperless und Paperless-ng.\n\nDokumente werden über Tags, Korrespondenten, Dokumenttypen, Speicherpfade und benutzerdefinierte Felder geordnet; ein Machine-Learning-Klassifikator lernt aus früheren Zuordnungen und schlägt sie für neue Dokumente vor. Workflows wenden beim Import Regeln an, gespeicherte Ansichten dienen als Dashboards, und eine REST-API bindet Skripte und Drittanbieter-Apps an. Technisch besteht es aus einem Django-Backend und einem Angular-Frontend und läuft meist per Docker Compose mit PostgreSQL oder MariaDB sowie Redis. Es ist ein Archiv für Privatleute und kleine Teams, kein Records-Management-System für Unternehmen; Aufbewahrungsrichtlinien und Freigabeprozesse sind daher begrenzt.",
+      "keywords": [
+        "Dokumentenmanagement",
+        "ocr",
+        "selbst gehostet",
+        "papierlos",
+        "pdf-archiv",
+        "automatische Verschlagwortung"
+      ],
+      "rationale": "Das Standardwerkzeug für selbst gehostete Dokumentenarchive: ausgereift, mit OCR und automatischer Klassifizierung und ohne Überschneidung mit anderen Einträgen im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-02-12",
+      "archived": false,
+      "openIssuesCount": 6,
+      "stargazersCount": 49028,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 73,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto standard for self-hosted document archiving: mature, with OCR and automatic classification, and no overlapping entry in the catalog."
+    },
+    "flag": "ok"
+  }
+}

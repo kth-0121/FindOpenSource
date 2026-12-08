@@ -1,0 +1,112 @@
+{
+  "name": "Dokku",
+  "slug": "dokku",
+  "description": "Docker-powered mini-Heroku that turns a single server into a platform where apps are deployed with git push and built from buildpacks or Dockerfiles. For developers and small teams who want simple Heroku-style deployments on their own virtual machine.",
+  "repository": "https://github.com/dokku/dokku",
+  "website": "https://dokku.com",
+  "documentation": "https://dokku.com/docs/getting-started/installation/",
+  "categories": [
+    "devops"
+  ],
+  "keywords": [
+    "paas",
+    "heroku alternative",
+    "git push deploy",
+    "buildpacks",
+    "docker",
+    "self-hosted"
+  ],
+  "longDescription": "Dokku is one of the earliest open source platform-as-a-service tools, started in 2013 as a very small Heroku clone. Installed on a fresh Ubuntu or Debian server, it accepts code over git push, builds the app with Heroku-compatible buildpacks, Cloud Native Buildpacks or a Dockerfile, runs it in containers and routes traffic to it through nginx or another configurable proxy. Everything is driven from a command-line interface on the server that mirrors the familiar Heroku model of apps, config variables, domains and process types.\n\nFunctionality grows through plugins: official ones add PostgreSQL, MySQL, Redis and other datastores as well as Let's Encrypt certificates, while the core handles zero-downtime deploys, process scaling, persistent storage mounts and scheduled cron tasks. It is a good fit for side projects, internal tools and small production apps on one host. The open source edition has no web dashboard (a paid Dokku Pro add-on provides one), and its default model is a single server; multi-server setups are possible through the K3s scheduler but add complexity.",
+  "languages": [
+    "Go",
+    "Shell"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "서버 한 대를 git push로 앱을 배포하는 플랫폼으로 바꿔 주는 Docker 기반 미니 Heroku로, 빌드팩이나 Dockerfile로 앱을 빌드합니다. 자기 가상 머신에서 Heroku 방식의 간단한 배포를 원하는 개발자와 소규모 팀을 위한 도구입니다.",
+      "longDescription": "Dokku는 2013년에 아주 작은 Heroku 클론으로 시작된, 가장 오래된 오픈소스 PaaS 도구 중 하나입니다. 새 Ubuntu나 Debian 서버에 설치하면 git push로 코드를 받아 Heroku 호환 빌드팩, Cloud Native Buildpacks 또는 Dockerfile로 앱을 빌드하고, 컨테이너로 실행한 뒤 nginx나 다른 설정 가능한 프록시를 통해 트래픽을 연결합니다. 모든 작업은 서버의 명령줄 인터페이스로 이루어지며, 앱, 설정 변수, 도메인, 프로세스 타입이라는 익숙한 Heroku 모델을 그대로 따릅니다.\n\n기능은 플러그인으로 확장됩니다. 공식 플러그인으로 PostgreSQL, MySQL, Redis 등의 데이터 저장소와 Let's Encrypt 인증서를 추가할 수 있고, 코어는 무중단 배포, 프로세스 스케일링, 영구 스토리지 마운트, 예약 cron 작업을 처리합니다. 사이드 프로젝트, 사내 도구, 서버 한 대로 충분한 소규모 운영 앱에 잘 맞습니다. 오픈소스판에는 웹 대시보드가 없고(유료 Dokku Pro 애드온이 제공), 기본 모델은 단일 서버입니다. K3s 스케줄러로 멀티 서버 구성도 가능하지만 복잡도가 올라갑니다.",
+      "keywords": [
+        "paas",
+        "heroku 대안",
+        "git push 배포",
+        "빌드팩",
+        "docker",
+        "셀프 호스팅"
+      ],
+      "rationale": "Heroku 스타일의 git push 워크플로를 갖춘 오래된 최소형 셀프 호스팅 PaaS입니다. Coolify와 겹치지만 더 가볍고 CLI 중심인 접근을 제공합니다."
+    },
+    "ja": {
+      "description": "1 台のサーバーを、git push でアプリをデプロイできる基盤に変える Docker ベースのミニ Heroku で、ビルドパックや Dockerfile からアプリをビルドします。自分の仮想マシンで Heroku 風のシンプルなデプロイを行いたい開発者や小規模チーム向けです。",
+      "longDescription": "Dokku は 2013 年にごく小さな Heroku クローンとして始まった、最も古いオープンソース PaaS ツールのひとつです。新しい Ubuntu または Debian サーバーにインストールすると、git push でコードを受け取り、Heroku 互換のビルドパック、Cloud Native Buildpacks、または Dockerfile でアプリをビルドし、コンテナで実行したうえで nginx などの設定可能なプロキシ経由でトラフィックを振り分けます。操作はすべてサーバー上のコマンドラインで行い、アプリ、設定変数、ドメイン、プロセスタイプという Heroku でおなじみのモデルに沿っています。\n\n機能はプラグインで拡張します。公式プラグインで PostgreSQL、MySQL、Redis などのデータストアや Let's Encrypt の証明書を追加でき、コアはゼロダウンタイムデプロイ、プロセスのスケーリング、永続ストレージのマウント、定期的な cron タスクを扱います。サイドプロジェクト、社内ツール、1 台のホストで足りる小規模な本番アプリに向いています。オープンソース版には Web ダッシュボードがなく（有料の Dokku Pro で提供）、基本は単一サーバーの運用です。K3s スケジューラーで複数サーバー構成にもできますが、複雑さは増します。",
+      "keywords": [
+        "paas",
+        "heroku 代替",
+        "git push デプロイ",
+        "ビルドパック",
+        "docker",
+        "セルフホスト"
+      ],
+      "rationale": "Heroku 風の git push ワークフローを持つ、歴史あるミニマルなセルフホスト型 PaaS です。Coolify と重なりますが、より軽量で CLI 中心のアプローチを提供します。"
+    },
+    "zh-CN": {
+      "description": "基于 Docker 的迷你版 Heroku，可把单台服务器变成通过 git push 部署应用的平台，并使用 buildpack 或 Dockerfile 构建应用。适合希望在自己的虚拟机上实现简单 Heroku 式部署的开发者和小团队。",
+      "longDescription": "Dokku 是最早的开源平台即服务工具之一，2013 年作为一个极简的 Heroku 克隆起步。把它安装在全新的 Ubuntu 或 Debian 服务器上后，它会通过 git push 接收代码，用兼容 Heroku 的 buildpack、Cloud Native Buildpacks 或 Dockerfile 构建应用，以容器方式运行，并通过 nginx 或其他可配置的代理转发流量。所有操作都通过服务器上的命令行完成，沿用了应用、配置变量、域名和进程类型这套熟悉的 Heroku 模型。\n\n功能通过插件扩展：官方插件可添加 PostgreSQL、MySQL、Redis 等数据存储以及 Let's Encrypt 证书，核心则负责零停机部署、进程扩缩、持久化存储挂载和定时 cron 任务。它很适合个人项目、内部工具以及单台主机即可承载的小型生产应用。开源版没有 Web 控制台（付费的 Dokku Pro 附加组件提供），默认模式是单服务器；借助 K3s 调度器也能实现多服务器部署，但会增加复杂度。",
+      "keywords": [
+        "paas",
+        "heroku 替代",
+        "git push 部署",
+        "buildpack",
+        "docker",
+        "自托管"
+      ],
+      "rationale": "历史悠久的极简自托管 PaaS，提供 Heroku 式的 git push 工作流；与 Coolify 有重叠，但走的是更轻量、以命令行为主的路线。"
+    },
+    "es": {
+      "description": "Mini-Heroku basado en Docker que convierte un único servidor en una plataforma donde las apps se despliegan con git push y se construyen con buildpacks o Dockerfiles. Para desarrolladores y equipos pequeños que quieren despliegues sencillos al estilo Heroku en su propia VM.",
+      "longDescription": "Dokku es una de las primeras herramientas de plataforma como servicio de código abierto; nació en 2013 como un clon muy pequeño de Heroku. Instalado en un servidor Ubuntu o Debian limpio, recibe el código mediante git push, construye la app con buildpacks compatibles con Heroku, Cloud Native Buildpacks o un Dockerfile, la ejecuta en contenedores y le dirige el tráfico a través de nginx u otro proxy configurable. Todo se maneja desde una interfaz de línea de comandos en el servidor que reproduce el conocido modelo de Heroku de apps, variables de configuración, dominios y tipos de proceso.\n\nLa funcionalidad crece con plugins: los oficiales añaden PostgreSQL, MySQL, Redis y otros almacenes de datos, además de certificados de Let's Encrypt, mientras que el núcleo se encarga de despliegues sin caída, escalado de procesos, montajes de almacenamiento persistente y tareas cron programadas. Encaja bien con proyectos personales, herramientas internas y pequeñas apps de producción en un solo host. La edición de código abierto no tiene panel web (lo ofrece el complemento de pago Dokku Pro) y su modelo por defecto es un único servidor; se pueden montar varios servidores con el planificador K3s, pero con más complejidad.",
+      "keywords": [
+        "paas",
+        "alternativa a heroku",
+        "despliegue con git push",
+        "buildpacks",
+        "docker",
+        "autoalojado"
+      ],
+      "rationale": "PaaS autoalojado minimalista y veterano con el flujo git push de Heroku; se solapa con Coolify, pero ofrece un enfoque más ligero y centrado en la línea de comandos."
+    },
+    "de": {
+      "description": "Docker-basiertes Mini-Heroku, das einen einzelnen Server in eine Plattform verwandelt, auf der Apps per git push deployt und mit Buildpacks oder Dockerfiles gebaut werden. Für Entwickler und kleine Teams, die einfache Deployments im Heroku-Stil auf der eigenen VM wollen.",
+      "longDescription": "Dokku ist eines der ersten Open-Source-PaaS-Werkzeuge und begann 2013 als sehr kleiner Heroku-Klon. Auf einem frischen Ubuntu- oder Debian-Server installiert, nimmt es Code per git push entgegen, baut die App mit Heroku-kompatiblen Buildpacks, Cloud Native Buildpacks oder einem Dockerfile, startet sie in Containern und leitet den Verkehr über nginx oder einen anderen konfigurierbaren Proxy dorthin. Gesteuert wird alles über eine Kommandozeile auf dem Server, die das vertraute Heroku-Modell aus Apps, Konfigurationsvariablen, Domains und Prozesstypen nachbildet.\n\nDer Funktionsumfang wächst über Plugins: Offizielle Plugins ergänzen PostgreSQL, MySQL, Redis und weitere Datenspeicher sowie Let's-Encrypt-Zertifikate, während der Kern Deployments ohne Ausfallzeit, Prozessskalierung, persistente Speicher-Mounts und geplante Cron-Aufgaben übernimmt. Es passt gut zu Nebenprojekten, internen Tools und kleinen Produktiv-Apps auf einem Host. Die Open-Source-Edition hat kein Web-Dashboard (das liefert das kostenpflichtige Add-on Dokku Pro), und das Standardmodell ist ein einzelner Server; Mehrserver-Setups sind über den K3s-Scheduler möglich, erhöhen aber die Komplexität.",
+      "keywords": [
+        "paas",
+        "Heroku-Alternative",
+        "Deployment per git push",
+        "Buildpacks",
+        "docker",
+        "Self-Hosting"
+      ],
+      "rationale": "Langjährige, minimalistische selbst gehostete PaaS mit dem git-push-Workflow von Heroku; überschneidet sich mit Coolify, bietet aber einen schlankeren, CLI-orientierten Ansatz."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2013-06-08",
+      "archived": false,
+      "openIssuesCount": 26,
+      "stargazersCount": 32257,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Long-standing minimal self-hosted PaaS with Heroku's git push workflow; overlaps Coolify but offers a lighter, CLI-first approach."
+    },
+    "flag": "ok"
+  }
+}

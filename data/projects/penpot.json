@@ -1,0 +1,112 @@
+{
+  "name": "Penpot",
+  "slug": "penpot",
+  "description": "Open source, browser-based design and prototyping platform built on open web standards such as SVG, CSS and HTML, with real-time collaboration and design tokens. For product teams that want a self-hostable alternative to Figma that developers can read as code.",
+  "repository": "https://github.com/penpot/penpot",
+  "website": "https://penpot.app",
+  "documentation": "https://help.penpot.app",
+  "categories": [
+    "ui",
+    "productivity"
+  ],
+  "keywords": [
+    "design tool",
+    "prototyping",
+    "figma alternative",
+    "design systems",
+    "design tokens",
+    "collaboration"
+  ],
+  "longDescription": "Penpot is a design and prototyping tool that runs in the browser and lets designers and developers work on the same files in real time. Unlike proprietary design tools, it represents designs with open web standards, so shapes, layouts and styles map directly to SVG, CSS and HTML that developers can inspect and reuse, and organizations can self-host the whole platform with Docker instead of depending on a cloud service. It is developed by Kaleidos and written mostly in Clojure and ClojureScript.\n\nIt covers vector editing, components and shared libraries, interactive prototypes, comments, and an inspect mode for handoff, plus Flex and CSS Grid layouts that behave like real front-end code. Native design tokens help keep design systems in sync with code, and a plugin system, open API and MCP server allow automation and AI-assisted workflows. Files can be imported from and exported to common formats, but migrating complex Figma files is not always seamless, and performance on very large documents has historically lagged behind native-feeling commercial tools. A paid Enterprise plan adds centralized administration for larger organizations.",
+  "languages": [
+    "Clojure"
+  ],
+  "license": "MPL-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "SVG, CSS, HTML 같은 개방형 웹 표준 위에 만들어진 브라우저 기반 오픈소스 디자인·프로토타이핑 플랫폼으로, 실시간 협업과 디자인 토큰을 지원합니다. 개발자가 코드처럼 읽을 수 있는, 셀프 호스팅 가능한 Figma 대안을 찾는 제품 팀을 위한 도구입니다.",
+      "longDescription": "Penpot은 브라우저에서 동작하며 디자이너와 개발자가 같은 파일을 실시간으로 함께 작업할 수 있는 디자인·프로토타이핑 도구입니다. 독점 디자인 도구와 달리 디자인을 개방형 웹 표준으로 표현하기 때문에 도형, 레이아웃, 스타일이 개발자가 살펴보고 재사용할 수 있는 SVG, CSS, HTML로 그대로 이어지며, 조직은 클라우드 서비스에 의존하지 않고 Docker로 플랫폼 전체를 직접 호스팅할 수 있습니다. Kaleidos가 개발하며 주로 Clojure와 ClojureScript로 작성되었습니다.\n\n벡터 편집, 컴포넌트와 공유 라이브러리, 인터랙티브 프로토타입, 코멘트, 개발 핸드오프용 인스펙트 모드를 제공하고, 실제 프런트엔드 코드처럼 동작하는 Flex 및 CSS Grid 레이아웃도 지원합니다. 네이티브 디자인 토큰은 디자인 시스템과 코드를 일치시키는 데 도움이 되며, 플러그인 시스템, 공개 API, MCP 서버로 자동화와 AI 보조 워크플로를 구성할 수 있습니다. 일반적인 형식으로 파일을 가져오고 내보낼 수 있지만 복잡한 Figma 파일 이전이 항상 매끄럽지는 않고, 아주 큰 문서에서의 성능은 그동안 네이티브에 가까운 상용 도구보다 뒤처져 왔습니다. 대규모 조직을 위해 중앙 관리 기능을 더한 유료 Enterprise 요금제가 있습니다.",
+      "keywords": [
+        "디자인 도구",
+        "프로토타이핑",
+        "figma 대안",
+        "디자인 시스템",
+        "디자인 토큰",
+        "협업"
+      ],
+      "rationale": "대표적인 오픈소스 Figma 대안이며 카탈로그 최초의 디자인·프로토타이핑 도구로, UI 라이브러리 위주인 카테고리에서 디자인 쪽을 보완합니다."
+    },
+    "ja": {
+      "description": "SVG、CSS、HTML といったオープンな Web 標準の上に作られた、ブラウザベースのオープンソースのデザイン・プロトタイピングプラットフォームで、リアルタイム共同編集とデザイントークンに対応します。開発者がコードとして読める、セルフホスト可能な Figma の代替を求めるプロダクトチーム向けです。",
+      "longDescription": "Penpot はブラウザで動作するデザイン・プロトタイピングツールで、デザイナーと開発者が同じファイルをリアルタイムで編集できます。プロプライエタリなデザインツールと違い、デザインをオープンな Web 標準で表現するため、図形やレイアウト、スタイルは開発者が確認・再利用できる SVG、CSS、HTML にそのまま対応し、組織はクラウドサービスに頼らず Docker でプラットフォーム全体をセルフホストできます。開発は Kaleidos が担い、主に Clojure と ClojureScript で書かれています。\n\nベクター編集、コンポーネントと共有ライブラリ、インタラクティブなプロトタイプ、コメント、開発への引き渡し用のインスペクトモードに加え、実際のフロントエンドコードと同じように振る舞う Flex レイアウトと CSS Grid レイアウトを備えています。ネイティブのデザイントークンはデザインシステムとコードの同期に役立ち、プラグインシステム、公開 API、MCP サーバーによって自動化や AI を活用したワークフローも組めます。一般的な形式でのインポート・エクスポートに対応していますが、複雑な Figma ファイルの移行が常にスムーズとは限らず、非常に大きなドキュメントでの動作はこれまでネイティブ感のある商用ツールに及びませんでした。大規模組織向けには、集中管理機能を加えた有料の Enterprise プランがあります。",
+      "keywords": [
+        "デザインツール",
+        "プロトタイピング",
+        "figma 代替",
+        "デザインシステム",
+        "デザイントークン",
+        "共同編集"
+      ],
+      "rationale": "代表的なオープンソースの Figma 代替で、カタログ初のデザイン・プロトタイピングツールです。UI ライブラリ中心のカテゴリにデザイン側の選択肢を加えます。"
+    },
+    "zh-CN": {
+      "description": "基于 SVG、CSS、HTML 等开放 Web 标准构建的开源浏览器端设计与原型平台，支持实时协作和设计令牌。适合想要一个可自托管、开发者可以像读代码一样理解的 Figma 替代品的产品团队。",
+      "longDescription": "Penpot 是一个运行在浏览器中的设计与原型工具，设计师和开发者可以实时协作编辑同一份文件。与专有设计工具不同，它用开放的 Web 标准来表达设计，图形、布局和样式可以直接对应到开发者能够查看和复用的 SVG、CSS 和 HTML；组织也可以用 Docker 自行部署整个平台，而不必依赖云服务。它由 Kaleidos 开发，主要使用 Clojure 和 ClojureScript 编写。\n\n它提供矢量编辑、组件与共享库、交互式原型、评论以及用于开发交接的检查模式，并支持与真实前端代码行为一致的 Flex 和 CSS Grid 布局。原生的设计令牌有助于让设计系统与代码保持同步，插件系统、开放 API 和 MCP 服务器则支持自动化和 AI 辅助的工作流。它可以导入和导出常见格式，但迁移复杂的 Figma 文件并不总是顺畅，而且在超大文档上的性能一直不及体验接近原生的商业工具。面向大型组织还提供付费的 Enterprise 方案，增加集中管理功能。",
+      "keywords": [
+        "设计工具",
+        "原型设计",
+        "figma 替代",
+        "设计系统",
+        "设计令牌",
+        "协作"
+      ],
+      "rationale": "最具代表性的开源 Figma 替代品，也是目录中第一个设计与原型工具，为以 UI 库为主的类别补上了设计这一侧。"
+    },
+    "es": {
+      "description": "Plataforma abierta de diseño y prototipado en el navegador, basada en estándares web como SVG, CSS y HTML, con colaboración en tiempo real y design tokens. Para equipos de producto que buscan una alternativa autoalojable a Figma legible como código.",
+      "longDescription": "Penpot es una herramienta de diseño y prototipado que se ejecuta en el navegador y permite que diseñadores y desarrolladores trabajen en los mismos archivos en tiempo real. A diferencia de las herramientas de diseño propietarias, representa los diseños con estándares web abiertos, de modo que formas, maquetaciones y estilos se corresponden directamente con SVG, CSS y HTML que los desarrolladores pueden inspeccionar y reutilizar, y las organizaciones pueden autoalojar toda la plataforma con Docker en lugar de depender de un servicio en la nube. La desarrolla Kaleidos y está escrita principalmente en Clojure y ClojureScript.\n\nOfrece edición vectorial, componentes y bibliotecas compartidas, prototipos interactivos, comentarios y un modo de inspección para el traspaso a desarrollo, además de maquetaciones Flex y CSS Grid que se comportan como código front-end real. Los design tokens nativos ayudan a mantener sincronizados el sistema de diseño y el código, y un sistema de plugins, una API abierta y un servidor MCP permiten automatizaciones y flujos asistidos por IA. Importa y exporta formatos habituales, pero migrar archivos complejos de Figma no siempre es fluido, y el rendimiento con documentos muy grandes ha ido históricamente por detrás de herramientas comerciales de sensación más nativa. Un plan Enterprise de pago añade administración centralizada para organizaciones grandes.",
+      "keywords": [
+        "herramienta de diseño",
+        "prototipado",
+        "alternativa a figma",
+        "sistemas de diseño",
+        "design tokens",
+        "colaboración"
+      ],
+      "rationale": "La alternativa abierta a Figma de referencia y la primera herramienta de diseño y prototipado del catálogo; añade la parte de diseño a una categoría centrada en bibliotecas de UI."
+    },
+    "de": {
+      "description": "Browserbasierte Open-Source-Plattform für Design und Prototyping auf Basis offener Web-Standards wie SVG, CSS und HTML, mit Echtzeit-Zusammenarbeit und Design Tokens. Für Produktteams, die eine selbst hostbare Figma-Alternative suchen, die Entwickler wie Code lesen können.",
+      "longDescription": "Penpot ist ein Design- und Prototyping-Werkzeug, das im Browser läuft und Designern wie Entwicklern erlaubt, gleichzeitig an denselben Dateien zu arbeiten. Anders als proprietäre Designwerkzeuge beschreibt es Entwürfe mit offenen Web-Standards: Formen, Layouts und Stile entsprechen direkt SVG, CSS und HTML, die Entwickler untersuchen und weiterverwenden können. Organisationen können die gesamte Plattform mit Docker selbst hosten, statt von einem Cloud-Dienst abhängig zu sein. Entwickelt wird Penpot von Kaleidos, überwiegend in Clojure und ClojureScript.\n\nEs bietet Vektorbearbeitung, Komponenten und gemeinsame Bibliotheken, interaktive Prototypen, Kommentare und einen Inspect-Modus für die Übergabe an die Entwicklung, dazu Flex- und CSS-Grid-Layouts, die sich wie echter Frontend-Code verhalten. Native Design Tokens helfen, Designsysteme mit dem Code synchron zu halten, und ein Plugin-System, eine offene API sowie ein MCP-Server ermöglichen Automatisierung und KI-gestützte Workflows. Gängige Formate lassen sich importieren und exportieren, die Migration komplexer Figma-Dateien gelingt aber nicht immer reibungslos, und bei sehr großen Dokumenten lag die Performance bisher hinter kommerziellen Werkzeugen mit nativerem Gefühl. Ein kostenpflichtiger Enterprise-Tarif ergänzt eine zentrale Verwaltung für größere Organisationen.",
+      "keywords": [
+        "Designwerkzeug",
+        "Prototyping",
+        "Figma-Alternative",
+        "Designsysteme",
+        "Design Tokens",
+        "Zusammenarbeit"
+      ],
+      "rationale": "Die maßgebliche Open-Source-Alternative zu Figma und das erste Design- und Prototyping-Werkzeug im Katalog; ergänzt die von UI-Bibliotheken geprägte Kategorie um die Designseite."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2015-12-29",
+      "archived": false,
+      "openIssuesCount": 853,
+      "stargazersCount": 63238,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading open source Figma alternative and the catalog's first design and prototyping tool, adding the design side to a category otherwise made of UI libraries."
+    },
+    "flag": "ok"
+  }
+}

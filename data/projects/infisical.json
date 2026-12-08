@@ -1,0 +1,112 @@
+{
+  "name": "Infisical",
+  "slug": "infisical",
+  "description": "Open source platform for managing application secrets, certificates, encryption keys and privileged access, self-hosted or as a cloud service. For engineering teams that want to replace scattered .env files and hardcoded credentials with centralized, audited secret delivery.",
+  "repository": "https://github.com/Infisical/infisical",
+  "website": "https://infisical.com",
+  "documentation": "https://infisical.com/docs",
+  "categories": [
+    "authentication",
+    "devops"
+  ],
+  "keywords": [
+    "secrets management",
+    "environment variables",
+    "pki",
+    "key management",
+    "secret rotation",
+    "self-hosted"
+  ],
+  "longDescription": "Infisical gives teams one place to store and distribute the configuration values that should never live in a repository: API keys, database passwords, tokens and environment variables. Secrets are organized by project and environment, versioned with point-in-time recovery, and delivered to applications through a CLI, SDKs, an agent, a Kubernetes operator or syncs that push them to platforms such as GitHub, Vercel and cloud secret stores. Rotation and dynamic, short-lived credentials for databases and cloud services reduce how long any leaked secret stays useful.\n\nThe platform has grown well beyond secrets: it includes secret scanning for repositories, an internal certificate authority and certificate lifecycle management, a key management service with KMIP support, privileged access management with session recording, and controls for giving AI agents API access without exposing real credentials. It can be self-hosted with Docker or Kubernetes or used as a managed cloud service. The core is MIT licensed, while code under the ee directories, which includes some enterprise features, is under a separate commercial license.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "애플리케이션 시크릿, 인증서, 암호화 키, 특권 접근을 관리하는 오픈소스 플랫폼으로, 셀프 호스팅하거나 클라우드 서비스로 쓸 수 있습니다. 흩어진 .env 파일과 하드코딩된 자격 증명을 감사 가능한 중앙 시크릿 전달 방식으로 바꾸려는 엔지니어링 팀을 위한 도구입니다.",
+      "longDescription": "Infisical은 API 키, 데이터베이스 비밀번호, 토큰, 환경 변수처럼 저장소에 절대 들어가서는 안 되는 설정 값을 한곳에서 저장하고 배포할 수 있게 해 줍니다. 시크릿은 프로젝트와 환경별로 정리되고, 특정 시점 복구가 가능한 버전 관리가 적용되며, CLI, SDK, 에이전트, Kubernetes 오퍼레이터, 또는 GitHub, Vercel, 클라우드 시크릿 저장소 같은 플랫폼으로 밀어 넣는 동기화 기능을 통해 애플리케이션에 전달됩니다. 데이터베이스와 클라우드 서비스용 시크릿 교체와 수명이 짧은 동적 자격 증명은 유출된 시크릿이 쓸모 있는 기간을 줄여 줍니다.\n\n플랫폼은 이제 시크릿 관리를 훨씬 넘어섭니다. 저장소 시크릿 스캔, 내부 인증 기관과 인증서 수명 주기 관리, KMIP를 지원하는 키 관리 서비스, 세션 녹화가 포함된 특권 접근 관리(PAM), 그리고 실제 자격 증명을 노출하지 않고 AI 에이전트에 API 접근을 허용하는 기능까지 갖추고 있습니다. Docker나 Kubernetes로 셀프 호스팅하거나 관리형 클라우드 서비스로 쓸 수 있습니다. 핵심은 MIT 라이선스이지만, 일부 엔터프라이즈 기능이 포함된 ee 디렉터리의 코드는 별도의 상용 라이선스를 따릅니다.",
+      "keywords": [
+        "시크릿 관리",
+        "환경 변수",
+        "pki",
+        "키 관리",
+        "시크릿 교체",
+        "셀프 호스팅"
+      ],
+      "rationale": "카탈로그에서 처음으로 다루는 본격적인 시크릿 관리 플랫폼으로, 셀프 호스팅이 가능한 대중적인 Vault 대안이라 보안 분야의 뚜렷한 공백을 메웁니다."
+    },
+    "ja": {
+      "description": "アプリケーションのシークレット、証明書、暗号鍵、特権アクセスを管理するオープンソースのプラットフォームで、セルフホストでもクラウドサービスでも使えます。散らばった .env ファイルやハードコードされた認証情報を、監査可能な一元的なシークレット配布に置き換えたいエンジニアリングチーム向けです。",
+      "longDescription": "Infisical は、API キー、データベースのパスワード、トークン、環境変数など、リポジトリに置いてはいけない設定値を一か所で保管・配布できるようにします。シークレットはプロジェクトと環境ごとに整理され、ポイントインタイムリカバリ付きでバージョン管理され、CLI、SDK、エージェント、Kubernetes オペレーター、あるいは GitHub、Vercel、クラウドのシークレットストアなどへ送り込む同期機能を通じてアプリケーションに届けられます。データベースやクラウドサービス向けのローテーションと、短命な動的認証情報によって、漏えいしたシークレットが悪用できる期間を短くできます。\n\nプラットフォームはいまやシークレット管理をはるかに超えています。リポジトリのシークレットスキャン、内部認証局と証明書のライフサイクル管理、KMIP に対応した鍵管理サービス、セッション録画つきの特権アクセス管理（PAM）、さらに実際の認証情報を渡さずに AI エージェントへ API アクセスを与える仕組みまで備えています。Docker や Kubernetes でセルフホストすることも、マネージドなクラウドサービスとして使うこともできます。コアは MIT ライセンスですが、一部のエンタープライズ機能を含む ee ディレクトリのコードは別の商用ライセンスです。",
+      "keywords": [
+        "シークレット管理",
+        "環境変数",
+        "pki",
+        "鍵管理",
+        "シークレットローテーション",
+        "セルフホスト"
+      ],
+      "rationale": "カタログで初めての本格的なシークレット管理プラットフォームで、セルフホストできる人気の Vault 代替として、セキュリティ分野の明確な空白を埋めます。"
+    },
+    "zh-CN": {
+      "description": "用于管理应用密钥、证书、加密密钥和特权访问的开源平台，可自托管，也可作为云服务使用。适合希望用集中、可审计的密钥分发取代零散 .env 文件和硬编码凭据的工程团队。",
+      "longDescription": "Infisical 为团队提供了一个统一的位置，用来存储和分发那些绝不该出现在代码仓库里的配置值：API 密钥、数据库密码、令牌和环境变量。密钥按项目和环境组织，带有版本管理和时间点恢复，并通过 CLI、SDK、代理、Kubernetes Operator，或推送到 GitHub、Vercel、云厂商密钥存储等平台的同步功能交付给应用。针对数据库和云服务的密钥轮换以及短期有效的动态凭据，可以缩短泄露密钥的可利用时间。\n\n这个平台的能力早已不限于密钥管理：它还包括代码仓库的密钥扫描、内部证书颁发机构和证书生命周期管理、支持 KMIP 的密钥管理服务、带会话录制的特权访问管理（PAM），以及在不暴露真实凭据的前提下为 AI 智能体提供 API 访问的机制。它既可以用 Docker 或 Kubernetes 自托管，也可以作为托管云服务使用。核心代码采用 MIT 许可证，而 ee 目录下的代码（包含部分企业版功能）适用单独的商业许可证。",
+      "keywords": [
+        "密钥管理",
+        "环境变量",
+        "pki",
+        "加密密钥管理",
+        "密钥轮换",
+        "自托管"
+      ],
+      "rationale": "目录中第一个完整的密钥管理平台，也是流行的可自托管 Vault 替代品，填补了安全领域的明显空白。"
+    },
+    "es": {
+      "description": "Plataforma abierta para gestionar secretos de aplicaciones, certificados, claves de cifrado y acceso privilegiado, autoalojada o en la nube. Para equipos que quieren sustituir archivos .env dispersos y credenciales incrustadas por una entrega de secretos centralizada y auditada.",
+      "longDescription": "Infisical ofrece a los equipos un único lugar donde guardar y distribuir los valores de configuración que nunca deberían estar en un repositorio: claves de API, contraseñas de bases de datos, tokens y variables de entorno. Los secretos se organizan por proyecto y entorno, se versionan con recuperación a un punto en el tiempo y llegan a las aplicaciones mediante una CLI, SDK, un agente, un operador de Kubernetes o sincronizaciones que los envían a plataformas como GitHub, Vercel y los almacenes de secretos de la nube. La rotación y las credenciales dinámicas de corta duración para bases de datos y servicios en la nube reducen el tiempo durante el que un secreto filtrado sigue siendo útil.\n\nLa plataforma ya va mucho más allá de los secretos: incluye escaneo de secretos en repositorios, una autoridad de certificación interna y gestión del ciclo de vida de certificados, un servicio de gestión de claves compatible con KMIP, gestión de acceso privilegiado con grabación de sesiones y controles para dar a agentes de IA acceso a APIs sin exponer credenciales reales. Puede autoalojarse con Docker o Kubernetes o usarse como servicio gestionado en la nube. El núcleo tiene licencia MIT, mientras que el código de los directorios ee, que incluye algunas funciones empresariales, está bajo una licencia comercial aparte.",
+      "keywords": [
+        "gestión de secretos",
+        "variables de entorno",
+        "pki",
+        "gestión de claves",
+        "rotación de secretos",
+        "autoalojado"
+      ],
+      "rationale": "La primera plataforma completa de gestión de secretos del catálogo y una alternativa popular y autoalojable a Vault, que cubre un hueco evidente en el área de seguridad."
+    },
+    "de": {
+      "description": "Quelloffene Plattform für Anwendungs-Secrets, Zertifikate, Schlüssel und privilegierte Zugriffe, selbst gehostet oder als Cloud-Dienst. Für Teams, die verstreute .env-Dateien und fest eincodierte Zugangsdaten durch zentrale, nachvollziehbare Secret-Verteilung ersetzen.",
+      "longDescription": "Infisical bietet Teams einen zentralen Ort, um Konfigurationswerte zu speichern und zu verteilen, die nie in ein Repository gehören: API-Schlüssel, Datenbankpasswörter, Tokens und Umgebungsvariablen. Secrets werden nach Projekt und Umgebung organisiert, mit Point-in-Time-Recovery versioniert und über eine CLI, SDKs, einen Agenten, einen Kubernetes-Operator oder Syncs an Anwendungen ausgeliefert, die sie etwa zu GitHub, Vercel und Cloud-Secret-Stores übertragen. Rotation sowie dynamische, kurzlebige Zugangsdaten für Datenbanken und Cloud-Dienste verkürzen die Zeit, in der ein geleaktes Secret nutzbar bleibt.\n\nDie Plattform reicht inzwischen weit über Secrets hinaus: Sie umfasst Secret-Scanning für Repositories, eine interne Zertifizierungsstelle samt Zertifikats-Lebenszyklusverwaltung, einen Schlüsselverwaltungsdienst mit KMIP-Unterstützung, Privileged Access Management mit Sitzungsaufzeichnung sowie Mechanismen, um KI-Agenten API-Zugriff zu geben, ohne echte Zugangsdaten preiszugeben. Sie lässt sich mit Docker oder Kubernetes selbst hosten oder als verwalteter Cloud-Dienst nutzen. Der Kern steht unter MIT-Lizenz, Code in den ee-Verzeichnissen, zu dem einige Enterprise-Funktionen gehören, unter einer separaten kommerziellen Lizenz.",
+      "keywords": [
+        "Secrets-Management",
+        "Umgebungsvariablen",
+        "pki",
+        "Schlüsselverwaltung",
+        "Secret-Rotation",
+        "Self-Hosting"
+      ],
+      "rationale": "Die erste vollwertige Secrets-Management-Plattform im Katalog und eine beliebte, selbst hostbare Alternative zu Vault; sie schließt eine deutliche Lücke im Sicherheitsbereich."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2022-08-05",
+      "archived": false,
+      "openIssuesCount": 911,
+      "stargazersCount": 32674,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The catalog's first full secrets management platform and a popular self-hostable alternative to Vault, filling a clear gap in the security category."
+    },
+    "flag": "ok"
+  }
+}

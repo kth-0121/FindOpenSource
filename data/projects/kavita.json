@@ -1,0 +1,112 @@
+{
+  "name": "Kavita",
+  "slug": "kavita",
+  "description": "Fast, cross-platform self-hosted reading server for manga, webtoons, comics and ebooks, with responsive web readers, smart filters, reading lists and per-user age restrictions. For people who want to host their own digital library and share it with friends and family.",
+  "repository": "https://github.com/Kareadita/Kavita",
+  "website": "https://www.kavitareader.com",
+  "documentation": "https://wiki.kavitareader.com/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "manga reader",
+    "comics",
+    "ebook server",
+    "self-hosted",
+    "digital library",
+    "webtoons"
+  ],
+  "longDescription": "Kavita is a reading server that turns folders of comics and books into a browsable library you can read from any browser. It handles manga, webtoons and comics packaged as CBZ, CBR, ZIP, RAR, 7-Zip or plain image folders, as well as EPUB and PDF books, and its built-in readers adapt to phones, tablets and desktops with modes such as continuous webtoon scrolling. It runs on .NET for Windows, Linux and macOS, and is often deployed with Docker next to other home media services.\n\nLibraries can be organised with collections, reading lists (including CBL import), a want-to-read shelf and smart filters that can be pinned to the dashboard. Multi-user support includes role-based permissions, age-rating restrictions and OpenID Connect sign-in, and recent versions add EPUB highlights and annotations plus Kobo e-reader sync. Some features, such as external metadata, reviews, recommendations and scrobbling, require the paid Kavita+ subscription. The project describes itself as beta software until version 1.0, so behaviour can still change between releases.",
+  "languages": [
+    "C#",
+    "TypeScript"
+  ],
+  "license": "GPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "만화, 웹툰, 코믹스, 전자책을 위한 빠른 크로스 플랫폼 셀프 호스팅 독서 서버로, 반응형 웹 리더, 스마트 필터, 읽기 목록, 사용자별 연령 제한을 지원합니다. 자신의 디지털 서재를 직접 호스팅하고 친구나 가족과 함께 쓰고 싶은 사람에게 적합합니다.",
+      "longDescription": "Kavita는 만화와 책이 담긴 폴더를 어떤 브라우저에서든 읽을 수 있는 서재로 바꿔 주는 독서 서버입니다. CBZ, CBR, ZIP, RAR, 7-Zip 또는 이미지 폴더 형태의 만화, 웹툰, 코믹스와 EPUB, PDF 책을 다루며, 내장 리더는 휴대폰, 태블릿, 데스크톱에 맞춰 화면을 조정하고 웹툰을 위한 연속 스크롤 같은 모드도 제공합니다. Windows, Linux, macOS의 .NET 위에서 동작하며, 다른 홈 미디어 서비스와 함께 Docker로 배포되는 경우가 많습니다.\n\n서재는 컬렉션, 읽기 목록(CBL 가져오기 포함), 읽고 싶은 책 목록, 대시보드에 고정할 수 있는 스마트 필터로 정리할 수 있습니다. 다중 사용자 기능으로 역할 기반 권한, 연령 등급 제한, OpenID Connect 로그인을 지원하며, 최근 버전에서는 EPUB 하이라이트와 주석, Kobo 전자책 리더 동기화가 추가되었습니다. 외부 메타데이터, 리뷰, 추천, 스크로블링 같은 일부 기능은 유료 구독인 Kavita+가 필요합니다. 프로젝트 스스로 1.0 전까지는 베타 소프트웨어라고 밝히고 있어 릴리스 간에 동작이 바뀔 수 있습니다.",
+      "keywords": [
+        "만화 리더",
+        "코믹스",
+        "전자책 서버",
+        "셀프 호스팅",
+        "디지털 서재",
+        "웹툰"
+      ],
+      "rationale": "만화와 코믹스에 강한 인기 있는 셀프 호스팅 독서 서버입니다. 전자책 측면은 Calibre-Web과 겹치지만, 웹툰·만화 리더와 Kobo 동기화로 차별화되는 좋은 추가 선택지입니다."
+    },
+    "ja": {
+      "description": "マンガ、Webtoon、コミック、電子書籍のための高速でクロスプラットフォームなセルフホスト型読書サーバーです。レスポンシブな Web リーダー、スマートフィルター、リーディングリスト、ユーザーごとの年齢制限を備え、自分のデジタル書庫をホストして家族や友人と共有したい人向けです。",
+      "longDescription": "Kavita は、マンガや本が入ったフォルダーを、どのブラウザーからでも読める書庫に変える読書サーバーです。CBZ、CBR、ZIP、RAR、7-Zip や画像フォルダーの形式のマンガ、Webtoon、コミックに加え、EPUB や PDF の書籍も扱え、内蔵リーダーはスマートフォン、タブレット、デスクトップに合わせて表示を調整し、Webtoon 向けの連続スクロールなどのモードも備えています。Windows、Linux、macOS の .NET 上で動作し、他のホームメディアサービスと並べて Docker で運用されることが多いです。\n\n書庫はコレクション、リーディングリスト（CBL のインポートを含む）、「読みたい」棚、ダッシュボードに固定できるスマートフィルターで整理できます。マルチユーザー機能としてロールベースの権限、年齢レーティングによる制限、OpenID Connect によるサインインがあり、最近のバージョンでは EPUB のハイライトと注釈、Kobo 電子書籍リーダーとの同期も加わりました。外部メタデータ、レビュー、おすすめ、スクロブリングなど一部の機能は有料の Kavita+ が必要です。プロジェクト自身が 1.0 まではベータ版と位置付けており、リリース間で挙動が変わる可能性があります。",
+      "keywords": [
+        "マンガリーダー",
+        "コミック",
+        "電子書籍サーバー",
+        "セルフホスト",
+        "デジタル書庫",
+        "webtoon"
+      ],
+      "rationale": "マンガやコミックに強い人気のセルフホスト型読書サーバーです。電子書籍の面では Calibre-Web と重なりますが、Webtoon・マンガ向けリーダーと Kobo 同期で差別化された良い追加の選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一款快速、跨平台的自托管阅读服务器，支持漫画、条漫、美漫和电子书，提供响应式网页阅读器、智能筛选、阅读清单和按用户的年龄限制。适合想自建数字书库并与亲友共享的人。",
+      "longDescription": "Kavita 是一个阅读服务器，能把存放漫画和书籍的文件夹变成可以在任何浏览器中阅读的书库。它支持以 CBZ、CBR、ZIP、RAR、7-Zip 或图片文件夹形式存放的漫画、条漫和美漫，也支持 EPUB 和 PDF 图书；内置阅读器会针对手机、平板和桌面自动适配，并提供条漫连续滚动等阅读模式。它基于 .NET，可运行在 Windows、Linux 和 macOS 上，通常与其他家庭媒体服务一起用 Docker 部署。\n\n书库可以通过收藏集、阅读清单（支持导入 CBL）、“想读”书架以及可固定到仪表盘的智能筛选来整理。多用户方面支持基于角色的权限、按年龄分级的内容限制以及 OpenID Connect 登录，较新的版本还加入了 EPUB 高亮与批注以及 Kobo 阅读器同步。外部元数据、书评、推荐和阅读记录同步（scrobbling）等部分功能需要付费订阅 Kavita+。项目自己说明在 1.0 之前仍属于测试版软件，因此不同版本之间的行为可能会有变化。",
+      "keywords": [
+        "漫画阅读器",
+        "漫画",
+        "电子书服务器",
+        "自托管",
+        "数字书库",
+        "条漫"
+      ],
+      "rationale": "擅长漫画和美漫的热门自托管阅读服务器。电子书方面与 Calibre-Web 有重叠，但凭借条漫与漫画阅读器以及 Kobo 同步形成差异，是不错的补充选择。"
+    },
+    "es": {
+      "description": "Servidor de lectura autoalojado, rápido y multiplataforma para manga, webtoons, cómics y ebooks, con lectores web adaptables, filtros inteligentes, listas de lectura y restricciones de edad por usuario. Para alojar tu biblioteca digital y compartirla con familia y amigos.",
+      "longDescription": "Kavita es un servidor de lectura que convierte carpetas de cómics y libros en una biblioteca que se puede leer desde cualquier navegador. Admite manga, webtoons y cómics empaquetados como CBZ, CBR, ZIP, RAR, 7-Zip o carpetas de imágenes, además de libros EPUB y PDF, y sus lectores integrados se adaptan a móviles, tabletas y escritorio, con modos como el desplazamiento continuo para webtoons. Funciona sobre .NET en Windows, Linux y macOS, y suele desplegarse con Docker junto a otros servicios multimedia domésticos.\n\nLa biblioteca se organiza con colecciones, listas de lectura (con importación CBL), una estantería de pendientes y filtros inteligentes que pueden fijarse en el panel. El modo multiusuario incluye permisos por roles, restricciones por clasificación de edad e inicio de sesión con OpenID Connect, y las versiones recientes añaden subrayados y anotaciones en EPUB y sincronización con lectores Kobo. Algunas funciones, como los metadatos externos, las reseñas, las recomendaciones y el scrobbling, requieren la suscripción de pago Kavita+. El propio proyecto se considera software beta hasta la versión 1.0, así que su comportamiento todavía puede cambiar entre versiones.",
+      "keywords": [
+        "lector de manga",
+        "cómics",
+        "servidor de ebooks",
+        "autoalojado",
+        "biblioteca digital",
+        "webtoons"
+      ],
+      "rationale": "Servidor de lectura autoalojado popular y fuerte en manga y cómics; en ebooks se solapa con Calibre-Web, pero sus lectores para webtoon y manga y la sincronización con Kobo lo convierten en una buena opción adicional."
+    },
+    "de": {
+      "description": "Schneller, plattformübergreifender Leseserver zum Selbsthosten für Manga, Webtoons, Comics und E-Books, mit responsiven Web-Readern, smarten Filtern, Leselisten und Altersbeschränkungen pro Nutzer. Für alle, die ihre digitale Bibliothek selbst hosten und teilen wollen.",
+      "longDescription": "Kavita ist ein Leseserver, der Ordner mit Comics und Büchern in eine Bibliothek verwandelt, die man in jedem Browser lesen kann. Er verarbeitet Manga, Webtoons und Comics als CBZ, CBR, ZIP, RAR, 7-Zip oder reine Bildordner sowie EPUB- und PDF-Bücher, und die eingebauten Reader passen sich an Smartphone, Tablet und Desktop an, etwa mit einem durchgehenden Scrollmodus für Webtoons. Er läuft auf .NET unter Windows, Linux und macOS und wird oft per Docker neben anderen Heim-Mediendiensten betrieben.\n\nBibliotheken lassen sich mit Sammlungen, Leselisten (inklusive CBL-Import), einem Merkregal und smarten Filtern ordnen, die sich ans Dashboard heften lassen. Der Mehrbenutzerbetrieb umfasst rollenbasierte Rechte, Altersfreigabe-Beschränkungen und Anmeldung per OpenID Connect; neuere Versionen bringen EPUB-Markierungen und -Notizen sowie die Synchronisierung mit Kobo-E-Readern. Einige Funktionen wie externe Metadaten, Rezensionen, Empfehlungen und Scrobbling erfordern das kostenpflichtige Kavita+-Abo. Das Projekt bezeichnet sich bis Version 1.0 selbst als Beta-Software, das Verhalten kann sich also zwischen Releases noch ändern.",
+      "keywords": [
+        "Manga-Reader",
+        "Comics",
+        "E-Book-Server",
+        "Self-Hosting",
+        "digitale Bibliothek",
+        "Webtoons"
+      ],
+      "rationale": "Beliebter selbst gehosteter Leseserver mit Stärken bei Manga und Comics; bei E-Books überschneidet er sich mit Calibre-Web, hebt sich aber durch Webtoon- und Manga-Reader sowie Kobo-Sync ab – eine gute zusätzliche Option."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2020-12-12",
+      "archived": false,
+      "openIssuesCount": 162,
+      "stargazersCount": 12256,
+      "productionReadiness": "emerging",
+      "governance": "community",
+      "score": 75,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular self-hosted reading server that is strongest for manga and comics; it overlaps with Calibre-Web on ebooks, but its webtoon and manga readers and Kobo sync make it a good additional option."
+    },
+    "flag": "ok"
+  }
+}

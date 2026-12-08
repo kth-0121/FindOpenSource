@@ -1,0 +1,112 @@
+{
+  "name": "authentik",
+  "slug": "authentik",
+  "description": "Self-hosted identity provider that adds single sign-on, multi-factor authentication and user management to applications through OAuth2/OpenID Connect, SAML, LDAP, RADIUS and a forward-auth proxy. For homelabs, IT teams and companies replacing hosted identity services.",
+  "repository": "https://github.com/goauthentik/authentik",
+  "website": "https://goauthentik.io",
+  "documentation": "https://docs.goauthentik.io",
+  "categories": [
+    "authentication"
+  ],
+  "keywords": [
+    "identity provider",
+    "single sign-on",
+    "oauth2",
+    "saml",
+    "mfa",
+    "self-hosted"
+  ],
+  "longDescription": "authentik is an identity provider you run yourself. It keeps users and groups, handles login with passwords, TOTP, WebAuthn passkeys or external social and enterprise sources, and then signs users into connected applications. It speaks the standard protocols most software already understands, including OAuth2 and OpenID Connect, SAML, LDAP, RADIUS and SCIM, and for apps with no login integration at all it can sit in front of them as an authenticating proxy, including forward auth for Traefik, Nginx and Caddy.\n\nLogin, enrollment and recovery are built from configurable flows and stages, so behaviors like conditional MFA, invitation-only signup or policy checks written in Python expressions can be assembled in the admin UI, and blueprints let that configuration be versioned as files. It also offers remote access to RDP, SSH and VNC machines through the browser. It is popular in homelabs as well as companies, deployed with Docker Compose or Kubernetes. The core is MIT licensed, while the authentik/enterprise directory, which holds some enterprise features, is under a separate commercial license.",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "OAuth2/OpenID Connect, SAML, LDAP, RADIUS, 포워드 인증 프록시를 통해 애플리케이션에 싱글 사인온, 다중 인증, 사용자 관리를 더해 주는 셀프 호스팅 ID 공급자입니다. 호스팅형 ID 서비스를 대체하려는 홈랩, IT 팀, 기업을 위한 도구입니다.",
+      "longDescription": "authentik은 직접 운영하는 ID 공급자입니다. 사용자와 그룹을 보관하고, 비밀번호, TOTP, WebAuthn 패스키, 또는 외부 소셜·엔터프라이즈 소스를 통한 로그인을 처리한 뒤, 연결된 애플리케이션에 사용자를 로그인시킵니다. OAuth2와 OpenID Connect, SAML, LDAP, RADIUS, SCIM 등 대부분의 소프트웨어가 이미 이해하는 표준 프로토콜을 지원하며, 로그인 연동 기능이 전혀 없는 앱이라면 그 앞단에 인증 프록시로 둘 수 있고 Traefik, Nginx, Caddy용 포워드 인증도 지원합니다.\n\n로그인, 가입, 계정 복구는 설정 가능한 플로우와 스테이지로 구성되므로 조건부 MFA, 초대 전용 가입, Python 표현식으로 작성한 정책 검사 같은 동작을 관리 UI에서 조립할 수 있고, 블루프린트를 이용하면 이런 설정을 파일로 버전 관리할 수 있습니다. 브라우저를 통한 RDP, SSH, VNC 원격 접속 기능도 제공합니다. Docker Compose나 Kubernetes로 배포하며 홈랩과 기업 모두에서 인기가 높습니다. 핵심은 MIT 라이선스이지만, 일부 엔터프라이즈 기능이 들어 있는 authentik/enterprise 디렉터리는 별도의 상용 라이선스를 따릅니다.",
+      "keywords": [
+        "ID 공급자",
+        "싱글 사인온",
+        "oauth2",
+        "saml",
+        "mfa",
+        "셀프 호스팅"
+      ],
+      "rationale": "인기 있는 셀프 호스팅 ID 공급자로 유연한 플로우와 프록시 기반 인증이 강점입니다. 다만 Keycloak, Zitadel, Authelia, Casdoor 등 이미 카탈로그에 있는 도구와 겹칩니다."
+    },
+    "ja": {
+      "description": "OAuth2/OpenID Connect、SAML、LDAP、RADIUS、フォワード認証プロキシを通じて、アプリケーションにシングルサインオン、多要素認証、ユーザー管理を加えるセルフホスト型の ID プロバイダーです。ホスト型の ID サービスを置き換えたいホームラボ、IT チーム、企業向けです。",
+      "longDescription": "authentik は自分で運用する ID プロバイダーです。ユーザーとグループを保持し、パスワード、TOTP、WebAuthn のパスキー、あるいは外部のソーシャルやエンタープライズのソースによるログインを処理したうえで、連携したアプリケーションにユーザーをサインインさせます。OAuth2 と OpenID Connect、SAML、LDAP、RADIUS、SCIM など、多くのソフトウェアがすでに理解している標準プロトコルに対応しており、ログイン連携をまったく持たないアプリには前段に認証プロキシとして置くことができ、Traefik、Nginx、Caddy 向けのフォワード認証にも対応しています。\n\nログイン、登録、リカバリーは設定可能なフローとステージで組み立てるため、条件付き MFA、招待制のサインアップ、Python 式で書いたポリシーチェックといった振る舞いを管理 UI で構成でき、ブループリントを使えばその設定をファイルとしてバージョン管理できます。ブラウザー経由で RDP、SSH、VNC のマシンにリモートアクセスする機能もあります。Docker Compose や Kubernetes でデプロイされ、ホームラボでも企業でも人気があります。コアは MIT ライセンスですが、一部のエンタープライズ機能を含む authentik/enterprise ディレクトリは別の商用ライセンスです。",
+      "keywords": [
+        "ID プロバイダー",
+        "シングルサインオン",
+        "oauth2",
+        "saml",
+        "mfa",
+        "セルフホスト"
+      ],
+      "rationale": "柔軟なフローとプロキシベースの認証に強みを持つ人気のセルフホスト型 ID プロバイダーですが、Keycloak、Zitadel、Authelia、Casdoor などカタログ既存のツールと重なります。"
+    },
+    "zh-CN": {
+      "description": "自托管的身份提供商，通过 OAuth2/OpenID Connect、SAML、LDAP、RADIUS 以及前置认证代理，为应用加上单点登录、多因素认证和用户管理。适合希望替代托管身份服务的家庭实验室、IT 团队和企业。",
+      "longDescription": "authentik 是一个由你自己运行的身份提供商。它保存用户和用户组，处理基于密码、TOTP、WebAuthn 通行密钥或外部社交与企业身份源的登录，然后让用户登录到已接入的应用。它支持大多数软件本就能识别的标准协议，包括 OAuth2 与 OpenID Connect、SAML、LDAP、RADIUS 和 SCIM；对于完全没有登录集成的应用，它可以作为认证代理挡在前面，也支持为 Traefik、Nginx 和 Caddy 提供 forward auth。\n\n登录、注册和账号找回都由可配置的流程（flow）和阶段（stage）组成，因此条件式 MFA、仅限邀请注册、用 Python 表达式编写的策略检查等行为都能在管理界面中拼装出来；借助 blueprint，这些配置还可以作为文件进行版本管理。它还提供通过浏览器远程访问 RDP、SSH 和 VNC 主机的功能。它可用 Docker Compose 或 Kubernetes 部署，在家庭实验室和企业中都很受欢迎。核心代码采用 MIT 许可证，而包含部分企业版功能的 authentik/enterprise 目录适用单独的商业许可证。",
+      "keywords": [
+        "身份提供商",
+        "单点登录",
+        "oauth2",
+        "saml",
+        "mfa",
+        "自托管"
+      ],
+      "rationale": "流行的自托管身份提供商，以灵活的流程和基于代理的认证见长；但与目录中已有的 Keycloak、Zitadel、Authelia、Casdoor 等存在重叠。"
+    },
+    "es": {
+      "description": "Proveedor de identidad autoalojado que añade inicio de sesión único, MFA y gestión de usuarios a las aplicaciones mediante OAuth2/OpenID Connect, SAML, LDAP, RADIUS y un proxy de autenticación. Para homelabs, equipos de TI y empresas que dejan servicios de identidad alojados.",
+      "longDescription": "authentik es un proveedor de identidad que ejecutas tú mismo. Guarda usuarios y grupos, gestiona el inicio de sesión con contraseña, TOTP, passkeys WebAuthn o fuentes externas sociales y empresariales, y después da acceso a los usuarios a las aplicaciones conectadas. Habla los protocolos estándar que la mayoría del software ya entiende, como OAuth2 y OpenID Connect, SAML, LDAP, RADIUS y SCIM, y a las aplicaciones sin ninguna integración de inicio de sesión puede anteponerse como proxy de autenticación, incluido forward auth para Traefik, Nginx y Caddy.\n\nEl inicio de sesión, el registro y la recuperación se construyen con flujos y etapas configurables, de modo que comportamientos como MFA condicional, registro solo por invitación o comprobaciones de políticas escritas como expresiones de Python se montan desde la interfaz de administración, y los blueprints permiten versionar esa configuración como archivos. También ofrece acceso remoto a máquinas RDP, SSH y VNC desde el navegador. Es popular tanto en homelabs como en empresas y se despliega con Docker Compose o Kubernetes. El núcleo tiene licencia MIT, mientras que el directorio authentik/enterprise, que contiene algunas funciones empresariales, está bajo una licencia comercial aparte.",
+      "keywords": [
+        "proveedor de identidad",
+        "inicio de sesión único",
+        "oauth2",
+        "saml",
+        "mfa",
+        "autoalojado"
+      ],
+      "rationale": "Proveedor de identidad autoalojado muy popular, fuerte en flujos flexibles y autenticación mediante proxy, aunque se solapa con Keycloak, Zitadel, Authelia, Casdoor y otros ya presentes en el catálogo."
+    },
+    "de": {
+      "description": "Selbst gehosteter Identity Provider, der Anwendungen Single Sign-on, MFA und Benutzerverwaltung über OAuth2/OpenID Connect, SAML, LDAP, RADIUS und einen Forward-Auth-Proxy hinzufügt. Für Homelabs, IT-Teams und Unternehmen, die gehostete Identitätsdienste ablösen.",
+      "longDescription": "authentik ist ein Identity Provider, den man selbst betreibt. Er verwaltet Benutzer und Gruppen, wickelt die Anmeldung per Passwort, TOTP, WebAuthn-Passkeys oder über externe Social- und Unternehmensquellen ab und meldet Nutzer anschließend bei angebundenen Anwendungen an. Unterstützt werden die Standardprotokolle, die die meiste Software ohnehin versteht, darunter OAuth2 und OpenID Connect, SAML, LDAP, RADIUS und SCIM. Anwendungen ganz ohne Login-Integration kann er als authentifizierender Proxy vorgeschaltet werden, einschließlich Forward Auth für Traefik, Nginx und Caddy.\n\nAnmeldung, Registrierung und Wiederherstellung bestehen aus konfigurierbaren Flows und Stages. So lassen sich etwa bedingte MFA, Registrierung nur auf Einladung oder Richtlinienprüfungen als Python-Ausdrücke in der Admin-Oberfläche zusammenstellen, und mit Blueprints kann diese Konfiguration als Dateien versioniert werden. Dazu kommt Fernzugriff auf RDP-, SSH- und VNC-Rechner über den Browser. authentik ist in Homelabs wie in Unternehmen beliebt und wird mit Docker Compose oder Kubernetes betrieben. Der Kern steht unter MIT-Lizenz, das Verzeichnis authentik/enterprise mit einigen Enterprise-Funktionen unter einer separaten kommerziellen Lizenz.",
+      "keywords": [
+        "Identity Provider",
+        "Single Sign-on",
+        "oauth2",
+        "saml",
+        "mfa",
+        "Self-Hosting"
+      ],
+      "rationale": "Beliebter selbst gehosteter Identity Provider mit Stärken bei flexiblen Flows und proxybasierter Authentifizierung, der sich jedoch mit Keycloak, Zitadel, Authelia, Casdoor und weiteren Katalogeinträgen überschneidet."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2019-12-30",
+      "archived": false,
+      "openIssuesCount": 1020,
+      "stargazersCount": 26585,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Popular self-hosted identity provider with strong flow customization and proxy-based auth, though it overlaps with Keycloak, Zitadel, Authelia, Casdoor and others already listed."
+    },
+    "flag": "ok"
+  }
+}

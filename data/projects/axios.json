@@ -1,0 +1,116 @@
+{
+  "name": "Axios",
+  "slug": "axios",
+  "description": "Promise-based HTTP client that offers one API for making requests from the browser and from Node.js, with interceptors, automatic JSON handling, timeouts and cancellation. For JavaScript and TypeScript developers calling REST and other HTTP APIs.",
+  "repository": "https://github.com/axios/axios",
+  "website": "https://axios.rest",
+  "documentation": "https://axios.rest/pages/getting-started/first-steps",
+  "categories": [
+    "api"
+  ],
+  "keywords": [
+    "http client",
+    "javascript",
+    "promise",
+    "rest api",
+    "node.js",
+    "interceptors"
+  ],
+  "longDescription": "Axios is a JavaScript library for sending HTTP requests and reading their responses through a promise-based API that behaves the same in the browser and in Node.js. Under the hood it picks an adapter for the environment, using XMLHttpRequest or fetch in browsers and the http module on the server, so frontend and backend code can share the same request logic and configuration.\n\nIt lets you create preconfigured instances with a base URL, headers and timeouts, and register request and response interceptors for tasks such as attaching auth tokens, refreshing sessions or logging. Request bodies and responses are transformed to and from JSON automatically, errors carry the response for inspection, requests can be cancelled with AbortController, and upload and download progress can be tracked. Because modern browsers and Node.js now ship fetch natively, smaller projects may not need an extra dependency; Axios is most useful when you want interceptors, consistent error handling and a single client across environments.",
+  "languages": [
+    "JavaScript"
+  ],
+  "packages": {
+    "npm": [
+      "axios"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "브라우저와 Node.js에서 같은 API로 요청을 보낼 수 있는 Promise 기반 HTTP 클라이언트로, 인터셉터, 자동 JSON 처리, 타임아웃, 요청 취소를 지원합니다. REST 등 HTTP API를 호출하는 JavaScript·TypeScript 개발자를 위한 라이브러리입니다.",
+      "longDescription": "Axios는 Promise 기반 API로 HTTP 요청을 보내고 응답을 읽는 JavaScript 라이브러리로, 브라우저와 Node.js에서 똑같이 동작합니다. 내부적으로 실행 환경에 맞는 어댑터를 골라 브라우저에서는 XMLHttpRequest나 fetch를, 서버에서는 http 모듈을 사용하므로 프런트엔드와 백엔드 코드가 같은 요청 로직과 설정을 공유할 수 있습니다.\n\n기본 URL, 헤더, 타임아웃을 미리 지정한 인스턴스를 만들 수 있고, 인증 토큰 첨부, 세션 갱신, 로깅 같은 작업을 위해 요청·응답 인터셉터를 등록할 수 있습니다. 요청 본문과 응답은 JSON으로 자동 변환되고, 오류 객체에 응답이 담겨 있어 확인하기 쉬우며, AbortController로 요청을 취소하고 업로드·다운로드 진행률도 추적할 수 있습니다. 최신 브라우저와 Node.js에는 fetch가 기본 내장되어 있어 작은 프로젝트라면 별도 의존성이 필요 없을 수도 있습니다. Axios는 인터셉터, 일관된 오류 처리, 환경을 가리지 않는 단일 클라이언트가 필요할 때 가장 유용합니다.",
+      "keywords": [
+        "http 클라이언트",
+        "javascript",
+        "promise",
+        "rest api",
+        "node.js",
+        "인터셉터"
+      ],
+      "rationale": "JavaScript 생태계에서 가장 널리 쓰이는 HTTP 클라이언트로, 프레임워크·게이트웨이·GUI API 도구로 이루어진 API 카테고리에 코드에서 쓰는 클라이언트를 더해 줍니다."
+    },
+    "ja": {
+      "description": "ブラウザと Node.js の両方から同じ API でリクエストを送れる Promise ベースの HTTP クライアントで、インターセプター、自動 JSON 変換、タイムアウト、キャンセルに対応しています。REST などの HTTP API を呼び出す JavaScript / TypeScript 開発者向けです。",
+      "longDescription": "Axios は、Promise ベースの API で HTTP リクエストを送りレスポンスを受け取る JavaScript ライブラリで、ブラウザでも Node.js でも同じように動作します。内部では実行環境に合わせてアダプターを選び、ブラウザでは XMLHttpRequest や fetch、サーバーでは http モジュールを使うため、フロントエンドとバックエンドで同じリクエスト処理と設定を共有できます。\n\nベース URL、ヘッダー、タイムアウトを設定済みのインスタンスを作成でき、認証トークンの付与、セッションの更新、ログ出力などのためにリクエスト／レスポンスのインターセプターを登録できます。リクエストボディとレスポンスは自動で JSON に変換され、エラーにはレスポンスが含まれるので調べやすく、AbortController によるキャンセルやアップロード・ダウンロードの進捗取得も可能です。最近のブラウザや Node.js には fetch が標準搭載されているため、小規模なプロジェクトでは追加の依存が不要な場合もあります。Axios が真価を発揮するのは、インターセプター、一貫したエラー処理、環境をまたいだ単一のクライアントが欲しいときです。",
+      "keywords": [
+        "HTTP クライアント",
+        "javascript",
+        "promise",
+        "rest api",
+        "node.js",
+        "インターセプター"
+      ],
+      "rationale": "JavaScript で最も広く使われている HTTP クライアントで、フレームワーク、ゲートウェイ、GUI の API ツールで構成された API カテゴリに、コードから使うクライアントを加えます。"
+    },
+    "zh-CN": {
+      "description": "基于 Promise 的 HTTP 客户端，在浏览器和 Node.js 中使用同一套 API 发起请求，支持拦截器、自动 JSON 处理、超时和取消请求。适合调用 REST 等 HTTP API 的 JavaScript 和 TypeScript 开发者。",
+      "longDescription": "Axios 是一个通过基于 Promise 的 API 发送 HTTP 请求并读取响应的 JavaScript 库，在浏览器和 Node.js 中的行为一致。它会根据运行环境选择适配器：浏览器中使用 XMLHttpRequest 或 fetch，服务端使用 http 模块，因此前端和后端代码可以共享同一套请求逻辑和配置。\n\n你可以创建预先设置好基础 URL、请求头和超时的实例，并注册请求和响应拦截器来完成附加认证令牌、刷新会话或记录日志等工作。请求体和响应会自动与 JSON 互相转换，错误对象中带有响应便于排查，还可以用 AbortController 取消请求、跟踪上传和下载进度。由于现代浏览器和 Node.js 已原生提供 fetch，小型项目未必需要额外引入依赖；当你需要拦截器、一致的错误处理以及跨环境的统一客户端时，Axios 最能发挥价值。",
+      "keywords": [
+        "HTTP 客户端",
+        "javascript",
+        "promise",
+        "rest api",
+        "node.js",
+        "拦截器"
+      ],
+      "rationale": "JavaScript 生态中使用最广泛的 HTTP 客户端；目录的 API 类由框架、网关和图形化 API 工具组成，它补充了在代码中使用的客户端。"
+    },
+    "es": {
+      "description": "Cliente HTTP basado en promesas que ofrece una misma API para hacer peticiones desde el navegador y desde Node.js, con interceptores, manejo automático de JSON, tiempos de espera y cancelación. Para desarrolladores de JavaScript y TypeScript que consumen APIs REST y HTTP.",
+      "longDescription": "Axios es una biblioteca de JavaScript para enviar peticiones HTTP y leer sus respuestas mediante una API basada en promesas que funciona igual en el navegador y en Node.js. Internamente elige un adaptador según el entorno, XMLHttpRequest o fetch en el navegador y el módulo http en el servidor, de modo que el código de frontend y backend puede compartir la misma lógica y configuración de peticiones.\n\nPermite crear instancias preconfiguradas con URL base, cabeceras y tiempos de espera, y registrar interceptores de petición y respuesta para tareas como añadir tokens de autenticación, renovar sesiones o registrar actividad. Los cuerpos y las respuestas se convierten a y desde JSON automáticamente, los errores incluyen la respuesta para inspeccionarla, las peticiones se pueden cancelar con AbortController y se puede seguir el progreso de subidas y descargas. Como los navegadores modernos y Node.js ya incluyen fetch de forma nativa, los proyectos pequeños quizá no necesiten otra dependencia; Axios resulta más útil cuando se quieren interceptores, un manejo de errores coherente y un único cliente para todos los entornos.",
+      "keywords": [
+        "cliente http",
+        "javascript",
+        "promesas",
+        "api rest",
+        "node.js",
+        "interceptores"
+      ],
+      "rationale": "El cliente HTTP más usado del ecosistema JavaScript; añade un cliente para usar desde el código a una categoría de API formada por frameworks, gateways y herramientas gráficas."
+    },
+    "de": {
+      "description": "Promise-basierter HTTP-Client mit einer einheitlichen API für Requests aus dem Browser und aus Node.js, inklusive Interceptors, automatischer JSON-Verarbeitung, Timeouts und Abbruch. Für JavaScript- und TypeScript-Entwickler, die REST- und andere HTTP-APIs aufrufen.",
+      "longDescription": "Axios ist eine JavaScript-Bibliothek, mit der sich HTTP-Requests über eine Promise-basierte API senden und Antworten auswerten lassen, und zwar im Browser genauso wie in Node.js. Intern wählt sie je nach Umgebung einen Adapter, im Browser XMLHttpRequest oder fetch, auf dem Server das http-Modul. So können Frontend- und Backend-Code dieselbe Request-Logik und Konfiguration nutzen.\n\nMan kann vorkonfigurierte Instanzen mit Basis-URL, Headern und Timeouts anlegen und Request- sowie Response-Interceptors registrieren, etwa um Auth-Tokens anzuhängen, Sitzungen zu erneuern oder zu loggen. Request-Bodys und Antworten werden automatisch nach und von JSON umgewandelt, Fehler enthalten die Antwort zur Analyse, Requests lassen sich per AbortController abbrechen und Upload- wie Download-Fortschritt verfolgen. Da moderne Browser und Node.js fetch inzwischen nativ mitbringen, brauchen kleinere Projekte womöglich keine zusätzliche Abhängigkeit; Axios lohnt sich vor allem, wenn man Interceptors, einheitliche Fehlerbehandlung und einen Client für alle Umgebungen möchte.",
+      "keywords": [
+        "HTTP-Client",
+        "javascript",
+        "Promise",
+        "REST-API",
+        "node.js",
+        "Interceptors"
+      ],
+      "rationale": "Der meistgenutzte HTTP-Client im JavaScript-Ökosystem; er ergänzt die API-Kategorie aus Frameworks, Gateways und grafischen API-Tools um einen Client für den Code."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2014-08-18",
+      "archived": false,
+      "openIssuesCount": 143,
+      "stargazersCount": 109569,
+      "productionReadiness": "foundational",
+      "governance": "community",
+      "score": 93,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The most widely used HTTP client in the JavaScript ecosystem; adds a code-level client to an api category otherwise made of frameworks, gateways and GUI API tools."
+    },
+    "flag": "ok"
+  }
+}

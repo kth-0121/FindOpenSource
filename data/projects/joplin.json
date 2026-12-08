@@ -1,0 +1,111 @@
+{
+  "name": "Joplin",
+  "slug": "joplin",
+  "description": "Privacy-focused note-taking and to-do app for desktop, mobile and terminal that stores notes as Markdown and syncs them with end-to-end encryption through Nextcloud, Dropbox, OneDrive, WebDAV or Joplin's own servers. For anyone leaving Evernote.",
+  "repository": "https://github.com/laurent22/joplin",
+  "website": "https://joplinapp.org",
+  "documentation": "https://joplinapp.org/help/",
+  "categories": [
+    "productivity"
+  ],
+  "keywords": [
+    "note-taking",
+    "markdown",
+    "end-to-end encryption",
+    "evernote alternative",
+    "web clipper",
+    "offline-first"
+  ],
+  "longDescription": "Joplin is a note-taking and to-do application that organises notes into notebooks and tags and keeps a full copy on every device, so everything stays available offline. Notes are written in Markdown, with a rich-text editor for those who prefer it, and can hold images, attachments, math and diagrams. It runs on Windows, macOS, Linux, Android and iOS, and also as a terminal app, which makes it a common pick for people who want one notebook across all their devices without depending on a single vendor's cloud.\n\nSynchronisation works with Nextcloud, Dropbox, OneDrive, WebDAV, a local folder, the hosted Joplin Cloud or a self-hosted Joplin Server, and can be protected with end-to-end encryption. Evernote exports can be imported with formatting and metadata, a browser extension clips web pages and screenshots, full-text search spans all notes, and plugins and themes extend the apps. The apps are AGPL-3.0, but Joplin Server is distributed under a separate personal-use license, and real-time collaborative editing is not its focus.",
+  "languages": [
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "노트를 Markdown으로 저장하고 Nextcloud, Dropbox, OneDrive, WebDAV 또는 Joplin 자체 서버를 통해 종단 간 암호화로 동기화하는, 데스크톱·모바일·터미널용 프라이버시 중심 노트 및 할 일 앱입니다. Evernote를 떠나려는 모든 사람을 위한 앱입니다.",
+      "longDescription": "Joplin은 노트를 노트북과 태그로 정리하고 모든 기기에 전체 사본을 보관하는 노트 및 할 일 애플리케이션으로, 오프라인에서도 모든 내용을 쓸 수 있습니다. 노트는 Markdown으로 작성하며 원하는 사람은 리치 텍스트 편집기를 쓸 수 있고, 이미지, 첨부 파일, 수식, 다이어그램도 넣을 수 있습니다. Windows, macOS, Linux, Android, iOS는 물론 터미널 앱으로도 실행되어, 특정 업체의 클라우드에 의존하지 않고 모든 기기에서 하나의 노트를 쓰고 싶은 사람들이 자주 선택합니다.\n\n동기화는 Nextcloud, Dropbox, OneDrive, WebDAV, 로컬 폴더, 호스팅형 Joplin Cloud, 셀프 호스팅 Joplin Server를 지원하며 종단 간 암호화로 보호할 수 있습니다. Evernote 내보내기 파일을 서식과 메타데이터까지 가져올 수 있고, 브라우저 확장으로 웹 페이지와 스크린숏을 저장하며, 전체 텍스트 검색은 모든 노트를 대상으로 하고, 플러그인과 테마로 앱을 확장할 수 있습니다. 앱은 AGPL-3.0이지만 Joplin Server는 별도의 개인 사용 라이선스로 배포되며, 실시간 공동 편집은 주된 목적이 아닙니다.",
+      "keywords": [
+        "노트 앱",
+        "markdown",
+        "종단 간 암호화",
+        "evernote 대안",
+        "웹 클리퍼",
+        "오프라인 우선"
+      ],
+      "rationale": "가장 널리 쓰이는 오픈소스 노트 앱 중 하나로, 종단 간 암호화 동기화와 모든 주요 플랫폼 지원이 특징입니다. 카탈로그의 워크스페이스형 도구나 아웃라이너와는 다른 수요를 채웁니다."
+    },
+    "ja": {
+      "description": "ノートを Markdown で保存し、Nextcloud、Dropbox、OneDrive、WebDAV、または Joplin 独自のサーバーを通じてエンドツーエンド暗号化で同期する、デスクトップ・モバイル・ターミナル対応のプライバシー重視のノート・ToDo アプリです。Evernote から移りたい人に。",
+      "longDescription": "Joplin は、ノートをノートブックとタグで整理し、すべての端末に完全なコピーを保持するノート・ToDo アプリケーションで、オフラインでもすべての内容を利用できます。ノートは Markdown で書き、好みに応じてリッチテキストエディターも使え、画像、添付ファイル、数式、図を含められます。Windows、macOS、Linux、Android、iOS に加えてターミナルアプリとしても動作するため、特定ベンダーのクラウドに頼らずにすべての端末でひとつのノートを使いたい人によく選ばれています。\n\n同期先は Nextcloud、Dropbox、OneDrive、WebDAV、ローカルフォルダー、ホスト型の Joplin Cloud、セルフホストの Joplin Server に対応し、エンドツーエンド暗号化で保護できます。Evernote のエクスポートを書式やメタデータごと取り込めるほか、ブラウザー拡張で Web ページやスクリーンショットを保存でき、全文検索はすべてのノートが対象で、プラグインやテーマでアプリを拡張できます。アプリは AGPL-3.0 ですが、Joplin Server は別の個人利用ライセンスで配布されており、リアルタイムの共同編集は主眼ではありません。",
+      "keywords": [
+        "ノートアプリ",
+        "markdown",
+        "エンドツーエンド暗号化",
+        "evernote 代替",
+        "Web クリッパー",
+        "オフラインファースト"
+      ],
+      "rationale": "最も広く使われているオープンソースのノートアプリのひとつで、エンドツーエンド暗号化による同期と主要プラットフォームすべてへの対応が特長です。カタログ内のワークスペース型ツールやアウトライナーとは異なる需要を満たします。"
+    },
+    "zh-CN": {
+      "description": "一款注重隐私的笔记与待办应用，支持桌面、移动端和终端，以 Markdown 保存笔记，并可通过 Nextcloud、Dropbox、OneDrive、WebDAV 或 Joplin 自家服务器进行端到端加密同步。适合所有想离开 Evernote 的用户。",
+      "longDescription": "Joplin 是一款笔记与待办应用，用笔记本和标签组织笔记，并在每台设备上保存完整副本，因此所有内容离线也能使用。笔记以 Markdown 编写，偏好所见即所得的用户也可以使用富文本编辑器，笔记中可以包含图片、附件、数学公式和图表。它可运行在 Windows、macOS、Linux、Android 和 iOS 上，还提供终端版本，因此常被希望在所有设备上使用同一套笔记、又不想依赖某一家厂商云服务的人选用。\n\n同步支持 Nextcloud、Dropbox、OneDrive、WebDAV、本地文件夹、托管的 Joplin Cloud 以及自托管的 Joplin Server，并可启用端到端加密保护。它可以连同格式和元数据导入 Evernote 导出文件，浏览器扩展能剪藏网页和截图，全文搜索覆盖所有笔记，插件和主题可以扩展应用功能。应用本身采用 AGPL-3.0，但 Joplin Server 以单独的个人使用许可发布，而且实时协同编辑并不是它的重点。",
+      "keywords": [
+        "笔记应用",
+        "markdown",
+        "端到端加密",
+        "evernote 替代",
+        "网页剪藏",
+        "离线优先"
+      ],
+      "rationale": "使用最广泛的开源笔记应用之一，以端到端加密同步和覆盖所有主流平台见长，满足的需求与目录中的工作区类工具和大纲工具不同。"
+    },
+    "es": {
+      "description": "App de notas y tareas centrada en la privacidad para escritorio, móvil y terminal que guarda las notas en Markdown y las sincroniza con cifrado de extremo a extremo vía Nextcloud, Dropbox, OneDrive, WebDAV o los servidores de Joplin. Para quien deja Evernote.",
+      "longDescription": "Joplin es una aplicación de notas y tareas que organiza las notas en libretas y etiquetas y guarda una copia completa en cada dispositivo, así que todo sigue disponible sin conexión. Las notas se escriben en Markdown, con un editor de texto enriquecido para quien lo prefiera, y pueden incluir imágenes, adjuntos, fórmulas y diagramas. Funciona en Windows, macOS, Linux, Android e iOS, y también como app de terminal, por lo que es una elección habitual para quien quiere un mismo cuaderno en todos sus dispositivos sin depender de la nube de un único proveedor.\n\nLa sincronización funciona con Nextcloud, Dropbox, OneDrive, WebDAV, una carpeta local, el servicio alojado Joplin Cloud o un Joplin Server propio, y puede protegerse con cifrado de extremo a extremo. Las exportaciones de Evernote se importan con su formato y metadatos, una extensión del navegador recorta páginas web y capturas, la búsqueda de texto completo abarca todas las notas y los plugins y temas amplían las apps. Las apps son AGPL-3.0, pero Joplin Server se distribuye con una licencia aparte de uso personal, y la edición colaborativa en tiempo real no es su objetivo.",
+      "keywords": [
+        "toma de notas",
+        "markdown",
+        "cifrado de extremo a extremo",
+        "alternativa a evernote",
+        "recortador web",
+        "offline-first"
+      ],
+      "rationale": "Una de las apps de notas de código abierto más usadas, con sincronización cifrada de extremo a extremo y soporte para todas las plataformas principales; cubre una necesidad distinta a la de los espacios de trabajo y outliners del catálogo."
+    },
+    "de": {
+      "description": "Datenschutzorientierte Notiz- und Aufgaben-App für Desktop, Mobilgeräte und Terminal, die Notizen als Markdown speichert und Ende-zu-Ende-verschlüsselt über Nextcloud, Dropbox, OneDrive, WebDAV oder Joplins eigene Server synchronisiert. Für alle, die Evernote verlassen.",
+      "longDescription": "Joplin ist eine Notiz- und Aufgaben-App, die Notizen in Notizbüchern und Tags ordnet und auf jedem Gerät eine vollständige Kopie vorhält, sodass alles auch offline verfügbar bleibt. Notizen werden in Markdown geschrieben, wahlweise auch in einem Rich-Text-Editor, und können Bilder, Anhänge, Formeln und Diagramme enthalten. Joplin läuft unter Windows, macOS, Linux, Android und iOS sowie als Terminal-App und ist daher eine häufige Wahl für alle, die ein gemeinsames Notizbuch auf allen Geräten wollen, ohne von der Cloud eines einzelnen Anbieters abzuhängen.\n\nSynchronisiert wird über Nextcloud, Dropbox, OneDrive, WebDAV, einen lokalen Ordner, das gehostete Joplin Cloud oder einen selbst betriebenen Joplin Server, auf Wunsch mit Ende-zu-Ende-Verschlüsselung. Evernote-Exporte lassen sich samt Formatierung und Metadaten importieren, eine Browsererweiterung speichert Webseiten und Screenshots, die Volltextsuche umfasst alle Notizen, und Plugins sowie Themes erweitern die Apps. Die Apps stehen unter AGPL-3.0, Joplin Server jedoch unter einer separaten Lizenz für den persönlichen Gebrauch; gemeinsames Bearbeiten in Echtzeit steht nicht im Mittelpunkt.",
+      "keywords": [
+        "Notizen",
+        "markdown",
+        "Ende-zu-Ende-Verschlüsselung",
+        "evernote-alternative",
+        "Web Clipper",
+        "offline-first"
+      ],
+      "rationale": "Eine der meistgenutzten Open-Source-Notiz-Apps mit Ende-zu-Ende-verschlüsselter Synchronisierung auf allen wichtigen Plattformen; sie deckt einen anderen Bedarf ab als die Arbeitsbereich-Tools und Outliner im Katalog."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2017-01-16",
+      "archived": false,
+      "openIssuesCount": 679,
+      "stargazersCount": 57497,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 81,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most widely used open source note apps, with end-to-end encrypted sync across every major platform; it serves a different need from the workspace tools and outliners in the catalog."
+    },
+    "flag": "ok"
+  }
+}

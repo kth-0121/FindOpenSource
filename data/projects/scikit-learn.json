@@ -1,0 +1,116 @@
+{
+  "name": "scikit-learn",
+  "slug": "scikit-learn",
+  "description": "Machine learning library for Python offering classification, regression, clustering, dimensionality reduction, model selection and preprocessing behind one consistent estimator API. For data scientists building classical ML models on tabular data.",
+  "repository": "https://github.com/scikit-learn/scikit-learn",
+  "website": "https://scikit-learn.org",
+  "documentation": "https://scikit-learn.org/stable/user_guide.html",
+  "categories": [
+    "ai"
+  ],
+  "keywords": [
+    "python",
+    "machine learning",
+    "classification",
+    "regression",
+    "clustering",
+    "model selection"
+  ],
+  "longDescription": "scikit-learn is a general-purpose machine learning toolkit built on NumPy and SciPy. It packages a broad set of well-tested classical algorithms, from linear models and support vector machines to random forests, gradient boosting and k-means, behind a uniform fit/predict/transform interface, which makes swapping or comparing algorithms straightforward.\n\nBeyond the estimators it provides preprocessing and feature-extraction utilities, pipelines that chain transformations with a model, cross-validation and hyperparameter search, and a wide range of evaluation metrics. It is used for teaching, prototyping and production models on tabular data in areas such as churn prediction, fraud detection and forecasting. The library deliberately leaves out deep learning and GPU training, and most algorithms expect data to fit in memory, so neural networks and very large datasets are better served by frameworks such as PyTorch, XGBoost or distributed engines.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "scikit-learn"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "분류, 회귀, 군집화, 차원 축소, 모델 선택, 전처리를 하나의 일관된 estimator API로 제공하는 Python 머신러닝 라이브러리입니다. 표 형식 데이터로 전통적인 ML 모델을 만드는 데이터 과학자를 위한 도구입니다.",
+      "longDescription": "scikit-learn은 NumPy와 SciPy 위에 만들어진 범용 머신러닝 툴킷입니다. 선형 모델과 서포트 벡터 머신부터 랜덤 포레스트, 그래디언트 부스팅, k-평균까지 충분히 검증된 전통적인 알고리즘을 폭넓게 담고 있으며, 모두 fit/predict/transform이라는 동일한 인터페이스를 따르기 때문에 알고리즘을 바꾸거나 비교하기가 쉽습니다.\n\n모델 외에도 전처리와 피처 추출 도구, 변환 단계와 모델을 묶는 파이프라인, 교차 검증과 하이퍼파라미터 탐색, 다양한 평가 지표를 제공합니다. 교육, 프로토타이핑, 그리고 이탈 예측, 사기 탐지, 수요 예측 같은 표 형식 데이터 기반 프로덕션 모델에 쓰입니다. 딥러닝과 GPU 학습은 의도적으로 다루지 않으며 대부분의 알고리즘이 데이터가 메모리에 들어간다고 가정하므로, 신경망이나 매우 큰 데이터셋에는 PyTorch, XGBoost, 분산 처리 엔진 같은 프레임워크가 더 적합합니다.",
+      "keywords": [
+        "python",
+        "머신러닝",
+        "분류",
+        "회귀",
+        "군집화",
+        "모델 선택"
+      ],
+      "rationale": "Python의 표준 전통 머신러닝 라이브러리로, 카탈로그의 딥러닝 프레임워크와 그래디언트 부스팅 항목을 보완합니다."
+    },
+    "ja": {
+      "description": "分類、回帰、クラスタリング、次元削減、モデル選択、前処理を一貫した estimator API で提供する Python の機械学習ライブラリです。表形式データで古典的な ML モデルを構築するデータサイエンティスト向けです。",
+      "longDescription": "scikit-learn は NumPy と SciPy の上に構築された汎用の機械学習ツールキットです。線形モデルやサポートベクターマシンから、ランダムフォレスト、勾配ブースティング、k-means まで、十分にテストされた古典的アルゴリズムを幅広く収録し、すべてを fit/predict/transform という統一インターフェースで扱えるため、アルゴリズムの入れ替えや比較が簡単です。\n\n推定器に加えて、前処理や特徴量抽出のユーティリティ、変換とモデルをつなぐパイプライン、交差検証とハイパーパラメータ探索、多様な評価指標を備えています。教育やプロトタイピング、そして解約予測、不正検知、需要予測など表形式データを扱う本番モデルに使われています。ディープラーニングや GPU での学習はあえて対象外とし、多くのアルゴリズムはデータがメモリに収まることを前提としているため、ニューラルネットワークや非常に大きなデータセットには PyTorch、XGBoost、分散処理エンジンなどが適しています。",
+      "keywords": [
+        "python",
+        "機械学習",
+        "分類",
+        "回帰",
+        "クラスタリング",
+        "モデル選択"
+      ],
+      "rationale": "Python における標準的な古典的機械学習ライブラリで、カタログのディープラーニングフレームワークや勾配ブースティングの項目を補完します。"
+    },
+    "zh-CN": {
+      "description": "Python 机器学习库，通过统一一致的 estimator API 提供分类、回归、聚类、降维、模型选择和预处理功能，适合在表格数据上构建经典机器学习模型的数据科学家。",
+      "longDescription": "scikit-learn 是一个构建在 NumPy 和 SciPy 之上的通用机器学习工具包。它收录了大量经过充分测试的经典算法，从线性模型、支持向量机到随机森林、梯度提升和 k-means，并统一采用 fit/predict/transform 接口，因此替换或比较算法都非常方便。\n\n除了各类估计器，它还提供预处理与特征提取工具、把变换步骤和模型串联起来的流水线、交叉验证与超参数搜索，以及丰富的评估指标。它被用于教学、原型开发，以及流失预测、欺诈检测、需求预测等基于表格数据的生产模型。该库有意不涉及深度学习和 GPU 训练，大多数算法要求数据能放入内存，因此神经网络或超大数据集更适合使用 PyTorch、XGBoost 或分布式引擎等框架。",
+      "keywords": [
+        "python",
+        "机器学习",
+        "分类",
+        "回归",
+        "聚类",
+        "模型选择"
+      ],
+      "rationale": "Python 的标准经典机器学习库，与目录中的深度学习框架和梯度提升项目形成互补。"
+    },
+    "es": {
+      "description": "Biblioteca de aprendizaje automático para Python con clasificación, regresión, clustering, reducción de dimensionalidad, selección de modelos y preprocesamiento bajo una API de estimadores coherente. Para científicos de datos que crean modelos clásicos sobre datos tabulares.",
+      "longDescription": "scikit-learn es un kit de herramientas de aprendizaje automático de propósito general construido sobre NumPy y SciPy. Reúne una amplia selección de algoritmos clásicos bien probados, desde modelos lineales y máquinas de vectores de soporte hasta bosques aleatorios, gradient boosting y k-means, detrás de una interfaz uniforme fit/predict/transform que facilita cambiar o comparar algoritmos.\n\nAdemás de los estimadores, ofrece utilidades de preprocesamiento y extracción de características, pipelines que encadenan transformaciones con un modelo, validación cruzada y búsqueda de hiperparámetros, y una amplia gama de métricas de evaluación. Se utiliza en docencia, prototipado y modelos en producción sobre datos tabulares en ámbitos como la predicción de abandono, la detección de fraude o la previsión de demanda. Deja fuera de forma deliberada el deep learning y el entrenamiento en GPU, y la mayoría de algoritmos esperan que los datos quepan en memoria, por lo que las redes neuronales y los conjuntos de datos muy grandes encajan mejor con PyTorch, XGBoost o motores distribuidos.",
+      "keywords": [
+        "python",
+        "aprendizaje automático",
+        "clasificación",
+        "regresión",
+        "clustering",
+        "selección de modelos"
+      ],
+      "rationale": "La biblioteca estándar de aprendizaje automático clásico en Python; complementa los frameworks de deep learning y las entradas de gradient boosting del catálogo."
+    },
+    "de": {
+      "description": "Machine-Learning-Bibliothek für Python mit Klassifikation, Regression, Clustering, Dimensionsreduktion, Modellauswahl und Vorverarbeitung hinter einer einheitlichen Estimator-API. Für Data Scientists, die klassische ML-Modelle auf Tabellendaten bauen.",
+      "longDescription": "scikit-learn ist ein universelles Machine-Learning-Toolkit auf Basis von NumPy und SciPy. Es bündelt eine breite Auswahl gut getesteter klassischer Algorithmen – von linearen Modellen und Support Vector Machines bis zu Random Forests, Gradient Boosting und k-Means – hinter einer einheitlichen fit/predict/transform-Schnittstelle, sodass sich Algorithmen leicht austauschen und vergleichen lassen.\n\nNeben den Estimatoren bietet es Werkzeuge zur Vorverarbeitung und Merkmalsextraktion, Pipelines, die Transformationen mit einem Modell verketten, Kreuzvalidierung und Hyperparametersuche sowie zahlreiche Bewertungsmetriken. Genutzt wird es in der Lehre, für Prototypen und für Produktionsmodelle auf Tabellendaten, etwa zur Abwanderungsprognose, Betrugserkennung oder Bedarfsvorhersage. Deep Learning und GPU-Training sind bewusst nicht enthalten, und die meisten Algorithmen setzen voraus, dass die Daten in den Arbeitsspeicher passen; für neuronale Netze und sehr große Datensätze eignen sich Frameworks wie PyTorch, XGBoost oder verteilte Engines besser.",
+      "keywords": [
+        "python",
+        "Machine Learning",
+        "Klassifikation",
+        "Regression",
+        "Clustering",
+        "Modellauswahl"
+      ],
+      "rationale": "Die Standardbibliothek für klassisches Machine Learning in Python; ergänzt die Deep-Learning-Frameworks und Gradient-Boosting-Einträge des Katalogs."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2010-08-17",
+      "archived": false,
+      "openIssuesCount": 2166,
+      "stargazersCount": 68513,
+      "productionReadiness": "foundational",
+      "governance": "foundation",
+      "score": 100,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 5,
+      "rationale": "The standard classical machine-learning library for Python; complements the catalog's deep-learning frameworks and gradient-boosting entries."
+    },
+    "flag": "ok"
+  }
+}

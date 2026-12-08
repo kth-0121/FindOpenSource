@@ -1,0 +1,117 @@
+{
+  "name": "Grype",
+  "slug": "grype",
+  "description": "Vulnerability scanner for container images, filesystems and SBOMs that matches OS and language packages against known CVEs and ranks results with EPSS, KEV and risk scores. From Anchore, for developers and platform teams gating builds and auditing images.",
+  "repository": "https://github.com/anchore/grype",
+  "website": "https://oss.anchore.com",
+  "documentation": "https://oss.anchore.com/docs/guides/vulnerability/",
+  "categories": [
+    "authentication",
+    "devops"
+  ],
+  "keywords": [
+    "vulnerability scanning",
+    "container security",
+    "cve",
+    "sbom",
+    "supply chain security",
+    "devsecops"
+  ],
+  "longDescription": "Grype answers a focused question: which known vulnerabilities affect the software inside this image or directory? It catalogs packages from major Linux distributions such as Alpine, Debian, Ubuntu and RHEL, as well as language ecosystems including Java, JavaScript, Python, Go, Ruby, .NET, PHP and Rust, then matches them against a regularly updated vulnerability database built from distribution and upstream advisory feeds. It reads Docker, OCI and Singularity images, plain directories, and existing SBOMs, which makes repeat scans fast.\n\nResults can be prioritized with EPSS exploit probabilities, CISA's Known Exploited Vulnerabilities list and a combined risk score, filtered with OpenVEX documents, and exported as tables, JSON, CycloneDX, SARIF or custom templates. A common pattern is to generate an SBOM with its sibling project Syft and feed it to Grype in CI, failing the build above a severity threshold. Grype covers vulnerabilities only; for misconfiguration, IaC and secret checks in one tool, Trivy, already in this catalog, has broader scope.",
+  "languages": [
+    "Go"
+  ],
+  "packages": {
+    "go": [
+      "github.com/anchore/grype"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "컨테이너 이미지, 파일시스템, SBOM의 OS·언어 패키지를 알려진 CVE와 대조하고 EPSS, KEV, 위험 점수로 결과의 우선순위를 매기는 취약점 스캐너입니다. Anchore가 만들었으며, 빌드를 통제하고 이미지를 감사하는 개발자와 플랫폼 팀을 위한 도구입니다.",
+      "longDescription": "Grype는 한 가지 질문에 집중합니다. 이 이미지나 디렉터리 안의 소프트웨어에 어떤 알려진 취약점이 영향을 주는가? Alpine, Debian, Ubuntu, RHEL 같은 주요 Linux 배포판의 패키지와 Java, JavaScript, Python, Go, Ruby, .NET, PHP, Rust 등 언어 생태계의 패키지를 목록화한 뒤, 배포판과 업스트림 보안 권고 피드로 만들어 정기적으로 갱신되는 취약점 데이터베이스와 대조합니다. Docker, OCI, Singularity 이미지, 일반 디렉터리, 기존 SBOM을 읽을 수 있어 반복 스캔이 빠릅니다.\n\n결과는 EPSS 악용 확률, CISA의 알려진 악용 취약점(KEV) 목록, 종합 위험 점수로 우선순위를 정할 수 있고, OpenVEX 문서로 필터링하며, 표, JSON, CycloneDX, SARIF, 커스텀 템플릿으로 내보낼 수 있습니다. 자매 프로젝트인 Syft로 SBOM을 만든 뒤 CI에서 Grype에 넘기고 심각도 기준을 넘으면 빌드를 실패시키는 방식이 흔합니다. Grype는 취약점만 다루므로, 설정 오류·IaC·시크릿 점검까지 한 도구로 하려면 이미 카탈로그에 있는 Trivy가 더 넓은 범위를 다룹니다.",
+      "keywords": [
+        "취약점 스캔",
+        "컨테이너 보안",
+        "cve",
+        "sbom",
+        "공급망 보안",
+        "데브섹옵스"
+      ],
+      "rationale": "신뢰할 수 있는 이미지·SBOM 취약점 스캐너이지만 카탈로그에 이미 있는 Trivy와 상당 부분 겹칩니다. Syft와 짝을 이루는 SBOM 우선 워크플로가 주된 차별점입니다."
+    },
+    "ja": {
+      "description": "コンテナイメージ、ファイルシステム、SBOM に含まれる OS や言語のパッケージを既知の CVE と照合し、EPSS、KEV、リスクスコアで結果に優先順位をつける脆弱性スキャナーです。Anchore 製で、ビルドを制御しイメージを監査する開発者やプラットフォームチーム向けです。",
+      "longDescription": "Grype が答えるのはひとつの問いです。このイメージやディレクトリのなかのソフトウェアには、どの既知の脆弱性が影響しているのか。Alpine、Debian、Ubuntu、RHEL といった主要な Linux ディストリビューションのパッケージと、Java、JavaScript、Python、Go、Ruby、.NET、PHP、Rust などの言語エコシステムのパッケージを洗い出し、ディストリビューションやアップストリームのアドバイザリから作られ定期的に更新される脆弱性データベースと照合します。Docker、OCI、Singularity のイメージ、通常のディレクトリ、既存の SBOM を読めるので、繰り返しのスキャンも高速です。\n\n結果は EPSS による悪用確率、CISA の既知の悪用された脆弱性（KEV）リスト、総合的なリスクスコアで優先順位をつけられ、OpenVEX ドキュメントで絞り込み、表、JSON、CycloneDX、SARIF、カスタムテンプレートで出力できます。兄弟プロジェクトの Syft で SBOM を生成し、CI で Grype に渡して重大度のしきい値を超えたらビルドを失敗させる、という使い方がよく見られます。Grype が扱うのは脆弱性だけなので、設定ミス、IaC、シークレットのチェックまでひとつのツールで済ませたいなら、すでにカタログにある Trivy のほうが範囲は広くなります。",
+      "keywords": [
+        "脆弱性スキャン",
+        "コンテナセキュリティ",
+        "cve",
+        "sbom",
+        "サプライチェーンセキュリティ",
+        "devsecops"
+      ],
+      "rationale": "信頼できるイメージと SBOM 向けの脆弱性スキャナーですが、カタログにすでにある Trivy と大きく重なります。Syft と組む SBOM 中心のワークフローが主な違いです。"
+    },
+    "zh-CN": {
+      "description": "面向容器镜像、文件系统和 SBOM 的漏洞扫描器，将操作系统包和各语言依赖与已知 CVE 进行比对，并借助 EPSS、KEV 和风险评分对结果排序。由 Anchore 开发，适合需要把关构建、审计镜像的开发者和平台团队。",
+      "longDescription": "Grype 专注于回答一个问题：这个镜像或目录里的软件受到哪些已知漏洞的影响？它会梳理 Alpine、Debian、Ubuntu、RHEL 等主流 Linux 发行版的软件包，以及 Java、JavaScript、Python、Go、Ruby、.NET、PHP、Rust 等语言生态的依赖，再与一个依据发行版和上游安全公告构建、定期更新的漏洞数据库进行比对。它可以读取 Docker、OCI 和 Singularity 镜像、普通目录以及现成的 SBOM，因此重复扫描速度很快。\n\n扫描结果可以按 EPSS 利用概率、CISA 已知被利用漏洞（KEV）清单以及综合风险评分排序，可用 OpenVEX 文档进行过滤，并导出为表格、JSON、CycloneDX、SARIF 或自定义模板。常见做法是先用同门项目 Syft 生成 SBOM，再在 CI 中交给 Grype 扫描，超过严重度阈值就让构建失败。Grype 只负责漏洞；如果希望用一个工具同时检查错误配置、IaC 和密钥，目录中已有的 Trivy 覆盖面更广。",
+      "keywords": [
+        "漏洞扫描",
+        "容器安全",
+        "cve",
+        "sbom",
+        "供应链安全",
+        "devsecops"
+      ],
+      "rationale": "可靠的镜像与 SBOM 漏洞扫描器，但与目录中已有的 Trivy 重叠较多；与 Syft 搭配、以 SBOM 为先的工作流是它的主要区别。"
+    },
+    "es": {
+      "description": "Escáner de vulnerabilidades para imágenes de contenedor, sistemas de archivos y SBOM que cruza paquetes del sistema y de lenguajes con CVE conocidos y prioriza con EPSS, KEV y puntuación de riesgo. De Anchore, para equipos que controlan builds y auditan imágenes.",
+      "longDescription": "Grype responde a una pregunta concreta: ¿qué vulnerabilidades conocidas afectan al software de esta imagen o directorio? Inventaria los paquetes de las principales distribuciones Linux, como Alpine, Debian, Ubuntu y RHEL, y de ecosistemas de lenguajes como Java, JavaScript, Python, Go, Ruby, .NET, PHP y Rust, y los compara con una base de datos de vulnerabilidades actualizada con regularidad a partir de los avisos de las distribuciones y de los proyectos de origen. Lee imágenes Docker, OCI y Singularity, directorios normales y SBOM ya generados, lo que agiliza los escaneos repetidos.\n\nLos resultados pueden priorizarse con la probabilidad de explotación de EPSS, la lista de vulnerabilidades explotadas conocidas (KEV) de CISA y una puntuación de riesgo combinada, filtrarse con documentos OpenVEX y exportarse como tablas, JSON, CycloneDX, SARIF o plantillas propias. Un patrón habitual es generar un SBOM con su proyecto hermano Syft y pasárselo a Grype en CI para que el build falle por encima de cierta gravedad. Grype solo cubre vulnerabilidades; si se quiere revisar también malas configuraciones, IaC y secretos con una sola herramienta, Trivy, ya presente en este catálogo, tiene un alcance más amplio.",
+      "keywords": [
+        "escaneo de vulnerabilidades",
+        "seguridad de contenedores",
+        "cve",
+        "sbom",
+        "seguridad de la cadena de suministro",
+        "devsecops"
+      ],
+      "rationale": "Escáner fiable de vulnerabilidades para imágenes y SBOM, aunque se solapa bastante con Trivy, que ya está en el catálogo; su principal diferencia es el flujo centrado en SBOM junto a Syft."
+    },
+    "de": {
+      "description": "Schwachstellenscanner für Container-Images, Dateisysteme und SBOMs, der Betriebssystem- und Sprachpakete mit bekannten CVEs abgleicht und Ergebnisse per EPSS, KEV und Risikowert priorisiert. Von Anchore, für Entwickler und Plattformteams, die Builds absichern und Images prüfen.",
+      "longDescription": "Grype beantwortet eine klar umrissene Frage: Welche bekannten Schwachstellen betreffen die Software in diesem Image oder Verzeichnis? Es erfasst Pakete aus gängigen Linux-Distributionen wie Alpine, Debian, Ubuntu und RHEL sowie aus Sprach-Ökosystemen wie Java, JavaScript, Python, Go, Ruby, .NET, PHP und Rust und gleicht sie mit einer regelmäßig aktualisierten Schwachstellendatenbank ab, die aus Advisories der Distributionen und Upstream-Projekte entsteht. Es liest Docker-, OCI- und Singularity-Images, normale Verzeichnisse und vorhandene SBOMs, was wiederholte Scans beschleunigt.\n\nErgebnisse lassen sich über EPSS-Ausnutzungswahrscheinlichkeiten, die Known-Exploited-Vulnerabilities-Liste der CISA und einen kombinierten Risikowert priorisieren, mit OpenVEX-Dokumenten filtern und als Tabelle, JSON, CycloneDX, SARIF oder über eigene Templates ausgeben. Verbreitet ist, mit dem Schwesterprojekt Syft eine SBOM zu erzeugen und sie in CI an Grype zu übergeben, das den Build ab einem Schweregrad scheitern lässt. Grype deckt nur Schwachstellen ab; wer Fehlkonfigurationen, IaC und Secrets in einem Werkzeug prüfen will, findet in Trivy, das schon im Katalog ist, einen breiteren Umfang.",
+      "keywords": [
+        "Schwachstellenscan",
+        "Container-Sicherheit",
+        "cve",
+        "sbom",
+        "Lieferkettensicherheit",
+        "DevSecOps"
+      ],
+      "rationale": "Solider Schwachstellenscanner für Images und SBOMs, der sich aber stark mit dem bereits gelisteten Trivy überschneidet; Hauptunterschied ist der SBOM-zentrierte Ablauf zusammen mit Syft."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2020-05-26",
+      "archived": false,
+      "openIssuesCount": 497,
+      "stargazersCount": 13418,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 90,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 2,
+      "rationale": "Solid image and SBOM vulnerability scanner, but it overlaps heavily with Trivy, already in the catalog; its main differentiator is the SBOM-first workflow paired with Syft."
+    },
+    "flag": "ok"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Ghostty",
+  "slug": "ghostty",
+  "description": "Fast, GPU-accelerated terminal emulator for macOS and Linux that uses each platform's native UI toolkit while supporting modern terminal features like tabs, splits and the Kitty graphics protocol. For developers who want speed, features and a native feel.",
+  "repository": "https://github.com/ghostty-org/ghostty",
+  "website": "https://ghostty.org",
+  "documentation": "https://ghostty.org/docs",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "terminal emulator",
+    "terminal",
+    "gpu rendering",
+    "macos",
+    "linux",
+    "zig"
+  ],
+  "longDescription": "Ghostty is a terminal emulator started by Mitchell Hashimoto that tries to avoid the usual trade-off between raw speed, rich features and a native-feeling interface. Its core is written in Zig, while the GUI is a genuine native app on each platform: Swift with AppKit and SwiftUI on macOS, and GTK4 on Linux. Rendering is GPU-accelerated, using Metal on macOS and OpenGL on Linux, and the project aims for standards-compliant emulation so mainstream terminal programs run without surprises.\n\nIt supports multiple windows, tabs and splits, hundreds of built-in color themes, font ligatures, and modern protocols such as Kitty graphics and the Kitty keyboard protocol, all configured through a plain text file with sensible defaults. The terminal core is also exposed as libghostty, a C and Zig library for embedding a terminal in other applications, though its API is not yet declared stable. There is currently no Windows build, so mixed-OS teams may need a different emulator there.",
+  "languages": [
+    "Zig"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "macOS와 Linux용의 빠른 GPU 가속 터미널 에뮬레이터로, 각 플랫폼의 네이티브 UI 툴킷을 쓰면서 탭, 창 분할, Kitty 그래픽 프로토콜 같은 최신 터미널 기능을 지원합니다. 속도와 기능, 네이티브한 사용감을 모두 원하는 개발자를 위한 도구입니다.",
+      "longDescription": "Ghostty는 Mitchell Hashimoto가 시작한 터미널 에뮬레이터로, 속도와 풍부한 기능, 네이티브한 인터페이스 사이에서 하나를 포기해야 하는 흔한 절충을 피하려고 합니다. 핵심은 Zig로 작성되었고, GUI는 플랫폼마다 진짜 네이티브 앱입니다. macOS에서는 AppKit과 SwiftUI를 쓰는 Swift로, Linux에서는 GTK4로 만들어졌습니다. 렌더링은 GPU로 가속되며 macOS에서는 Metal, Linux에서는 OpenGL을 사용합니다. 표준을 충실히 따르는 에뮬레이션을 목표로 하므로 일반적인 터미널 프로그램이 문제없이 동작합니다.\n\n여러 창, 탭, 창 분할, 수백 가지 내장 색상 테마, 폰트 합자, 그리고 Kitty 그래픽 프로토콜과 Kitty 키보드 프로토콜 같은 최신 프로토콜을 지원하며, 합리적인 기본값을 갖춘 일반 텍스트 파일로 설정합니다. 터미널 핵심부는 libghostty라는 C/Zig 라이브러리로도 제공되어 다른 애플리케이션에 터미널을 내장할 수 있지만, 아직 API가 안정화되었다고 선언되지는 않았습니다. 현재 Windows 버전은 없으므로 여러 운영체제를 함께 쓰는 팀은 Windows에서 다른 에뮬레이터가 필요할 수 있습니다.",
+      "keywords": [
+        "터미널 에뮬레이터",
+        "터미널",
+        "gpu 렌더링",
+        "macos",
+        "linux",
+        "zig"
+      ],
+      "rationale": "빠르게 성장한 현대적인 네이티브 터미널 에뮬레이터로, 이 분야의 대표적인 새 선택지입니다. 다른 터미널 에뮬레이터와 일부 겹치지만 macOS와 Linux 사용자에게 강력한 추천입니다."
+    },
+    "ja": {
+      "description": "macOS と Linux 向けの高速な GPU アクセラレーション対応ターミナルエミュレータで、各プラットフォームのネイティブ UI を使いつつ、タブ、分割、Kitty グラフィックスプロトコルなどの最新機能を備えます。速度と機能とネイティブな使い心地を求める開発者向けです。",
+      "longDescription": "Ghostty は Mitchell Hashimoto が始めたターミナルエミュレータで、速度、豊富な機能、ネイティブらしいインターフェースのどれかを諦めるというよくあるトレードオフを避けることを目指しています。コアは Zig で書かれ、GUI は各プラットフォームの本物のネイティブアプリです。macOS では AppKit と SwiftUI を使った Swift、Linux では GTK4 で実装されています。描画は GPU で高速化され、macOS では Metal、Linux では OpenGL を使います。標準に忠実なエミュレーションを目標としているため、一般的なターミナルプログラムが想定どおりに動作します。\n\n複数ウィンドウ、タブ、分割、数百種類の組み込みカラーテーマ、フォントの合字、Kitty グラフィックスプロトコルや Kitty キーボードプロトコルといった最新のプロトコルに対応し、妥当な既定値を持つプレーンテキストのファイルで設定します。ターミナルのコア部分は libghostty という C/Zig ライブラリとしても公開されており、他のアプリケーションにターミナルを組み込めますが、その API はまだ安定版とはされていません。現時点では Windows 版がないため、複数の OS が混在するチームでは Windows 側で別のエミュレータが必要になる場合があります。",
+      "keywords": [
+        "ターミナルエミュレータ",
+        "ターミナル",
+        "gpu レンダリング",
+        "macos",
+        "linux",
+        "zig"
+      ],
+      "rationale": "急速に普及した現代的なネイティブターミナルエミュレータで、この分野を代表する新しい選択肢です。他のターミナルエミュレータと一部重なりますが、macOS と Linux のユーザーには強く勧められます。"
+    },
+    "zh-CN": {
+      "description": "面向 macOS 和 Linux 的快速 GPU 加速终端模拟器，使用各平台的原生 UI 工具包，同时支持标签页、分屏和 Kitty 图形协议等现代终端功能。适合同时追求速度、功能和原生体验的开发者。",
+      "longDescription": "Ghostty 是由 Mitchell Hashimoto 发起的终端模拟器，试图避免在速度、丰富功能和原生界面之间只能取舍的常见困境。它的核心用 Zig 编写，而 GUI 在每个平台上都是真正的原生应用：macOS 上使用 Swift 搭配 AppKit 和 SwiftUI，Linux 上使用 GTK4。渲染由 GPU 加速，macOS 上使用 Metal，Linux 上使用 OpenGL；项目以符合标准的终端仿真为目标，主流终端程序都能正常运行。\n\n它支持多窗口、标签页和分屏，内置数百种配色主题，支持字体连字，以及 Kitty 图形协议和 Kitty 键盘协议等现代协议，全部通过带有合理默认值的纯文本配置文件进行设置。终端核心还以 libghostty 的形式提供，这是一个可将终端嵌入其他应用的 C 和 Zig 库，不过其 API 尚未宣布稳定。目前没有 Windows 版本，多操作系统混用的团队在 Windows 上可能需要另选终端模拟器。",
+      "keywords": [
+        "终端模拟器",
+        "终端",
+        "gpu 渲染",
+        "macos",
+        "linux",
+        "zig"
+      ],
+      "rationale": "迅速流行起来的现代原生终端模拟器，是这一领域具有代表性的新选择；虽与其他终端模拟器有部分重叠，但对 macOS 和 Linux 用户而言是很有力的推荐。"
+    },
+    "es": {
+      "description": "Emulador de terminal rápido y acelerado por GPU para macOS y Linux que usa la interfaz nativa de cada plataforma y ofrece funciones modernas como pestañas, divisiones y el protocolo gráfico de Kitty. Para desarrolladores que quieren velocidad, funciones y sensación nativa.",
+      "longDescription": "Ghostty es un emulador de terminal creado por Mitchell Hashimoto que intenta evitar el compromiso habitual entre velocidad, riqueza de funciones e interfaz nativa. Su núcleo está escrito en Zig, mientras que la interfaz gráfica es una aplicación nativa de verdad en cada plataforma: Swift con AppKit y SwiftUI en macOS, y GTK4 en Linux. El renderizado se acelera por GPU, con Metal en macOS y OpenGL en Linux, y el proyecto busca una emulación fiel a los estándares para que los programas de terminal habituales funcionen sin sorpresas.\n\nAdmite varias ventanas, pestañas y divisiones, cientos de temas de color integrados, ligaduras tipográficas y protocolos modernos como el gráfico y el de teclado de Kitty, todo configurado desde un archivo de texto plano con valores por defecto sensatos. El núcleo del terminal también se expone como libghostty, una biblioteca en C y Zig para integrar un terminal en otras aplicaciones, aunque su API todavía no se considera estable. Por ahora no hay versión para Windows, así que los equipos con varios sistemas operativos pueden necesitar otro emulador allí.",
+      "keywords": [
+        "emulador de terminal",
+        "terminal",
+        "renderizado gpu",
+        "macos",
+        "linux",
+        "zig"
+      ],
+      "rationale": "Emulador de terminal nativo y moderno que se ha popularizado muy rápido; una opción representativa del género. Se solapa en parte con otros emuladores, pero es una recomendación sólida para macOS y Linux."
+    },
+    "de": {
+      "description": "Schneller, GPU-beschleunigter Terminalemulator für macOS und Linux, der das native UI-Toolkit jeder Plattform nutzt und moderne Funktionen wie Tabs, Splits und das Kitty-Grafikprotokoll bietet. Für Entwickler, die Tempo, Funktionsumfang und natives Gefühl wollen.",
+      "longDescription": "Ghostty ist ein von Mitchell Hashimoto gestarteter Terminalemulator, der den üblichen Kompromiss zwischen Geschwindigkeit, Funktionsvielfalt und nativ wirkender Oberfläche vermeiden will. Der Kern ist in Zig geschrieben, die GUI ist auf jeder Plattform eine echte native App: Swift mit AppKit und SwiftUI unter macOS, GTK4 unter Linux. Das Rendering ist GPU-beschleunigt, mit Metal unter macOS und OpenGL unter Linux, und das Projekt strebt eine standardkonforme Emulation an, damit gängige Terminalprogramme ohne Überraschungen laufen.\n\nEs unterstützt mehrere Fenster, Tabs und Splits, Hunderte eingebaute Farbschemata, Schriftligaturen sowie moderne Protokolle wie das Kitty-Grafik- und das Kitty-Tastaturprotokoll; konfiguriert wird alles über eine einfache Textdatei mit sinnvollen Standardwerten. Der Terminalkern steht außerdem als libghostty zur Verfügung, eine C- und Zig-Bibliothek zum Einbetten eines Terminals in andere Anwendungen, deren API aber noch nicht als stabil gilt. Eine Windows-Version gibt es derzeit nicht, sodass Teams mit gemischten Betriebssystemen dort einen anderen Emulator brauchen.",
+      "keywords": [
+        "Terminalemulator",
+        "Terminal",
+        "GPU-Rendering",
+        "macos",
+        "linux",
+        "zig"
+      ],
+      "rationale": "Moderner nativer Terminalemulator mit rasant gewachsener Verbreitung und ein repräsentativer Vertreter seiner Art; überschneidet sich teils mit anderen Emulatoren, ist für macOS und Linux aber eine starke Empfehlung."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2022-03-29",
+      "archived": false,
+      "openIssuesCount": 295,
+      "stargazersCount": 64974,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "Fast-growing modern native terminal emulator and a representative new pick in its space; overlaps partly with other terminal emulators but is a strong recommendation for macOS and Linux users."
+    },
+    "flag": "ok"
+  }
+}

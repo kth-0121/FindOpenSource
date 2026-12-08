@@ -1,0 +1,117 @@
+{
+  "name": "Trigger.dev",
+  "slug": "trigger-dev",
+  "description": "Open source platform for writing background jobs, scheduled tasks and AI agents in TypeScript and running them durably with retries, queues, no timeouts and full tracing. For developers who need long-running work that serverless functions can't handle.",
+  "repository": "https://github.com/triggerdotdev/trigger.dev",
+  "website": "https://trigger.dev",
+  "documentation": "https://trigger.dev/docs",
+  "categories": [
+    "automation",
+    "backend"
+  ],
+  "keywords": [
+    "background jobs",
+    "durable execution",
+    "task queue",
+    "ai agents",
+    "typescript",
+    "scheduled tasks"
+  ],
+  "longDescription": "Trigger.dev lets developers define tasks as ordinary TypeScript functions in their own codebase and run them on a separate execution platform built for long-running, reliable work. It addresses the common problem that serverless hosts impose short timeouts and offer no built-in queues, so jobs like video processing, data syncs, LLM calls or multi-step AI agents end up needing custom worker infrastructure. Tasks can be triggered from an app, on cron schedules or from webhooks, and the platform can be used as a managed cloud or self-hosted with Docker or Kubernetes.\n\nThe SDK provides retries, concurrency controls and queues, idempotency keys, waits and human-in-the-loop pauses, batch triggering, and schema-validated inputs, while build extensions let tasks use system packages such as FFmpeg, browsers or Python. A dashboard shows traces and logs for every run, realtime APIs and React hooks stream run progress and LLM output to the frontend, and AI-specific features cover chat agents and LLM observability. It is TypeScript-only, and teams wanting language-agnostic durable execution may prefer engines like Temporal.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "@trigger.dev/sdk"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "백그라운드 작업, 예약 작업, AI 에이전트를 TypeScript로 작성하고 재시도, 큐, 무제한 실행 시간, 전체 트레이싱을 갖춘 채 안정적으로 실행하는 오픈소스 플랫폼입니다. 서버리스 함수로는 감당할 수 없는 장시간 작업이 필요한 개발자를 위한 도구입니다.",
+      "longDescription": "Trigger.dev를 사용하면 개발자는 자신의 코드베이스 안에서 작업을 일반 TypeScript 함수로 정의하고, 이를 장시간 실행되는 안정적인 작업에 맞춰 설계된 별도의 실행 플랫폼에서 돌릴 수 있습니다. 서버리스 호스트는 실행 시간 제한이 짧고 기본 큐가 없어서 동영상 처리, 데이터 동기화, LLM 호출, 여러 단계로 이루어진 AI 에이전트 같은 작업에는 결국 별도의 워커 인프라가 필요해지는데, 바로 이 문제를 해결합니다. 작업은 앱에서 직접, cron 일정에 따라, 또는 웹훅으로 실행할 수 있으며, 플랫폼은 관리형 클라우드로 쓰거나 Docker나 Kubernetes로 직접 호스팅할 수 있습니다.\n\nSDK는 재시도, 동시성 제어와 큐, 멱등성 키, 대기와 사람의 개입을 위한 일시 정지, 일괄 실행, 스키마로 검증되는 입력을 제공하며, 빌드 확장을 통해 FFmpeg, 브라우저, Python 같은 시스템 패키지도 작업에서 쓸 수 있습니다. 대시보드에서 모든 실행의 트레이스와 로그를 볼 수 있고, 실시간 API와 React 훅으로 실행 진행 상황과 LLM 출력을 프런트엔드에 스트리밍할 수 있으며, 채팅 에이전트와 LLM 관측성 같은 AI 전용 기능도 갖추고 있습니다. TypeScript 전용이므로 언어에 구애받지 않는 내구성 실행이 필요한 팀은 Temporal 같은 엔진을 선호할 수 있습니다.",
+      "keywords": [
+        "백그라운드 작업",
+        "내구성 실행",
+        "작업 큐",
+        "ai 에이전트",
+        "typescript",
+        "예약 작업"
+      ],
+      "rationale": "TypeScript 팀을 위한 개발자 친화적 백그라운드 작업 플랫폼입니다. Temporal 등 오케스트레이션 도구와 겹치지만, 서버리스 친화적인 TypeScript 전용 접근 방식이 다양성을 더합니다."
+    },
+    "ja": {
+      "description": "バックグラウンドジョブ、定期タスク、AI エージェントを TypeScript で書き、リトライ、キュー、タイムアウトなし、完全なトレースとともに確実に実行するオープンソースのプラットフォームです。サーバーレス関数では扱えない長時間処理が必要な開発者向けです。",
+      "longDescription": "Trigger.dev を使うと、開発者は自分のコードベースの中でタスクを普通の TypeScript 関数として定義し、長時間かつ確実に動く処理のために作られた別の実行基盤で動かせます。サーバーレスのホスティングはタイムアウトが短く組み込みのキューもないため、動画処理、データ同期、LLM 呼び出し、多段階の AI エージェントといった処理には結局独自のワーカー基盤が必要になる、というよくある問題を解決します。タスクはアプリから、cron スケジュールで、あるいは Webhook から起動でき、プラットフォームはマネージドクラウドとして使うことも、Docker や Kubernetes でセルフホストすることもできます。\n\nSDK はリトライ、同時実行制御とキュー、冪等性キー、待機や人の判断を挟むための一時停止、バッチ実行、スキーマで検証される入力を提供し、ビルド拡張によって FFmpeg、ブラウザ、Python などのシステムパッケージもタスクから使えます。ダッシュボードではすべての実行のトレースとログを確認でき、リアルタイム API と React フックで実行の進捗や LLM の出力をフロントエンドにストリーミングできます。チャットエージェントや LLM のオブザーバビリティといった AI 向けの機能も備えています。TypeScript 専用なので、言語を問わない耐久実行が必要なチームには Temporal のようなエンジンが向いているかもしれません。",
+      "keywords": [
+        "バックグラウンドジョブ",
+        "耐久実行",
+        "タスクキュー",
+        "ai エージェント",
+        "typescript",
+        "定期タスク"
+      ],
+      "rationale": "TypeScript チーム向けの開発者に優しいバックグラウンドジョブ基盤です。Temporal などのオーケストレーションツールと重なりますが、サーバーレスと相性のよい TypeScript ネイティブな手法が多様性を加えます。"
+    },
+    "zh-CN": {
+      "description": "一个开源平台，用 TypeScript 编写后台任务、定时任务和 AI 智能体，并以可靠方式运行，支持重试、队列、不限时长和完整链路追踪。适合需要处理无服务器函数无法承载的长时间任务的开发者。",
+      "longDescription": "Trigger.dev 让开发者在自己的代码库中把任务写成普通的 TypeScript 函数，再交给一个专为长时间、可靠运行而设计的独立执行平台运行。它解决的是一个常见问题：无服务器平台的超时时间短，也没有内置队列，于是视频处理、数据同步、LLM 调用或多步骤 AI 智能体这类任务最后往往需要自建 worker 基础设施。任务可以从应用中触发，也可以按 cron 计划或通过 Webhook 触发；平台既可以作为托管云服务使用，也可以用 Docker 或 Kubernetes 自行部署。\n\nSDK 提供重试、并发控制与队列、幂等键、等待以及人工介入的暂停、批量触发和基于 schema 校验的输入；构建扩展还能让任务使用 FFmpeg、浏览器、Python 等系统软件包。仪表盘展示每次运行的追踪和日志，实时 API 和 React Hooks 可以把运行进度和 LLM 输出流式推送到前端，还有聊天智能体、LLM 可观测性等面向 AI 的功能。它只支持 TypeScript，需要跨语言持久化执行的团队可能更适合 Temporal 这类引擎。",
+      "keywords": [
+        "后台任务",
+        "持久化执行",
+        "任务队列",
+        "ai 智能体",
+        "typescript",
+        "定时任务"
+      ],
+      "rationale": "面向 TypeScript 团队、对开发者友好的后台任务平台；与 Temporal 等编排工具有重叠，但其适配无服务器、原生 TypeScript 的方式增加了多样性。"
+    },
+    "es": {
+      "description": "Plataforma de código abierto para escribir tareas en segundo plano, tareas programadas y agentes de IA en TypeScript y ejecutarlos de forma duradera con reintentos, colas, sin timeouts y con trazas. Para trabajos largos que no caben en funciones serverless.",
+      "longDescription": "Trigger.dev permite definir tareas como funciones TypeScript normales dentro del propio código y ejecutarlas en una plataforma aparte pensada para trabajo largo y fiable. Resuelve un problema habitual: los proveedores serverless imponen límites de tiempo cortos y no incluyen colas, así que trabajos como el procesamiento de vídeo, la sincronización de datos, las llamadas a LLM o los agentes de IA de varios pasos acaban exigiendo una infraestructura de workers propia. Las tareas pueden lanzarse desde la aplicación, con programaciones cron o desde webhooks, y la plataforma puede usarse como nube gestionada o autoalojarse con Docker o Kubernetes.\n\nEl SDK ofrece reintentos, control de concurrencia y colas, claves de idempotencia, esperas y pausas con intervención humana, disparo por lotes y entradas validadas por esquema, mientras que las extensiones de build permiten usar paquetes del sistema como FFmpeg, navegadores o Python. Un panel muestra trazas y registros de cada ejecución, las API en tiempo real y los hooks de React transmiten el progreso y la salida de los LLM al frontend, y hay funciones específicas de IA como agentes de chat y observabilidad de LLM. Solo admite TypeScript, así que los equipos que buscan ejecución duradera independiente del lenguaje quizá prefieran motores como Temporal.",
+      "keywords": [
+        "tareas en segundo plano",
+        "ejecución duradera",
+        "cola de tareas",
+        "agentes de ia",
+        "typescript",
+        "tareas programadas"
+      ],
+      "rationale": "Plataforma de tareas en segundo plano cómoda para equipos TypeScript; se solapa con herramientas de orquestación como Temporal, pero su enfoque nativo de TypeScript y afín a serverless aporta diversidad."
+    },
+    "de": {
+      "description": "Open-Source-Plattform, um Hintergrundjobs, geplante Tasks und KI-Agenten in TypeScript zu schreiben und zuverlässig mit Wiederholungen, Queues, ohne Timeouts und mit Tracing auszuführen. Für lang laufende Aufgaben, die Serverless-Funktionen nicht schaffen.",
+      "longDescription": "Mit Trigger.dev definieren Entwickler Tasks als gewöhnliche TypeScript-Funktionen in ihrer eigenen Codebasis und führen sie auf einer separaten Ausführungsplattform aus, die für lang laufende, zuverlässige Arbeit gebaut ist. Es löst ein verbreitetes Problem: Serverless-Hoster setzen kurze Timeouts und bieten keine eingebauten Queues, sodass Aufgaben wie Videoverarbeitung, Datensynchronisation, LLM-Aufrufe oder mehrstufige KI-Agenten am Ende eine eigene Worker-Infrastruktur erfordern. Tasks lassen sich aus der Anwendung, per Cron-Zeitplan oder über Webhooks auslösen, und die Plattform ist als verwaltete Cloud nutzbar oder mit Docker bzw. Kubernetes selbst zu betreiben.\n\nDas SDK bietet Wiederholungen, Nebenläufigkeitssteuerung und Queues, Idempotenzschlüssel, Wartezeiten und Pausen für menschliche Freigaben, Batch-Auslösung und schemavalidierte Eingaben; Build-Erweiterungen erlauben Systempakete wie FFmpeg, Browser oder Python. Ein Dashboard zeigt Traces und Logs jedes Laufs, Echtzeit-APIs und React-Hooks streamen Fortschritt und LLM-Ausgaben ins Frontend, und KI-spezifische Funktionen decken Chat-Agenten und LLM-Observability ab. Es unterstützt nur TypeScript; Teams, die sprachunabhängige Durable Execution brauchen, greifen eher zu Engines wie Temporal.",
+      "keywords": [
+        "Hintergrundjobs",
+        "Durable Execution",
+        "Task-Queue",
+        "KI-Agenten",
+        "typescript",
+        "geplante Aufgaben"
+      ],
+      "rationale": "Entwicklerfreundliche Plattform für Hintergrundjobs für TypeScript-Teams; überschneidet sich mit Orchestrierungswerkzeugen wie Temporal, bringt aber mit ihrem serverless-freundlichen, TypeScript-nativen Ansatz Vielfalt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-05",
+      "repoCreatedAt": "2022-11-30",
+      "archived": false,
+      "openIssuesCount": 276,
+      "stargazersCount": 16908,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Developer-friendly background job platform for TypeScript teams; overlaps with orchestration tools like Temporal, but its serverless-friendly, TypeScript-native approach adds real diversity."
+    },
+    "flag": "ok"
+  }
+}

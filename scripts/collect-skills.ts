@@ -20,9 +20,9 @@ import { execFileSync } from "node:child_process";
 const projectsDir = path.join(process.cwd(), "data", "projects");
 const outPath = path.join(process.cwd(), "data", "skills.json");
 
-// Only skills/<name>/SKILL.md, <plugin>/skills/<name>/SKILL.md or a root SKILL.md;
-// this skips templates, mirrored copies for other agents and benchmark files.
-const SKILL_PATH = /^(?:(?:[^/.][^/]*\/)?skills\/[^/]+\/)?SKILL\.md$/;
+// Only skills/<name>/SKILL.md, <plugin>/skills/<name>/SKILL.md, plugins/<plugin>/skills/<name>/SKILL.md
+// or a root SKILL.md; this skips templates, mirrored copies for other agents and benchmark files.
+const SKILL_PATH = /^(?:(?:plugins\/[^/]+\/|[^/.][^/]*\/)?skills\/[^/]+\/)?SKILL\.md$/;
 
 function gh(args: string[]): string {
   return execFileSync("gh", ["api", ...args], { encoding: "utf-8", maxBuffer: 64 * 1024 * 1024 });
@@ -95,12 +95,15 @@ function main() {
     const sources = tree
       .map((t) => t.path)
       .filter((p) => SKILL_PATH.test(p))
+      // Repos that also ship per-agent plugin copies of skills/: read skills/ first, skip the copies by name below.
+      .sort((a, b) => Number(a.startsWith("plugins/")) - Number(b.startsWith("plugins/")))
       .map((file) => ({ repo: packRepo, branch: packBranch, file }));
     for (const [repo, dirs] of Object.entries(EXTRA_SOURCES[pack.slug] ?? {})) {
       const branch = defaultBranch(repo);
       sources.push(...dirs.map((dir) => ({ repo, branch, file: `${dir}/SKILL.md` })));
     }
     let kept = 0;
+    const names = new Set<string>();
     for (const { repo, branch, file } of sources) {
       let content: string;
       try {
@@ -119,6 +122,8 @@ function main() {
         console.warn(`  skip ${repo}/${file}: proprietary`);
         continue;
       }
+      if (names.has(fm.name)) continue;
+      names.add(fm.name);
       skills.push({
         name: fm.name,
         description: fm.description,

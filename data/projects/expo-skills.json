@@ -1,0 +1,112 @@
+{
+  "name": "Expo Skills",
+  "slug": "expo-skills",
+  "description": "Official Expo Agent Skills for building, upgrading and shipping React Native apps with Expo and EAS.",
+  "longDescription": "Expo's official skills teach coding agents how Expo work gets done, with expo-overview as the entry point that routes a request to the right skill. The open-source group covers most of an app's life: expo-project-structure and expo-router for layout and navigation, expo-native-ui, expo-ui and expo-animation for screens that feel native, expo-data-fetching, expo-module for native code, expo-upgrade for SDK bumps, and expo-web-to-native and expo-brownfield for bringing an existing web or native app to Expo. A second group drives EAS: eas-app-stores for TestFlight and store submission, eas-workflows for CI/CD, and eas-update and eas-update-insights for over-the-air updates.\n\nIt suits anyone building React Native apps with Expo, and the plugin install also connects Expo's MCP server. The EAS skills rely on paid Expo services, which the README labels clearly, and expo-mascot and expo-migrate-module ship as experimental. Expo's docs and CLIs stay the source of truth.",
+  "repository": "https://github.com/expo/skills",
+  "website": "https://skills.sh/expo/skills",
+  "documentation": "https://docs.expo.dev/skills/",
+  "categories": [
+    "mobile",
+    "ai-agents"
+  ],
+  "keywords": [
+    "agent-skill",
+    "expo",
+    "react-native",
+    "eas",
+    "mobile"
+  ],
+  "languages": [
+    "Python"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Expo와 EAS로 React Native 앱을 만들고, 업그레이드하고, 배포하기 위한 공식 Expo Agent Skills.",
+      "longDescription": "Expo의 공식 스킬은 코딩 에이전트에게 Expo 작업을 제대로 하는 법을 알려 줍니다. 진입점은 expo-overview로, 요청을 보고 알맞은 스킬로 넘깁니다. 오픈소스 그룹은 앱 개발의 대부분을 다룹니다. expo-project-structure와 expo-router는 폴더 구조와 내비게이션을, expo-native-ui, expo-ui, expo-animation은 네이티브다운 화면을 맡고, expo-data-fetching, 네이티브 코드를 위한 expo-module, SDK 업그레이드를 위한 expo-upgrade, 기존 웹 앱이나 네이티브 앱을 Expo로 옮기는 expo-web-to-native와 expo-brownfield가 있습니다. 두 번째 그룹은 EAS를 다룹니다. eas-app-stores는 TestFlight와 스토어 제출을, eas-workflows는 CI/CD를, eas-update와 eas-update-insights는 OTA 업데이트를 맡습니다.\n\nExpo로 React Native 앱을 만드는 사람이라면 누구에게나 맞고, 플러그인으로 설치하면 Expo MCP 서버도 연결됩니다. EAS 스킬은 유료 Expo 서비스를 쓰며 README에 이 점이 분명히 표시되어 있습니다. expo-mascot과 expo-migrate-module은 실험 단계입니다. 기준이 되는 것은 여전히 Expo 문서와 CLI입니다.",
+      "keywords": [
+        "에이전트 스킬",
+        "Expo",
+        "React Native",
+        "EAS",
+        "모바일"
+      ],
+      "rationale": "Expo 팀이 직접 만든 공식 스킬로 프레임워크와 EAS를 처음부터 끝까지 다룹니다. Expo 앱에는 가장 권위 있는 선택이며, 유료 서비스용 스킬은 명확히 구분되어 있습니다."
+    },
+    "ja": {
+      "description": "Expo と EAS で React Native アプリを構築、アップグレード、リリースするための公式 Expo Agent Skills。",
+      "longDescription": "Expo の公式スキルは、Expo での作業の進め方をコーディングエージェントに教えます。入口は expo-overview で、依頼内容に合ったスキルへ振り分けます。オープンソースのグループはアプリ開発の大部分をカバーします。expo-project-structure と expo-router がフォルダ構成とナビゲーションを、expo-native-ui、expo-ui、expo-animation がネイティブらしい画面を担当し、ほかに expo-data-fetching、ネイティブコード向けの expo-module、SDK アップグレード用の expo-upgrade、既存の Web アプリやネイティブアプリを Expo に移す expo-web-to-native と expo-brownfield があります。もう一つのグループは EAS を扱い、eas-app-stores が TestFlight とストア申請を、eas-workflows が CI/CD を、eas-update と eas-update-insights が OTA アップデートを担当します。\n\nExpo で React Native アプリを作る人なら誰にでも向いており、プラグインとして入れると Expo の MCP サーバーも接続されます。EAS 系のスキルは有料の Expo サービスを使い、README にもそれが明記されています。expo-mascot と expo-migrate-module は実験的な扱いです。正となる情報源は引き続き Expo のドキュメントと CLI です。",
+      "keywords": [
+        "エージェントスキル",
+        "Expo",
+        "React Native",
+        "EAS",
+        "モバイル"
+      ],
+      "rationale": "Expo チームによる公式スキルで、フレームワークから EAS まで一通りカバーします。Expo アプリには最も信頼できる選択肢で、有料サービス向けのスキルははっきり区別されています。"
+    },
+    "zh-CN": {
+      "description": "用 Expo 和 EAS 构建、升级和发布 React Native 应用的官方 Expo Agent Skills。",
+      "longDescription": "Expo 的官方技能教编程智能体如何正确完成 Expo 相关工作，入口是 expo-overview，它会把请求转给合适的技能。开源技能组覆盖了应用开发的大部分环节：expo-project-structure 和 expo-router 负责目录结构与导航，expo-native-ui、expo-ui 和 expo-animation 让界面更有原生质感，此外还有 expo-data-fetching、用于原生代码的 expo-module、用于 SDK 升级的 expo-upgrade，以及把现有 Web 应用或原生应用迁到 Expo 的 expo-web-to-native 和 expo-brownfield。另一组技能面向 EAS：eas-app-stores 处理 TestFlight 和应用商店提交，eas-workflows 处理 CI/CD，eas-update 和 eas-update-insights 处理热更新。\n\n它适合所有用 Expo 开发 React Native 应用的人，以插件方式安装还会接入 Expo 的 MCP 服务器。EAS 类技能依赖付费的 Expo 服务，README 对此有明确标注；expo-mascot 和 expo-migrate-module 属于实验性技能。权威依据仍然是 Expo 的文档和 CLI。",
+      "keywords": [
+        "智能体技能",
+        "Expo",
+        "React Native",
+        "EAS",
+        "移动开发"
+      ],
+      "rationale": "Expo 团队出品的官方技能，从框架到 EAS 全程覆盖；是开发 Expo 应用最权威的选择，付费服务相关的技能也标注得很清楚。"
+    },
+    "es": {
+      "description": "Agent Skills oficiales de Expo para crear, actualizar y publicar apps de React Native con Expo y EAS.",
+      "longDescription": "Las skills oficiales de Expo enseñan a los agentes de programación cómo se trabaja con Expo, con expo-overview como punto de entrada que envía cada petición a la skill adecuada. El grupo de código abierto cubre casi toda la vida de una app: expo-project-structure y expo-router para la estructura y la navegación, expo-native-ui, expo-ui y expo-animation para pantallas con sensación nativa, expo-data-fetching, expo-module para código nativo, expo-upgrade para cambiar de versión del SDK, y expo-web-to-native y expo-brownfield para llevar a Expo una app web o nativa existente. Un segundo grupo maneja EAS: eas-app-stores para TestFlight y el envío a las tiendas, eas-workflows para CI/CD, y eas-update y eas-update-insights para las actualizaciones over-the-air.\n\nEncaja con cualquiera que construya apps de React Native con Expo, y la instalación como plugin conecta además el servidor MCP de Expo. Las skills de EAS dependen de servicios de pago de Expo, algo que el README indica con claridad, y expo-mascot y expo-migrate-module se publican como experimentales. La referencia sigue siendo la documentación y los CLI de Expo.",
+      "keywords": [
+        "skills de agentes",
+        "Expo",
+        "React Native",
+        "EAS",
+        "móvil"
+      ],
+      "rationale": "Skills oficiales del equipo de Expo que cubren el framework y EAS de principio a fin; la opción de referencia para apps con Expo, con las skills de servicios de pago claramente señaladas."
+    },
+    "de": {
+      "description": "Offizielle Expo Agent Skills zum Bauen, Aktualisieren und Ausliefern von React-Native-Apps mit Expo und EAS.",
+      "longDescription": "Expos offizielle Skills bringen Coding-Agenten bei, wie Arbeit mit Expo richtig erledigt wird. Einstieg ist expo-overview, das eine Anfrage an den passenden Skill weiterleitet. Die Open-Source-Gruppe deckt den Großteil einer App ab: expo-project-structure und expo-router für Struktur und Navigation, expo-native-ui, expo-ui und expo-animation für Screens, die sich nativ anfühlen, dazu expo-data-fetching, expo-module für nativen Code, expo-upgrade für SDK-Updates sowie expo-web-to-native und expo-brownfield, um eine bestehende Web- oder native App zu Expo zu bringen. Eine zweite Gruppe steuert EAS: eas-app-stores für TestFlight und Store-Einreichungen, eas-workflows für CI/CD sowie eas-update und eas-update-insights für Over-the-Air-Updates.\n\nDas passt für alle, die React-Native-Apps mit Expo bauen, und die Plugin-Installation bindet zusätzlich Expos MCP-Server an. Die EAS-Skills setzen kostenpflichtige Expo-Dienste voraus, was das README klar kennzeichnet, und expo-mascot und expo-migrate-module gelten als experimentell. Maßgeblich bleiben Expos Dokumentation und CLIs.",
+      "keywords": [
+        "Agenten-Skills",
+        "Expo",
+        "React Native",
+        "EAS",
+        "Mobile"
+      ],
+      "rationale": "Offizielle Skills des Expo-Teams, die Framework und EAS durchgehend abdecken; die maßgebliche Wahl für Expo-Apps, wobei Skills für kostenpflichtige Dienste klar gekennzeichnet sind."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-04",
+      "repoCreatedAt": "2025-11-30",
+      "archived": false,
+      "openIssuesCount": 101,
+      "stargazersCount": 4327,
+      "productionReadiness": "emerging",
+      "governance": "vendor-backed",
+      "score": 78,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "Official skills from the Expo team that cover the framework and EAS end to end; the authoritative choice for Expo apps, with paid-service skills clearly labeled."
+    },
+    "flag": "ok"
+  },
+  "intents": [
+    {
+      "concept": "agent-tools",
+      "strength": "primary"
+    }
+  ]
+}

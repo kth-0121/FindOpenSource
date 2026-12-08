@@ -1,0 +1,116 @@
+{
+  "name": "Bevy",
+  "slug": "bevy",
+  "description": "Data-driven 2D and 3D game engine written in Rust and built around an Entity Component System, with a modular plugin architecture and a modern renderer. For Rust developers building games, simulations and interactive apps who accept a fast-moving, pre-1.0 API.",
+  "repository": "https://github.com/bevyengine/bevy",
+  "website": "https://bevy.org",
+  "documentation": "https://bevy.org/learn/",
+  "categories": [
+    "media"
+  ],
+  "keywords": [
+    "game engine",
+    "rust",
+    "ecs",
+    "2d and 3d",
+    "game development",
+    "wgpu"
+  ],
+  "longDescription": "Bevy is an open source game engine for Rust that organizes everything, from game logic to rendering, around an Entity Component System. Game state lives in plain Rust structs attached to entities, and behavior is written as ordinary functions called systems that the scheduler can run in parallel automatically. The engine itself is a collection of plugins, so projects can use only the parts they need or swap in their own. It is dual-licensed under MIT or Apache-2.0 and supported by the non-profit Bevy Foundation.\n\nIt includes 2D and 3D rendering on top of wgpu with physically based materials and lighting, an asset system with hot reloading, input handling, audio, animation, UI, scenes and support for desktop, web and mobile targets. A large ecosystem of community crates adds physics, networking, editors and other tools. Bevy's own README warns that it is still in early development: important features are missing, documentation is limited, and releases with breaking API changes arrive roughly every three months, and there is no official visual editor yet, so it suits teams comfortable with Rust and with following migrations.",
+  "languages": [
+    "Rust"
+  ],
+  "packages": {
+    "cargo": [
+      "bevy"
+    ]
+  },
+  "license": "Apache-2.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "Rust로 작성되고 엔티티 컴포넌트 시스템(ECS)을 중심으로 만든 데이터 중심 2D·3D 게임 엔진으로, 모듈식 플러그인 구조와 현대적인 렌더러를 갖추고 있습니다. 빠르게 변하는 1.0 이전 API를 감수할 수 있는, 게임·시뮬레이션·인터랙티브 앱을 만드는 Rust 개발자를 위한 도구입니다.",
+      "longDescription": "Bevy는 게임 로직부터 렌더링까지 모든 것을 엔티티 컴포넌트 시스템(ECS)을 중심으로 구성하는 Rust용 오픈소스 게임 엔진입니다. 게임 상태는 엔티티에 붙은 평범한 Rust 구조체에 담기고, 동작은 시스템이라 불리는 일반 함수로 작성하며 스케줄러가 이를 자동으로 병렬 실행할 수 있습니다. 엔진 자체가 플러그인의 모음이라 필요한 부분만 쓰거나 직접 만든 것으로 교체할 수 있습니다. MIT 또는 Apache-2.0 이중 라이선스이며, 비영리 단체인 Bevy Foundation이 지원합니다.\n\nwgpu 위에서 동작하며 물리 기반 재질과 조명을 지원하는 2D·3D 렌더링, 핫 리로딩을 지원하는 에셋 시스템, 입력 처리, 오디오, 애니메이션, UI, 씬을 포함하고 데스크톱, 웹, 모바일을 대상으로 합니다. 물리, 네트워킹, 에디터 등은 방대한 커뮤니티 크레이트 생태계가 보완합니다. Bevy의 README는 아직 초기 개발 단계라 중요한 기능이 빠져 있고 문서가 부족하며, API를 깨는 변경이 담긴 릴리스가 약 3개월마다 나온다고 경고합니다. 공식 시각적 에디터도 아직 없으므로 Rust에 익숙하고 마이그레이션을 따라갈 수 있는 팀에 적합합니다.",
+      "keywords": [
+        "게임 엔진",
+        "rust",
+        "ecs",
+        "2d 및 3d",
+        "게임 개발",
+        "wgpu"
+      ],
+      "rationale": "가장 주목받는 Rust 게임 엔진으로 좋은 추가 선택지이지만, 1.0 이전 단계이며 범용 게임 엔진으로서 Godot과 겹치는 부분이 있습니다."
+    },
+    "ja": {
+      "description": "Rust で書かれ、エンティティ・コンポーネント・システム（ECS）を軸に作られたデータ駆動の 2D／3D ゲームエンジンで、モジュール式のプラグイン構成とモダンなレンダラーを備えています。変化の速い 1.0 前の API を受け入れられる、ゲームやシミュレーション、インタラクティブアプリを作る Rust 開発者向けです。",
+      "longDescription": "Bevy は、ゲームロジックから描画まですべてをエンティティ・コンポーネント・システム（ECS）を中心に組み立てる、Rust 向けのオープンソースゲームエンジンです。ゲームの状態はエンティティに付けた普通の Rust 構造体に保持し、振る舞いは「システム」と呼ばれる通常の関数として書きます。スケジューラーはこれらを自動的に並列実行できます。エンジン自体がプラグインの集合なので、必要な部分だけを使ったり自作のものに差し替えたりできます。MIT または Apache-2.0 のデュアルライセンスで、非営利団体の Bevy Foundation が支援しています。\n\nwgpu 上の 2D・3D 描画（物理ベースのマテリアルとライティング対応）、ホットリロード対応のアセットシステム、入力処理、オーディオ、アニメーション、UI、シーンを備え、デスクトップ、Web、モバイルを対象とします。物理演算、ネットワーク、エディターなどは大きなコミュニティ製クレートのエコシステムが補っています。Bevy の README 自身が、まだ開発初期で重要な機能が欠けており、ドキュメントも少なく、API の破壊的変更を含むリリースがおよそ 3 か月ごとに出ると注意しています。公式のビジュアルエディターもまだないため、Rust に慣れていて移行作業に追従できるチームに向いています。",
+      "keywords": [
+        "ゲームエンジン",
+        "rust",
+        "ecs",
+        "2D と 3D",
+        "ゲーム開発",
+        "wgpu"
+      ],
+      "rationale": "最も注目されている Rust 製ゲームエンジンで追加の選択肢として有用ですが、1.0 前の段階であり、汎用ゲームエンジンとして Godot と重なる部分があります。"
+    },
+    "zh-CN": {
+      "description": "一个用 Rust 编写、以实体组件系统（ECS）为核心的数据驱动 2D 和 3D 游戏引擎，具备模块化插件架构和现代渲染器。适合能接受快速演进的 1.0 前 API、用 Rust 开发游戏、仿真和交互式应用的开发者。",
+      "longDescription": "Bevy 是一个面向 Rust 的开源游戏引擎，从游戏逻辑到渲染的一切都围绕实体组件系统（ECS）组织。游戏状态保存在挂载到实体上的普通 Rust 结构体中，行为则写成称为“系统”的普通函数，调度器可以自动并行执行它们。引擎本身就是一组插件，项目可以只使用需要的部分，或替换为自己的实现。它采用 MIT 或 Apache-2.0 双许可证，并由非营利组织 Bevy Foundation 提供支持。\n\n它包含基于 wgpu、支持物理材质和光照的 2D 与 3D 渲染，支持热重载的资源系统，输入处理、音频、动画、UI 和场景，并面向桌面、Web 和移动平台。物理、网络、编辑器等功能由庞大的社区 crate 生态补充。Bevy 的 README 明确提醒：项目仍处于早期开发阶段，缺少重要功能，文档较少，大约每三个月就会发布一次包含破坏性 API 变更的版本；目前也还没有官方可视化编辑器，因此更适合熟悉 Rust 并愿意跟进版本迁移的团队。",
+      "keywords": [
+        "游戏引擎",
+        "rust",
+        "ecs",
+        "2D 和 3D",
+        "游戏开发",
+        "wgpu"
+      ],
+      "rationale": "最受关注的 Rust 游戏引擎，是不错的补充选择；但仍处于 1.0 之前，并且作为通用游戏引擎与 Godot 有所重叠。"
+    },
+    "es": {
+      "description": "Motor de juegos 2D y 3D orientado a datos, escrito en Rust y basado en un sistema de entidades y componentes (ECS), con plugins modulares y un renderizador moderno. Para desarrolladores de Rust que crean juegos, simulaciones y apps interactivas y aceptan una API previa a la 1.0.",
+      "longDescription": "Bevy es un motor de videojuegos de código abierto para Rust que organiza todo, desde la lógica del juego hasta el renderizado, en torno a un sistema de entidades y componentes (ECS). El estado del juego vive en structs de Rust normales asociados a entidades, y el comportamiento se escribe como funciones corrientes llamadas sistemas que el planificador puede ejecutar en paralelo automáticamente. El propio motor es un conjunto de plugins, de modo que cada proyecto puede usar solo las piezas que necesita o sustituirlas por las suyas. Tiene doble licencia MIT o Apache-2.0 y lo respalda la Bevy Foundation, una organización sin ánimo de lucro.\n\nIncluye renderizado 2D y 3D sobre wgpu con materiales e iluminación basados en física, un sistema de recursos con recarga en caliente, gestión de entrada, audio, animación, interfaz de usuario, escenas y soporte para escritorio, web y móvil. Un amplio ecosistema de crates de la comunidad añade física, red, editores y otras herramientas. El propio README de Bevy advierte que sigue en una fase temprana: faltan funciones importantes, la documentación es escasa y cada tres meses aproximadamente sale una versión con cambios incompatibles en la API; además aún no hay editor visual oficial, por lo que encaja con equipos cómodos con Rust y dispuestos a seguir las migraciones.",
+      "keywords": [
+        "motor de juegos",
+        "rust",
+        "ecs",
+        "2d y 3d",
+        "desarrollo de videojuegos",
+        "wgpu"
+      ],
+      "rationale": "El motor de juegos en Rust más destacado; una buena opción adicional, aunque aún es anterior a la 1.0 y se solapa con Godot como motor de propósito general."
+    },
+    "de": {
+      "description": "Datengetriebene 2D- und 3D-Game-Engine in Rust auf Basis eines Entity Component Systems, mit modularer Plugin-Architektur und modernem Renderer. Für Rust-Entwickler, die Spiele, Simulationen und interaktive Apps bauen und eine sich schnell ändernde API vor 1.0 akzeptieren.",
+      "longDescription": "Bevy ist eine Open-Source-Game-Engine für Rust, die alles von der Spiellogik bis zum Rendering um ein Entity Component System organisiert. Der Spielzustand liegt in gewöhnlichen Rust-Structs, die an Entities hängen, und Verhalten wird als normale Funktionen geschrieben, sogenannte Systems, die der Scheduler automatisch parallel ausführen kann. Die Engine selbst ist eine Sammlung von Plugins, sodass Projekte nur die benötigten Teile nutzen oder eigene einsetzen können. Sie steht wahlweise unter MIT oder Apache-2.0 und wird von der gemeinnützigen Bevy Foundation unterstützt.\n\nEnthalten sind 2D- und 3D-Rendering auf Basis von wgpu mit physikalisch basierten Materialien und Beleuchtung, ein Asset-System mit Hot Reloading, Eingabeverarbeitung, Audio, Animation, UI, Szenen sowie Unterstützung für Desktop, Web und Mobilgeräte. Ein großes Ökosystem von Community-Crates ergänzt Physik, Networking, Editoren und weitere Werkzeuge. Bevys eigenes README warnt, dass sich das Projekt noch in einer frühen Phase befindet: Wichtige Funktionen fehlen, die Dokumentation ist dünn, und etwa alle drei Monate erscheint ein Release mit inkompatiblen API-Änderungen. Einen offiziellen visuellen Editor gibt es noch nicht, daher passt Bevy zu Teams, die mit Rust vertraut sind und Migrationen mitgehen.",
+      "keywords": [
+        "Game-Engine",
+        "rust",
+        "ECS",
+        "2D und 3D",
+        "Spieleentwicklung",
+        "wgpu"
+      ],
+      "rationale": "Die bekannteste Game-Engine in Rust und eine gute zusätzliche Option, allerdings noch vor Version 1.0 und als Allzweck-Engine mit Überschneidungen zu Godot."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2020-01-18",
+      "archived": false,
+      "openIssuesCount": 3626,
+      "stargazersCount": 50259,
+      "productionReadiness": "emerging",
+      "governance": "foundation",
+      "score": 88,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 3,
+      "rationale": "The most prominent Rust game engine and a good additional option, though still pre-1.0 and overlapping with Godot as a general-purpose engine."
+    },
+    "flag": "ok"
+  }
+}

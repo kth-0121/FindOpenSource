@@ -1,0 +1,116 @@
+{
+  "name": "MapLibre GL JS",
+  "slug": "maplibre-gl-js",
+  "description": "Open source TypeScript library that renders interactive vector tile maps in the browser with WebGL, supporting custom styles, rotation, 3D terrain and globe views. For developers building fast, fully styled web maps without a proprietary map SDK.",
+  "repository": "https://github.com/maplibre/maplibre-gl-js",
+  "website": "https://maplibre.org",
+  "documentation": "https://maplibre.org/maplibre-gl-js/docs/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "maps",
+    "vector tiles",
+    "webgl",
+    "gis",
+    "map styles",
+    "typescript"
+  ],
+  "longDescription": "MapLibre GL JS is a TypeScript library for displaying interactive maps in web browsers using GPU-accelerated WebGL rendering. It began as a community fork of Mapbox GL JS 1.13 after that project moved to a proprietary license, and it is now developed by the MapLibre organization alongside MapLibre Native for mobile and desktop. Maps are drawn client-side from vector tiles and a JSON style document, so colors, labels and layers can be changed at runtime instead of being baked into images.\n\nIt supports smooth zooming, rotation and pitch, 3D terrain and hillshading, extruded 3D buildings, a globe projection, GeoJSON and raster sources, markers, popups and custom layers that draw with your own WebGL code. It works with self-hosted or third-party tile sources and is a common open alternative to commercial map SDKs. Compared with a raster-tile library like Leaflet it is heavier, needs WebGL, and requires you to provide or choose a vector tile source and style before a map appears.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "maplibre-gl"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "WebGL로 브라우저에서 인터랙티브 벡터 타일 지도를 렌더링하는 오픈소스 TypeScript 라이브러리로, 사용자 정의 스타일, 회전, 3D 지형, 지구본 보기를 지원합니다. 상용 지도 SDK 없이 빠르고 자유롭게 꾸민 웹 지도를 만들려는 개발자를 위한 도구입니다.",
+      "longDescription": "MapLibre GL JS는 GPU 가속 WebGL 렌더링으로 웹 브라우저에 인터랙티브 지도를 표시하는 TypeScript 라이브러리입니다. Mapbox GL JS가 독점 라이선스로 전환한 뒤 1.13 버전을 기반으로 한 커뮤니티 포크로 시작했으며, 지금은 MapLibre 조직이 모바일·데스크톱용 MapLibre Native와 함께 개발하고 있습니다. 지도는 벡터 타일과 JSON 스타일 문서를 바탕으로 클라이언트에서 그려지므로, 색상, 레이블, 레이어를 이미지에 고정하지 않고 실행 중에 바꿀 수 있습니다.\n\n부드러운 확대/축소, 회전과 기울기, 3D 지형과 음영 기복, 돌출된 3D 건물, 지구본 투영, GeoJSON 및 래스터 소스, 마커, 팝업, 직접 작성한 WebGL 코드로 그리는 사용자 정의 레이어를 지원합니다. 자체 호스팅하거나 외부 제공자의 타일 소스와 함께 쓸 수 있어 상용 지도 SDK의 대표적인 오픈 대안으로 쓰입니다. Leaflet 같은 래스터 타일 라이브러리보다 무겁고 WebGL이 필요하며, 지도를 띄우려면 먼저 벡터 타일 소스와 스타일을 마련하거나 골라야 합니다.",
+      "keywords": [
+        "지도",
+        "벡터 타일",
+        "webgl",
+        "gis",
+        "지도 스타일",
+        "typescript"
+      ],
+      "rationale": "상용 지도 SDK를 대신하는 대표적인 오픈 벡터 지도 라이브러리로, 래스터 중심의 Leaflet을 보완하는 강력한 선택지입니다."
+    },
+    "ja": {
+      "description": "WebGL を使ってブラウザ上でインタラクティブなベクタータイル地図を描画するオープンソースの TypeScript ライブラリで、カスタムスタイル、回転、3D 地形、地球儀表示に対応します。独自仕様の地図 SDK に頼らず、高速で自由にデザインした Web 地図を作りたい開発者向けです。",
+      "longDescription": "MapLibre GL JS は、GPU アクセラレーションの効いた WebGL 描画で Web ブラウザにインタラクティブな地図を表示する TypeScript ライブラリです。Mapbox GL JS がプロプライエタリなライセンスに移行した後、そのバージョン 1.13 をもとにしたコミュニティフォークとして始まり、現在はモバイル・デスクトップ向けの MapLibre Native とともに MapLibre 組織が開発しています。地図はベクタータイルと JSON のスタイル定義からクライアント側で描かれるため、色やラベル、レイヤーを画像に焼き込まず実行時に変更できます。\n\nなめらかなズーム、回転とチルト、3D 地形と陰影起伏、立ち上げた 3D 建物、地球儀投影、GeoJSON やラスターのソース、マーカー、ポップアップ、独自の WebGL コードで描くカスタムレイヤーをサポートします。セルフホストや外部提供のタイルソースと組み合わせられ、商用地図 SDK のオープンな代替として広く使われています。Leaflet のようなラスタータイル型のライブラリと比べると重く、WebGL が必須で、地図を表示する前にベクタータイルのソースとスタイルを用意または選択する必要があります。",
+      "keywords": [
+        "地図",
+        "ベクタータイル",
+        "webgl",
+        "gis",
+        "地図スタイル",
+        "typescript"
+      ],
+      "rationale": "商用地図 SDK に代わる代表的なオープンなベクター地図ライブラリで、ラスター中心の Leaflet を補完する有力な選択肢です。"
+    },
+    "zh-CN": {
+      "description": "一个开源 TypeScript 库，使用 WebGL 在浏览器中渲染交互式矢量瓦片地图，支持自定义样式、旋转、3D 地形和地球视图。适合不想依赖专有地图 SDK、希望打造快速且样式完全可控的 Web 地图的开发者。",
+      "longDescription": "MapLibre GL JS 是一个借助 GPU 加速的 WebGL 渲染、在浏览器中显示交互式地图的 TypeScript 库。在 Mapbox GL JS 改用专有许可证之后，社区基于其 1.13 版本分叉出了这个项目，如今由 MapLibre 组织与面向移动端和桌面端的 MapLibre Native 一同开发。地图在客户端根据矢量瓦片和 JSON 样式文档绘制，因此颜色、标注和图层都可以在运行时修改，而不是固化在图片里。\n\n它支持平滑缩放、旋转和倾斜、3D 地形与山体阴影、拉伸的 3D 建筑、地球投影、GeoJSON 和栅格数据源、标记、弹窗，以及用自定义 WebGL 代码绘制的图层。它可以搭配自托管或第三方的瓦片源使用，是商业地图 SDK 常见的开源替代方案。与 Leaflet 这类基于栅格瓦片的库相比，它更重、需要 WebGL，而且在显示地图之前必须先准备或选定矢量瓦片源和样式。",
+      "keywords": [
+        "地图",
+        "矢量瓦片",
+        "webgl",
+        "gis",
+        "地图样式",
+        "typescript"
+      ],
+      "rationale": "替代商业地图 SDK 的代表性开源矢量地图库，与以栅格为主的 Leaflet 形成互补，是很有力的选择。"
+    },
+    "es": {
+      "description": "Biblioteca de código abierto en TypeScript que renderiza mapas interactivos de teselas vectoriales en el navegador con WebGL, con estilos propios, rotación, terreno 3D y vista de globo. Para crear mapas web rápidos y personalizables sin un SDK de mapas propietario.",
+      "longDescription": "MapLibre GL JS es una biblioteca de TypeScript para mostrar mapas interactivos en el navegador mediante renderizado WebGL acelerado por GPU. Nació como fork comunitario de Mapbox GL JS 1.13 después de que ese proyecto pasara a una licencia propietaria, y hoy la desarrolla la organización MapLibre junto con MapLibre Native para móvil y escritorio. Los mapas se dibujan en el cliente a partir de teselas vectoriales y un documento de estilo JSON, de modo que colores, etiquetas y capas pueden cambiarse en tiempo de ejecución en lugar de quedar fijados en imágenes.\n\nAdmite zoom suave, rotación e inclinación, terreno 3D y sombreado de relieve, edificios 3D extruidos, proyección de globo, fuentes GeoJSON y ráster, marcadores, ventanas emergentes y capas personalizadas dibujadas con tu propio código WebGL. Funciona con fuentes de teselas propias o de terceros y es una alternativa abierta habitual a los SDK de mapas comerciales. Frente a una biblioteca de teselas ráster como Leaflet es más pesada, necesita WebGL y exige proporcionar o elegir una fuente de teselas vectoriales y un estilo antes de que aparezca el mapa.",
+      "keywords": [
+        "mapas",
+        "teselas vectoriales",
+        "webgl",
+        "sig",
+        "estilos de mapa",
+        "typescript"
+      ],
+      "rationale": "La principal biblioteca abierta de mapas vectoriales como alternativa a los SDK comerciales; complementa a Leaflet, centrada en ráster, y es una opción sólida."
+    },
+    "de": {
+      "description": "Open-Source-Bibliothek in TypeScript, die interaktive Vektorkachel-Karten per WebGL im Browser rendert, mit eigenen Stilen, Rotation, 3D-Gelände und Globusansicht. Für Entwickler, die schnelle, frei gestaltete Webkarten ohne proprietäres Karten-SDK bauen.",
+      "longDescription": "MapLibre GL JS ist eine TypeScript-Bibliothek, die interaktive Karten mit GPU-beschleunigtem WebGL-Rendering im Browser darstellt. Sie entstand als Community-Fork von Mapbox GL JS 1.13, nachdem dieses Projekt auf eine proprietäre Lizenz umgestellt hatte, und wird heute von der MapLibre-Organisation zusammen mit MapLibre Native für Mobilgeräte und Desktop entwickelt. Karten werden clientseitig aus Vektorkacheln und einem JSON-Stildokument gezeichnet, sodass sich Farben, Beschriftungen und Layer zur Laufzeit ändern lassen, statt in Bildern festzustecken.\n\nUnterstützt werden flüssiges Zoomen, Rotation und Neigung, 3D-Gelände und Schummerung, extrudierte 3D-Gebäude, eine Globusprojektion, GeoJSON- und Rasterquellen, Marker, Popups sowie eigene Layer, die mit eigenem WebGL-Code zeichnen. Die Bibliothek arbeitet mit selbst gehosteten oder externen Kachelquellen und ist eine verbreitete offene Alternative zu kommerziellen Karten-SDKs. Im Vergleich zu einer Rasterkachel-Bibliothek wie Leaflet ist sie schwerer, setzt WebGL voraus und verlangt, dass man vor der ersten Karte eine Vektorkachelquelle und einen Stil bereitstellt oder auswählt.",
+      "keywords": [
+        "Karten",
+        "Vektorkacheln",
+        "webgl",
+        "GIS",
+        "Kartenstile",
+        "typescript"
+      ],
+      "rationale": "Die führende offene Vektorkarten-Bibliothek als Alternative zu kommerziellen Karten-SDKs; sie ergänzt das rasterorientierte Leaflet und ist eine starke Wahl."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-06",
+      "repoCreatedAt": "2020-12-08",
+      "archived": false,
+      "openIssuesCount": 302,
+      "stargazersCount": 12267,
+      "productionReadiness": "mature",
+      "governance": "foundation",
+      "score": 94,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading open vector map library and the usual alternative to commercial map SDKs; complements raster-focused Leaflet and is a strong pick."
+    },
+    "flag": "ok"
+  }
+}

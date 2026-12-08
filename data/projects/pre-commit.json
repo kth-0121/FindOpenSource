@@ -1,0 +1,116 @@
+{
+  "name": "pre-commit",
+  "slug": "pre-commit",
+  "description": "Framework for managing multi-language git pre-commit hooks from a single YAML file, installing each hook's tooling in an isolated environment automatically. For teams that want linters and formatters to run consistently before every commit and in CI.",
+  "repository": "https://github.com/pre-commit/pre-commit",
+  "website": "https://pre-commit.com",
+  "documentation": "https://pre-commit.com/",
+  "categories": [
+    "developer-tools"
+  ],
+  "keywords": [
+    "git hooks",
+    "pre-commit",
+    "linting",
+    "code quality",
+    "python",
+    "ci"
+  ],
+  "longDescription": "pre-commit solves the awkward parts of sharing git hooks across a team. Instead of copying shell scripts into .git/hooks, a project lists the hooks it wants in a .pre-commit-config.yaml file, each pinned to a repository and revision. pre-commit then installs the tools those hooks need into isolated environments it manages itself, so a Python project can run a Node-based formatter or a Go linter without anyone installing those toolchains by hand, and every developer gets the same versions.\n\nHooks can be written for many languages and runtimes, including Python, Node.js, Ruby, Go, Rust, Docker images and plain system commands. By default they run only on staged files, can be attached to other git stages such as commit-msg and pre-push, and can be run across the whole repository with pre-commit run --all-files, which makes the same configuration usable in CI. A large ecosystem of ready-made hooks exists for common linters and formatters. The first run is slow while environments are built, and because developers can skip hooks with --no-verify, CI should still enforce them.",
+  "languages": [
+    "Python"
+  ],
+  "packages": {
+    "pypi": [
+      "pre-commit"
+    ]
+  },
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "여러 언어의 git pre-commit 훅을 YAML 파일 하나로 관리하고, 각 훅에 필요한 도구를 격리된 환경에 자동으로 설치해 주는 프레임워크입니다. 모든 커밋 전과 CI에서 린터와 포매터가 일관되게 실행되길 바라는 팀을 위한 도구입니다.",
+      "longDescription": "pre-commit은 팀 전체가 git 훅을 공유할 때 생기는 번거로움을 해결합니다. 셸 스크립트를 .git/hooks에 복사하는 대신, 프로젝트는 원하는 훅을 .pre-commit-config.yaml 파일에 나열하고 각각을 특정 저장소와 리비전에 고정합니다. 그러면 pre-commit이 그 훅에 필요한 도구를 스스로 관리하는 격리된 환경에 설치하므로, Python 프로젝트에서도 누구도 직접 툴체인을 설치하지 않고 Node 기반 포매터나 Go 린터를 실행할 수 있고, 모든 개발자가 같은 버전을 쓰게 됩니다.\n\n훅은 Python, Node.js, Ruby, Go, Rust, Docker 이미지, 일반 시스템 명령 등 다양한 언어와 런타임으로 작성할 수 있습니다. 기본적으로 스테이징된 파일에만 실행되며, commit-msg나 pre-push 같은 다른 git 단계에도 연결할 수 있고, pre-commit run --all-files로 저장소 전체에 실행할 수 있어 같은 설정을 CI에서도 그대로 쓸 수 있습니다. 흔히 쓰는 린터와 포매터를 위한 기성 훅 생태계도 넓습니다. 다만 처음 실행할 때는 환경을 만드느라 느리고, 개발자가 --no-verify로 훅을 건너뛸 수 있으므로 CI에서도 반드시 검사해야 합니다.",
+      "keywords": [
+        "git 훅",
+        "pre-commit",
+        "린팅",
+        "코드 품질",
+        "python",
+        "ci"
+      ],
+      "rationale": "여러 언어의 git 훅을 관리하는 사실상의 표준 도구로, 카탈로그의 린터·포매터와 겹치지 않고 오히려 이들을 엮어 주는 역할을 합니다."
+    },
+    "ja": {
+      "description": "多言語の git pre-commit フックを 1 つの YAML ファイルで管理し、各フックに必要なツールを分離された環境へ自動でインストールするフレームワークです。コミットのたびに、そして CI でもリンターやフォーマッターを一貫して動かしたいチーム向けです。",
+      "longDescription": "pre-commit は、チームで git フックを共有するときの面倒な部分を解決します。シェルスクリプトを .git/hooks にコピーする代わりに、プロジェクトは使いたいフックを .pre-commit-config.yaml に列挙し、それぞれをリポジトリとリビジョンに固定します。すると pre-commit が、それらのフックに必要なツールを自身が管理する分離環境にインストールするため、Python のプロジェクトでも誰もツールチェーンを手作業で入れることなく Node 製のフォーマッターや Go 製のリンターを実行でき、開発者全員が同じバージョンを使えます。\n\nフックは Python、Node.js、Ruby、Go、Rust、Docker イメージ、通常のシステムコマンドなど多くの言語やランタイムで書けます。既定ではステージされたファイルだけを対象に実行され、commit-msg や pre-push など他の git の段階にも割り当てられ、pre-commit run --all-files でリポジトリ全体に実行できるため、同じ設定を CI でも使えます。よく使われるリンターやフォーマッター向けの既製フックも豊富です。初回は環境構築のため時間がかかり、開発者は --no-verify でフックを飛ばせるので、CI 側でも必ずチェックすべきです。",
+      "keywords": [
+        "git フック",
+        "pre-commit",
+        "リンティング",
+        "コード品質",
+        "python",
+        "ci"
+      ],
+      "rationale": "多言語の git フック管理における事実上の標準で、カタログ内のリンターやフォーマッターと重ならず、むしろそれらをまとめて動かす役割を担います。"
+    },
+    "zh-CN": {
+      "description": "用一个 YAML 文件管理多语言 git pre-commit 钩子的框架，会自动把每个钩子所需的工具安装到隔离环境中。适合希望在每次提交前以及 CI 中一致地运行代码检查和格式化工具的团队。",
+      "longDescription": "pre-commit 解决了在团队中共享 git 钩子的麻烦。项目不必再把 shell 脚本复制到 .git/hooks 中，而是在 .pre-commit-config.yaml 文件里列出需要的钩子，并把每个钩子固定到特定仓库和版本。随后 pre-commit 会把这些钩子需要的工具安装到它自己管理的隔离环境中，因此即便是 Python 项目，也能运行基于 Node 的格式化工具或 Go 编写的代码检查工具，而无需任何人手动安装这些工具链，所有开发者用的也都是相同版本。\n\n钩子可以用多种语言和运行时编写，包括 Python、Node.js、Ruby、Go、Rust、Docker 镜像以及普通系统命令。默认只对已暂存的文件运行，也可以挂到 commit-msg、pre-push 等其他 git 阶段，还能通过 pre-commit run --all-files 在整个仓库上运行，从而让同一份配置直接用于 CI。针对常见代码检查和格式化工具，已有大量现成的钩子可用。首次运行因为要构建环境会比较慢；而且开发者可以用 --no-verify 跳过钩子，所以仍应在 CI 中强制执行。",
+      "keywords": [
+        "git 钩子",
+        "pre-commit",
+        "代码检查",
+        "代码质量",
+        "python",
+        "ci"
+      ],
+      "rationale": "多语言 git 钩子管理的事实标准，与目录中的代码检查和格式化工具并不重叠，反而能把它们串联起来使用。"
+    },
+    "es": {
+      "description": "Framework para gestionar hooks de pre-commit de git en varios lenguajes desde un único archivo YAML, que instala automáticamente las herramientas de cada hook en un entorno aislado. Para equipos que quieren ejecutar linters y formateadores antes de cada commit y en CI.",
+      "longDescription": "pre-commit resuelve lo engorroso de compartir hooks de git en un equipo. En lugar de copiar scripts de shell en .git/hooks, el proyecto enumera los hooks que quiere en un archivo .pre-commit-config.yaml, cada uno fijado a un repositorio y una revisión. pre-commit instala entonces las herramientas que esos hooks necesitan en entornos aislados que gestiona por su cuenta, de modo que un proyecto en Python puede ejecutar un formateador basado en Node o un linter en Go sin que nadie instale esas toolchains a mano, y todo el equipo usa las mismas versiones.\n\nLos hooks pueden escribirse para muchos lenguajes y entornos, como Python, Node.js, Ruby, Go, Rust, imágenes de Docker y comandos del sistema. Por defecto se ejecutan solo sobre los archivos preparados, pueden asociarse a otras fases de git como commit-msg y pre-push, y se pueden lanzar sobre todo el repositorio con pre-commit run --all-files, lo que permite reutilizar la misma configuración en CI. Existe un amplio ecosistema de hooks listos para linters y formateadores habituales. La primera ejecución es lenta mientras se crean los entornos y, como se pueden saltar con --no-verify, conviene aplicarlos también en CI.",
+      "keywords": [
+        "hooks de git",
+        "pre-commit",
+        "linting",
+        "calidad de código",
+        "python",
+        "ci"
+      ],
+      "rationale": "El estándar de facto para gestionar hooks de git en varios lenguajes; no se solapa con los linters y formateadores del catálogo, sino que sirve para orquestarlos."
+    },
+    "de": {
+      "description": "Framework zur Verwaltung mehrsprachiger Git-Pre-Commit-Hooks über eine einzige YAML-Datei, das die Werkzeuge jedes Hooks automatisch in isolierten Umgebungen installiert. Für Teams, die Linter und Formatter vor jedem Commit und in CI einheitlich laufen lassen wollen.",
+      "longDescription": "pre-commit löst die lästigen Seiten beim Teilen von Git-Hooks im Team. Statt Shell-Skripte nach .git/hooks zu kopieren, listet ein Projekt die gewünschten Hooks in einer .pre-commit-config.yaml auf, jeweils an ein Repository und eine Revision gebunden. pre-commit installiert die Werkzeuge, die diese Hooks brauchen, in selbst verwaltete isolierte Umgebungen. So kann ein Python-Projekt einen Node-basierten Formatter oder einen Go-Linter ausführen, ohne dass jemand diese Toolchains von Hand installiert, und alle Entwickler nutzen dieselben Versionen.\n\nHooks lassen sich für viele Sprachen und Laufzeiten schreiben, darunter Python, Node.js, Ruby, Go, Rust, Docker-Images und einfache Systembefehle. Standardmäßig laufen sie nur auf gestagten Dateien, können an weitere Git-Phasen wie commit-msg und pre-push gehängt und mit pre-commit run --all-files auf das ganze Repository angewendet werden, sodass dieselbe Konfiguration auch in CI dient. Für gängige Linter und Formatter gibt es ein großes Ökosystem fertiger Hooks. Der erste Lauf ist langsam, weil Umgebungen aufgebaut werden, und da Entwickler Hooks mit --no-verify überspringen können, sollte CI sie trotzdem erzwingen.",
+      "keywords": [
+        "Git-Hooks",
+        "pre-commit",
+        "Linting",
+        "Codequalität",
+        "python",
+        "ci"
+      ],
+      "rationale": "Der De-facto-Standard für mehrsprachige Git-Hooks; überschneidet sich nicht mit den Lintern und Formattern im Katalog, sondern bündelt sie."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-09",
+      "repoCreatedAt": "2014-03-13",
+      "archived": false,
+      "openIssuesCount": 25,
+      "stargazersCount": 15728,
+      "productionReadiness": "mature",
+      "governance": "community",
+      "score": 87,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The de facto standard for managing multi-language git hooks; it does not overlap with the catalog's linters and formatters but ties them together."
+    },
+    "flag": "ok"
+  }
+}

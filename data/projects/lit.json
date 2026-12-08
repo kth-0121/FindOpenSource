@@ -1,0 +1,116 @@
+{
+  "name": "Lit",
+  "slug": "lit",
+  "description": "Small library for building fast, lightweight web components on top of standard Custom Elements and Shadow DOM, with reactive properties and declarative templates. For teams building design systems or reusable UI that must work in any framework or none.",
+  "repository": "https://github.com/lit/lit",
+  "website": "https://lit.dev",
+  "documentation": "https://lit.dev/docs/",
+  "categories": [
+    "ui"
+  ],
+  "keywords": [
+    "web components",
+    "custom elements",
+    "shadow dom",
+    "design systems",
+    "typescript",
+    "templating"
+  ],
+  "longDescription": "Lit is a thin layer over the browser's own web component standards. A Lit component is a custom element class with reactive properties, scoped styles and a render method that returns a tagged template literal; lit-html then updates only the dynamic parts of the DOM when state changes. Because the output is a standard custom element, components built with Lit can be used in plain HTML or inside React, Vue, Angular or Svelte applications, which makes it a common foundation for cross-framework design systems.\n\nThe project also provides packages for context, async tasks, localization and React integration, and it supports both TypeScript decorators and plain JavaScript. It is used for component libraries, embeddable widgets and UI that must outlive any single framework choice. Lit deliberately stays small, so routing, data fetching and application structure are left to you, and some packages under the Lit Labs namespace, including server-side rendering, are still labelled experimental.",
+  "languages": [
+    "TypeScript"
+  ],
+  "packages": {
+    "npm": [
+      "lit"
+    ]
+  },
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "표준 Custom Elements와 Shadow DOM 위에서 반응형 속성과 선언적 템플릿으로 빠르고 가벼운 웹 컴포넌트를 만드는 작은 라이브러리입니다. 어떤 프레임워크에서든, 혹은 프레임워크 없이도 동작해야 하는 디자인 시스템이나 재사용 UI를 만드는 팀을 위한 도구입니다.",
+      "longDescription": "Lit은 브라우저 자체의 웹 컴포넌트 표준 위에 얹은 얇은 계층입니다. Lit 컴포넌트는 반응형 속성, 범위가 지정된 스타일, 그리고 태그드 템플릿 리터럴을 반환하는 render 메서드를 가진 커스텀 엘리먼트 클래스이며, 상태가 바뀌면 lit-html이 DOM의 동적인 부분만 갱신합니다. 결과물이 표준 커스텀 엘리먼트이기 때문에 Lit으로 만든 컴포넌트는 일반 HTML에서도, React, Vue, Angular, Svelte 애플리케이션 안에서도 쓸 수 있어 여러 프레임워크에 걸친 디자인 시스템의 기반으로 자주 선택됩니다.\n\n컨텍스트, 비동기 작업, 현지화, React 통합을 위한 패키지도 제공하며, TypeScript 데코레이터와 순수 JavaScript를 모두 지원합니다. 컴포넌트 라이브러리, 삽입형 위젯, 특정 프레임워크 선택보다 오래 살아남아야 하는 UI에 쓰입니다. Lit은 의도적으로 작게 유지되므로 라우팅, 데이터 페칭, 애플리케이션 구조는 직접 정해야 하며, 서버 사이드 렌더링을 포함한 Lit Labs 네임스페이스의 일부 패키지는 아직 실험 단계로 표시되어 있습니다.",
+      "keywords": [
+        "웹 컴포넌트",
+        "커스텀 엘리먼트",
+        "shadow dom",
+        "디자인 시스템",
+        "typescript",
+        "템플릿"
+      ],
+      "rationale": "표준 기반 웹 컴포넌트와 크로스 프레임워크 디자인 시스템을 위한 대표 라이브러리로, 카탈로그의 다른 UI 항목이 대표하지 못하는 독자적인 접근법입니다."
+    },
+    "ja": {
+      "description": "標準の Custom Elements と Shadow DOM の上に、リアクティブなプロパティと宣言的なテンプレートで高速・軽量な Web コンポーネントを作る小さなライブラリです。どのフレームワークでも、あるいはフレームワークなしでも動くデザインシステムや再利用 UI を作るチーム向けです。",
+      "longDescription": "Lit は、ブラウザ自身の Web コンポーネント標準に薄く重ねたレイヤーです。Lit のコンポーネントは、リアクティブなプロパティ、スコープ付きのスタイル、タグ付きテンプレートリテラルを返す render メソッドを持つカスタム要素クラスで、状態が変わると lit-html が DOM の動的な部分だけを更新します。出力が標準のカスタム要素なので、Lit で作ったコンポーネントは素の HTML でも React、Vue、Angular、Svelte のアプリ内でも使え、フレームワークをまたぐデザインシステムの土台としてよく採用されています。\n\nコンテキスト、非同期タスク、ローカライズ、React 統合のためのパッケージも用意されており、TypeScript のデコレーターと素の JavaScript の両方に対応しています。コンポーネントライブラリ、埋め込みウィジェット、特定のフレームワーク選択より長く使い続ける UI などに使われます。Lit は意図的に小さく保たれているため、ルーティング、データ取得、アプリ構成は利用者が決める必要があり、サーバーサイドレンダリングを含む Lit Labs 名前空間の一部パッケージはまだ実験的と位置付けられています。",
+      "keywords": [
+        "Web コンポーネント",
+        "カスタム要素",
+        "shadow dom",
+        "デザインシステム",
+        "typescript",
+        "テンプレート"
+      ],
+      "rationale": "標準ベースの Web コンポーネントとフレームワーク横断のデザインシステムを代表するライブラリで、カタログ内の他の UI エントリーにはない独自のアプローチです。"
+    },
+    "zh-CN": {
+      "description": "一个小巧的库，基于标准的 Custom Elements 和 Shadow DOM，通过响应式属性和声明式模板构建快速、轻量的 Web Components。适合构建需要在任意框架中、甚至不依赖框架也能运行的设计系统或可复用 UI 的团队。",
+      "longDescription": "Lit 是覆盖在浏览器原生 Web Components 标准之上的一层薄封装。一个 Lit 组件就是一个自定义元素类，拥有响应式属性、作用域样式，以及返回标签模板字面量的 render 方法；状态变化时，lit-html 只更新 DOM 中的动态部分。由于产出的是标准自定义元素，用 Lit 构建的组件既能在纯 HTML 中使用，也能在 React、Vue、Angular 或 Svelte 应用中使用，因此常被用作跨框架设计系统的基础。\n\n项目还提供用于 context、异步任务、本地化和 React 集成的包，同时支持 TypeScript 装饰器和纯 JavaScript。它被用于组件库、可嵌入小部件，以及需要比任何单一框架选择存活得更久的 UI。Lit 刻意保持精简，路由、数据获取和应用结构都需要自行决定；Lit Labs 命名空间下的部分包（包括服务端渲染）仍被标注为实验性。",
+      "keywords": [
+        "Web Components",
+        "自定义元素",
+        "shadow dom",
+        "设计系统",
+        "typescript",
+        "模板"
+      ],
+      "rationale": "基于标准的 Web Components 与跨框架设计系统的代表性库，代表了目录中其他 UI 项目都没有的独特路线。"
+    },
+    "es": {
+      "description": "Librería pequeña para crear web components rápidos y ligeros sobre los estándares Custom Elements y Shadow DOM, con propiedades reactivas y plantillas declarativas. Para equipos con sistemas de diseño o UI reutilizable que deba funcionar con cualquier framework o sin él.",
+      "longDescription": "Lit es una capa fina sobre los propios estándares de web components del navegador. Un componente de Lit es una clase de elemento personalizado con propiedades reactivas, estilos encapsulados y un método render que devuelve una plantilla literal etiquetada; lit-html actualiza solo las partes dinámicas del DOM cuando cambia el estado. Como el resultado es un elemento personalizado estándar, los componentes hechos con Lit funcionan en HTML plano o dentro de aplicaciones React, Vue, Angular o Svelte, lo que lo convierte en una base habitual para sistemas de diseño multiframework.\n\nEl proyecto también ofrece paquetes para contexto, tareas asíncronas, localización e integración con React, y admite tanto decoradores de TypeScript como JavaScript puro. Se usa para librerías de componentes, widgets incrustables e interfaces que deben sobrevivir a cualquier elección de framework. Lit se mantiene pequeño a propósito, así que el enrutamiento, la obtención de datos y la estructura de la aplicación quedan en tus manos, y algunos paquetes del espacio Lit Labs, como el renderizado en servidor, siguen marcados como experimentales.",
+      "keywords": [
+        "web components",
+        "elementos personalizados",
+        "shadow dom",
+        "sistemas de diseño",
+        "typescript",
+        "plantillas"
+      ],
+      "rationale": "La librería de referencia para web components basados en estándares y sistemas de diseño multiframework; un enfoque distinto que ninguna otra entrada de UI del catálogo representa."
+    },
+    "de": {
+      "description": "Kleine Bibliothek für schnelle, leichtgewichtige Web Components auf Basis der Standards Custom Elements und Shadow DOM, mit reaktiven Properties und deklarativen Templates. Für Teams mit Designsystemen oder wiederverwendbarer UI, die in jedem oder ganz ohne Framework laufen soll.",
+      "longDescription": "Lit ist eine dünne Schicht über den browsereigenen Web-Component-Standards. Eine Lit-Komponente ist eine Custom-Element-Klasse mit reaktiven Properties, gekapselten Styles und einer render-Methode, die ein Tagged Template Literal zurückgibt; lit-html aktualisiert bei Zustandsänderungen nur die dynamischen Teile des DOM. Da das Ergebnis ein standardkonformes Custom Element ist, lassen sich mit Lit gebaute Komponenten in reinem HTML ebenso wie in React-, Vue-, Angular- oder Svelte-Anwendungen einsetzen, was Lit zu einer verbreiteten Grundlage für frameworkübergreifende Designsysteme macht.\n\nDas Projekt bietet außerdem Pakete für Context, asynchrone Tasks, Lokalisierung und React-Integration und unterstützt sowohl TypeScript-Decorators als auch reines JavaScript. Eingesetzt wird es für Komponentenbibliotheken, einbettbare Widgets und UI, die jede einzelne Framework-Entscheidung überdauern soll. Lit bleibt bewusst klein, daher sind Routing, Datenabruf und Anwendungsstruktur Sache der Entwickler, und einige Pakete im Lit-Labs-Namensraum, darunter das serverseitige Rendering, gelten noch als experimentell.",
+      "keywords": [
+        "Web Components",
+        "Custom Elements",
+        "shadow dom",
+        "Designsysteme",
+        "typescript",
+        "Templates"
+      ],
+      "rationale": "Die führende Bibliothek für standardbasierte Web Components und frameworkübergreifende Designsysteme; ein eigener Ansatz, den kein anderer UI-Eintrag im Katalog abdeckt."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-11-05",
+      "repoCreatedAt": "2017-06-29",
+      "archived": false,
+      "openIssuesCount": 754,
+      "stargazersCount": 21915,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 85,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "The leading library for standards-based web components and cross-framework design systems; a distinct approach that no other UI entry in the catalog represents."
+    },
+    "flag": "ok"
+  }
+}

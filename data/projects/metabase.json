@@ -1,0 +1,112 @@
+{
+  "name": "Metabase",
+  "slug": "metabase",
+  "description": "Business intelligence and embedded analytics tool that lets non-technical users explore data and build charts and dashboards with a visual query builder, while analysts can drop into SQL. Easy to self-host for teams that want shared reporting.",
+  "repository": "https://github.com/metabase/metabase",
+  "website": "https://www.metabase.com",
+  "documentation": "https://www.metabase.com/docs/latest/",
+  "categories": [
+    "analytics"
+  ],
+  "keywords": [
+    "business intelligence",
+    "dashboards",
+    "data visualization",
+    "sql",
+    "embedded analytics",
+    "self-hosted"
+  ],
+  "longDescription": "Metabase is a self-hostable BI application aimed at making a company's data approachable for people who do not write SQL. After connecting databases such as PostgreSQL, MySQL, BigQuery, Snowflake or Redshift, users ask questions through a graphical query builder, drill into results and save them as charts that combine into dashboards, while analysts can switch to a native SQL editor for anything more involved.\n\nIt also offers models and metrics for curating reusable data definitions, collections and permissions, scheduled email and Slack subscriptions, alerts, and ways to embed charts and dashboards in other applications. It runs as a single Java application or Docker container backed by an application database, which keeps the initial setup quick for small teams. The core is licensed under AGPL-3.0, while features in the repository's enterprise directory, such as advanced permissions, SSO and white-label embedding, require a commercial license. Teams that need a heavy semantic layer or very complex modeling may find dedicated tools a better fit.",
+  "languages": [
+    "Clojure",
+    "TypeScript"
+  ],
+  "license": "AGPL-3.0",
+  "featured": false,
+  "dateAdded": "2026-12-07",
+  "translations": {
+    "ko": {
+      "description": "비개발자도 시각적 쿼리 빌더로 데이터를 탐색하고 차트와 대시보드를 만들 수 있고, 분석가는 SQL로 바로 전환할 수 있는 비즈니스 인텔리전스 및 임베디드 분석 도구입니다. 공유 리포팅이 필요한 팀이 쉽게 직접 호스팅할 수 있습니다.",
+      "longDescription": "Metabase는 SQL을 쓰지 않는 사람도 회사 데이터에 쉽게 접근할 수 있도록 만든, 직접 호스팅 가능한 BI 애플리케이션입니다. PostgreSQL, MySQL, BigQuery, Snowflake, Redshift 같은 데이터베이스를 연결하면 사용자는 그래픽 쿼리 빌더로 질문을 만들고 결과를 드릴다운한 뒤 차트로 저장해 대시보드로 묶을 수 있으며, 분석가는 더 복잡한 작업을 위해 네이티브 SQL 편집기로 전환할 수 있습니다.\n\n재사용 가능한 데이터 정의를 관리하는 모델과 지표, 컬렉션과 권한, 이메일·Slack 정기 구독, 알림, 그리고 차트와 대시보드를 다른 애플리케이션에 임베드하는 기능도 제공합니다. 애플리케이션 데이터베이스를 사용하는 단일 Java 애플리케이션 또는 Docker 컨테이너로 실행되므로 작은 팀도 빠르게 설치할 수 있습니다. 핵심 코드는 AGPL-3.0 라이선스이지만, 저장소의 enterprise 디렉터리에 있는 고급 권한, SSO, 화이트 라벨 임베딩 등의 기능은 상용 라이선스가 필요합니다. 무거운 시맨틱 레이어나 매우 복잡한 모델링이 필요한 팀에는 전용 도구가 더 적합할 수 있습니다.",
+      "keywords": [
+        "비즈니스 인텔리전스",
+        "대시보드",
+        "데이터 시각화",
+        "sql",
+        "임베디드 분석",
+        "셀프 호스팅"
+      ],
+      "rationale": "가장 인기 있는 셀프 호스팅 BI 도구 중 하나로, 비개발자를 위한 Superset의 친근한 대안입니다."
+    },
+    "ja": {
+      "description": "非エンジニアでもビジュアルなクエリビルダーでデータを探索し、チャートやダッシュボードを作れ、アナリストは SQL にも切り替えられる BI・組み込み分析ツールです。共有レポートを求めるチームが手軽にセルフホストできます。",
+      "longDescription": "Metabase は、SQL を書かない人でも社内のデータを扱いやすくすることを目指した、セルフホスト可能な BI アプリケーションです。PostgreSQL、MySQL、BigQuery、Snowflake、Redshift などのデータベースに接続すると、ユーザーはグラフィカルなクエリビルダーで問いを立て、結果をドリルダウンし、チャートとして保存してダッシュボードにまとめられます。より複雑な分析では、アナリストがネイティブの SQL エディタに切り替えることもできます。\n\n再利用可能なデータ定義を管理するモデルとメトリクス、コレクションと権限管理、メールや Slack での定期配信、アラート、チャートやダッシュボードを他のアプリケーションに埋め込む機能も備えています。アプリケーションデータベースを使う単一の Java アプリケーションまたは Docker コンテナとして動作するため、小規模なチームでもすぐに導入できます。コアは AGPL-3.0 ですが、リポジトリの enterprise ディレクトリにある高度な権限管理、SSO、ホワイトラベルの埋め込みなどの機能には商用ライセンスが必要です。本格的なセマンティックレイヤーや非常に複雑なモデリングが必要なチームには、専用ツールの方が適している場合があります。",
+      "keywords": [
+        "ビジネスインテリジェンス",
+        "ダッシュボード",
+        "データ可視化",
+        "sql",
+        "組み込み分析",
+        "セルフホスト"
+      ],
+      "rationale": "最も人気のあるセルフホスト型 BI ツールの一つで、非エンジニア向けの親しみやすい Superset の代替です。"
+    },
+    "zh-CN": {
+      "description": "商业智能与嵌入式分析工具：非技术用户可以通过可视化查询构建器探索数据、制作图表和仪表盘，分析师也可以随时切换到 SQL。适合需要共享报表、希望轻松自托管的团队。",
+      "longDescription": "Metabase 是一款可自托管的 BI 应用，目标是让不会写 SQL 的人也能轻松使用公司的数据。连接 PostgreSQL、MySQL、BigQuery、Snowflake、Redshift 等数据库后，用户可以通过图形化查询构建器提出问题、逐层下钻结果，并把结果保存为图表、组合成仪表盘；遇到更复杂的需求时，分析师可以切换到原生 SQL 编辑器。\n\n它还提供用于沉淀可复用数据定义的模型和指标、集合与权限管理、邮件和 Slack 定时订阅、告警，以及把图表和仪表盘嵌入其他应用的能力。它以单个 Java 应用或 Docker 容器的形式运行，并使用一个应用数据库，小团队也能很快完成部署。核心代码采用 AGPL-3.0 许可，而仓库 enterprise 目录中的高级权限、SSO、白标嵌入等功能需要商业许可。如果团队需要重量级的语义层或非常复杂的建模，专门的工具可能更合适。",
+      "keywords": [
+        "商业智能",
+        "仪表盘",
+        "数据可视化",
+        "sql",
+        "嵌入式分析",
+        "自托管"
+      ],
+      "rationale": "最受欢迎的自托管 BI 工具之一，是面向非技术用户、上手更容易的 Superset 替代品。"
+    },
+    "es": {
+      "description": "Herramienta de business intelligence y analítica embebida con la que usuarios no técnicos exploran datos y crean gráficos y dashboards mediante un constructor visual de consultas, mientras los analistas pueden pasar a SQL. Fácil de autoalojar para compartir informes.",
+      "longDescription": "Metabase es una aplicación de BI autoalojable pensada para que los datos de una empresa resulten accesibles a quienes no escriben SQL. Tras conectar bases de datos como PostgreSQL, MySQL, BigQuery, Snowflake o Redshift, los usuarios formulan preguntas con un constructor gráfico de consultas, profundizan en los resultados y los guardan como gráficos que se combinan en dashboards, mientras los analistas pueden cambiar a un editor SQL nativo para lo más complejo.\n\nTambién ofrece modelos y métricas para curar definiciones de datos reutilizables, colecciones y permisos, suscripciones programadas por correo y Slack, alertas y formas de incrustar gráficos y dashboards en otras aplicaciones. Se ejecuta como una única aplicación Java o un contenedor Docker con una base de datos de aplicación, lo que agiliza la puesta en marcha para equipos pequeños. El núcleo tiene licencia AGPL-3.0, mientras que las funciones del directorio enterprise del repositorio, como permisos avanzados, SSO o embebido de marca blanca, requieren una licencia comercial. Los equipos que necesiten una capa semántica potente o un modelado muy complejo pueden encontrar más adecuadas otras herramientas especializadas.",
+      "keywords": [
+        "business intelligence",
+        "dashboards",
+        "visualización de datos",
+        "sql",
+        "analítica embebida",
+        "autoalojado"
+      ],
+      "rationale": "Una de las herramientas de BI autoalojadas más populares; una alternativa accesible a Superset pensada para usuarios no técnicos."
+    },
+    "de": {
+      "description": "Business-Intelligence- und Embedded-Analytics-Werkzeug, mit dem auch Nicht-Techniker per visuellem Query-Builder Daten erkunden und Diagramme sowie Dashboards bauen, während Analysten direkt in SQL arbeiten können. Leicht selbst zu hosten für Teams mit gemeinsamem Reporting.",
+      "longDescription": "Metabase ist eine selbst hostbare BI-Anwendung, die Unternehmensdaten auch für Menschen zugänglich machen soll, die kein SQL schreiben. Nach dem Verbinden von Datenbanken wie PostgreSQL, MySQL, BigQuery, Snowflake oder Redshift stellen Nutzer Fragen über einen grafischen Query-Builder, gehen per Drill-down in die Ergebnisse und speichern sie als Diagramme, die sich zu Dashboards kombinieren lassen; Analysten wechseln für Anspruchsvolleres in einen nativen SQL-Editor.\n\nDazu kommen Modelle und Metriken zur Pflege wiederverwendbarer Datendefinitionen, Sammlungen und Berechtigungen, zeitgesteuerte Abonnements per E-Mail und Slack, Alerts sowie Möglichkeiten, Diagramme und Dashboards in andere Anwendungen einzubetten. Metabase läuft als einzelne Java-Anwendung oder Docker-Container mit einer Anwendungsdatenbank, was den Einstieg für kleine Teams schnell macht. Der Kern steht unter AGPL-3.0, während Funktionen im enterprise-Verzeichnis des Repositorys, etwa erweiterte Berechtigungen, SSO und White-Label-Embedding, eine kommerzielle Lizenz erfordern. Teams mit Bedarf an einem schweren semantischen Layer oder sehr komplexer Modellierung sind mit spezialisierten Werkzeugen womöglich besser bedient.",
+      "keywords": [
+        "Business Intelligence",
+        "Dashboards",
+        "Datenvisualisierung",
+        "sql",
+        "Embedded Analytics",
+        "Self-Hosted"
+      ],
+      "rationale": "Eines der beliebtesten selbst gehosteten BI-Werkzeuge; eine zugängliche Alternative zu Superset für Nutzer ohne technischen Hintergrund."
+    }
+  },
+  "evaluation": {
+    "quality": {
+      "lastCommitAt": "2026-12-07",
+      "repoCreatedAt": "2015-02-02",
+      "archived": false,
+      "openIssuesCount": 4591,
+      "stargazersCount": 50819,
+      "productionReadiness": "mature",
+      "governance": "vendor-backed",
+      "score": 84,
+      "evaluatedAt": "2026-12-07"
+    },
+    "catalogValue": {
+      "rating": 4,
+      "rationale": "One of the most popular self-hosted BI tools; an approachable alternative to Superset aimed at non-technical users."
+    },
+    "flag": "ok"
+  }
+}
