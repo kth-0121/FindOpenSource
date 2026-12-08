@@ -1,0 +1,15 @@
+{
+  "name": "ChatTable",
+  "slug": "chattable",
+  "description": "Open-source multi-AI group chat: seat GPT, DeepSeek and Claude at one table, let them debate and vote, and leave the meeting with a written conclusion. Try it in demo mode with no API key.",
+  "repository": "https://github.com/Garyxie-ing/chattable",
+  "website": "https://garyxie-ing.github.io/chattable/",
+  "documentation": "https://github.com/Garyxie-ing/chattable/blob/main/docs/user-guide.en.md",
+  "categories": ["ai-agents", "chat"],
+  "keywords": ["multi-ai chat", "group chat", "debate", "meeting notes", "roleplay", "demo mode"],
+  "longDescription": "ChatTable is an open-source web app where you chat with several AIs at the same table. You pick the models and give each seat a role — a blunt programmer, a debate opponent, a travel planner — and the AIs talk to each other, interrupt, agree, disagree and vote. Three modes cover free group chat, side-by-side comparison and structured debate, and the debate mode ends with a chair summary. Every reply shows its estimated token cost, and a demo mode with built-in replies lets anyone try it without an API key. You can also bring your own key, customize roles in plain Markdown files, and export any session as Markdown.",
+  "languages": ["TypeScript"],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-03"
+}
