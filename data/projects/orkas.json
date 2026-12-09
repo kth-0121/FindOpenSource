@@ -1,0 +1,15 @@
+{
+  "name": "Orkas",
+  "slug": "orkas",
+  "description": "Desktop workspace for coordinating AI agents on research, document production and recurring tasks in local projects.",
+  "repository": "https://github.com/Orkas-AI/Orkas",
+  "website": "https://orkas.ai/?source=gh_findoss",
+  "documentation": "https://orkas.ai/docs/?source=gh_findoss",
+  "categories": ["ai-agents", "productivity"],
+  "keywords": ["AI agents", "desktop workspace", "project files", "research briefs", "recurring tasks"],
+  "longDescription": "Orkas is a desktop application for macOS and Windows that organizes agent-assisted work around project files. Its Commander coordinates specialist agents for jobs such as researching a topic, drafting a report or turning the findings into a presentation. A small team could use a project to keep source documents with each draft and review the output against those files.\n\nThe desktop application has a free plan. You can use a supported model provider or connect existing local agents, and optional hosted services may incur usage charges.",
+  "languages": ["JavaScript", "TypeScript"],
+  "license": "MIT",
+  "featured": false,
+  "dateAdded": "2026-12-09"
+}
