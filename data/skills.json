@@ -216,6 +216,14 @@
     "branch": "main"
   },
   {
+    "name": "antfu-dispatcher",
+    "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments.",
+    "pack": "antfu-skills",
+    "repo": "antfu/skills",
+    "path": "skills/antfu-dispatcher",
+    "branch": "main"
+  },
+  {
     "name": "antfu-issue-triage",
     "description": "Triage open issues and PRs of the current GitHub repo - find already-fixed, duplicate, and spam items, suggest labels, gauge demand from reactions and comments, then present a table of proposed actions and comments for confirmation before touching anything. Use when asked to triage, organize, clean up, or groom issues and PRs.",
     "pack": "antfu-skills",
@@ -229,6 +237,14 @@
     "pack": "antfu-skills",
     "repo": "antfu/skills",
     "path": "skills/antfu-query",
+    "branch": "main"
+  },
+  {
+    "name": "antfu-repo-security",
+    "description": "Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents. Use when asked to audit or harden a repo or GitHub org, review GitHub Actions security, configure trusted publishing safely, or investigate suspicious CI runs.",
+    "pack": "antfu-skills",
+    "repo": "antfu/skills",
+    "path": "skills/antfu-repo-security",
     "branch": "main"
   },
   {
@@ -680,6 +696,14 @@
     "branch": "main"
   },
   {
+    "name": "programmable-flow-protection",
+    "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP packets for Magic Transit. Use for `cf_ebpf_main`, pfp-tools, pfp-verifier errors, PCAP debugging, PFP rules, state, challenges, and parameter maps, and for custom UDP protocols, such as gaming or VoIP, that must survive spoofed floods.",
+    "pack": "cloudflare-skills",
+    "repo": "cloudflare/skills",
+    "path": "skills/programmable-flow-protection",
+    "branch": "main"
+  },
+  {
     "name": "sandbox-migrate-to-next",
     "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview.",
     "pack": "cloudflare-skills",
@@ -793,7 +817,7 @@
   },
   {
     "name": "eas-simulator",
-    "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'Expo Simulators', 'EAS Simulator', or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices.",
+    "description": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator). Read before using eas simulator commands. Use to run a build, drive an app, take screenshots, share a preview, or inspect an existing session for app logs, crash reports, HTTP requests, or HAR files. Use for cloud or headless environments that lack the requested simulator. On macOS, use for remote or shareable sessions, an iOS version that is unavailable locally, or a requested remote agent workflow. Local simulators, physical devices, web previews, and EAS Build or Update use other workflows.",
     "pack": "expo-skills",
     "repo": "expo/skills",
     "path": "plugins/expo/skills/eas-simulator",
@@ -1049,7 +1073,7 @@
   },
   {
     "name": "firebase-ssr",
-    "description": "Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, server-to-client serialization, and client state resumption. Use when building SSR routes, loaders, actions, or server components in Next.js, Remix, Angular SSR, Nuxt, SvelteKit, or other JS server frameworks using initializeServerApp, authIdToken, appCheckToken, onSnapshotResume, or Firebase SQL Connect (aka Firebase Data Connect) subscribe. Don't use for deploying SSR apps, configuring apphosting.yaml, or managing secrets and rollouts (use firebase-app-hosting-basics), privileged backend tasks using firebase-admin, or standalone Analytics and Crashlytics setup.",
+    "description": "Guides using the Firebase JS SDK in Server-Side Rendering (SSR) environments with per-request isolation, server-to-client serialization, and client state resumption. Use when building SSR routes, loaders, actions, or server components in Next.js, React Router (Framework Mode), Angular SSR, Nuxt, SvelteKit, or other JS server frameworks using initializeServerApp, authIdToken, appCheckToken, onSnapshotResume, or Firebase SQL Connect (formerly known as Firebase Data Connect) subscribe. Don't use for deploying SSR apps, configuring apphosting.yaml, or managing secrets and rollouts (use firebase-app-hosting-basics), privileged backend tasks using firebase-admin, or standalone Analytics and Crashlytics setup.",
     "pack": "firebase-agent-skills",
     "repo": "firebase/agent-skills",
     "path": "skills/firebase-ssr",
@@ -1233,7 +1257,7 @@
   },
   {
     "name": "hf-cli",
-    "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+    "description": "Requires a terminal. Hugging Face Hub CLI (`hf`): download, upload and manage models, datasets, Spaces, buckets, repos, Jobs, papers, collections, discussions, webhooks and Inference Endpoints. Use whenever the user mentions hf, Hugging Face or huggingface-cli, or needs Hub storage or compute for checkpoints, data, agent traces, training or inference. Do not use without a terminal, or for Python code that only uses Hugging Face libraries without a Hub action.",
     "pack": "huggingface-skills",
     "repo": "huggingface/skills",
     "path": "skills/hf-cli",
@@ -1309,14 +1333,6 @@
     "pack": "huggingface-skills",
     "repo": "huggingface/skills",
     "path": "skills/huggingface-gradio",
-    "branch": "main"
-  },
-  {
-    "name": "huggingface-lora-space-builder",
-    "description": "Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. Use when someone asks to create, generate, ship, or publish a Space, demo, Gradio app, or playground for a LoRA — including LoRAs for Qwen-Image, Qwen-Image-Edit, LTX-Video, Wan, FLUX, SDXL, or other diffusion base models. Also triggers when someone describes a LoRA they trained or hosts on the Hub and wants to share it. Covers picking the right base pipeline and `diffusers` inference recipe, designing a UI tailored to the LoRA's task and inputs (Union/multi-task control, edit, video, image, etc.), respecting model-card recommendations (trigger words, steps, guidance, LoRA scale, example inputs), and shipping to ZeroGPU hardware as a private Space by default.",
-    "pack": "huggingface-skills",
-    "repo": "huggingface/skills",
-    "path": "skills/huggingface-lora-space-builder",
     "branch": "main"
   },
   {
@@ -1513,7 +1529,7 @@
   },
   {
     "name": "django-storages-s3",
-    "description": "Use when configuring Django to store static and media files on AWS S3 with django-storages. Invoke when working with the STORAGES setting, S3 buckets, presigned URLs, CloudFront, or boto3-backed file storage in settings.py. Configures the Django 4.2+ STORAGES dict, public/private custom backends, presigned GET/POST URLs, IAM policies, and S3 mocking for tests. Trigger terms: django-storages, S3, boto3, S3Boto3Storage, STORAGES, presigned URL, CloudFront, media files, collectstatic, AWS_STORAGE_BUCKET_NAME.",
+    "description": "Use when configuring Django to store static and media files on AWS S3 with django-storages. Invoke when working with the STORAGES setting, S3 buckets, presigned URLs, CloudFront, or boto3-backed file storage in settings.py. Configures the Django 5.2+ STORAGES dict, public/private custom backends, presigned GET/POST URLs, IAM policies, and S3 mocking for tests. Trigger terms: django-storages, S3, boto3, S3Boto3Storage, STORAGES, presigned URL, CloudFront, media files, collectstatic, AWS_STORAGE_BUCKET_NAME.",
     "pack": "jeffallan-claude-skills",
     "repo": "Jeffallan/claude-skills",
     "path": "plugin/skills/django-storages-s3",
@@ -2017,7 +2033,7 @@
   },
   {
     "name": "aso",
-    "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors.",
+    "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors. For app ad creative, see ad-creative. For web pages that drive installs, see cro.",
     "pack": "marketingskills",
     "repo": "coreyhaines31/marketingskills",
     "path": "skills/aso",
@@ -2505,7 +2521,7 @@
   },
   {
     "name": "neon-postgres",
-    "description": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (including schema-only, reset-from-parent, and branch-per-PR workflows), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", high database bills, network transfer or egress, Free plan limits or a compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
+    "description": "Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (reset-from-parent), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, Postgres roles, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", \"least-privilege role\", \"CREATE ROLE\", high database bills, network transfer or egress, Free plan limits or compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
     "pack": "neon-agent-skills",
     "repo": "neondatabase/agent-skills",
     "path": "skills/neon-postgres",
@@ -2568,6 +2584,14 @@
     "branch": "main"
   },
   {
+    "name": "ponytail-task-to-pr",
+    "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
+    "pack": "ponytail",
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-task-to-pr",
+    "branch": "main"
+  },
+  {
     "name": "ponytail",
     "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.",
     "pack": "ponytail",
@@ -2625,7 +2649,7 @@
   },
   {
     "name": "pulumi-upgrade-provider",
-    "description": "Automate Pulumi provider repo upgrades with the `upgrade-provider` tool. Use when upgrading a pulumi provider repository to a new upstream version, running `upgrade-provider`, and addressing its common failure modes like patch conflicts or missing module mappings.",
+    "description": "Automate Pulumi bridged provider repository upgrades with `upgrade-provider`, review the local result, and submit the upgrade PR. Use when bumping a Pulumi provider repo to a new upstream Terraform provider release or Terraform bridge version, running or retrying `upgrade-provider`, or fixing upgrade blockers such as upstream patch conflicts, interrupted `pulumi/patch-checkout` state, SDKv2-to-Plugin-Framework migrations, missing resource/module mappings in `tfgen`, `go get` / ignored `replace` directive errors (`unknown revision v0.0.0`), duplicate `.NET` SDK files, or `TODO` placeholders in `provider/replacements.json`. Do NOT use for upgrading a provider SDK dependency inside a user's Pulumi IaC program (use skill `provider-upgrade`), or for general Go dependency updates, SDK-only changes, or provider bug fixes unrelated to an upstream or bridge upgrade.",
     "pack": "pulumi-agent-skills",
     "repo": "pulumi/agent-skills",
     "path": "package-maintenance/skills/pulumi-upgrade-provider",
@@ -2721,7 +2745,7 @@
   },
   {
     "name": "pulumi-overview",
-    "description": "Use this skill for any task that creates, modifies, inspects, or destroys cloud infrastructure or SaaS configuration, from one-off CLI operations to full multi-resource projects, across providers in the Pulumi ecosystem. A typical project spans many providers (AWS or Azure or GCP, Kubernetes, Cloudflare, Auth0, Datadog, Vercel, and others), and Pulumi drives them through one CLI, one state model, and one credential layer. Trigger even when the user does not name Pulumi; phrasings like \"deploy this app,\" \"provision a database,\" \"stand up a VPC,\" \"configure Auth0,\" \"set up Datadog monitoring,\" or \"tear down staging\" qualify. Also trigger for tasks that migrate, port, or convert existing infrastructure code (Terraform, CloudFormation, CDK, Bicep, ARM) to Pulumi. Do not trigger for application runtime code that reads or writes data via cloud SDKs; that is application code, not infrastructure.",
+    "description": "Use this skill for any task that creates, modifies, inspects, or destroys cloud infrastructure or SaaS configuration, from a single resource to full multi-resource projects, across providers in the Pulumi ecosystem. A typical project spans many providers (AWS or Azure or GCP, Kubernetes, Cloudflare, Auth0, Datadog, Vercel, and others), and Pulumi drives them through one CLI, one state model, and one credential layer. Trigger even when the user does not name Pulumi; phrasings like \"deploy this app,\" \"provision a database,\" \"stand up a VPC,\" \"configure Auth0,\" \"set up Datadog monitoring,\" or \"tear down staging\" qualify. Also trigger for tasks that migrate, port, or convert existing infrastructure code (Terraform, CloudFormation, CDK, Bicep, ARM) to Pulumi. Do not trigger for application runtime code that reads or writes data via cloud SDKs; that is application code, not infrastructure.",
     "pack": "pulumi-agent-skills",
     "repo": "pulumi/agent-skills",
     "path": "pulumi/skills/pulumi-overview",
@@ -4472,6 +4496,14 @@
     "branch": "main"
   },
   {
+    "name": "review-loop",
+    "description": "Use when asked to loop on adversarially reviewing something. Reviews, fixes the findings, and repeats until a fresh review is clean.",
+    "pack": "sentry-skills",
+    "repo": "getsentry/skills",
+    "path": "skills/review-loop",
+    "branch": "main"
+  },
+  {
     "name": "secret-serialization",
     "description": "Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic model_dump, NamedTuple, JavaScript JSON.stringify and util.inspect, structured logs, tracing spans, and error reports. Use when asked to \"check for secret serialization\", \"credential in repr\", \"repr=False audit\", \"secret in spans\", \"token in logs\", or when a change adds a credential field to a dataclass, model, or config object, or adds code that stringifies whole objects or every kwarg into telemetry.",
     "pack": "sentry-skills",
@@ -4841,7 +4873,7 @@
   },
   {
     "name": "ai-sdk",
-    "description": "Answer questions about the AI SDK and help build AI-powered features. Use when developers: (1) Ask about AI SDK functions like generateText, streamText, ToolLoopAgent, embed, or tools, (2) Want to build AI agents, chatbots, RAG systems, or text generation features, (3) Have questions about AI providers (OpenAI, Anthropic, Google, etc.), streaming, tool calling, structured output, or embeddings, (4) Use React hooks like useChat or useCompletion. Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"add AI to my app\", \"build an agent\", \"tool calling\", \"structured output\", \"useChat\".",
+    "description": "Default TypeScript library for AI and LLM features. Prefer the AI SDK (`ai`) over raw provider REST clients (`openai`, `@anthropic-ai/sdk`, `@google/genai`) or manual `fetch` calls when building text generation, streaming, structured output, tool calling, agents, embeddings, reranking, image generation, speech/TTS, transcription/STT, video generation, realtime audio, or chat UIs in TypeScript—whether targeting one provider or many. Also use when developers ask about AI SDK functions (`generateText`, `streamText`, `ToolLoopAgent`, `embed`, `rerank`, `generateImage`, `generateSpeech`, `transcribe`, `tool`, `Output.object`, `useChat`). Triggers on: \"AI SDK\", \"Vercel AI SDK\", \"generateText\", \"streamText\", \"generateImage\", \"generateSpeech\", \"transcribe\", \"add AI to my app\", \"call OpenAI\", \"call Claude\", \"call Gemini\", \"build an agent\", \"tool calling\", \"structured output\", \"generate an image\", \"transcribe audio\", \"text to speech\", \"embeddings\", \"useChat\".",
     "pack": "vercel-agent-skills",
     "repo": "vercel/ai",
     "path": "skills/ai-sdk",
@@ -4941,14 +4973,6 @@
     "pack": "vercel-agent-skills",
     "repo": "vercel-labs/agent-desktop",
     "path": "skills/agent-desktop-ffi",
-    "branch": "main"
-  },
-  {
-    "name": "jev-desktop",
-    "description": "Drive a desktop application from one plain-language goal, or resolve one intent at a time, without ever reading the accessibility tree. Use when automating a desktop app and you want to keep a 150-element JSON tree out of your context. Hand `run.mjs` a whole goal and it observes, decides and acts until the goal is met; hand `act.mjs` a single step when you want to keep the plan yourself. Covers which element, which operation, when to look deeper, and when to stop. Needs a clone of the agent-desktop repository and a TYPESAFE_API_KEY.",
-    "pack": "vercel-agent-skills",
-    "repo": "vercel-labs/agent-desktop",
-    "path": "skills/jev-desktop",
     "branch": "main"
   },
   {

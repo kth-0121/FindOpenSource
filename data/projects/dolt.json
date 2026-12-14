@@ -92,11 +92,11 @@
   },
   "evaluation": {
     "quality": {
-      "lastCommitAt": "2026-11-25",
+      "lastCommitAt": "2026-12-14",
       "repoCreatedAt": "2019-07-24",
       "archived": false,
-      "openIssuesCount": 689,
-      "stargazersCount": 25010,
+      "openIssuesCount": 667,
+      "stargazersCount": 25126,
       "productionReadiness": "mature",
       "governance": "vendor-backed",
       "score": 90,
