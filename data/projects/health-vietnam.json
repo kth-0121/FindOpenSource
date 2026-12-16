@@ -1,0 +1,29 @@
+{
+  "name": "Health Vietnam",
+  "slug": "health-vietnam",
+  "description": "Open 15-language evidence-based health directory with 5 installable AI agent skills, a zero-auth Remote Health MCP server, and 41 clinical calculators.",
+  "longDescription": "Health Vietnam combines an open multilingual health reference directory (28 clinical specialties, 131 sub-specialties, and 961 A-Z topics across 8 live site languages and 7 global gateway editions) with 5 installable SKILL.md agent skills for Claude Code, Cursor, Codex, and Windsurf.\n\nIt also exposes a zero-auth Streamable HTTP Remote MCP server at https://healthvietnam.com/mcp with 6 read-only tools covering hybrid medical search, a 2-level medical knowledge graph, and 41 free clinical calculators and screeners calibrated for WHO Asia-Pacific cutoffs and SI/US lab units (including CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT 2024, HbA1c, and lipids).",
+  "repository": "https://github.com/healthvietnam/healthvietnam.com",
+  "website": "https://healthvietnam.com/en",
+  "documentation": "https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp",
+  "categories": [
+    "ai",
+    "ai-agents",
+    "api",
+    "search"
+  ],
+  "keywords": [
+    "healthcare",
+    "clinical calculators",
+    "medical knowledge graph",
+    "mcp server",
+    "agent skills",
+    "multilingual"
+  ],
+  "languages": [
+    "Markdown"
+  ],
+  "license": "CC-BY-4.0",
+  "featured": false,
+  "dateAdded": "2026-12-16"
+}
